@@ -1,0 +1,63 @@
+{
+  "id": "powershell.preserve-json-timestamps",
+  "technology": "powershell",
+  "task": "ConvertFrom-Json date parsing in PowerShell",
+  "aliases": [
+    "ConvertFrom-Json DateKind String",
+    "retain ISO timestamps offsets",
+    "preservar cadena de fecha JSON",
+    "NDJSON timestamp",
+    "Preserve timestamp strings in a PowerShell JSON round trip"
+  ],
+  "event_ids": [
+    "powershell.json-datekind"
+  ],
+  "support_id": "powershell.support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "literal-string",
+      "label": "DateKind String",
+      "when": {
+        "all": [
+          {
+            "dimension": "powershell.runtime",
+            "range": ">=7.5.0"
+          },
+          {
+            "dimension": "powershell.json-timestamps",
+            "equals": "preserve-text"
+          }
+        ]
+      }
+    },
+    {
+      "id": "compatible-json-path",
+      "label": "PowerShell without DateKind",
+      "when": {
+        "all": [
+          {
+            "dimension": "powershell.runtime",
+            "range": "<7.5.0"
+          },
+          {
+            "dimension": "powershell.json-timestamps",
+            "equals": "preserve-text"
+          }
+        ]
+      }
+    },
+    {
+      "id": "typed-time",
+      "label": "Typed date and time conversion",
+      "when": {
+        "dimension": "powershell.json-timestamps",
+        "equals": "typed-time"
+      }
+    }
+  ],
+  "source_ids": [
+    "ps.json-datekind-docs",
+    "ps.750"
+  ]
+}

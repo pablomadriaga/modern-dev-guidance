@@ -1,0 +1,62 @@
+{
+  "id": "ci.same-repo-actions",
+  "technology": "ci",
+  "task": "Commit-relative action references in GitHub Actions",
+  "aliases": [
+    "GitHub Actions self repository syntax",
+    "uses $/ composite action",
+    "acción local mismo commit sin checkout",
+    "Resolve GitHub Actions from the same repository at the running commit"
+  ],
+  "event_ids": [
+    "ci.same-repo-actions.introduced"
+  ],
+  "support_id": "ci.github-actions-support",
+  "status": "documented",
+  "alternatives": [
+    {
+      "id": "self-repository",
+      "label": "Same-repository action syntax",
+      "when": {
+        "all": [
+          {
+            "dimension": "ci.service",
+            "equals": "github.com"
+          },
+          {
+            "dimension": "ci.runner",
+            "range": ">=2.336.0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "workspace-or-ref",
+      "label": "Older runners or GitHub Enterprise Server",
+      "when": {
+        "any": [
+          {
+            "all": [
+              {
+                "dimension": "ci.service",
+                "equals": "github.com"
+              },
+              {
+                "dimension": "ci.runner",
+                "range": "<2.336.0"
+              }
+            ]
+          },
+          {
+            "dimension": "ci.service",
+            "equals": "github-enterprise-server"
+          }
+        ]
+      }
+    }
+  ],
+  "source_ids": [
+    "ci.github-same-repo-announcement",
+    "ci.github-same-repo-syntax"
+  ]
+}

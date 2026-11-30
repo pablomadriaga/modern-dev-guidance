@@ -1,0 +1,35 @@
+{
+  "id": "mcp.negotiate-protocol-era",
+  "technology": "mcp",
+  "task": "Request-scoped and handshake-based MCP lifecycles",
+  "aliases": [
+    "initialize",
+    "MCP-Protocol-Version",
+    "per-request metadata",
+    "stdio and Streamable HTTP",
+    "Support modern and handshake-based MCP peers"
+  ],
+  "event_ids": [
+    "mcp.negotiate-protocol-era.availability"
+  ],
+  "support_id": "mcp.negotiate-protocol-era.compatibility",
+  "status": "documented",
+  "alternatives": [
+    {
+      "id": "documented-path",
+      "label": "MCP 2026-07-28 lifecycle",
+      "when": {
+        "dimension": "mcp.revision",
+        "equals": "2026-07-28"
+      }
+    },
+    {
+      "id": "keep-compatible-path",
+      "label": "Initialization-based lifecycle",
+      "when": {
+        "dimension": "mcp.revision",
+        "equals": "2025-11-25"
+      }
+    }
+  ]
+}

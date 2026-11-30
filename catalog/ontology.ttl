@@ -1,0 +1,102 @@
+@prefix mdg: <https://pablomadriaga.github.io/modern-dev-guidance/vocab#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://pablomadriaga.github.io/modern-dev-guidance/vocab> a owl:Ontology ;
+    dcterms:title "Modern Dev Guidance vocabulary"@en .
+
+mdg:Snapshot a owl:Class .
+mdg:Guide a owl:Class .
+mdg:Change a owl:Class .
+mdg:Source a owl:Class .
+mdg:Evidence a owl:Class ;
+    owl:disjointWith mdg:Fixture .
+mdg:Fixture a owl:Class .
+mdg:Artifact a owl:Class .
+mdg:Candidate a owl:Class ;
+    owl:disjointWith mdg:Change .
+mdg:CandidateReview a owl:Class ;
+    owl:disjointWith mdg:ImpactAssessment .
+mdg:ImpactAssessment a owl:Class ;
+    owl:disjointWith mdg:Evidence .
+mdg:ImpactSnapshot a owl:Class .
+
+mdg:technology a owl:ObjectProperty ;
+    rdfs:domain mdg:Guide ;
+    rdfs:range skos:Concept .
+mdg:hasChange a owl:ObjectProperty ;
+    rdfs:domain mdg:Guide ;
+    rdfs:range mdg:Change .
+mdg:documentedBy a owl:ObjectProperty ;
+    rdfs:domain mdg:Change ;
+    rdfs:range mdg:Source .
+mdg:citesSource a owl:ObjectProperty ;
+    rdfs:domain mdg:Guide ;
+    rdfs:range mdg:Source ;
+    owl:propertyChainAxiom ( mdg:hasChange mdg:documentedBy ) .
+mdg:hasEvidence a owl:ObjectProperty ;
+    rdfs:domain mdg:Guide ;
+    rdfs:range mdg:Evidence .
+mdg:evidenceFixture a owl:ObjectProperty ;
+    rdfs:domain mdg:Evidence ;
+    rdfs:range mdg:Fixture .
+mdg:usesFixture a owl:ObjectProperty ;
+    rdfs:domain mdg:Guide ;
+    rdfs:range mdg:Fixture ;
+    rdfs:comment "The guide has an evidence record that references this test file. The observed result belongs to its evidence record."@en ;
+    owl:propertyChainAxiom ( mdg:hasEvidence mdg:evidenceFixture ) .
+
+mdg:hasSubject a owl:ObjectProperty ;
+    rdfs:range skos:Concept .
+mdg:usesArtifact a owl:ObjectProperty ;
+    rdfs:domain mdg:Guide ;
+    rdfs:range mdg:Artifact .
+mdg:affectsArtifact a owl:ObjectProperty ;
+    rdfs:domain mdg:Candidate ;
+    rdfs:range mdg:Artifact .
+mdg:reportedBy a owl:ObjectProperty ;
+    rdfs:domain mdg:Candidate ;
+    rdfs:range mdg:Source .
+mdg:hasReview a owl:ObjectProperty ;
+    rdfs:domain mdg:Candidate ;
+    rdfs:range mdg:CandidateReview .
+mdg:reviewedGuide a owl:ObjectProperty ;
+    rdfs:domain mdg:CandidateReview ;
+    rdfs:range mdg:Guide .
+mdg:verifiedBy a owl:ObjectProperty ;
+    rdfs:domain mdg:CandidateReview ;
+    rdfs:range mdg:Evidence .
+mdg:adoptedChange a owl:ObjectProperty ;
+    rdfs:domain mdg:CandidateReview ;
+    rdfs:range mdg:Change .
+mdg:hasAssessment a owl:ObjectProperty ;
+    rdfs:domain mdg:Candidate ;
+    rdfs:range mdg:ImpactAssessment .
+mdg:assessedGuide a owl:ObjectProperty ;
+    rdfs:domain mdg:ImpactAssessment ;
+    rdfs:range mdg:Guide .
+mdg:mayAffectGuide a owl:ObjectProperty ;
+    rdfs:domain mdg:Candidate ;
+    rdfs:range mdg:Guide ;
+    rdfs:comment "A review suggestion, with reasons recorded in the impact assessment."@en ;
+    owl:propertyChainAxiom ( mdg:hasAssessment mdg:assessedGuide ) .
+
+mdg:reason a owl:DatatypeProperty .
+mdg:reasonCode a owl:DatatypeProperty .
+mdg:foundOn a owl:DatatypeProperty .
+mdg:capturedOn a owl:DatatypeProperty .
+mdg:newlyDetected a owl:DatatypeProperty .
+mdg:observedHash a owl:DatatypeProperty .
+mdg:matchHash a owl:DatatypeProperty .
+mdg:captureId a owl:DatatypeProperty .
+mdg:verification a owl:DatatypeProperty .
+mdg:graphDigest a owl:DatatypeProperty .
+mdg:key a owl:DatatypeProperty .
+mdg:version a owl:DatatypeProperty .
+mdg:status a owl:DatatypeProperty .
+mdg:owner a owl:DatatypeProperty ;
+    rdfs:domain mdg:Source .
+mdg:command a owl:DatatypeProperty ;
+    rdfs:domain mdg:Evidence .

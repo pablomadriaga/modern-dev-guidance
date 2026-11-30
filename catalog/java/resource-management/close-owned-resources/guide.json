@@ -1,0 +1,34 @@
+{
+  "id": "java.close-owned-resources",
+  "technology": "java",
+  "task": "Java try-with-resources and close exceptions",
+  "aliases": [
+    "try-with-resources",
+    "AutoCloseable",
+    "try finally close",
+    "Close owned resources with try-with-resources"
+  ],
+  "event_ids": [
+    "java.close-owned-resources.availability"
+  ],
+  "support_id": "java.close-owned-resources.compatibility",
+  "status": "documented",
+  "alternatives": [
+    {
+      "id": "existing-variable",
+      "label": "Existing resource in try-with-resources",
+      "when": {
+        "dimension": "java.release-target",
+        "range": ">=9"
+      }
+    },
+    {
+      "id": "documented-path",
+      "label": "Resource declaration in try-with-resources",
+      "when": {
+        "dimension": "java.release-target",
+        "range": ">=7"
+      }
+    }
+  ]
+}

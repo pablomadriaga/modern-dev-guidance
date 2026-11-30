@@ -1,0 +1,35 @@
+{
+  "id": "go.waitgroup-go",
+  "technology": "go",
+  "task": "Go's WaitGroup.Go and task accounting",
+  "aliases": [
+    "waitgroupgo analyzer",
+    "sync.WaitGroup.Go",
+    "replace Add and Done around a goroutine",
+    "esperar goroutines",
+    "Launch and wait for goroutines with WaitGroup.Go"
+  ],
+  "alternatives": [
+    {
+      "id": "waitgroup-go",
+      "label": "sync.WaitGroup.Go",
+      "when": {
+        "dimension": "go.language",
+        "range": ">=1.25"
+      }
+    },
+    {
+      "id": "explicit-group",
+      "label": "Earlier language floor",
+      "when": {
+        "dimension": "go.language",
+        "range": "<1.25"
+      }
+    }
+  ],
+  "event_ids": [
+    "go.waitgroup-go.detector"
+  ],
+  "support_id": "go.waitgroup-go.compatibility",
+  "status": "verified_for_observed_targets"
+}

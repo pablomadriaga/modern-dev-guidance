@@ -1,0 +1,62 @@
+{
+  "id": "android.workmanager-min-sdk",
+  "technology": "android-jetpack",
+  "task": "WorkManager 2.12.0 and Android API 24",
+  "aliases": [
+    "work-runtime",
+    "manifest merger",
+    "minSdk 23",
+    "minSdk 24",
+    "Android background jobs",
+    "actualizar WorkManager sin perder soporte",
+    "WorkManager versions and minimum Android API levels"
+  ],
+  "event_ids": [
+    "android.workmanager.min-sdk-24",
+    "android.workmanager.min-sdk-23"
+  ],
+  "support_id": "android.workmanager-min-sdk-support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "upgrade-with-api-24-floor",
+      "label": "WorkManager 2.12.0 at API 24 or later",
+      "when": {
+        "all": [
+          {
+            "dimension": "jetpack.artifact",
+            "equals": "androidx.work:work-runtime"
+          },
+          {
+            "dimension": "jetpack.version",
+            "range": "=2.12.0"
+          },
+          {
+            "dimension": "android.min-sdk",
+            "range": ">=24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "keep-api-23-compatible",
+      "label": "WorkManager 2.11.2 at API 23",
+      "when": {
+        "all": [
+          {
+            "dimension": "jetpack.artifact",
+            "equals": "androidx.work:work-runtime"
+          },
+          {
+            "dimension": "jetpack.version",
+            "range": "=2.11.2"
+          },
+          {
+            "dimension": "android.min-sdk",
+            "range": ">=23"
+          }
+        ]
+      }
+    }
+  ]
+}

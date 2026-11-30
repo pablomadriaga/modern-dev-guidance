@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Dismiss a modal dialog</title>
+<style>
+  body { padding: 48px; }
+  dialog { padding: 2rem; }
+</style>
+<button id="opener">Open preview</button>
+<dialog id="preview" closedby="any" aria-labelledby="title">
+  <h1 id="title">Preview</h1>
+  <form method="dialog"><button autofocus>Close</button></form>
+</dialog>
+<script>
+  const opener = document.querySelector('#opener');
+  const dialog = document.querySelector('#preview');
+  const fallback = new URL(location.href).searchParams.has('fallback') ||
+    !('closedBy' in HTMLDialogElement.prototype);
+  if (fallback) {
+    dialog.removeAttribute('closedby');
+    function outside(event) {
+      const box = dialog.getBoundingClientRect();
+      return event.clientX < box.left || event.clientX >= box.right ||
+        event.clientY < box.top || event.clientY >= box.bottom;
+    }
+    let startedOutside = false;
+    dialog.addEventListener('pointerdown', event => {
+      startedOutside = event.button === 0 && outside(event);
+    });
+    dialog.addEventListener('click', event => {
+      if (startedOutside && outside(event)) dialog.close();
+      startedOutside = false;
+    });
+  }
+  opener.addEventListener('click', () => dialog.showModal());
+  document.body.dataset.mode = fallback ? 'fallback' : 'native';
+</script>
+</html>

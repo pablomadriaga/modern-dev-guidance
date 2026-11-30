@@ -1,0 +1,68 @@
+{
+  "id": "web.dialog-light-dismiss",
+  "technology": "web",
+  "task": "Native modal dialog light dismissal",
+  "aliases": [
+    "UI",
+    "cerrar diálogo al hacer clic afuera",
+    "backdrop click",
+    "closedby",
+    "focus restoration",
+    "Backdrop dismissal for modal dialogs"
+  ],
+  "event_ids": [
+    "web.dialog-closedby.chrome-134",
+    "web.dialog-closedby.firefox-141",
+    "web.dialog-light-dismiss.chrome-154"
+  ],
+  "source_ids": [
+    "web.dialog-guidance"
+  ],
+  "support_id": "web.dialog-light-dismiss-support",
+  "status": "verified_for_observed_targets",
+  "derived_facts": [
+    {
+      "dimension": "web.dialog-native-light-dismiss",
+      "from": [
+        {
+          "dimension": "web.chrome",
+          "range": ">=154"
+        }
+      ]
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "native-dismiss",
+      "label": "Native light dismiss",
+      "when": {
+        "all": [
+          {
+            "dimension": "web.dialog-outside-dismiss",
+            "equals": true
+          },
+          {
+            "dimension": "web.dialog-native-light-dismiss",
+            "equals": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "keep-backdrop-handler",
+      "label": "Outside dismissal without native compatibility",
+      "when": {
+        "dimension": "web.dialog-outside-dismiss",
+        "equals": true
+      }
+    },
+    {
+      "id": "keep-current-close-policy",
+      "label": "Dialog with no outside dismissal requirement",
+      "when": {
+        "dimension": "web.dialog-outside-dismiss",
+        "equals": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "sqlite.enforce-foreign-keys",
+  "technology": "sqlite",
+  "task": "Foreign-key enforcement across SQLite connections",
+  "aliases": [
+    "pragma foreign_keys",
+    "orphan rows",
+    "SQLite relationship integrity",
+    "activar claves foráneas SQLite",
+    "Enforce SQLite foreign keys on every writable connection"
+  ],
+  "event_ids": [
+    "sqlite.foreign-key-enforcement"
+  ],
+  "support_id": "sqlite.engine-support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "verified-enforcement",
+      "label": "Runtime foreign key enforcement",
+      "when": {
+        "all": [
+          {
+            "dimension": "sqlite.engine",
+            "range": ">=3.6.19"
+          },
+          {
+            "dimension": "sqlite.foreign-key-enforcement",
+            "equals": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "upgrade-build",
+      "label": "Engine without foreign key enforcement",
+      "when": {
+        "any": [
+          {
+            "dimension": "sqlite.engine",
+            "range": "<3.6.19"
+          },
+          {
+            "dimension": "sqlite.foreign-key-enforcement",
+            "equals": false
+          }
+        ]
+      }
+    }
+  ],
+  "source_ids": [
+    "sqlite.foreign-key-docs",
+    "sqlite.release-3619"
+  ]
+}

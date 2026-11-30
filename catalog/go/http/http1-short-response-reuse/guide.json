@@ -1,0 +1,52 @@
+{
+  "id": "go.http1-short-response-reuse",
+  "technology": "go",
+  "task": "Partial reads and Go HTTP/1 connection reuse",
+  "aliases": [
+    "eficiencia",
+    "connection reuse",
+    "io.Copy io.Discard",
+    "reuse keep-alive",
+    "drain response body",
+    "HTTP/1 short response draining and connection reuse in Go"
+  ],
+  "event_ids": [
+    "go.http1-body-reuse.introduced"
+  ],
+  "support_id": "go.support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "close-with-runtime-drain",
+      "label": "Bounded HTTP/1 drain on close",
+      "when": {
+        "all": [
+          {
+            "dimension": "go.toolchain",
+            "range": ">=1.27.0"
+          },
+          {
+            "dimension": "go.http1-short-response",
+            "equals": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "keep-tested-drain",
+      "label": "Earlier Go transport behavior",
+      "when": {
+        "all": [
+          {
+            "dimension": "go.toolchain",
+            "range": "<1.27.0"
+          },
+          {
+            "dimension": "go.http1-short-response",
+            "equals": true
+          }
+        ]
+      }
+    }
+  ]
+}

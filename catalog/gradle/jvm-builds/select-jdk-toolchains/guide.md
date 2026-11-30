@@ -1,0 +1,11 @@
+# Java toolchains in Gradle JVM builds
+
+Gradle **6.7** introduced Java toolchains. A declaration such as `java { toolchain { languageVersion.set(JavaLanguageVersion.of(17)) } }` selects Java 17 for JVM tasks that use the project's toolchain. Task-specific configuration can override it. The wrapper's supported daemon JVM and the compilation and test JVMs are separate. The language version constraint by itself leaves vendor and patch level open.
+
+`options.release` restricts Java language features, available APIs, and bytecode to the specified release when the selected compiler supports it. Offline toolchain selection depends on locally available, discoverable JDKs. `./gradlew --version` shows the Gradle and JVM versions, and `./gradlew -q javaToolchains` lists discovered toolchains.
+
+## Explore this guide
+
+[What changed](select-jdk-toolchains-changes.md) · [Official sources](select-jdk-toolchains-sources.md) · [Tests and pending checks](select-jdk-toolchains-verification.md) · [History](select-jdk-toolchains-history.md)
+
+[Browse related tasks in this area](../README.md)

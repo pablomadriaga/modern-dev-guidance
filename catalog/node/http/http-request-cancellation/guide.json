@@ -1,0 +1,88 @@
+{
+  "id": "node.http-request-cancellation",
+  "technology": "node",
+  "task": "Node HTTP request signals and client disconnects",
+  "aliases": [
+    "HTTP request abort",
+    "AbortController request close",
+    "client disconnected fetch",
+    "cancelar consulta cuando se desconecta el cliente",
+    "Cancel asynchronous HTTP work when the client disconnects"
+  ],
+  "event_ids": [
+    "node.request-signal.26-1",
+    "node.request-signal.24-16",
+    "node.request-signal.normal-close.26-7",
+    "node.request-signal.normal-close.24-20"
+  ],
+  "support_id": "node.support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "native",
+      "label": "Corrected IncomingMessage.signal behavior",
+      "when": {
+        "all": [
+          {
+            "dimension": "node.http-transport",
+            "equals": "node:http"
+          },
+          {
+            "dimension": "node.abortable-work",
+            "equals": true
+          },
+          {
+            "any": [
+              {
+                "dimension": "node.runtime",
+                "range": ">=24.20.0 <25.0.0"
+              },
+              {
+                "dimension": "node.runtime",
+                "range": ">=26.7.0 <27.0.0"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "legacy-disconnect-signal",
+      "label": "Earlier IncomingMessage lifecycle behavior",
+      "when": {
+        "all": [
+          {
+            "dimension": "node.http-transport",
+            "equals": "node:http"
+          },
+          {
+            "dimension": "node.abortable-work",
+            "equals": true
+          },
+          {
+            "any": [
+              {
+                "dimension": "node.runtime",
+                "range": ">=22.0.0 <23.0.0"
+              },
+              {
+                "dimension": "node.runtime",
+                "range": ">=24.0.0 <24.20.0"
+              },
+              {
+                "dimension": "node.runtime",
+                "range": ">=26.0.0 <26.7.0"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "source_ids": [
+    "node.http-2420",
+    "node.http-267",
+    "node.request-signal-pr",
+    "node.request-signal-normal-close-pr"
+  ]
+}

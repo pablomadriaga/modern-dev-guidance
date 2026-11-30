@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Autosizing textarea probe</title>
+<style>
+  textarea {
+    box-sizing: border-box;
+    inline-size: 20rem;
+    min-block-size: 48px;
+    max-block-size: 112px;
+    overflow: auto;
+    line-height: 20px;
+    padding: 4px;
+    field-sizing: content;
+  }
+</style>
+<form>
+  <label>Note <textarea name="note" rows="2"></textarea></label>
+  <button type="submit">Save</button>
+</form>
+<pre id="result">pending</pre>
+<script>
+  const field = document.querySelector('textarea');
+  const measure = () => ({
+    height: field.offsetHeight,
+    width: field.offsetWidth,
+    scrollHeight: field.scrollHeight,
+    clientHeight: field.clientHeight,
+  });
+
+  const initial = measure();
+  field.value = 'a\nb\nc\nd';
+  const grown = measure();
+  const longText = Array(25).fill('line').join('\n');
+  field.value = longText;
+  const long = measure();
+
+  let submitted = false;
+  field.form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    submitted = new FormData(event.target).get('note') === longText;
+  });
+  field.form.querySelector('button').click();
+  field.value = '';
+  const cleared = measure();
+
+  const css = getComputedStyle(field).getPropertyValue('field-sizing');
+  document.querySelector('#result').textContent = JSON.stringify({
+    browser: navigator.userAgent, css, initial, grown, long, cleared, submitted,
+  });
+</script>
+</html>

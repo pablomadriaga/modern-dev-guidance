@@ -1,0 +1,137 @@
+[
+  {
+    "id": "new",
+    "label": "New project",
+    "description": "A new Node application with a declared Node 26 runtime.",
+    "guide_id": "node.blob-stream-as-text",
+    "kind": "new",
+    "targets": [
+      {
+        "id": "node26",
+        "label": "Node 26.13.1",
+        "facts": {
+          "node.runtime": {"value": "26.13.1", "source": "Declared deployment runtime"},
+          "node.decoder-mode": {"value": "default-utf8", "source": "Task requirements"},
+          "node.text-decoder-stream": {"value": true, "source": "Target capability"}
+        }
+      }
+    ]
+  },
+  {
+    "id": "existing",
+    "label": "Existing system",
+    "description": "A running application pinned to Node 24.18.0.",
+    "guide_id": "node.blob-stream-as-text",
+    "kind": "existing",
+    "targets": [
+      {
+        "id": "node24-existing",
+        "label": "Node 24.18.0",
+        "facts": {
+          "node.runtime": {"value": "24.18.0", "source": "Deployment lock"},
+          "node.decoder-mode": {"value": "default-utf8", "source": "Existing behavior"},
+          "node.text-decoder-stream": {"value": true, "source": "Target capability"}
+        }
+      }
+    ]
+  },
+  {
+    "id": "library",
+    "label": "Compatibility library",
+    "description": "A library that must cover an older Node 22 target and a newer Node 24 target.",
+    "guide_id": "node.blob-stream-as-text",
+    "kind": "library",
+    "targets": [
+      {
+        "id": "node22",
+        "label": "Node 22.23.5",
+        "facts": {
+          "node.runtime": {"value": "22.23.5", "source": "Library support matrix"},
+          "node.decoder-mode": {"value": "default-utf8", "source": "Library API contract"},
+          "node.text-decoder-stream": {"value": true, "source": "Target capability"}
+        }
+      },
+      {
+        "id": "node24-library",
+        "label": "Node 24.22.3",
+        "facts": {
+          "node.runtime": {"value": "24.22.3", "source": "Library support matrix"},
+          "node.decoder-mode": {"value": "default-utf8", "source": "Library API contract"},
+          "node.text-decoder-stream": {"value": true, "source": "Target capability"}
+        }
+      }
+    ]
+  },
+  {
+    "id": "incomplete",
+    "label": "Incomplete environment",
+    "description": "The decoding task is known. The deployment version and capability are still unknown.",
+    "guide_id": "node.blob-stream-as-text",
+    "kind": "incomplete",
+    "targets": [
+      {
+        "id": "unknown-node",
+        "label": "Node version unspecified",
+        "facts": {
+          "node.decoder-mode": {"value": "default-utf8", "source": "Task requirements"}
+        }
+      }
+    ]
+  },
+  {
+    "id": "workmanager-api-23",
+    "label": "API 23 example",
+    "description": "Compare each WorkManager release to the documented Android API floor.",
+    "guide_id": "android.workmanager-min-sdk",
+    "kind": "existing",
+    "targets": [
+      {
+        "id": "android-app",
+        "label": "App variant",
+        "facts": {
+          "jetpack.artifact": {"value": "androidx.work:work-runtime", "source": "WorkManager dependency"},
+          "jetpack.version": {"value": "2.12.0", "source": "Example dependency version"},
+          "android.min-sdk": {"value": "23", "source": "Example app configuration"}
+        }
+      }
+    ]
+  },
+  {
+    "id": "flexbox-sdk-37-0",
+    "label": "SDK 37.0 example",
+    "description": "Compare Compile SDK 37.0 and 37.1 against the documented requirements for stable FlexBox.",
+    "guide_id": "android.compose-flexbox",
+    "kind": "existing",
+    "targets": [
+      {
+        "id": "compose-app",
+        "label": "Compose app",
+        "facts": {
+          "jetpack.artifact": {"value": "androidx.compose.foundation:foundation-layout", "source": "Compose dependency"},
+          "jetpack.channel": {"value": "stable", "source": "AndroidX release channel"},
+          "compose.resolved": {"value": "1.13.0", "source": "Resolved Compose dependency"},
+          "android.compile-sdk": {"value": "37.0", "source": "Example app configuration"},
+          "android.kotlin": {"value": "2.2.10", "source": "Example Kotlin toolchain"}
+        }
+      }
+    ]
+  },
+  {
+    "id": "android-orientation-target-36",
+    "label": "API 37 large display, target 36",
+    "description": "Change target SDK from 36 to 37, or compare display widths in dp.",
+    "guide_id": "android.adapt-large-screen-orientation",
+    "kind": "existing",
+    "targets": [
+      {
+        "id": "large-android-display",
+        "label": "Android 17 emulator",
+        "facts": {
+          "android.device-api": {"value": "37", "source": "Emulator device API"},
+          "android.target-sdk": {"value": "36", "source": "APK target SDK"},
+          "android.display-smallest-width-dp": {"value": "800", "source": "Observed display configuration"}
+        }
+      }
+    ]
+  }
+]

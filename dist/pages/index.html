@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Technical documentation for modernizing software. Find official changes, supported versions, examples, and recorded observations.">
+  <meta name="color-scheme" content="dark">
+  <title>Modern Dev Guidance</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="frame header-inner">
+      <a class="brand" href="./" aria-label="Modern Dev Guidance home">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span>Modern Dev Guidance</span>
+      </a>
+      <nav aria-label="Catalog views">
+        <a id="guides-nav" href="#guides">Guides</a>
+        <a id="graph-nav" href="#graph">Graph</a>
+        <a id="changes-nav" href="#changes">Changes</a>
+        <a id="coverage-nav" href="#coverage">Coverage</a>
+      </nav>
+      <a class="data-link" href="https://pablomadriaga.github.io/modern-dev-guidance/modern-dev-guidance.zip" download>Download skill <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <main class="frame" id="main">
+    <noscript><p class="error">Enable JavaScript to search the catalog and explore documented version conditions. The catalog JSON is available in the footer.</p></noscript>
+    <div hidden class="error" id="page-error" role="alert"></div>
+    <section class="intro">
+      <div>
+        <h1>Documentation for modernizing software</h1>
+        <p>Explore what changed in the technologies you use, which versions support it, and what the official sources document. Search by task, area, or API when working on existing or new code.</p>
+      </div>
+      <dl class="snapshot">
+        <div><dt>Catalog snapshot</dt><dd id="catalog-version">Loading…</dd></div>
+        <div><dt>Source cutoff</dt><dd id="source-cutoff">—</dd></div>
+      </dl>
+    </section>
+
+    <section id="guides-view" aria-label="Guide catalog">
+      <form id="search-form" class="search-panel" role="search">
+        <label class="search-field" for="query">
+          <span>Search by task</span>
+          <span class="search-input">
+            <span class="search-icon" aria-hidden="true"></span>
+            <input id="query" name="q" type="search" placeholder="Try “decode chunks” or “autosize textarea”" autocomplete="off">
+            <kbd aria-hidden="true">/</kbd>
+          </span>
+        </label>
+        <label class="technology-field" for="technology">
+          <span>Technology</span>
+          <select name="technology" id="technology"><option value="">All technologies</option></select>
+        </label>
+        <label class="technology-field" for="area">
+          <span>Area</span>
+          <select name="area" id="area"><option value="">All areas</option></select>
+        </label>
+      </form>
+      <details id="area-reference" class="search-panel" hidden>
+        <summary id="area-reference-title">Area reference</summary>
+        <div id="area-reference-body"></div>
+      </details>
+      <div class="workbench">
+        <aside class="result-panel" aria-label="Matching guides">
+          <div class="result-header"><h2>Guides</h2><p id="result-count" aria-live="polite"></p></div>
+          <ul id="guide-list" class="guide-list"></ul>
+        </aside>
+        <article class="detail-panel" aria-label="Selected guide">
+          <div id="guide-context"></div>
+          <section id="profile-panel" class="profile-panel" aria-labelledby="profile-heading" hidden>
+            <h3 id="profile-heading">Compare documented conditions</h3>
+            <div class="profile-options" id="profile-options" role="group" aria-label="Example environments"></div>
+            <p id="profile-description" class="profile-description"></p>
+            <details class="target-details" id="target-details">
+              <summary>Inspect or change target values</summary>
+              <div id="target-options"></div>
+            </details>
+          </section>
+          <div id="decision-output"></div>
+          <section id="related-guides" class="detail-section" aria-labelledby="related-guides-heading" hidden></section>
+          <script type="application/json" id="decision-data"></script>
+        </article>
+      </div>
+    </section>
+
+    <section id="graph-view" class="tab-view graph-overview" aria-labelledby="graph-overview-heading" hidden>
+      <h2 id="graph-overview-heading">Catalog graph</h2>
+      <section id="graph-updates" class="graph-updates" aria-labelledby="graph-updates-heading" hidden>
+        <h3 id="graph-updates-heading">Official updates to review</h3>
+        <ul id="graph-update-list" class="data-list"></ul>
+        <a href="./catalog-impact.jsonld" download>Download local impact graph (JSON-LD)</a>
+      </section>
+      <form class="graph-filters" id="graph-filters">
+        <label>Technology
+          <select id="graph-technology" class="field-input"><option value="">All technologies</option></select>
+        </label>
+        <label>Relationship
+          <select id="graph-relation" class="field-input">
+            <option value="source">Sources</option>
+            <option value="change">Recorded changes</option>
+            <option value="fixture">Test files</option>
+          </select>
+        </label>
+        <label class="graph-shared-filter"><input id="graph-shared" type="checkbox" checked> Shared by two or more guides</label>
+      </form>
+      <section id="graph-reviews" class="graph-updates" aria-labelledby="graph-reviews-heading" hidden>
+        <h3 id="graph-reviews-heading">Documented updates and observations</h3>
+        <ul id="graph-review-list" class="data-list"></ul>
+      </section>
+      <p id="graph-result-summary" class="muted" aria-live="polite"></p>
+      <div class="graph-browser">
+        <div class="graph-table-frame">
+          <table class="graph-table">
+            <thead><tr><th id="graph-resource-column" scope="col">Resource</th><th scope="col">Guides</th></tr></thead>
+            <tbody id="graph-results"></tbody>
+          </table>
+        </div>
+        <div id="graph-neighbors" class="graph-neighbors"></div>
+      </div>
+      <div class="graph-downloads" aria-label="Graph data and queries">
+        <a href="./catalog-graph.jsonld" download>RDF data (JSON-LD)</a>
+        <a href="./ontology.ttl" download>OWL vocabulary</a>
+        <a href="./shared-resources.rq" download>SPARQL query</a>
+      </div>
+    </section>
+
+    <section id="changes-view" class="tab-view" aria-labelledby="changes-heading" hidden>
+      <h2 id="changes-heading">Catalog changes</h2>
+      <p id="change-window" class="muted"></p>
+      <h3>Recent changes</h3>
+      <ul id="recent-changes" class="timeline"></ul>
+      <h3>Historical changes</h3>
+      <ul id="historical-changes" class="timeline"></ul>
+    </section>
+
+    <section id="coverage-view" class="tab-view" aria-labelledby="coverage-heading" hidden>
+      <h2 id="coverage-heading">Source coverage</h2>
+      <p class="muted">Each entry shows the period reviewed, the publications recorded, and the remaining gaps.</p>
+      <ul id="coverage-list" class="coverage-list"></ul>
+    </section>
+  </main>
+  <footer class="frame site-footer">
+    <p>Modern Dev Guidance</p>
+    <a href="./catalog.json">Download catalog JSON</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,64 @@
+{
+  "id": "node.temporal-calendar-dates",
+  "technology": "node",
+  "task": "Temporal.PlainDate in Node.js",
+  "aliases": [
+    "Temporal.PlainDate",
+    "calendar arithmetic",
+    "Date UTC slice ISO",
+    "sumar días a fechas del pronóstico",
+    "Add calendar days to ISO dates without a time zone"
+  ],
+  "event_ids": [
+    "node.temporal.default.26-0"
+  ],
+  "support_id": "node.support",
+  "status": "documented",
+  "alternatives": [
+    {
+      "id": "plain-date",
+      "label": "Built-in Temporal.PlainDate",
+      "when": {
+        "all": [
+          {
+            "dimension": "node.date-semantics",
+            "equals": "iso-calendar-date"
+          },
+          {
+            "dimension": "node.runtime",
+            "range": ">=26.0.0 <27.0.0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "keep-date-only-path",
+      "label": "Branches without built-in Temporal by default",
+      "when": {
+        "all": [
+          {
+            "dimension": "node.date-semantics",
+            "equals": "iso-calendar-date"
+          },
+          {
+            "any": [
+              {
+                "dimension": "node.runtime",
+                "range": ">=22.0.0 <23.0.0"
+              },
+              {
+                "dimension": "node.runtime",
+                "range": ">=24.0.0 <25.0.0"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "source_ids": [
+    "node.release-260",
+    "node.temporal-default-pr",
+    "tc39.temporal-plain-date"
+  ]
+}

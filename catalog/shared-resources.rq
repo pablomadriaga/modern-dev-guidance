@@ -1,0 +1,18 @@
+PREFIX mdg: <https://pablomadriaga.github.io/modern-dev-guidance/vocab#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?relation ?resource ?label
+       (COUNT(DISTINCT ?guide) AS ?guideCount)
+       (GROUP_CONCAT(DISTINCT STR(?guide); SEPARATOR=" ") AS ?guides)
+WHERE {
+  VALUES ?relation { mdg:citesSource mdg:hasChange mdg:usesFixture }
+  # To filter within a technology, uncomment and change the technology IRI.
+  # VALUES ?technology { <https://pablomadriaga.github.io/modern-dev-guidance/id/technology/go> }
+  ?guide a mdg:Guide ;
+         mdg:technology ?technology ;
+         ?relation ?resource .
+  ?resource rdfs:label ?label .
+}
+GROUP BY ?relation ?resource ?label
+HAVING (COUNT(DISTINCT ?guide) > 1)
+ORDER BY ?relation DESC(?guideCount) ?label

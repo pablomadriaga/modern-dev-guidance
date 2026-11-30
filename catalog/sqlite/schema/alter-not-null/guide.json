@@ -1,0 +1,39 @@
+{
+  "id": "sqlite.alter-not-null",
+  "technology": "sqlite",
+  "task": "ALTER COLUMN SET NOT NULL in SQLite",
+  "aliases": [
+    "add not null constraint",
+    "avoid rebuilding table",
+    "nullable to required",
+    "agregar NOT NULL sin reconstruir la tabla",
+    "Enforce NOT NULL on an existing SQLite column"
+  ],
+  "event_ids": [
+    "sqlite.alter-column-nullability"
+  ],
+  "support_id": "sqlite.engine-support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "alter-column",
+      "label": "ALTER COLUMN SET NOT NULL",
+      "when": {
+        "dimension": "sqlite.engine",
+        "range": ">=3.53.0"
+      }
+    },
+    {
+      "id": "transactional-rebuild",
+      "label": "Engine without ALTER COLUMN SET NOT NULL",
+      "when": {
+        "dimension": "sqlite.engine",
+        "range": "<3.53.0"
+      }
+    }
+  ],
+  "source_ids": [
+    "sqlite.release-3530",
+    "sqlite.alter-table"
+  ]
+}

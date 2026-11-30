@@ -1,0 +1,16 @@
+# ALTER COLUMN SET NOT NULL in SQLite
+
+SQLite **3.53.0** added `ALTER TABLE … ALTER COLUMN … SET NOT NULL` on April 9, 2026. Existing NULL values conflict with the new constraint. Earlier releases can express equivalent schema changes through the documented transactional table rebuild. [Release 3.53.0](https://www.sqlite.org/releaselog/3_53_0.html) · [Table rebuild procedure](https://www.sqlite.org/lang_altertable.html#making_other_kinds_of_table_schema_changes)
+
+`SELECT sqlite_version()` reports the engine version on the connection executing the statement. Node.js, CPython, and the system CLI can embed or load different versions. The verification note records the native and earlier-engine fixtures.
+
+## Explore this guide
+
+[What changed](alter-not-null-changes.md) · [Official sources](alter-not-null-sources.md) · [Tests and pending checks](alter-not-null-verification.md) · [History](alter-not-null-history.md)
+
+### Related guides
+
+- [StatementSync closure and disposal in Node SQLite](../../../node/sqlite/sqlite-statement-lifetime/guide.md)
+- [Foreign-key enforcement across SQLite connections](../../integrity/enforce-foreign-keys/guide.md)
+
+[Browse this area](../README.md)

@@ -1,0 +1,39 @@
+{
+  "id": "go.reverse-slice",
+  "technology": "go",
+  "task": "Reverse slice traversal with slices.Backward",
+  "aliases": [
+    "reverse loop",
+    "newest event first",
+    "recorrer eventos del más reciente al más antiguo",
+    "Visit slice elements in reverse order"
+  ],
+  "event_ids": [
+    "go.slices-backward.introduced",
+    "go.slices-backward.detector"
+  ],
+  "support_id": "go.support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "iterator",
+      "label": "slices.Backward",
+      "when": {
+        "dimension": "go.language",
+        "range": ">=1.23.0"
+      }
+    },
+    {
+      "id": "index-loop",
+      "label": "Earlier language floor",
+      "when": {
+        "dimension": "go.language",
+        "range": "<1.23.0"
+      }
+    }
+  ],
+  "source_ids": [
+    "go.release-127",
+    "go.modernize"
+  ]
+}

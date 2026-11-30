@@ -1,0 +1,34 @@
+{
+  "id": "build-release.shared-build-test-presets",
+  "technology": "build-release",
+  "task": "CMake configure, build, and test presets",
+  "aliases": [
+    "CMakePresets.json",
+    "CTest presets",
+    "configure build test",
+    "Share CMake configure, build and test settings with CI"
+  ],
+  "event_ids": [
+    "build-release.shared-build-test-presets.availability"
+  ],
+  "support_id": "build-release.shared-build-test-presets.compatibility",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "documented-path",
+      "label": "CMake build and test presets",
+      "when": {
+        "all": [
+          {
+            "dimension": "build.version",
+            "range": ">=3.20.0"
+          },
+          {
+            "dimension": "build.tool",
+            "equals": "cmake"
+          }
+        ]
+      }
+    }
+  ]
+}

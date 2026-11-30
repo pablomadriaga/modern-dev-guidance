@@ -1,0 +1,70 @@
+{
+  "id": "web.autosize-textarea",
+  "technology": "web",
+  "task": "Textarea sizing with CSS field-sizing",
+  "aliases": [
+    "autosize textarea",
+    "scrollHeight handler",
+    "autoajustar un área de texto",
+    "Size a textarea to its content"
+  ],
+  "event_ids": [
+    "web.field-sizing.firefox-152"
+  ],
+  "support_id": "web.field-sizing-support",
+  "status": "verified_for_observed_targets",
+  "derived_facts": [
+    {
+      "dimension": "web.field-sizing",
+      "from": [
+        {
+          "dimension": "web.firefox",
+          "range": ">=152"
+        },
+        {
+          "dimension": "web.chrome",
+          "range": ">=123"
+        },
+        {
+          "dimension": "web.edge",
+          "range": ">=123"
+        },
+        {
+          "dimension": "web.safari",
+          "range": ">=26.2"
+        }
+      ]
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "native-css",
+      "label": "Native CSS field-sizing",
+      "when": {
+        "dimension": "web.field-sizing",
+        "equals": true
+      }
+    },
+    {
+      "id": "legacy-handler",
+      "label": "Required autosizing without native support",
+      "when": {
+        "dimension": "web.autosize-required",
+        "equals": true
+      }
+    },
+    {
+      "id": "fixed-textarea",
+      "label": "Optional autosizing without native support",
+      "when": {
+        "dimension": "web.autosize-required",
+        "equals": false
+      }
+    }
+  ],
+  "source_ids": [
+    "web.chrome-guide",
+    "web.chrome-grader",
+    "web.chrome-scan"
+  ]
+}

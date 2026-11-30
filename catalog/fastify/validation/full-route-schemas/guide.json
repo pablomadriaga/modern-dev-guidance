@@ -1,0 +1,106 @@
+{
+  "id": "fastify.full-route-schemas",
+  "technology": "fastify",
+  "task": "Full route JSON Schemas in Fastify 5",
+  "aliases": [
+    "Fastify v4 to v5",
+    "jsonShortHand",
+    "query validation",
+    "request response schema compiler",
+    "migrar esquemas de Fastify",
+    "Fastify route schema formats"
+  ],
+  "event_ids": [
+    "fastify.full-route-schemas.5-0"
+  ],
+  "support_id": "fastify.support",
+  "status": "documented",
+  "alternatives": [
+    {
+      "id": "full-json-schema",
+      "label": "Fastify 5 default schema compiler",
+      "when": {
+        "all": [
+          {
+            "dimension": "fastify.version",
+            "range": ">=5.0.0 <6.0.0"
+          },
+          {
+            "dimension": "node.runtime",
+            "range": ">=20.0.0"
+          },
+          {
+            "dimension": "fastify.schema-compiler",
+            "equals": "default"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stage-in-v4",
+      "label": "Fastify 4 default schema compiler",
+      "when": {
+        "all": [
+          {
+            "dimension": "fastify.version",
+            "range": ">=4.0.0 <5.0.0"
+          },
+          {
+            "dimension": "node.runtime",
+            "range": ">=14.0.0"
+          },
+          {
+            "dimension": "fastify.schema-compiler",
+            "equals": "default"
+          }
+        ]
+      }
+    },
+    {
+      "id": "review-custom-compiler",
+      "label": "Custom schema compiler",
+      "when": {
+        "all": [
+          {
+            "dimension": "fastify.schema-compiler",
+            "equals": "custom"
+          },
+          {
+            "any": [
+              {
+                "all": [
+                  {
+                    "dimension": "fastify.version",
+                    "range": ">=4.0.0 <5.0.0"
+                  },
+                  {
+                    "dimension": "node.runtime",
+                    "range": ">=14.0.0"
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "dimension": "fastify.version",
+                    "range": ">=5.0.0 <6.0.0"
+                  },
+                  {
+                    "dimension": "node.runtime",
+                    "range": ">=20.0.0"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "source_ids": [
+    "fastify.migrate-5",
+    "fastify.v5-release",
+    "fastify.contributors",
+    "fastify.validation-serialization"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "node.blob-stream-as-text",
+  "technology": "node",
+  "task": "Blob.textStream() and streaming UTF-8 decoding",
+  "aliases": [
+    "stream Blob text",
+    "decode chunks",
+    "leer Blob por partes",
+    "Stream a Blob as UTF-8 text"
+  ],
+  "event_ids": [
+    "node.blob-text-stream.26-5",
+    "node.blob-text-stream.24-19"
+  ],
+  "support_id": "node.support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "native",
+      "label": "Blob native streaming decode",
+      "when": {
+        "all": [
+          {
+            "dimension": "node.decoder-mode",
+            "equals": "default-utf8"
+          },
+          {
+            "any": [
+              {
+                "dimension": "node.runtime",
+                "range": ">=24.19.0 <25.0.0"
+              },
+              {
+                "dimension": "node.runtime",
+                "range": ">=26.5.0 <27.0.0"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "explicit-decoder",
+      "label": "Explicit TextDecoderStream",
+      "when": {
+        "dimension": "node.text-decoder-stream",
+        "equals": true
+      }
+    }
+  ]
+}

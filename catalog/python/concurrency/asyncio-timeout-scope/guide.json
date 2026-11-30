@@ -1,0 +1,55 @@
+{
+  "id": "python.asyncio-timeout-scope",
+  "technology": "python",
+  "task": "asyncio.timeout() and deadlines across multiple awaits",
+  "aliases": [
+    "asyncio timeout scope",
+    "nested wait_for timeouts",
+    "asyncio cancellation",
+    "un solo plazo para varias esperas asyncio",
+    "Apply one asyncio deadline to a group of awaits"
+  ],
+  "event_ids": [
+    "python.asyncio-timeout"
+  ],
+  "support_id": "python.cpython-support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "timeout-scope",
+      "label": "asyncio.timeout",
+      "when": {
+        "all": [
+          {
+            "dimension": "python.runtime",
+            "range": ">=3.11.0"
+          },
+          {
+            "dimension": "python.timeout-scope",
+            "equals": "group"
+          }
+        ]
+      }
+    },
+    {
+      "id": "compatible-timeout",
+      "label": "asyncio.wait_for on earlier versions",
+      "when": {
+        "any": [
+          {
+            "dimension": "python.runtime",
+            "range": "<3.11.0"
+          },
+          {
+            "dimension": "python.timeout-scope",
+            "equals": "single"
+          }
+        ]
+      }
+    }
+  ],
+  "source_ids": [
+    "python.release-311",
+    "python.asyncio-timeouts"
+  ]
+}
