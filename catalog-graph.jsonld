@@ -1,0 +1,3995 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "mdg": {
+      "@id": "https://pablomadriaga.github.io/modern-dev-guidance/vocab#",
+      "@prefix": true
+    },
+    "mdgr": {
+      "@id": "https://pablomadriaga.github.io/modern-dev-guidance/id/",
+      "@prefix": true
+    },
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "label": "rdfs:label",
+    "description": "dcterms:description",
+    "key": "mdg:key",
+    "url": {
+      "@id": "rdfs:seeAlso",
+      "@type": "@id"
+    },
+    "date": {
+      "@id": "dcterms:date",
+      "@type": "xsd:date"
+    },
+    "version": "mdg:version",
+    "status": "mdg:status",
+    "owner": "mdg:owner",
+    "command": "mdg:command",
+    "guidePath": "mdg:guidePath",
+    "area": "mdg:area",
+    "technology": {
+      "@id": "mdg:technology",
+      "@type": "@id"
+    },
+    "documentedBy": {
+      "@id": "mdg:documentedBy",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "hasEvidence": {
+      "@id": "mdg:hasEvidence",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "evidenceFixture": {
+      "@id": "mdg:evidenceFixture",
+      "@type": "@id"
+    },
+    "hasSubject": {
+      "@id": "mdg:hasSubject",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "usesArtifact": {
+      "@id": "mdg:usesArtifact",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "reportedBy": {
+      "@id": "mdg:reportedBy",
+      "@type": "@id"
+    },
+    "hasReview": {
+      "@id": "mdg:hasReview",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "reviewedGuide": {
+      "@id": "mdg:reviewedGuide",
+      "@type": "@id"
+    },
+    "verifiedBy": {
+      "@id": "mdg:verifiedBy",
+      "@type": "@id"
+    },
+    "adoptedChange": {
+      "@id": "mdg:adoptedChange",
+      "@type": "@id"
+    },
+    "foundOn": {
+      "@id": "mdg:foundOn",
+      "@type": "xsd:date"
+    },
+    "capturedOn": {
+      "@id": "mdg:capturedOn",
+      "@type": "xsd:date"
+    },
+    "observedHash": "mdg:observedHash",
+    "matchHash": "mdg:matchHash",
+    "captureId": "mdg:captureId",
+    "citesSource": {
+      "@id": "mdg:citesSource",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "hasChange": {
+      "@id": "mdg:hasChange",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "usesFixture": {
+      "@id": "mdg:usesFixture",
+      "@type": "@id",
+      "@container": "@set"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "mdgr:snapshot/catalog",
+      "@type": "mdg:Snapshot",
+      "key": "catalog",
+      "label": "Modern Dev Guidance",
+      "version": "0.1.0-alpha.15",
+      "date": "2026-11-30"
+    },
+    {
+      "@id": "mdgr:scheme/technologies",
+      "@type": "skos:ConceptScheme",
+      "label": "Catalog technologies"
+    },
+    {
+      "@id": "mdgr:scheme/subjects",
+      "@type": "skos:ConceptScheme",
+      "label": "Catalog subjects"
+    },
+    {
+      "@id": "mdgr:technology/acp",
+      "@type": "skos:Concept",
+      "key": "acp",
+      "label": "Agent Client Protocol",
+      "skos:notation": "acp",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Agent Client Protocol",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/android-build",
+      "@type": "skos:Concept",
+      "key": "android-build",
+      "label": "Android build",
+      "skos:notation": "android-build",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Android build",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/android-jetpack",
+      "@type": "skos:Concept",
+      "key": "android-jetpack",
+      "label": "Android Jetpack and Compose",
+      "skos:notation": "android-jetpack",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Android Jetpack and Compose",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/android-platform",
+      "@type": "skos:Concept",
+      "key": "android-platform",
+      "label": "Android platform",
+      "skos:notation": "android-platform",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Android platform",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/build-release",
+      "@type": "skos:Concept",
+      "key": "build-release",
+      "label": "Build and release tooling",
+      "skos:notation": "build-release",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Build and release tooling",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/ci",
+      "@type": "skos:Concept",
+      "key": "ci",
+      "label": "Continuous integration",
+      "skos:notation": "ci",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Continuous integration",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/express",
+      "@type": "skos:Concept",
+      "key": "express",
+      "label": "Express",
+      "skos:notation": "express",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Express",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/fastify",
+      "@type": "skos:Concept",
+      "key": "fastify",
+      "label": "Fastify",
+      "skos:notation": "fastify",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Fastify",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/git",
+      "@type": "skos:Concept",
+      "key": "git",
+      "label": "Git",
+      "skos:notation": "git",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Git",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/go",
+      "@type": "skos:Concept",
+      "key": "go",
+      "label": "Go",
+      "skos:notation": "go",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Go",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/gradle",
+      "@type": "skos:Concept",
+      "key": "gradle",
+      "label": "Gradle",
+      "skos:notation": "gradle",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Gradle",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/java",
+      "@type": "skos:Concept",
+      "key": "java",
+      "label": "Java and OpenJDK",
+      "skos:notation": "java",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Java and OpenJDK",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/kotlin",
+      "@type": "skos:Concept",
+      "key": "kotlin",
+      "label": "Kotlin",
+      "skos:notation": "kotlin",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Kotlin",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/mcp",
+      "@type": "skos:Concept",
+      "key": "mcp",
+      "label": "Model Context Protocol",
+      "skos:notation": "mcp",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Model Context Protocol",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/node",
+      "@type": "skos:Concept",
+      "key": "node",
+      "label": "Node.js",
+      "skos:notation": "node",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Node.js",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/powershell",
+      "@type": "skos:Concept",
+      "key": "powershell",
+      "label": "PowerShell",
+      "skos:notation": "powershell",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "PowerShell",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/python",
+      "@type": "skos:Concept",
+      "key": "python",
+      "label": "Python (CPython)",
+      "skos:notation": "python",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Python (CPython)",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/sqlite",
+      "@type": "skos:Concept",
+      "key": "sqlite",
+      "label": "SQLite",
+      "skos:notation": "sqlite",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "SQLite",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/web",
+      "@type": "skos:Concept",
+      "key": "web",
+      "label": "Web platform",
+      "skos:notation": "web",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Web platform",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/windows",
+      "@type": "skos:Concept",
+      "key": "windows",
+      "label": "Windows",
+      "skos:notation": "windows",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Windows",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:subject/androidx.compose.foundation.layout.FlexBox",
+      "@type": "skos:Concept",
+      "key": "androidx.compose.foundation.layout.FlexBox",
+      "label": "androidx.compose.foundation.layout.FlexBox",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/subjects"
+      }
+    },
+    {
+      "@id": "mdgr:artifact/androidx.compose.foundation%3Afoundation-layout",
+      "@type": "mdg:Artifact",
+      "key": "androidx.compose.foundation:foundation-layout",
+      "label": "androidx.compose.foundation:foundation-layout"
+    },
+    {
+      "@id": "mdgr:artifact/androidx.work%3Awork-runtime",
+      "@type": "mdg:Artifact",
+      "key": "androidx.work:work-runtime",
+      "label": "androidx.work:work-runtime"
+    },
+    {
+      "@id": "mdgr:source/acp.changelog",
+      "@type": "mdg:Source",
+      "key": "acp.changelog",
+      "label": "Official protocol repository changelog",
+      "owner": "Agent Client Protocol project",
+      "url": "https://github.com/agentclientprotocol/agent-client-protocol/blob/main/CHANGELOG.md"
+    },
+    {
+      "@id": "mdgr:source/acp.resume-retained-session.source-1",
+      "@type": "mdg:Source",
+      "key": "acp.resume-retained-session.source-1",
+      "label": "ACP release changelog 0.12.2",
+      "owner": "Agent Client Protocol project",
+      "url": "https://github.com/agentclientprotocol/agent-client-protocol/blob/main/CHANGELOG.md#0122---2026-04-23"
+    },
+    {
+      "@id": "mdgr:source/acp.resume-retained-session.source-2",
+      "@type": "mdg:Source",
+      "key": "acp.resume-retained-session.source-2",
+      "label": "ACP v1 initialization and capability negotiation",
+      "owner": "Agent Client Protocol project",
+      "url": "https://agentclientprotocol.com/protocol/v1/initialization"
+    },
+    {
+      "@id": "mdgr:source/acp.resume-retained-session.source-3",
+      "@type": "mdg:Source",
+      "key": "acp.resume-retained-session.source-3",
+      "label": "ACP v1 session setup and replay",
+      "owner": "Agent Client Protocol project",
+      "url": "https://agentclientprotocol.com/protocol/v1/session-setup#loading-sessions"
+    },
+    {
+      "@id": "mdgr:source/acp.resume-retained-session.source-4",
+      "@type": "mdg:Source",
+      "key": "acp.resume-retained-session.source-4",
+      "label": "ACP v1 resume without replay",
+      "owner": "Agent Client Protocol project",
+      "url": "https://agentclientprotocol.com/protocol/v1/session-setup#resuming-sessions"
+    },
+    {
+      "@id": "mdgr:source/acp.resume-retained-session.source-5",
+      "@type": "mdg:Source",
+      "key": "acp.resume-retained-session.source-5",
+      "label": "ACP v1 prompt turns",
+      "owner": "Agent Client Protocol project",
+      "url": "https://agentclientprotocol.com/protocol/v1/prompt-turn"
+    },
+    {
+      "@id": "mdgr:source/acp.spec",
+      "@type": "mdg:Source",
+      "key": "acp.spec",
+      "label": "Protocol revisions, channels and capabilities",
+      "owner": "Agent Client Protocol project",
+      "url": "https://agentclientprotocol.com/"
+    },
+    {
+      "@id": "mdgr:source/android-build.align-agp-sdk-gradle.source-1",
+      "@type": "mdg:Source",
+      "key": "android-build.align-agp-sdk-gradle.source-1",
+      "label": "Android 16 QPR2 public release",
+      "owner": "Google Android",
+      "url": "https://android-developers.googleblog.com/2025/12/android-16-qpr2-is-released.html"
+    },
+    {
+      "@id": "mdgr:source/android-build.align-agp-sdk-gradle.source-2",
+      "@type": "mdg:Source",
+      "key": "android-build.align-agp-sdk-gradle.source-2",
+      "label": "Set up the Android 16 QPR2 SDK",
+      "owner": "Google Android",
+      "url": "https://developer.android.com/about/versions/16/qpr2/setup-sdk#update-your-apps-build-configuration"
+    },
+    {
+      "@id": "mdgr:source/android-build.align-agp-sdk-gradle.source-3",
+      "@type": "mdg:Source",
+      "key": "android-build.align-agp-sdk-gradle.source-3",
+      "label": "Android Gradle Plugin compatibility tables",
+      "owner": "Google Android",
+      "url": "https://developer.android.com/build/releases/about-agp"
+    },
+    {
+      "@id": "mdgr:source/android-build.align-agp-sdk-gradle.source-4",
+      "@type": "mdg:Source",
+      "key": "android-build.align-agp-sdk-gradle.source-4",
+      "label": "Android Gradle Plugin 8.13.0 compatibility",
+      "owner": "Google Android",
+      "url": "https://developer.android.com/build/releases/agp-8-13-0-release-notes#compatibility"
+    },
+    {
+      "@id": "mdgr:source/android-build.align-agp-sdk-gradle.source-5",
+      "@type": "mdg:Source",
+      "key": "android-build.align-agp-sdk-gradle.source-5",
+      "label": "Java versions in Android builds",
+      "owner": "Google Android",
+      "url": "https://developer.android.com/build/jdks"
+    },
+    {
+      "@id": "mdgr:source/android-build.align-agp-sdk-gradle.source-6",
+      "@type": "mdg:Source",
+      "key": "android-build.align-agp-sdk-gradle.source-6",
+      "label": "Android app manifest uses-sdk",
+      "owner": "Google Android",
+      "url": "https://developer.android.com/guide/topics/manifest/uses-sdk-element"
+    },
+    {
+      "@id": "mdgr:source/android.agp-matrix",
+      "@type": "mdg:Source",
+      "key": "android.agp-matrix",
+      "label": "AGP, API level, Gradle and Android Studio compatibility",
+      "owner": "Android team",
+      "url": "https://developer.android.com/build/releases/about-agp"
+    },
+    {
+      "@id": "mdgr:source/android.agp92",
+      "@type": "mdg:Source",
+      "key": "android.agp92",
+      "label": "AGP 9.2 release and compatibility notes",
+      "owner": "Android team",
+      "url": "https://developer.android.com/build/releases/agp-9-2-0-release-notes"
+    },
+    {
+      "@id": "mdgr:source/android.compose-bom",
+      "@type": "mdg:Source",
+      "key": "android.compose-bom",
+      "label": "Compose BOM artifact mapping",
+      "owner": "Android team",
+      "url": "https://developer.android.com/develop/ui/compose/bom/bom-mapping"
+    },
+    {
+      "@id": "mdgr:source/android.compose-november-2026",
+      "@type": "mdg:Source",
+      "key": "android.compose-november-2026",
+      "label": "Compose 1.13 stable FlexBox and the Compose BOM build requirements",
+      "owner": "Android team",
+      "url": "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release"
+    },
+    {
+      "@id": "mdgr:source/android.flexbox",
+      "@type": "mdg:Source",
+      "key": "android.flexbox",
+      "label": "FlexBox container and item behavior",
+      "owner": "Android team",
+      "url": "https://developer.android.com/develop/adaptive-apps/guides/flexbox"
+    },
+    {
+      "@id": "mdgr:source/android.ga17",
+      "@type": "mdg:Source",
+      "key": "android.ga17",
+      "label": "Android 17 stable announcement",
+      "owner": "Android team",
+      "url": "https://developer.android.com/blog/posts/android-17-is-here"
+    },
+    {
+      "@id": "mdgr:source/android.gradle",
+      "@type": "mdg:Source",
+      "key": "android.gradle",
+      "label": "Gradle release history",
+      "owner": "Gradle project",
+      "url": "https://gradle.org/releases/"
+    },
+    {
+      "@id": "mdgr:source/android.jetpack",
+      "@type": "mdg:Source",
+      "key": "android.jetpack",
+      "label": "Jetpack stable release history",
+      "owner": "Android team",
+      "url": "https://developer.android.com/jetpack/androidx/versions/stable-channel"
+    },
+    {
+      "@id": "mdgr:source/android.kotlin",
+      "@type": "mdg:Source",
+      "key": "android.kotlin",
+      "label": "Kotlin release history and release process",
+      "owner": "JetBrains",
+      "url": "https://kotlinlang.org/docs/releases.html"
+    },
+    {
+      "@id": "mdgr:source/android.large-screen-37",
+      "@type": "mdg:Source",
+      "key": "android.large-screen-37",
+      "label": "Orientation, resizability, scope and exceptions",
+      "owner": "Android team",
+      "url": "https://developer.android.com/about/versions/17/changes/ff-restrictions-ignored"
+    },
+    {
+      "@id": "mdgr:source/android.legacy-intents",
+      "@type": "mdg:Source",
+      "key": "android.legacy-intents",
+      "label": "Legacy ACTION_PICK for a specific contact field",
+      "owner": "Android team",
+      "url": "https://developer.android.com/guide/components/intents-common#Contacts"
+    },
+    {
+      "@id": "mdgr:source/android.picker",
+      "@type": "mdg:Source",
+      "key": "android.picker",
+      "label": "Contact picker integration and target behavior",
+      "owner": "Android team",
+      "url": "https://developer.android.com/about/versions/17/features/contact-picker"
+    },
+    {
+      "@id": "mdgr:source/android.picker-api",
+      "@type": "mdg:Source",
+      "key": "android.picker-api",
+      "label": "API 37 picker session contract",
+      "owner": "Android team",
+      "url": "https://developer.android.com/reference/android/provider/ContactsPickerSessionContract"
+    },
+    {
+      "@id": "mdgr:source/android.release-notes",
+      "@type": "mdg:Source",
+      "key": "android.release-notes",
+      "label": "Android 17 platform milestones and release notes",
+      "owner": "Android team",
+      "url": "https://developer.android.com/about/versions/17/release-notes"
+    },
+    {
+      "@id": "mdgr:source/android.security",
+      "@type": "mdg:Source",
+      "key": "android.security",
+      "label": "Android security bulletins",
+      "owner": "Android Open Source Project",
+      "url": "https://source.android.com/docs/security/bulletin/asb-overview"
+    },
+    {
+      "@id": "mdgr:source/android.target-37",
+      "@type": "mdg:Source",
+      "key": "android.target-37",
+      "label": "Android 17 behavior changes for apps targeting API 37",
+      "owner": "Android team",
+      "url": "https://developer.android.com/about/versions/17/behavior-changes-17"
+    },
+    {
+      "@id": "mdgr:source/android.work-manager-2-11-0",
+      "@type": "mdg:Source",
+      "key": "android.work-manager-2-11-0",
+      "label": "Stable WorkManager 2.11.0 release and change from minSdk 21 to 23",
+      "owner": "Android team",
+      "url": "https://developer.android.com/jetpack/androidx/releases/work#2.11.0"
+    },
+    {
+      "@id": "mdgr:source/android.work-manager-releases",
+      "@type": "mdg:Source",
+      "key": "android.work-manager-releases",
+      "label": "WorkManager 2.12.0 release and minSdk compatibility change",
+      "owner": "Android team",
+      "url": "https://developer.android.com/jetpack/androidx/releases/work#2.12.0"
+    },
+    {
+      "@id": "mdgr:source/build-release.shared-build-test-presets.source-1",
+      "@type": "mdg:Source",
+      "key": "build-release.shared-build-test-presets.source-1",
+      "label": "CMake 3.20 release notes",
+      "owner": "CMake project",
+      "url": "https://cmake.org/cmake/help/v3.20/release/3.20.html#presets"
+    },
+    {
+      "@id": "mdgr:source/build-release.shared-build-test-presets.source-2",
+      "@type": "mdg:Source",
+      "key": "build-release.shared-build-test-presets.source-2",
+      "label": "CMake 3.20 preset format",
+      "owner": "CMake project",
+      "url": "https://cmake.org/cmake/help/v3.20/manual/cmake-presets.7.html#format"
+    },
+    {
+      "@id": "mdgr:source/build-release.shared-build-test-presets.source-3",
+      "@type": "mdg:Source",
+      "key": "build-release.shared-build-test-presets.source-3",
+      "label": "CMake preset schema versions",
+      "owner": "CMake project",
+      "url": "https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html#versions"
+    },
+    {
+      "@id": "mdgr:source/build-release.shared-build-test-presets.source-4",
+      "@type": "mdg:Source",
+      "key": "build-release.shared-build-test-presets.source-4",
+      "label": "CMake shared and user preset files",
+      "owner": "CMake project",
+      "url": "https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html#introduction"
+    },
+    {
+      "@id": "mdgr:source/build-release.shared-build-test-presets.source-5",
+      "@type": "mdg:Source",
+      "key": "build-release.shared-build-test-presets.source-5",
+      "label": "Kitware announcement for CMake 3.20.0",
+      "owner": "CMake project",
+      "url": "https://www.kitware.com/cmake-3-20-0-available-for-download/"
+    },
+    {
+      "@id": "mdgr:source/build.cmake",
+      "@type": "mdg:Source",
+      "key": "build.cmake",
+      "label": "CMake release notes",
+      "owner": "Kitware / CMake project",
+      "url": "https://cmake.org/cmake/help/latest/release/index.html"
+    },
+    {
+      "@id": "mdgr:source/build.goreleaser",
+      "@type": "mdg:Source",
+      "key": "build.goreleaser",
+      "label": "GoReleaser release notes",
+      "owner": "GoReleaser project",
+      "url": "https://github.com/goreleaser/goreleaser/releases"
+    },
+    {
+      "@id": "mdgr:source/ci.actions-images",
+      "@type": "mdg:Source",
+      "key": "ci.actions-images",
+      "label": "GitHub Actions runner image releases",
+      "owner": "GitHub",
+      "url": "https://github.com/actions/runner-images/releases"
+    },
+    {
+      "@id": "mdgr:source/ci.github-changelog",
+      "@type": "mdg:Source",
+      "key": "ci.github-changelog",
+      "label": "Hosted GitHub Actions service changes",
+      "owner": "GitHub",
+      "url": "https://github.blog/changelog/"
+    },
+    {
+      "@id": "mdgr:source/ci.github-same-repo-announcement",
+      "@type": "mdg:Source",
+      "key": "ci.github-same-repo-announcement",
+      "label": "July 2026 rollout and Actions runner minimum for self-repository references",
+      "owner": "GitHub Actions team",
+      "url": "https://github.blog/changelog/2026-07-30-reference-same-repository-actions-with-self-repository-syntax/"
+    },
+    {
+      "@id": "mdgr:source/ci.github-same-repo-syntax",
+      "@type": "mdg:Source",
+      "key": "ci.github-same-repo-syntax",
+      "label": "Workflow action reference resolution and service availability",
+      "owner": "GitHub Actions team",
+      "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#example-using-an-action-in-the-same-repository-as-the-workflow-at-the-running-commit-recommended"
+    },
+    {
+      "@id": "mdgr:source/ci.gitlab-runner",
+      "@type": "mdg:Source",
+      "key": "ci.gitlab-runner",
+      "label": "GitLab Runner changelog",
+      "owner": "GitLab",
+      "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/blob/main/CHANGELOG.md"
+    },
+    {
+      "@id": "mdgr:source/express.community",
+      "@type": "mdg:Source",
+      "key": "express.community",
+      "label": "Public Express Technical Committee membership and community governance",
+      "owner": "Express project",
+      "url": "https://expressjs.com/en/resources/community/"
+    },
+    {
+      "@id": "mdgr:source/express.migrate-5",
+      "@type": "mdg:Source",
+      "key": "express.migrate-5",
+      "label": "Official Express 5 migration guide and route matching compatibility",
+      "owner": "Express project",
+      "url": "https://expressjs.com/en/guide/migrating-5/#path-route-matching-syntax"
+    },
+    {
+      "@id": "mdgr:source/express.release-5",
+      "@type": "mdg:Source",
+      "key": "express.release-5",
+      "label": "Release notes for Express 5.0.0",
+      "owner": "Express project",
+      "url": "https://github.com/expressjs/express/releases/tag/v5.0.0"
+    },
+    {
+      "@id": "mdgr:source/express.v5-default",
+      "@type": "mdg:Source",
+      "key": "express.v5-default",
+      "label": "Initial v5.0.0 date and v5.1.0 becoming the default npm release",
+      "owner": "Express Technical Committee",
+      "url": "https://expressjs.com/en/blog/2025-03-31-v5-1-latest-release/"
+    },
+    {
+      "@id": "mdgr:source/express.version-support",
+      "@type": "mdg:Source",
+      "key": "express.version-support",
+      "label": "Official framework version support and minimum Node.js versions",
+      "owner": "Express project",
+      "url": "https://expressjs.com/en/support/"
+    },
+    {
+      "@id": "mdgr:source/fastify.contributors",
+      "@type": "mdg:Source",
+      "key": "fastify.contributors",
+      "label": "Official maintainers and active contributor listings based on public project work",
+      "owner": "Fastify project",
+      "url": "https://fastify.dev/contributors/"
+    },
+    {
+      "@id": "mdgr:source/fastify.migrate-5",
+      "@type": "mdg:Source",
+      "key": "fastify.migrate-5",
+      "label": "Migration to Fastify 5 and the full JSON Schema requirement",
+      "owner": "Fastify project",
+      "url": "https://fastify.dev/docs/latest/Guides/Migration-Guide-V5/"
+    },
+    {
+      "@id": "mdgr:source/fastify.v5-release",
+      "@type": "mdg:Source",
+      "key": "fastify.v5-release",
+      "label": "Fastify 5 general availability and reported project community as of 2024-09-17",
+      "owner": "OpenJS Foundation",
+      "url": "https://openjsf.org/blog/fastifys-growth-and-success"
+    },
+    {
+      "@id": "mdgr:source/fastify.validation-serialization",
+      "@type": "mdg:Source",
+      "key": "fastify.validation-serialization",
+      "label": "Default and custom request validation and response serialization compilers",
+      "owner": "Fastify project",
+      "url": "https://fastify.dev/docs/latest/Reference/Validation-and-Serialization/"
+    },
+    {
+      "@id": "mdgr:source/fastify.version-support",
+      "@type": "mdg:Source",
+      "key": "fastify.version-support",
+      "label": "Official Fastify LTS policy and major release dates",
+      "owner": "Fastify project",
+      "url": "https://fastify.dev/docs/latest/Reference/LTS/"
+    },
+    {
+      "@id": "mdgr:source/git.notes",
+      "@type": "mdg:Source",
+      "key": "git.notes",
+      "label": "Upstream Git release notes",
+      "owner": "Git project",
+      "url": "https://github.com/git/git/tree/master/Documentation/RelNotes"
+    },
+    {
+      "@id": "mdgr:source/git.release-255",
+      "@type": "mdg:Source",
+      "key": "git.release-255",
+      "label": "Git 2.55.0 release notes",
+      "owner": "Git project",
+      "url": "https://github.com/git/git/blob/v2.55.0/Documentation/RelNotes/2.55.0.adoc"
+    },
+    {
+      "@id": "mdgr:source/git.rev-list-255",
+      "@type": "mdg:Source",
+      "key": "git.rev-list-255",
+      "label": "Versioned rev-list commit limiting and output ordering",
+      "owner": "Git project",
+      "url": "https://git-scm.com/docs/git-rev-list/2.55.0"
+    },
+    {
+      "@id": "mdgr:source/git.version-index",
+      "@type": "mdg:Source",
+      "key": "git.version-index",
+      "label": "Published Git manual version dates",
+      "owner": "Git project",
+      "url": "https://git-scm.com/docs/git/2.55.0"
+    },
+    {
+      "@id": "mdgr:source/git.windows",
+      "@type": "mdg:Source",
+      "key": "git.windows",
+      "label": "Windows distribution release notes",
+      "owner": "Git for Windows",
+      "url": "https://github.com/git-for-windows/git/releases"
+    },
+    {
+      "@id": "mdgr:source/go.atomic-api",
+      "@type": "mdg:Source",
+      "key": "go.atomic-api",
+      "label": "Typed atomic wrappers, per-method versions and alignment notes",
+      "owner": "Go project",
+      "url": "https://pkg.go.dev/sync/atomic#Uint64"
+    },
+    {
+      "@id": "mdgr:source/go.history",
+      "@type": "mdg:Source",
+      "key": "go.history",
+      "label": "Stable release index and support policy",
+      "owner": "Go project",
+      "url": "https://go.dev/doc/devel/release"
+    },
+    {
+      "@id": "mdgr:source/go.modernize",
+      "@type": "mdg:Source",
+      "key": "go.modernize",
+      "label": "Modernize analyzers and scope of slicesbackward",
+      "owner": "Go project",
+      "url": "https://pkg.go.dev/golang.org/x/tools/go/analysis/passes/modernize"
+    },
+    {
+      "@id": "mdgr:source/go.net-http-origin",
+      "@type": "mdg:Source",
+      "key": "go.net-http-origin",
+      "label": "Versioned standard-library origin protection contract",
+      "owner": "Go project",
+      "url": "https://pkg.go.dev/net/http@go1.25.0#CrossOriginProtection"
+    },
+    {
+      "@id": "mdgr:source/go.release-119",
+      "@type": "mdg:Source",
+      "key": "go.release-119",
+      "label": "Go 1.19 introduction of typed atomic values",
+      "owner": "Go project",
+      "url": "https://go.dev/doc/go1.19"
+    },
+    {
+      "@id": "mdgr:source/go.release-123",
+      "@type": "mdg:Source",
+      "key": "go.release-123",
+      "label": "Go 1.23 release and slice iterator additions",
+      "owner": "Go project",
+      "url": "https://go.dev/blog/go1.23"
+    },
+    {
+      "@id": "mdgr:source/go.release-125",
+      "@type": "mdg:Source",
+      "key": "go.release-125",
+      "label": "Go 1.25 standard library release notes",
+      "owner": "Go project",
+      "url": "https://go.dev/doc/go1.25"
+    },
+    {
+      "@id": "mdgr:source/go.release-127",
+      "@type": "mdg:Source",
+      "key": "go.release-127",
+      "label": "Go 1.27 release notes and new analyzers",
+      "owner": "Go project",
+      "url": "https://go.dev/doc/go1.27"
+    },
+    {
+      "@id": "mdgr:source/go.slices-api",
+      "@type": "mdg:Source",
+      "key": "go.slices-api",
+      "label": "API and introduction version of slices.Backward",
+      "owner": "Go project",
+      "url": "https://pkg.go.dev/slices#Backward"
+    },
+    {
+      "@id": "mdgr:source/go.vulndb",
+      "@type": "mdg:Source",
+      "key": "go.vulndb",
+      "label": "Official Go vulnerability database and advisory API",
+      "owner": "Go project",
+      "url": "https://go.dev/doc/security/vuln/database"
+    },
+    {
+      "@id": "mdgr:source/gradle.compatibility",
+      "@type": "mdg:Source",
+      "key": "gradle.compatibility",
+      "label": "Gradle compatibility with running JDKs, toolchains and other tools",
+      "owner": "Gradle project",
+      "url": "https://docs.gradle.org/current/userguide/compatibility.html"
+    },
+    {
+      "@id": "mdgr:source/gradle.select-jdk-toolchains.source-1",
+      "@type": "mdg:Source",
+      "key": "gradle.select-jdk-toolchains.source-1",
+      "label": "Gradle 6.7 release notes",
+      "owner": "Gradle",
+      "url": "https://docs.gradle.org/6.7/release-notes.html"
+    },
+    {
+      "@id": "mdgr:source/gradle.select-jdk-toolchains.source-2",
+      "@type": "mdg:Source",
+      "key": "gradle.select-jdk-toolchains.source-2",
+      "label": "Official Gradle release archive",
+      "owner": "Gradle",
+      "url": "https://gradle.org/releases/"
+    },
+    {
+      "@id": "mdgr:source/gradle.select-jdk-toolchains.source-3",
+      "@type": "mdg:Source",
+      "key": "gradle.select-jdk-toolchains.source-3",
+      "label": "Gradle JVM toolchains",
+      "owner": "Gradle",
+      "url": "https://docs.gradle.org/current/userguide/toolchains.html"
+    },
+    {
+      "@id": "mdgr:source/gradle.select-jdk-toolchains.source-4",
+      "@type": "mdg:Source",
+      "key": "gradle.select-jdk-toolchains.source-4",
+      "label": "Gradle Java compatibility matrix",
+      "owner": "Gradle",
+      "url": "https://docs.gradle.org/current/userguide/compatibility.html#java_runtime"
+    },
+    {
+      "@id": "mdgr:source/gradle.select-jdk-toolchains.source-5",
+      "@type": "mdg:Source",
+      "key": "gradle.select-jdk-toolchains.source-5",
+      "label": "Gradle Wrapper",
+      "owner": "Gradle",
+      "url": "https://docs.gradle.org/current/userguide/gradle_wrapper.html"
+    },
+    {
+      "@id": "mdgr:source/gradle.version-feed",
+      "@type": "mdg:Source",
+      "key": "gradle.version-feed",
+      "label": "Machine-readable Gradle release listings and channels",
+      "owner": "Gradle project",
+      "url": "https://services.gradle.org/versions/all"
+    },
+    {
+      "@id": "mdgr:source/java.close-owned-resources.source-1",
+      "@type": "mdg:Source",
+      "key": "java.close-owned-resources.source-1",
+      "label": "OpenJDK 7 general availability",
+      "owner": "OpenJDK and Oracle",
+      "url": "https://mreinhold.org/blog/jdk7-ga"
+    },
+    {
+      "@id": "mdgr:source/java.close-owned-resources.source-2",
+      "@type": "mdg:Source",
+      "key": "java.close-owned-resources.source-2",
+      "label": "Oracle Java SE 7 resource management",
+      "owner": "OpenJDK and Oracle",
+      "url": "https://www.oracle.com/technical-resources/articles/java/trywithresources.html"
+    },
+    {
+      "@id": "mdgr:source/java.close-owned-resources.source-3",
+      "@type": "mdg:Source",
+      "key": "java.close-owned-resources.source-3",
+      "label": "Java SE 9 Language Specification §14.20.3",
+      "owner": "OpenJDK and Oracle",
+      "url": "https://docs.oracle.com/javase/specs/jls/se9/html/jls-14.html#jls-14.20.3"
+    },
+    {
+      "@id": "mdgr:source/java.close-owned-resources.source-4",
+      "@type": "mdg:Source",
+      "key": "java.close-owned-resources.source-4",
+      "label": "Oracle Java SE 9 language update",
+      "owner": "OpenJDK and Oracle",
+      "url": "https://docs.oracle.com/en/java/javase/13/language/try-resources.html"
+    },
+    {
+      "@id": "mdgr:source/java.openjdk-tags",
+      "@type": "mdg:Source",
+      "key": "java.openjdk-tags",
+      "label": "Upstream JDK development and release tags",
+      "owner": "OpenJDK project",
+      "url": "https://github.com/openjdk/jdk/tags"
+    },
+    {
+      "@id": "mdgr:source/java.oracle-support",
+      "@type": "mdg:Source",
+      "key": "java.oracle-support",
+      "label": "Java SE support and licensing roadmap for Oracle distributions",
+      "owner": "Oracle",
+      "url": "https://www.oracle.com/java/technologies/java-se-support-roadmap.html"
+    },
+    {
+      "@id": "mdgr:source/kotlin.gradle-compatibility",
+      "@type": "mdg:Source",
+      "key": "kotlin.gradle-compatibility",
+      "label": "Kotlin Gradle plugin, toolchains and supported Gradle and AGP versions",
+      "owner": "JetBrains",
+      "url": "https://kotlinlang.org/docs/gradle-configure-project.html"
+    },
+    {
+      "@id": "mdgr:source/kotlin.make-public-api-explicit.source-1",
+      "@type": "mdg:Source",
+      "key": "kotlin.make-public-api-explicit.source-1",
+      "label": "Kotlin 1.4.0 explicit API mode",
+      "owner": "JetBrains",
+      "url": "https://kotlinlang.org/docs/whatsnew14.html#explicit-api-mode-for-library-authors"
+    },
+    {
+      "@id": "mdgr:source/kotlin.make-public-api-explicit.source-2",
+      "@type": "mdg:Source",
+      "key": "kotlin.make-public-api-explicit.source-2",
+      "label": "Kotlin Gradle DSL explicitApi API",
+      "owner": "JetBrains",
+      "url": "https://kotlinlang.org/api/kotlin-gradle-plugin/kotlin-gradle-plugin-api/org.jetbrains.kotlin.gradle.dsl/-kotlin-top-level-extension-config/explicit-api.html"
+    },
+    {
+      "@id": "mdgr:source/kotlin.make-public-api-explicit.source-3",
+      "@type": "mdg:Source",
+      "key": "kotlin.make-public-api-explicit.source-3",
+      "label": "Kotlin backward compatibility guidelines",
+      "owner": "JetBrains",
+      "url": "https://kotlinlang.org/docs/api-guidelines-backward-compatibility.html"
+    },
+    {
+      "@id": "mdgr:source/kotlin.make-public-api-explicit.source-4",
+      "@type": "mdg:Source",
+      "key": "kotlin.make-public-api-explicit.source-4",
+      "label": "Kotlin Gradle project compatibility",
+      "owner": "JetBrains",
+      "url": "https://kotlinlang.org/docs/gradle-configure-project.html"
+    },
+    {
+      "@id": "mdgr:source/mcp.negotiate-protocol-era.source-1",
+      "@type": "mdg:Source",
+      "key": "mcp.negotiate-protocol-era.source-1",
+      "label": "MCP 2026-07-28 changelog",
+      "owner": "Model Context Protocol project",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+    },
+    {
+      "@id": "mdgr:source/mcp.negotiate-protocol-era.source-2",
+      "@type": "mdg:Source",
+      "key": "mcp.negotiate-protocol-era.source-2",
+      "label": "MCP 2026-07-28 versioning and backward compatibility",
+      "owner": "Model Context Protocol project",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning"
+    },
+    {
+      "@id": "mdgr:source/mcp.negotiate-protocol-era.source-3",
+      "@type": "mdg:Source",
+      "key": "mcp.negotiate-protocol-era.source-3",
+      "label": "MCP 2026-07-28 server discovery",
+      "owner": "Model Context Protocol project",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/discover"
+    },
+    {
+      "@id": "mdgr:source/mcp.negotiate-protocol-era.source-4",
+      "@type": "mdg:Source",
+      "key": "mcp.negotiate-protocol-era.source-4",
+      "label": "MCP 2026-07-28 stdio binding",
+      "owner": "Model Context Protocol project",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio"
+    },
+    {
+      "@id": "mdgr:source/mcp.negotiate-protocol-era.source-5",
+      "@type": "mdg:Source",
+      "key": "mcp.negotiate-protocol-era.source-5",
+      "label": "MCP 2026-07-28 Streamable HTTP binding",
+      "owner": "Model Context Protocol project",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http"
+    },
+    {
+      "@id": "mdgr:source/mcp.negotiate-protocol-era.source-6",
+      "@type": "mdg:Source",
+      "key": "mcp.negotiate-protocol-era.source-6",
+      "label": "MCP 2025-11-25 lifecycle",
+      "owner": "Model Context Protocol project",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle"
+    },
+    {
+      "@id": "mdgr:source/mcp.spec",
+      "@type": "mdg:Source",
+      "key": "mcp.spec",
+      "label": "Specification revisions and protocol requirements",
+      "owner": "Model Context Protocol project",
+      "url": "https://modelcontextprotocol.io/specification/"
+    },
+    {
+      "@id": "mdgr:source/node.buffer-2419",
+      "@type": "mdg:Source",
+      "key": "node.buffer-2419",
+      "label": "Versioned Blob API reference",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/download/release/v24.19.0/docs/api/buffer.html#blobtextstream"
+    },
+    {
+      "@id": "mdgr:source/node.governance",
+      "@type": "mdg:Source",
+      "key": "node.governance",
+      "label": "Technical Steering Committee and collaborator decision process",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/en/about/governance"
+    },
+    {
+      "@id": "mdgr:source/node.http-2420",
+      "@type": "mdg:Source",
+      "key": "node.http-2420",
+      "label": "Node 24 HTTP IncomingMessage signal history and cancellation contract",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/download/release/v24.20.0/docs/api/http.html#messagesignal"
+    },
+    {
+      "@id": "mdgr:source/node.http-267",
+      "@type": "mdg:Source",
+      "key": "node.http-267",
+      "label": "Node 26 HTTP IncomingMessage signal history and corrected behavior",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/download/release/v26.7.0/docs/api/all.html"
+    },
+    {
+      "@id": "mdgr:source/node.maintainers",
+      "@type": "mdg:Source",
+      "key": "node.maintainers",
+      "label": "Public roster of committee members, collaborators and triagers",
+      "owner": "Node.js project",
+      "url": "https://github.com/nodejs/node#current-project-team-members"
+    },
+    {
+      "@id": "mdgr:source/node.release-2416",
+      "@type": "mdg:Source",
+      "key": "node.release-2416",
+      "label": "24.16.0 LTS release notes introducing the HTTP request signal",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/en/blog/release/v24.16.0/"
+    },
+    {
+      "@id": "mdgr:source/node.release-2419",
+      "@type": "mdg:Source",
+      "key": "node.release-2419",
+      "label": "Release notice for 24.19.0 LTS",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/en/blog/release/v24.19.0"
+    },
+    {
+      "@id": "mdgr:source/node.release-2420",
+      "@type": "mdg:Source",
+      "key": "node.release-2420",
+      "label": "24.20.0 LTS release notes backporting the HTTP signal correction",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/en/blog/release/v24.20.0/"
+    },
+    {
+      "@id": "mdgr:source/node.release-2422",
+      "@type": "mdg:Source",
+      "key": "node.release-2422",
+      "label": "24.22.0 LTS release notes backporting statement finalization",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/en/blog/release/v24.22.0/"
+    },
+    {
+      "@id": "mdgr:source/node.release-260",
+      "@type": "mdg:Source",
+      "key": "node.release-260",
+      "label": "26.0.0 release announcement and default Temporal availability",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/en/blog/release/v26.0.0/"
+    },
+    {
+      "@id": "mdgr:source/node.release-261",
+      "@type": "mdg:Source",
+      "key": "node.release-261",
+      "label": "26.1.0 release notes introducing the HTTP request signal",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/en/blog/release/v26.1.0/"
+    },
+    {
+      "@id": "mdgr:source/node.release-265",
+      "@type": "mdg:Source",
+      "key": "node.release-265",
+      "label": "Release notice for 26.5.0 Current",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/en/blog/release/v26.5.0"
+    },
+    {
+      "@id": "mdgr:source/node.release-267",
+      "@type": "mdg:Source",
+      "key": "node.release-267",
+      "label": "26.7.0 release notes correcting HTTP signal handling on normal close",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/en/blog/release/v26.7.0/"
+    },
+    {
+      "@id": "mdgr:source/node.release-268",
+      "@type": "mdg:Source",
+      "key": "node.release-268",
+      "label": "26.8.0 release notes introducing statement finalization",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/en/blog/release/v26.8.0/"
+    },
+    {
+      "@id": "mdgr:source/node.releases",
+      "@type": "mdg:Source",
+      "key": "node.releases",
+      "label": "Release notices and distribution inventory",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/dist/index.json"
+    },
+    {
+      "@id": "mdgr:source/node.request-signal-normal-close-pr",
+      "@type": "mdg:Source",
+      "key": "node.request-signal-normal-close-pr",
+      "label": "Normal-close signal correction, regression case and public review",
+      "owner": "Node.js contributors",
+      "url": "https://github.com/nodejs/node/pull/64392"
+    },
+    {
+      "@id": "mdgr:source/node.request-signal-pr",
+      "@type": "mdg:Source",
+      "key": "node.request-signal-pr",
+      "label": "IncomingMessage signal implementation and public review",
+      "owner": "Node.js contributors",
+      "url": "https://github.com/nodejs/node/pull/62541"
+    },
+    {
+      "@id": "mdgr:source/node.schedule",
+      "@type": "mdg:Source",
+      "key": "node.schedule",
+      "label": "Official support calendar by release line",
+      "owner": "Node.js Release Working Group",
+      "url": "https://github.com/nodejs/Release/blob/main/schedule.json"
+    },
+    {
+      "@id": "mdgr:source/node.security-nov-2026",
+      "@type": "mdg:Source",
+      "key": "node.security-nov-2026",
+      "label": "November 2026 security releases and corrected branches",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases/"
+    },
+    {
+      "@id": "mdgr:source/node.sqlite-24223",
+      "@type": "mdg:Source",
+      "key": "node.sqlite-24223",
+      "label": "Node 24 SQLite API status and StatementSync finalization contract",
+      "owner": "Node.js project",
+      "url": "https://github.com/nodejs/node/blob/v24.22.3/doc/api/sqlite.md#statementclose"
+    },
+    {
+      "@id": "mdgr:source/node.sqlite-268",
+      "@type": "mdg:Source",
+      "key": "node.sqlite-268",
+      "label": "Node 26 SQLite API status, 26.8.0 introduction and finalization contract",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/download/release/v26.12.0/docs/api/sqlite.html#statementclose"
+    },
+    {
+      "@id": "mdgr:source/node.sqlite-statement-close-pr",
+      "@type": "mdg:Source",
+      "key": "node.sqlite-statement-close-pr",
+      "label": "StatementSync close and disposal implementation with public review",
+      "owner": "Node.js contributors",
+      "url": "https://github.com/nodejs/node/pull/64232"
+    },
+    {
+      "@id": "mdgr:source/node.temporal-default-pr",
+      "@type": "mdg:Source",
+      "key": "node.temporal-default-pr",
+      "label": "Enable Temporal by default in Node, implementation and public review",
+      "owner": "Node.js contributors",
+      "url": "https://github.com/nodejs/node/pull/61806"
+    },
+    {
+      "@id": "mdgr:source/ps.750",
+      "@type": "mdg:Source",
+      "key": "ps.750",
+      "label": "PowerShell 7.5 launch and stable release date",
+      "owner": "Microsoft PowerShell team",
+      "url": "https://learn.microsoft.com/en-us/lifecycle/products/powershell"
+    },
+    {
+      "@id": "mdgr:source/ps.7610",
+      "@type": "mdg:Source",
+      "key": "ps.7610",
+      "label": "7.6.10 LTS release",
+      "owner": "PowerShell team",
+      "url": "https://github.com/PowerShell/PowerShell/releases/tag/v7.6.10"
+    },
+    {
+      "@id": "mdgr:source/ps.767",
+      "@type": "mdg:Source",
+      "key": "ps.767",
+      "label": "7.6.7 LTS release",
+      "owner": "PowerShell team",
+      "url": "https://github.com/PowerShell/PowerShell/releases/tag/v7.6.7"
+    },
+    {
+      "@id": "mdgr:source/ps.77-ga",
+      "@type": "mdg:Source",
+      "key": "ps.77-ga",
+      "label": "Announcement of 7.7 GA and STS channel",
+      "owner": "PowerShell team",
+      "url": "https://devblogs.microsoft.com/powershell/announcing-powershell-7-7/"
+    },
+    {
+      "@id": "mdgr:source/ps.autosize-pr",
+      "@type": "mdg:Source",
+      "key": "ps.autosize-pr",
+      "label": "Backport and formatter behavior",
+      "owner": "PowerShell team",
+      "url": "https://github.com/PowerShell/PowerShell/pull/28096"
+    },
+    {
+      "@id": "mdgr:source/ps.json-datekind-docs",
+      "@type": "mdg:Source",
+      "key": "ps.json-datekind-docs",
+      "label": "DateKind introduction and value semantics",
+      "owner": "Microsoft PowerShell team",
+      "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/convertfrom-json?view=powershell-7.5"
+    },
+    {
+      "@id": "mdgr:source/ps.lifecycle",
+      "@type": "mdg:Source",
+      "key": "ps.lifecycle",
+      "label": "PowerShell stable, LTS, and Windows component support",
+      "owner": "Microsoft",
+      "url": "https://learn.microsoft.com/powershell/scripting/install/powershell-support-lifecycle?view=powershell-7.6"
+    },
+    {
+      "@id": "mdgr:source/ps.msrc-guide",
+      "@type": "mdg:Source",
+      "key": "ps.msrc-guide",
+      "label": "Security Update Guide for PowerShell packages and Windows products",
+      "owner": "Microsoft Security Response Center",
+      "url": "https://msrc.microsoft.com/update-guide"
+    },
+    {
+      "@id": "mdgr:source/ps.msrc-nov-2026",
+      "@type": "mdg:Source",
+      "key": "ps.msrc-nov-2026",
+      "label": "November 2026 CVRF product and fixed-build data",
+      "owner": "Microsoft Security Response Center",
+      "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Nov"
+    },
+    {
+      "@id": "mdgr:source/ps.preview5",
+      "@type": "mdg:Source",
+      "key": "ps.preview5",
+      "label": "7.7.0-preview.5 release",
+      "owner": "PowerShell team",
+      "url": "https://github.com/PowerShell/PowerShell/releases/tag/v7.7.0-preview.5"
+    },
+    {
+      "@id": "mdgr:source/ps.releases",
+      "@type": "mdg:Source",
+      "key": "ps.releases",
+      "label": "Core release notes and packages",
+      "owner": "PowerShell team",
+      "url": "https://github.com/PowerShell/PowerShell/releases"
+    },
+    {
+      "@id": "mdgr:source/python.asyncio-timeouts",
+      "@type": "mdg:Source",
+      "key": "python.asyncio-timeouts",
+      "label": "Scoped timeout, cancellation and wait_for behavior by version",
+      "owner": "CPython core developers",
+      "url": "https://docs.python.org/3.12/library/asyncio-task.html#timeouts"
+    },
+    {
+      "@id": "mdgr:source/python.release-311",
+      "@type": "mdg:Source",
+      "key": "python.release-311",
+      "label": "First stable Python 3.11 release and date",
+      "owner": "Python Software Foundation / CPython release team",
+      "url": "https://www.python.org/downloads/release/python-3110/"
+    },
+    {
+      "@id": "mdgr:source/python.version-status",
+      "@type": "mdg:Source",
+      "key": "python.version-status",
+      "label": "Branch phases, release schedules and release managers",
+      "owner": "CPython core developers",
+      "url": "https://devguide.python.org/versions/"
+    },
+    {
+      "@id": "mdgr:source/sqlite.alter-table",
+      "@type": "mdg:Source",
+      "key": "sqlite.alter-table",
+      "label": "ALTER COLUMN restrictions and transactional rebuild procedure",
+      "owner": "SQLite project",
+      "url": "https://www.sqlite.org/lang_altertable.html"
+    },
+    {
+      "@id": "mdgr:source/sqlite.changes",
+      "@type": "mdg:Source",
+      "key": "sqlite.changes",
+      "label": "Published change summaries",
+      "owner": "SQLite project",
+      "url": "https://sqlite.org/changes.html"
+    },
+    {
+      "@id": "mdgr:source/sqlite.chronology",
+      "@type": "mdg:Source",
+      "key": "sqlite.chronology",
+      "label": "Published release chronology",
+      "owner": "SQLite project",
+      "url": "https://sqlite.org/chronology.html"
+    },
+    {
+      "@id": "mdgr:source/sqlite.cves",
+      "@type": "mdg:Source",
+      "key": "sqlite.cves",
+      "label": "Vendor advisory scope and published fixed versions",
+      "owner": "SQLite project",
+      "url": "https://sqlite.org/cves.html"
+    },
+    {
+      "@id": "mdgr:source/sqlite.foreign-key-docs",
+      "@type": "mdg:Source",
+      "key": "sqlite.foreign-key-docs",
+      "label": "Foreign key enforcement per connection and compile options",
+      "owner": "SQLite project",
+      "url": "https://sqlite.org/foreignkeys.html"
+    },
+    {
+      "@id": "mdgr:source/sqlite.fossil",
+      "@type": "mdg:Source",
+      "key": "sqlite.fossil",
+      "label": "Check-ins carrying the release tag",
+      "owner": "SQLite project",
+      "url": "https://sqlite.org/src/timeline?t=release"
+    },
+    {
+      "@id": "mdgr:source/sqlite.release-3530",
+      "@type": "mdg:Source",
+      "key": "sqlite.release-3530",
+      "label": "Version 3.53.0 release and ALTER TABLE changes",
+      "owner": "SQLite project",
+      "url": "https://sqlite.org/releaselog/3_53_0.html"
+    },
+    {
+      "@id": "mdgr:source/sqlite.release-3619",
+      "@type": "mdg:Source",
+      "key": "sqlite.release-3619",
+      "label": "Release introducing foreign key enforcement",
+      "owner": "SQLite project",
+      "url": "https://sqlite.org/releaselog/3_6_19.html"
+    },
+    {
+      "@id": "mdgr:source/tc39.temporal-plain-date",
+      "@type": "mdg:Source",
+      "key": "tc39.temporal-plain-date",
+      "label": "Temporal.PlainDate inputs and calendar arithmetic",
+      "owner": "TC39 Temporal proposal contributors",
+      "url": "https://tc39.es/proposal-temporal/docs/plaindate.html"
+    },
+    {
+      "@id": "mdgr:source/web.baseline-june",
+      "@type": "mdg:Source",
+      "key": "web.baseline-june",
+      "label": "June 2026 Baseline transition and browser matrix",
+      "owner": "Google Chrome team",
+      "url": "https://web.dev/blog/web-platform-06-2026"
+    },
+    {
+      "@id": "mdgr:source/web.chrome-134-dialog",
+      "@type": "mdg:Source",
+      "key": "web.chrome-134-dialog",
+      "label": "Chrome 134 release and introduction of dialog closedby",
+      "owner": "Chrome team",
+      "url": "https://developer.chrome.com/blog/new-in-chrome-134/"
+    },
+    {
+      "@id": "mdgr:source/web.chrome-154-dialog",
+      "@type": "mdg:Source",
+      "key": "web.chrome-154-dialog",
+      "label": "Chrome 154 changes to light dismiss with pointer and touch input",
+      "owner": "Chrome team",
+      "url": "https://developer.chrome.com/release-notes/154"
+    },
+    {
+      "@id": "mdgr:source/web.chrome-grader",
+      "@type": "mdg:Source",
+      "key": "web.chrome-grader",
+      "label": "Referenced Playwright grader for sizing form controls",
+      "owner": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/guides/forms/form-fields-automatically-fit-contents/grader.ts"
+    },
+    {
+      "@id": "mdgr:source/web.chrome-guide",
+      "@type": "mdg:Source",
+      "key": "web.chrome-guide",
+      "label": "Referenced recipe for sizing form controls",
+      "owner": "GoogleChrome/modern-web-guidance",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance/blob/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/skills/modern-web-guidance/guides/forms/form-fields-automatically-fit-contents.md"
+    },
+    {
+      "@id": "mdgr:source/web.chrome-scan",
+      "@type": "mdg:Source",
+      "key": "web.chrome-scan",
+      "label": "Documented legacy-scan workflow",
+      "owner": "Google Chrome team",
+      "url": "https://developer.chrome.com/docs/modern-web-guidance/modernization-workflow"
+    },
+    {
+      "@id": "mdgr:source/web.dialog-guidance",
+      "@type": "mdg:Source",
+      "key": "web.dialog-guidance",
+      "label": "Native modal dialog behavior and close policy",
+      "owner": "Chrome team",
+      "url": "https://developer.chrome.com/docs/modern-web-guidance/guides/ui-components/dialog"
+    },
+    {
+      "@id": "mdgr:source/web.features",
+      "@type": "mdg:Source",
+      "key": "web.features",
+      "label": "Web Features compatibility snapshots",
+      "owner": "Web Platform DX Community Group",
+      "url": "https://github.com/web-platform-dx/web-features"
+    },
+    {
+      "@id": "mdgr:source/web.firefox-141-date",
+      "@type": "mdg:Source",
+      "key": "web.firefox-141-date",
+      "label": "Firefox 141 stable release date",
+      "owner": "Mozilla",
+      "url": "https://www.firefox.com/en-US/firefox/141.0/releasenotes/"
+    },
+    {
+      "@id": "mdgr:source/web.firefox-141-dialog",
+      "@type": "mdg:Source",
+      "key": "web.firefox-141-dialog",
+      "label": "Firefox 141 developer release notes for dialog closedby",
+      "owner": "Mozilla",
+      "url": "https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/141"
+    },
+    {
+      "@id": "mdgr:source/web.firefox-152",
+      "@type": "mdg:Source",
+      "key": "web.firefox-152",
+      "label": "Firefox 152 Release availability for field-sizing",
+      "owner": "Mozilla",
+      "url": "https://www.firefox.com/en-US/firefox/152.0/releasenotes/"
+    },
+    {
+      "@id": "mdgr:source/web.firefox-archive",
+      "@type": "mdg:Source",
+      "key": "web.firefox-archive",
+      "label": "Firefox release history",
+      "owner": "Mozilla",
+      "url": "https://wiki.mozilla.org/Support:Releases"
+    },
+    {
+      "@id": "mdgr:source/windows.app-sdk",
+      "@type": "mdg:Source",
+      "key": "windows.app-sdk",
+      "label": "Windows App SDK channels and releases",
+      "owner": "Microsoft",
+      "url": "https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads"
+    },
+    {
+      "@id": "mdgr:source/windows.health",
+      "@type": "mdg:Source",
+      "key": "windows.health",
+      "label": "Windows release health and servicing milestones",
+      "owner": "Microsoft",
+      "url": "https://learn.microsoft.com/windows/release-health/"
+    },
+    {
+      "@id": "mdgr:source/windows.per-monitor-dpi.source-1",
+      "@type": "mdg:Source",
+      "key": "windows.per-monitor-dpi.source-1",
+      "label": "High DPI desktop application development on Windows",
+      "owner": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/hidpi/high-dpi-desktop-application-development-on-windows"
+    },
+    {
+      "@id": "mdgr:source/windows.per-monitor-dpi.source-2",
+      "@type": "mdg:Source",
+      "key": "windows.per-monitor-dpi.source-2",
+      "label": "Set the process default DPI awareness",
+      "owner": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/hidpi/setting-the-default-dpi-awareness-for-a-process"
+    },
+    {
+      "@id": "mdgr:source/windows.per-monitor-dpi.source-3",
+      "@type": "mdg:Source",
+      "key": "windows.per-monitor-dpi.source-3",
+      "label": "WM_DPICHANGED",
+      "owner": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/hidpi/wm-dpichanged"
+    },
+    {
+      "@id": "mdgr:source/windows.per-monitor-dpi.source-4",
+      "@type": "mdg:Source",
+      "key": "windows.per-monitor-dpi.source-4",
+      "label": "GetDpiForWindow",
+      "owner": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getdpiforwindow"
+    },
+    {
+      "@id": "mdgr:source/windows.per-monitor-dpi.source-5",
+      "@type": "mdg:Source",
+      "key": "windows.per-monitor-dpi.source-5",
+      "label": "SetThreadDpiAwarenessContext",
+      "owner": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-setthreaddpiawarenesscontext"
+    },
+    {
+      "@id": "mdgr:source/windows.per-monitor-dpi.source-6",
+      "@type": "mdg:Source",
+      "key": "windows.per-monitor-dpi.source-6",
+      "label": "Windows 10 release information",
+      "owner": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/windows/release-health/release-information"
+    },
+    {
+      "@id": "mdgr:source/windows.per-monitor-dpi.source-7",
+      "@type": "mdg:Source",
+      "key": "windows.per-monitor-dpi.source-7",
+      "label": "Windows 10 Home and Pro lifecycle history",
+      "owner": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro"
+    },
+    {
+      "@id": "mdgr:change/acp.resume-retained-session.availability",
+      "@type": "mdg:Change",
+      "key": "acp.resume-retained-session.availability",
+      "label": "0.12.2",
+      "version": "0.12.2",
+      "date": "2026-04-23",
+      "description": "Reconnect an ACP session without duplicating retained history",
+      "documentedBy": [
+        "mdgr:source/acp.resume-retained-session.source-1",
+        "mdgr:source/acp.resume-retained-session.source-2",
+        "mdgr:source/acp.resume-retained-session.source-3",
+        "mdgr:source/acp.resume-retained-session.source-4",
+        "mdgr:source/acp.resume-retained-session.source-5"
+      ]
+    },
+    {
+      "@id": "mdgr:change/android-build.align-agp-sdk-gradle.availability",
+      "@type": "mdg:Change",
+      "key": "android-build.align-agp-sdk-gradle.availability",
+      "label": "36.1",
+      "version": "36.1",
+      "date": "2025-12-02",
+      "description": "Align AGP, the Gradle Wrapper and JDK before raising compileSdk",
+      "documentedBy": [
+        "mdgr:source/android-build.align-agp-sdk-gradle.source-1",
+        "mdgr:source/android-build.align-agp-sdk-gradle.source-2",
+        "mdgr:source/android-build.align-agp-sdk-gradle.source-3",
+        "mdgr:source/android-build.align-agp-sdk-gradle.source-4",
+        "mdgr:source/android-build.align-agp-sdk-gradle.source-5",
+        "mdgr:source/android-build.align-agp-sdk-gradle.source-6"
+      ]
+    },
+    {
+      "@id": "mdgr:change/android.compose.flexbox-line-item-cap",
+      "@type": "mdg:Change",
+      "key": "android.compose.flexbox-line-item-cap",
+      "label": "1.13.0",
+      "version": "1.13.0",
+      "date": "2026-11-18",
+      "description": "Use maxItemsInEachLine when a wrapped FlexBox needs an explicit maximum number of items per line.",
+      "documentedBy": [
+        "mdgr:source/android.compose-november-2026"
+      ]
+    },
+    {
+      "@id": "mdgr:change/android.compose.flexbox-stable",
+      "@type": "mdg:Change",
+      "key": "android.compose.flexbox-stable",
+      "label": "1.13.0",
+      "version": "1.13.0",
+      "date": "2026-11-18",
+      "description": "Compose Foundation Layout stabilized FlexBox for wrapped layouts. The November BOM requires compileSdk 37.1 and Kotlin 2.2 or later.",
+      "documentedBy": [
+        "mdgr:source/android.compose-november-2026",
+        "mdgr:source/android.compose-bom",
+        "mdgr:source/android.flexbox"
+      ]
+    },
+    {
+      "@id": "mdgr:change/android.contacts-picker.ga",
+      "@type": "mdg:Change",
+      "key": "android.contacts-picker.ga",
+      "label": "37",
+      "version": "37",
+      "date": "2026-06-16",
+      "description": "Android 17 stable introduced the system contact picker session contract.",
+      "documentedBy": [
+        "mdgr:source/android.ga17",
+        "mdgr:source/android.picker",
+        "mdgr:source/android.picker-api"
+      ]
+    },
+    {
+      "@id": "mdgr:change/android.large-screen-orientation.target-37",
+      "@type": "mdg:Change",
+      "key": "android.large-screen-orientation.target-37",
+      "label": "37",
+      "version": "37",
+      "date": "2026-06-16",
+      "description": "Android 17 removes the temporary large-screen resizability opt-out for apps targeting 37 or higher.",
+      "documentedBy": [
+        "mdgr:source/android.target-37",
+        "mdgr:source/android.large-screen-37",
+        "mdgr:source/android.ga17"
+      ]
+    },
+    {
+      "@id": "mdgr:change/android.workmanager.min-sdk-23",
+      "@type": "mdg:Change",
+      "key": "android.workmanager.min-sdk-23",
+      "label": "2.11.0",
+      "version": "2.11.0",
+      "date": "2025-10-22",
+      "description": "Stable WorkManager 2.11.0 raised its minimum Android API level from 21 to 23.",
+      "documentedBy": [
+        "mdgr:source/android.work-manager-2-11-0"
+      ]
+    },
+    {
+      "@id": "mdgr:change/android.workmanager.min-sdk-24",
+      "@type": "mdg:Change",
+      "key": "android.workmanager.min-sdk-24",
+      "label": "2.12.0",
+      "version": "2.12.0",
+      "date": "2026-09-23",
+      "description": "WorkManager raised its minimum Android API level from 23 to 24.",
+      "documentedBy": [
+        "mdgr:source/android.work-manager-releases"
+      ]
+    },
+    {
+      "@id": "mdgr:change/build-release.shared-build-test-presets.availability",
+      "@type": "mdg:Change",
+      "key": "build-release.shared-build-test-presets.availability",
+      "label": "3.20.0",
+      "version": "3.20.0",
+      "date": "2021-03-23",
+      "description": "Share CMake configure, build and test settings with CI",
+      "documentedBy": [
+        "mdgr:source/build-release.shared-build-test-presets.source-1",
+        "mdgr:source/build-release.shared-build-test-presets.source-2",
+        "mdgr:source/build-release.shared-build-test-presets.source-3",
+        "mdgr:source/build-release.shared-build-test-presets.source-4",
+        "mdgr:source/build-release.shared-build-test-presets.source-5"
+      ]
+    },
+    {
+      "@id": "mdgr:change/ci.same-repo-actions.introduced",
+      "@type": "mdg:Change",
+      "key": "ci.same-repo-actions.introduced",
+      "label": "Actions runner 2.336.0",
+      "version": "Actions runner 2.336.0",
+      "date": "2026-07-30",
+      "description": "GitHub.com added $/ references for actions and workflows from the same repository at the running commit.",
+      "documentedBy": [
+        "mdgr:source/ci.github-same-repo-announcement",
+        "mdgr:source/ci.github-same-repo-syntax"
+      ]
+    },
+    {
+      "@id": "mdgr:change/express.named-wildcards.5-0",
+      "@type": "mdg:Change",
+      "key": "express.named-wildcards.5-0",
+      "label": "5.0.0",
+      "version": "5.0.0",
+      "date": "2024-09-09",
+      "description": "Express 5 changed string route parsing and requires a name for wildcard parameters. The route syntax affects whether a catch-all includes the root path.",
+      "documentedBy": [
+        "mdgr:source/express.release-5",
+        "mdgr:source/express.v5-default",
+        "mdgr:source/express.migrate-5"
+      ]
+    },
+    {
+      "@id": "mdgr:change/fastify.full-route-schemas.5-0",
+      "@type": "mdg:Change",
+      "key": "fastify.full-route-schemas.5-0",
+      "label": "5.0.0",
+      "version": "5.0.0",
+      "date": "2024-09-17",
+      "description": "Fastify 5 removed shorthand route schemas and requires complete schemas when using the default schema compiler pipeline.",
+      "documentedBy": [
+        "mdgr:source/fastify.v5-release",
+        "mdgr:source/fastify.migrate-5",
+        "mdgr:source/fastify.version-support"
+      ]
+    },
+    {
+      "@id": "mdgr:change/git.rev-list-oldest.introduced",
+      "@type": "mdg:Change",
+      "key": "git.rev-list-oldest.introduced",
+      "label": "2.55.0",
+      "version": "2.55.0",
+      "date": "2026-06-29",
+      "description": "Git added --max-count-oldest to rev-list and the log family to limit output from the end of the selected revision walk.",
+      "documentedBy": [
+        "mdgr:source/git.release-255",
+        "mdgr:source/git.rev-list-255",
+        "mdgr:source/git.version-index"
+      ]
+    },
+    {
+      "@id": "mdgr:change/go.http-origin-protection.introduced",
+      "@type": "mdg:Change",
+      "key": "go.http-origin-protection.introduced",
+      "label": "1.25.0",
+      "version": "1.25.0",
+      "date": "2025-08-12",
+      "description": "The standard library added middleware for cross-origin browser request protection.",
+      "documentedBy": [
+        "mdgr:source/go.history",
+        "mdgr:source/go.release-125",
+        "mdgr:source/go.net-http-origin"
+      ]
+    },
+    {
+      "@id": "mdgr:change/go.http1-body-reuse.introduced",
+      "@type": "mdg:Change",
+      "key": "go.http1-body-reuse.introduced",
+      "label": "1.27.0",
+      "version": "1.27.0",
+      "date": "2026-08-19",
+      "description": "The HTTP/1 transport can drain short unused responses on close to improve connection reuse.",
+      "documentedBy": [
+        "mdgr:source/go.history",
+        "mdgr:source/go.release-127"
+      ]
+    },
+    {
+      "@id": "mdgr:change/go.slices-backward.detector",
+      "@type": "mdg:Change",
+      "key": "go.slices-backward.detector",
+      "label": "1.27",
+      "version": "1.27",
+      "date": "2026-08-19",
+      "description": "go fix gained a modernizer for eligible reverse loops over slices.",
+      "documentedBy": [
+        "mdgr:source/go.history",
+        "mdgr:source/go.release-127",
+        "mdgr:source/go.modernize"
+      ]
+    },
+    {
+      "@id": "mdgr:change/go.slices-backward.introduced",
+      "@type": "mdg:Change",
+      "key": "go.slices-backward.introduced",
+      "label": "1.23",
+      "version": "1.23",
+      "date": "2024-08-13",
+      "description": "Go added slices.Backward and range over iterator functions.",
+      "documentedBy": [
+        "mdgr:source/go.release-123",
+        "mdgr:source/go.slices-api"
+      ]
+    },
+    {
+      "@id": "mdgr:change/go.typed-atomics.detector",
+      "@type": "mdg:Change",
+      "key": "go.typed-atomics.detector",
+      "label": "1.27",
+      "version": "1.27",
+      "date": "2026-08-19",
+      "description": "go fix added the atomictypes modernizer for selected raw sync/atomic uses.",
+      "documentedBy": [
+        "mdgr:source/go.history",
+        "mdgr:source/go.release-127",
+        "mdgr:source/go.modernize"
+      ]
+    },
+    {
+      "@id": "mdgr:change/go.typed-atomics.introduced",
+      "@type": "mdg:Change",
+      "key": "go.typed-atomics.introduced",
+      "label": "1.19",
+      "version": "1.19",
+      "date": "2022-08-02",
+      "description": "Go added typed atomic values including atomic.Uint64 and methods for frequent atomic operations.",
+      "documentedBy": [
+        "mdgr:source/go.history",
+        "mdgr:source/go.release-119",
+        "mdgr:source/go.atomic-api"
+      ]
+    },
+    {
+      "@id": "mdgr:change/go.waitgroup-go.detector",
+      "@type": "mdg:Change",
+      "key": "go.waitgroup-go.detector",
+      "label": "1.27.0",
+      "version": "1.27.0",
+      "date": "2026-08-19",
+      "description": "Go 1.27 introduced the waitgroupgo modernizer for eligible goroutine launch patterns. WaitGroup.Go itself was added in Go 1.25.",
+      "documentedBy": [
+        "mdgr:source/go.release-127"
+      ]
+    },
+    {
+      "@id": "mdgr:change/gradle.select-jdk-toolchains.availability",
+      "@type": "mdg:Change",
+      "key": "gradle.select-jdk-toolchains.availability",
+      "label": "6.7",
+      "version": "6.7",
+      "date": "2020-10-14",
+      "description": "Declare the JDK used to build and test JVM code",
+      "documentedBy": [
+        "mdgr:source/gradle.select-jdk-toolchains.source-1",
+        "mdgr:source/gradle.select-jdk-toolchains.source-2",
+        "mdgr:source/gradle.select-jdk-toolchains.source-3",
+        "mdgr:source/gradle.select-jdk-toolchains.source-4",
+        "mdgr:source/gradle.select-jdk-toolchains.source-5"
+      ]
+    },
+    {
+      "@id": "mdgr:change/java.close-owned-resources.availability",
+      "@type": "mdg:Change",
+      "key": "java.close-owned-resources.availability",
+      "label": "7",
+      "version": "7",
+      "date": "2011-07-28",
+      "description": "Close owned resources with try-with-resources",
+      "documentedBy": [
+        "mdgr:source/java.close-owned-resources.source-1",
+        "mdgr:source/java.close-owned-resources.source-2",
+        "mdgr:source/java.close-owned-resources.source-3",
+        "mdgr:source/java.close-owned-resources.source-4"
+      ]
+    },
+    {
+      "@id": "mdgr:change/kotlin.make-public-api-explicit.availability",
+      "@type": "mdg:Change",
+      "key": "kotlin.make-public-api-explicit.availability",
+      "label": "1.4.0",
+      "version": "1.4.0",
+      "date": "2020-08-17",
+      "description": "Make the published Kotlin API explicit",
+      "documentedBy": [
+        "mdgr:source/kotlin.make-public-api-explicit.source-1",
+        "mdgr:source/kotlin.make-public-api-explicit.source-2",
+        "mdgr:source/kotlin.make-public-api-explicit.source-3",
+        "mdgr:source/kotlin.make-public-api-explicit.source-4"
+      ]
+    },
+    {
+      "@id": "mdgr:change/mcp.negotiate-protocol-era.availability",
+      "@type": "mdg:Change",
+      "key": "mcp.negotiate-protocol-era.availability",
+      "label": "2026-07-28",
+      "version": "2026-07-28",
+      "date": "2026-07-28",
+      "description": "Support modern and handshake-based MCP peers",
+      "documentedBy": [
+        "mdgr:source/mcp.negotiate-protocol-era.source-1",
+        "mdgr:source/mcp.negotiate-protocol-era.source-2",
+        "mdgr:source/mcp.negotiate-protocol-era.source-3",
+        "mdgr:source/mcp.negotiate-protocol-era.source-4",
+        "mdgr:source/mcp.negotiate-protocol-era.source-5",
+        "mdgr:source/mcp.negotiate-protocol-era.source-6"
+      ]
+    },
+    {
+      "@id": "mdgr:change/node.blob-text-stream.24-19",
+      "@type": "mdg:Change",
+      "key": "node.blob-text-stream.24-19",
+      "label": "24.19.0",
+      "version": "24.19.0",
+      "date": "2026-08-03",
+      "description": "The Node 24 LTS branch gained Blob.textStream().",
+      "documentedBy": [
+        "mdgr:source/node.release-2419",
+        "mdgr:source/node.buffer-2419"
+      ]
+    },
+    {
+      "@id": "mdgr:change/node.blob-text-stream.26-5",
+      "@type": "mdg:Change",
+      "key": "node.blob-text-stream.26-5",
+      "label": "26.5.0",
+      "version": "26.5.0",
+      "date": "2026-07-08",
+      "description": "Node 26 Current added Blob.textStream().",
+      "documentedBy": [
+        "mdgr:source/node.release-265"
+      ]
+    },
+    {
+      "@id": "mdgr:change/node.request-signal.24-16",
+      "@type": "mdg:Change",
+      "key": "node.request-signal.24-16",
+      "label": "24.16.0",
+      "version": "24.16.0",
+      "date": "2026-05-21",
+      "description": "Node 24 LTS gained the IncomingMessage signal.",
+      "documentedBy": [
+        "mdgr:source/node.release-2416",
+        "mdgr:source/node.http-2420"
+      ]
+    },
+    {
+      "@id": "mdgr:change/node.request-signal.26-1",
+      "@type": "mdg:Change",
+      "key": "node.request-signal.26-1",
+      "label": "26.1.0",
+      "version": "26.1.0",
+      "date": "2026-05-07",
+      "description": "IncomingMessage gained a client lifecycle AbortSignal on the Node 26 branch.",
+      "documentedBy": [
+        "mdgr:source/node.release-261",
+        "mdgr:source/node.request-signal-pr"
+      ]
+    },
+    {
+      "@id": "mdgr:change/node.request-signal.normal-close.24-20",
+      "@type": "mdg:Change",
+      "key": "node.request-signal.normal-close.24-20",
+      "label": "24.20.0",
+      "version": "24.20.0",
+      "date": "2026-08-26",
+      "description": "Node 24 LTS received the normal-closure signal correction.",
+      "documentedBy": [
+        "mdgr:source/node.release-2420",
+        "mdgr:source/node.http-2420",
+        "mdgr:source/node.request-signal-normal-close-pr"
+      ]
+    },
+    {
+      "@id": "mdgr:change/node.request-signal.normal-close.26-7",
+      "@type": "mdg:Change",
+      "key": "node.request-signal.normal-close.26-7",
+      "label": "26.7.0",
+      "version": "26.7.0",
+      "date": "2026-08-05",
+      "description": "Node 26 stopped aborting IncomingMessage.signal after normal message completion.",
+      "documentedBy": [
+        "mdgr:source/node.release-267",
+        "mdgr:source/node.http-267",
+        "mdgr:source/node.request-signal-normal-close-pr"
+      ]
+    },
+    {
+      "@id": "mdgr:change/node.sqlite-statement-close.24-22",
+      "@type": "mdg:Change",
+      "key": "node.sqlite-statement-close.24-22",
+      "label": "24.22.0",
+      "version": "24.22.0",
+      "date": "2026-10-14",
+      "description": "Node 24 LTS gained the StatementSync finalization methods.",
+      "documentedBy": [
+        "mdgr:source/node.release-2422",
+        "mdgr:source/node.sqlite-24223",
+        "mdgr:source/node.sqlite-statement-close-pr"
+      ]
+    },
+    {
+      "@id": "mdgr:change/node.sqlite-statement-close.26-8",
+      "@type": "mdg:Change",
+      "key": "node.sqlite-statement-close.26-8",
+      "label": "26.8.0",
+      "version": "26.8.0",
+      "date": "2026-08-26",
+      "description": "Node 26 gained explicit and scoped finalization of a single prepared SQLite statement.",
+      "documentedBy": [
+        "mdgr:source/node.release-268",
+        "mdgr:source/node.sqlite-268",
+        "mdgr:source/node.sqlite-statement-close-pr"
+      ]
+    },
+    {
+      "@id": "mdgr:change/node.temporal.default.26-0",
+      "@type": "mdg:Change",
+      "key": "node.temporal.default.26-0",
+      "label": "26.0.0",
+      "version": "26.0.0",
+      "date": "2026-05-05",
+      "description": "Node 26 enables the built-in Temporal API by default.",
+      "documentedBy": [
+        "mdgr:source/node.release-260",
+        "mdgr:source/node.temporal-default-pr",
+        "mdgr:source/tc39.temporal-plain-date"
+      ]
+    },
+    {
+      "@id": "mdgr:change/powershell.autosize.lts",
+      "@type": "mdg:Change",
+      "key": "powershell.autosize.lts",
+      "label": "7.6.7",
+      "version": "7.6.7",
+      "date": "2026-10-13",
+      "description": "PowerShell 7.6 LTS gained the default-formatting option.",
+      "documentedBy": [
+        "mdgr:source/ps.767",
+        "mdgr:source/ps.autosize-pr"
+      ]
+    },
+    {
+      "@id": "mdgr:change/powershell.autosize.preview",
+      "@type": "mdg:Change",
+      "key": "powershell.autosize.preview",
+      "label": "7.7.0-preview.5",
+      "version": "7.7.0-preview.5",
+      "date": "2026-09-23",
+      "description": "The preview train added a session setting for automatic default table and wide formatting.",
+      "documentedBy": [
+        "mdgr:source/ps.preview5"
+      ]
+    },
+    {
+      "@id": "mdgr:change/powershell.json-datekind",
+      "@type": "mdg:Change",
+      "key": "powershell.json-datekind",
+      "label": "7.5.0",
+      "version": "7.5.0",
+      "date": "2025-01-23",
+      "description": "ConvertFrom-Json gained DateKind to choose how strings that look like timestamps are handled.",
+      "documentedBy": [
+        "mdgr:source/ps.750",
+        "mdgr:source/ps.json-datekind-docs"
+      ]
+    },
+    {
+      "@id": "mdgr:change/python.asyncio-timeout",
+      "@type": "mdg:Change",
+      "key": "python.asyncio-timeout",
+      "label": "3.11.0",
+      "version": "3.11.0",
+      "date": "2022-10-24",
+      "description": "CPython introduced asyncio timeout context managers and changed wait_for to raise the built-in TimeoutError.",
+      "documentedBy": [
+        "mdgr:source/python.release-311",
+        "mdgr:source/python.asyncio-timeouts"
+      ]
+    },
+    {
+      "@id": "mdgr:change/sqlite.alter-column-nullability",
+      "@type": "mdg:Change",
+      "key": "sqlite.alter-column-nullability",
+      "label": "3.53.0",
+      "version": "3.53.0",
+      "date": "2026-04-09",
+      "description": "ALTER TABLE can set or drop the NOT NULL constraint of an existing column.",
+      "documentedBy": [
+        "mdgr:source/sqlite.release-3530",
+        "mdgr:source/sqlite.alter-table"
+      ]
+    },
+    {
+      "@id": "mdgr:change/sqlite.foreign-key-enforcement",
+      "@type": "mdg:Change",
+      "key": "sqlite.foreign-key-enforcement",
+      "label": "3.6.19",
+      "version": "3.6.19",
+      "date": "2009-10-14",
+      "description": "SQLite added foreign key enforcement on capable builds, configurable per connection.",
+      "documentedBy": [
+        "mdgr:source/sqlite.release-3619",
+        "mdgr:source/sqlite.foreign-key-docs"
+      ]
+    },
+    {
+      "@id": "mdgr:change/web.dialog-closedby.chrome-134",
+      "@type": "mdg:Change",
+      "key": "web.dialog-closedby.chrome-134",
+      "label": "Chrome 134",
+      "version": "Chrome 134",
+      "date": "2025-03-04",
+      "description": "Chrome exposed a native outside-dismiss policy on modal dialogs.",
+      "documentedBy": [
+        "mdgr:source/web.chrome-134-dialog"
+      ]
+    },
+    {
+      "@id": "mdgr:change/web.dialog-closedby.firefox-141",
+      "@type": "mdg:Change",
+      "key": "web.dialog-closedby.firefox-141",
+      "label": "Firefox 141",
+      "version": "Firefox 141",
+      "date": "2025-07-22",
+      "description": "Firefox added the dialog closedby attribute.",
+      "documentedBy": [
+        "mdgr:source/web.firefox-141-dialog",
+        "mdgr:source/web.firefox-141-date"
+      ]
+    },
+    {
+      "@id": "mdgr:change/web.dialog-light-dismiss.chrome-154",
+      "@type": "mdg:Change",
+      "key": "web.dialog-light-dismiss.chrome-154",
+      "label": "Chrome 154",
+      "version": "Chrome 154",
+      "date": "2026-09-22",
+      "description": "Chrome changed dialog light dismiss so secondary clicks and touchscreen scrolling gestures do not close it.",
+      "documentedBy": [
+        "mdgr:source/web.chrome-154-dialog"
+      ]
+    },
+    {
+      "@id": "mdgr:change/web.field-sizing.firefox-152",
+      "@type": "mdg:Change",
+      "key": "web.field-sizing.firefox-152",
+      "label": "Firefox 152",
+      "version": "Firefox 152",
+      "date": "2026-06-16",
+      "description": "Firefox Release enabled field-sizing, bringing it to Baseline Newly available.",
+      "documentedBy": [
+        "mdgr:source/web.firefox-152",
+        "mdgr:source/web.baseline-june"
+      ]
+    },
+    {
+      "@id": "mdgr:change/windows.per-monitor-dpi.availability",
+      "@type": "mdg:Change",
+      "key": "windows.per-monitor-dpi.availability",
+      "label": "Windows 10 1703 (15063)",
+      "version": "Windows 10 1703 (15063)",
+      "date": "2017-04-11",
+      "description": "Keep Win32 windows sharp across displays with different scaling",
+      "documentedBy": [
+        "mdgr:source/windows.per-monitor-dpi.source-1",
+        "mdgr:source/windows.per-monitor-dpi.source-2",
+        "mdgr:source/windows.per-monitor-dpi.source-3",
+        "mdgr:source/windows.per-monitor-dpi.source-4",
+        "mdgr:source/windows.per-monitor-dpi.source-5",
+        "mdgr:source/windows.per-monitor-dpi.source-6",
+        "mdgr:source/windows.per-monitor-dpi.source-7"
+      ]
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fandroid%2Fadaptive-layouts%2Fverify.mjs",
+      "@type": "mdg:Fixture",
+      "key": "examples/android/adaptive-layouts/verify.mjs",
+      "label": "examples/android/adaptive-layouts/verify.mjs"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fandroid%2Fflexbox-layout%2Fbuild.gradle",
+      "@type": "mdg:Fixture",
+      "key": "examples/android/flexbox-layout/build.gradle",
+      "label": "examples/android/flexbox-layout/build.gradle"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fandroid%2Fflexbox-layout%2Fsrc%2Ftest%2Fjava%2Fdev%2Fmoderndev%2Fflexlayout%2FCounterCardsTest.kt",
+      "@type": "mdg:Fixture",
+      "key": "examples/android/flexbox-layout/src/test/java/dev/moderndev/flexlayout/CounterCardsTest.kt",
+      "label": "examples/android/flexbox-layout/src/test/java/dev/moderndev/flexlayout/CounterCardsTest.kt"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fandroid%2Fverify.mjs",
+      "@type": "mdg:Fixture",
+      "key": "examples/android/verify.mjs",
+      "label": "examples/android/verify.mjs"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fandroid%2Fworkmanager-min-sdk%2Fverify.ps1",
+      "@type": "mdg:Fixture",
+      "key": "examples/android/workmanager-min-sdk/verify.ps1",
+      "label": "examples/android/workmanager-min-sdk/verify.ps1"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fbuild-release%2Fshared-build-test-presets%2Fverify.mjs",
+      "@type": "mdg:Fixture",
+      "key": "examples/build-release/shared-build-test-presets/verify.mjs",
+      "label": "examples/build-release/shared-build-test-presets/verify.mjs"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fgit%2Ffirst-parent-oldest%2Fverify.mjs",
+      "@type": "mdg:Fixture",
+      "key": "examples/git/first-parent-oldest/verify.mjs",
+      "label": "examples/git/first-parent-oldest/verify.mjs"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fgo%2Fhttp-modernization%2Fhttp_test.go",
+      "@type": "mdg:Fixture",
+      "key": "examples/go/http-modernization/http_test.go",
+      "label": "examples/go/http-modernization/http_test.go"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fgo%2Freverse-events%2Fverify.ps1",
+      "@type": "mdg:Fixture",
+      "key": "examples/go/reverse-events/verify.ps1",
+      "label": "examples/go/reverse-events/verify.ps1"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fgo%2Ftyped-atomics%2Fcounter.go",
+      "@type": "mdg:Fixture",
+      "key": "examples/go/typed-atomics/counter.go",
+      "label": "examples/go/typed-atomics/counter.go"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fgo%2Ftyped-atomics%2Fcounter_test.go",
+      "@type": "mdg:Fixture",
+      "key": "examples/go/typed-atomics/counter_test.go",
+      "label": "examples/go/typed-atomics/counter_test.go"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fgo%2Fwaitgroup-go%2Fwaitgroup_test.go",
+      "@type": "mdg:Fixture",
+      "key": "examples/go/waitgroup-go/waitgroup_test.go",
+      "label": "examples/go/waitgroup-go/waitgroup_test.go"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fnode%2Fblob-text-stream.test.mjs",
+      "@type": "mdg:Fixture",
+      "key": "examples/node/blob-text-stream.test.mjs",
+      "label": "examples/node/blob-text-stream.test.mjs"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fnode%2Fhttp-request-cancellation%2Fverify.mjs",
+      "@type": "mdg:Fixture",
+      "key": "examples/node/http-request-cancellation/verify.mjs",
+      "label": "examples/node/http-request-cancellation/verify.mjs"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fnode%2Fsqlite-statement-lifetime%2Fverify.mjs",
+      "@type": "mdg:Fixture",
+      "key": "examples/node/sqlite-statement-lifetime/verify.mjs",
+      "label": "examples/node/sqlite-statement-lifetime/verify.mjs"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fnode%2Ftemporal-calendar-dates%2Fverify.mjs",
+      "@type": "mdg:Fixture",
+      "key": "examples/node/temporal-calendar-dates/verify.mjs",
+      "label": "examples/node/temporal-calendar-dates/verify.mjs"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fpowershell%2Fverify-implicit-table.ps1",
+      "@type": "mdg:Fixture",
+      "key": "examples/powershell/verify-implicit-table.ps1",
+      "label": "examples/powershell/verify-implicit-table.ps1"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fpowershell%2Fverify-json-timestamps.ps1",
+      "@type": "mdg:Fixture",
+      "key": "examples/powershell/verify-json-timestamps.ps1",
+      "label": "examples/powershell/verify-json-timestamps.ps1"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fpython%2Fverify-asyncio-timeout.py",
+      "@type": "mdg:Fixture",
+      "key": "examples/python/verify-asyncio-timeout.py",
+      "label": "examples/python/verify-asyncio-timeout.py"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fsqlite%2Falter-not-null.test.mjs",
+      "@type": "mdg:Fixture",
+      "key": "examples/sqlite/alter-not-null.test.mjs",
+      "label": "examples/sqlite/alter-not-null.test.mjs"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fsqlite%2Fverify-foreign-keys.py",
+      "@type": "mdg:Fixture",
+      "key": "examples/sqlite/verify-foreign-keys.py",
+      "label": "examples/sqlite/verify-foreign-keys.py"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fweb%2Fdialog-light-dismiss%2Fverify.mjs",
+      "@type": "mdg:Fixture",
+      "key": "examples/web/dialog-light-dismiss/verify.mjs",
+      "label": "examples/web/dialog-light-dismiss/verify.mjs"
+    },
+    {
+      "@id": "mdgr:fixture/examples%2Fweb%2Fverify.mjs",
+      "@type": "mdg:Fixture",
+      "key": "examples/web/verify.mjs",
+      "label": "examples/web/verify.mjs"
+    },
+    {
+      "@id": "mdgr:evidence/acp.resume-retained-session.behavior",
+      "@type": "mdg:Evidence",
+      "key": "acp.resume-retained-session.behavior",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The guide records the published ACP lifecycle. Interoperability across agents and transcripts was outside the snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/android-build.align-agp-sdk-gradle.behavior",
+      "@type": "mdg:Evidence",
+      "key": "android-build.align-agp-sdk-gradle.behavior",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The guide records the published build compatibility matrix. Shipping build variants and device behavior were outside the snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/android.adapt-large-screen-orientation.avd",
+      "@type": "mdg:Evidence",
+      "key": "android.adapt-large-screen-orientation.avd",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-30",
+      "description": "Archived emulator run: at sw800 the target 36 locked activity stayed 800 × 1280 dp, while the same lock on target 37 became 1280 × 800 dp. At sw320 both locked builds stayed portrait. The command replays captured measurements and does not start an emulator.",
+      "command": "node examples/android/adaptive-layouts/verify.mjs",
+      "evidenceFixture": "mdgr:fixture/examples%2Fandroid%2Fadaptive-layouts%2Fverify.mjs"
+    },
+    {
+      "@id": "mdgr:evidence/android.adapt-large-screen-orientation.device",
+      "@type": "mdg:Evidence",
+      "key": "android.adapt-large-screen-orientation.device",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The exact 600 dp threshold, two-app split screen, restoration with nontrivial state and accessibility remain open."
+    },
+    {
+      "@id": "mdgr:evidence/android.compose-flexbox.device",
+      "@type": "mdg:Evidence",
+      "key": "android.compose-flexbox.device",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The observed layout measurements do not cover split-screen resizing, font scaling, keyboard focus, TalkBack, or the app minimum device API."
+    },
+    {
+      "@id": "mdgr:evidence/android.compose-flexbox.line-item-cap",
+      "@type": "mdg:Evidence",
+      "key": "android.compose-flexbox.line-item-cap",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-28",
+      "description": "In the Android lab app on simulated API 37, both counters shared a line at 340dp without a cap. A cap of 1 put the second counter on the next line at 340dp and 200dp, keeping both labels, values and order. Omitting the API call failed the wide-width assertion.",
+      "command": "gradle -p examples/android/flexbox-layout :testDebugUnitTest --tests '*CounterCardsTest.lineCapWrapsCountersEvenWhenTheyFit'",
+      "evidenceFixture": "mdgr:fixture/examples%2Fandroid%2Fflexbox-layout%2Fsrc%2Ftest%2Fjava%2Fdev%2Fmoderndev%2Fflexlayout%2FCounterCardsTest.kt"
+    },
+    {
+      "@id": "mdgr:evidence/android.compose-flexbox.reflow",
+      "@type": "mdg:Evidence",
+      "key": "android.compose-flexbox.reflow",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "In the existing app's counter component, the cards stacked at 200dp and reflowed onto one row at 340dp. The labels and both values remained visible after resizing.",
+      "command": "gradle -p examples/android/flexbox-layout :testDebugUnitTest",
+      "evidenceFixture": "mdgr:fixture/examples%2Fandroid%2Fflexbox-layout%2Fsrc%2Ftest%2Fjava%2Fdev%2Fmoderndev%2Fflexlayout%2FCounterCardsTest.kt"
+    },
+    {
+      "@id": "mdgr:evidence/android.compose-flexbox.sdk-floor",
+      "@type": "mdg:Evidence",
+      "key": "android.compose-flexbox.sdk-floor",
+      "label": "compile",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "Build metadata rejected SDK 37.0 with the November Compose BOM and named 37.1 as the floor. SDK 37.1 built the app and ran the layout test.",
+      "command": "gradle -p examples/android/flexbox-layout -PsdkMinor=0 :checkDebugAarMetadata",
+      "evidenceFixture": "mdgr:fixture/examples%2Fandroid%2Fflexbox-layout%2Fbuild.gradle"
+    },
+    {
+      "@id": "mdgr:evidence/android.picker.compile",
+      "@type": "mdg:Evidence",
+      "key": "android.picker.compile",
+      "label": "compile",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "The guarded variant compiles with SDK 37.0. The legacy-only variant compiles with 36.1, which rejects the modern contract with the expected unresolved class.",
+      "command": "node examples/android/verify.mjs --sdk-root <SDK> --javac <JAVAC>",
+      "evidenceFixture": "mdgr:fixture/examples%2Fandroid%2Fverify.mjs"
+    },
+    {
+      "@id": "mdgr:evidence/android.picker.device",
+      "@type": "mdg:Evidence",
+      "key": "android.picker.device",
+      "label": "behavior",
+      "status": "pending",
+      "description": "Device selection, cancellation and fallback were outside the snapshot because the installed emulator lacked host acceleration."
+    },
+    {
+      "@id": "mdgr:evidence/android.workmanager-min-sdk.device",
+      "@type": "mdg:Evidence",
+      "key": "android.workmanager-min-sdk.device",
+      "label": "behavior",
+      "status": "pending",
+      "description": "Device behavior for enqueue, constraints, retry, and scheduled work across an update was outside the manifest-merger observation."
+    },
+    {
+      "@id": "mdgr:evidence/android.workmanager-min-sdk.merge",
+      "@type": "mdg:Evidence",
+      "key": "android.workmanager-min-sdk.merge",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "The existing app copy and standalone fixture accepted 2.11.2 at minSdk 23, reported a minSdk 24 error for 2.12.0 at minSdk 23, and accepted 2.12.0 at minSdk 24. The accepted manifests contain the expected minimum and WorkManager service.",
+      "command": "pwsh -NoProfile -File examples/android/workmanager-min-sdk/verify.ps1",
+      "evidenceFixture": "mdgr:fixture/examples%2Fandroid%2Fworkmanager-min-sdk%2Fverify.ps1"
+    },
+    {
+      "@id": "mdgr:evidence/build-release.shared-build-test-presets.behavior",
+      "@type": "mdg:Evidence",
+      "key": "build-release.shared-build-test-presets.behavior",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-29",
+      "description": "The explicit CLI and the schema 2 configure, build and test presets each passed CTest and produced the same file bytes.",
+      "command": "node examples/build-release/shared-build-test-presets/verify.mjs",
+      "evidenceFixture": "mdgr:fixture/examples%2Fbuild-release%2Fshared-build-test-presets%2Fverify.mjs"
+    },
+    {
+      "@id": "mdgr:evidence/ci.same-repo-actions.hosted",
+      "@type": "mdg:Evidence",
+      "key": "ci.same-repo-actions.hosted",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The snapshot includes the documented reference rules. Hosted workflow resolution and checkout behavior were outside the recorded evidence."
+    },
+    {
+      "@id": "mdgr:evidence/express.named-route-wildcards.matrix",
+      "@type": "mdg:Evidence",
+      "key": "express.named-route-wildcards.matrix",
+      "label": "behavior",
+      "status": "pending",
+      "description": "No Express runtime result was recorded in this snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/fastify.full-route-schemas.matrix",
+      "@type": "mdg:Evidence",
+      "key": "fastify.full-route-schemas.matrix",
+      "label": "behavior",
+      "status": "pending",
+      "description": "No Fastify runtime result was recorded in this snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/git.first-parent-oldest.behavior",
+      "@type": "mdg:Evidence",
+      "key": "git.first-parent-oldest.behavior",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "The native path and caller-side fallback selected the same earliest three first-parent commits, excluded the side branch, and matched when the limit exceeded the history. The ordinary max-count selected different IDs.",
+      "command": "node examples/git/first-parent-oldest/verify.mjs",
+      "evidenceFixture": "mdgr:fixture/examples%2Fgit%2Ffirst-parent-oldest%2Fverify.mjs"
+    },
+    {
+      "@id": "mdgr:evidence/git.first-parent-oldest.compatibility",
+      "@type": "mdg:Evidence",
+      "key": "git.first-parent-oldest.compatibility",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The fallback was exercised on the installed Windows 2.55 client. A separate old-client run remains pending."
+    },
+    {
+      "@id": "mdgr:evidence/go.http-origin-protection.behavior",
+      "@type": "mdg:Evidence",
+      "key": "go.http-origin-protection.behavior",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "In both toolchains the same-origin POST reached the write handler and cross-origin POST returned 403 with no write. GET remained read-only and the client without origin metadata followed the published default.",
+      "command": "go -C examples/go/http-modernization test -v -run '^TestOriginPolicy$'",
+      "evidenceFixture": "mdgr:fixture/examples%2Fgo%2Fhttp-modernization%2Fhttp_test.go"
+    },
+    {
+      "@id": "mdgr:evidence/go.http-origin-protection.matrix",
+      "@type": "mdg:Evidence",
+      "key": "go.http-origin-protection.matrix",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The recorded fixture does not cover production origin, authentication, or stricter missing-header policies."
+    },
+    {
+      "@id": "mdgr:evidence/go.http1-short-response-reuse.behavior",
+      "@type": "mdg:Evidence",
+      "key": "go.http1-short-response-reuse.behavior",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "Both toolchains reused the connection with explicit draining. Close alone reused it on Go 1.27.0 and required a new connection on 1.26.11. The next response returned all 2048 expected bytes in each case.",
+      "command": "go -C examples/go/http-modernization test -v -run '^TestShortHTTP1BodyReuse$'",
+      "evidenceFixture": "mdgr:fixture/examples%2Fgo%2Fhttp-modernization%2Fhttp_test.go"
+    },
+    {
+      "@id": "mdgr:evidence/go.reverse.behavior",
+      "@type": "mdg:Evidence",
+      "key": "go.reverse.behavior",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "Baseline and rewrite preserve reverse order, original indices, empty inputs, early termination and input data. Forward iterator mutation fails the order test.",
+      "command": "pwsh -NoProfile -File examples/go/reverse-events/verify.ps1",
+      "evidenceFixture": "mdgr:fixture/examples%2Fgo%2Freverse-events%2Fverify.ps1"
+    },
+    {
+      "@id": "mdgr:evidence/go.reverse.detector",
+      "@type": "mdg:Evidence",
+      "key": "go.reverse.detector",
+      "label": "detector",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "The selected slicesbackward analyzer rewrites the isolated baseline and produces a range over slices.Backward.",
+      "command": "pwsh -NoProfile -File examples/go/reverse-events/verify.ps1",
+      "evidenceFixture": "mdgr:fixture/examples%2Fgo%2Freverse-events%2Fverify.ps1"
+    },
+    {
+      "@id": "mdgr:evidence/go.reverse.floor",
+      "@type": "mdg:Evidence",
+      "key": "go.reverse.floor",
+      "label": "compile",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "The modern variant fails compilation with the expected language floor diagnostic. The compiler itself is 1.27.0.",
+      "command": "pwsh -NoProfile -File examples/go/reverse-events/verify.ps1",
+      "evidenceFixture": "mdgr:fixture/examples%2Fgo%2Freverse-events%2Fverify.ps1"
+    },
+    {
+      "@id": "mdgr:evidence/go.typed-atomics.behavior",
+      "@type": "mdg:Evidence",
+      "key": "go.typed-atomics.behavior",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "The legacy and typed counters both started at zero and reached the same expected total after eight goroutines performed 1,000 increments each.",
+      "command": "go -C examples/go/typed-atomics test -p=1 -count=1 ./...",
+      "evidenceFixture": "mdgr:fixture/examples%2Fgo%2Ftyped-atomics%2Fcounter_test.go"
+    },
+    {
+      "@id": "mdgr:evidence/go.typed-atomics.detector",
+      "@type": "mdg:Evidence",
+      "key": "go.typed-atomics.detector",
+      "label": "detector",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "The diff changed the private primitive field and its AddUint64/LoadUint64 calls to the typed Uint64 field and methods. The expected diff status was 1.",
+      "command": "go -C examples/go/typed-atomics fix -p=1 -diff -atomictypes ./...",
+      "evidenceFixture": "mdgr:fixture/examples%2Fgo%2Ftyped-atomics%2Fcounter.go"
+    },
+    {
+      "@id": "mdgr:evidence/go.typed-atomics.minimum",
+      "@type": "mdg:Evidence",
+      "key": "go.typed-atomics.minimum",
+      "label": "compile",
+      "status": "pending",
+      "description": "The current toolchain used a Go 1.19 module declaration. A native Go 1.19 toolchain and a 32-bit run were outside this snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/go.waitgroup-go.behavior",
+      "@type": "mdg:Evidence",
+      "key": "go.waitgroup-go.behavior",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-30",
+      "description": "Both the explicit Add/Done and WaitGroup.Go implementations completed all registered worker tasks and exposed their results after Wait.",
+      "command": "go -C examples/go/waitgroup-go test -json -count=1 -timeout=15s .",
+      "evidenceFixture": "mdgr:fixture/examples%2Fgo%2Fwaitgroup-go%2Fwaitgroup_test.go"
+    },
+    {
+      "@id": "mdgr:evidence/gradle.select-jdk-toolchains.behavior",
+      "@type": "mdg:Evidence",
+      "key": "gradle.select-jdk-toolchains.behavior",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The guide records documented toolchain behavior. The snapshot has no project-specific runtime observation."
+    },
+    {
+      "@id": "mdgr:evidence/java.close-owned-resources.behavior",
+      "@type": "mdg:Evidence",
+      "key": "java.close-owned-resources.behavior",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The scope of the historical runtime observation is recorded separately. It does not generalize to project-specific resource ownership or errors."
+    },
+    {
+      "@id": "mdgr:evidence/kotlin.make-public-api-explicit.behavior",
+      "@type": "mdg:Evidence",
+      "key": "kotlin.make-public-api-explicit.behavior",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The guide records official compiler behavior. The snapshot has no project-specific binary compatibility observation."
+    },
+    {
+      "@id": "mdgr:evidence/mcp.negotiate-protocol-era.behavior",
+      "@type": "mdg:Evidence",
+      "key": "mcp.negotiate-protocol-era.behavior",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The guide records the protocol documentation. Interoperability across peers and transports was outside the snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/node.blob.behavior",
+      "@type": "mdg:Evidence",
+      "key": "node.blob.behavior",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "Three tests passed on each binary. Native and compatible paths preserved split UTF-8, replacement characters and streamed text.",
+      "command": "node --test examples/node/blob-text-stream.test.mjs",
+      "evidenceFixture": "mdgr:fixture/examples%2Fnode%2Fblob-text-stream.test.mjs"
+    },
+    {
+      "@id": "mdgr:evidence/node.blob.matrix",
+      "@type": "mdg:Evidence",
+      "key": "node.blob.matrix",
+      "label": "behavior",
+      "status": "pending",
+      "description": "Runtime observations cover two Node 24 builds; the Node 26 implementation and its branch boundary were outside the snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/node.http-signal.behavior",
+      "@type": "mdg:Evidence",
+      "key": "node.http-signal.behavior",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "Two loopback HTTP tests passed per runtime. Node 24.19.0's raw signal aborted on normal completion while the fallback kept the lookup alive. Node 24.22.3's native signal preserved the lookup. Both selected paths cancelled downstream asynchronous work after the client disconnected.",
+      "command": "node --test examples/node/http-request-cancellation/verify.mjs",
+      "evidenceFixture": "mdgr:fixture/examples%2Fnode%2Fhttp-request-cancellation%2Fverify.mjs"
+    },
+    {
+      "@id": "mdgr:evidence/node.http-signal.boundary-24-20",
+      "@type": "mdg:Evidence",
+      "key": "node.http-signal.boundary-24-20",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "Both tests passed on each exact version. On 24.20.0 the native signal remained active after normal request-body completion and the handler returned HTTP 200 with the original JSON. A disconnect after the complete body caused downstream work to reject with AbortError. On 24.19.0 the raw signal aborted early and the response-based fallback preserved normal completion and disconnect cancellation.",
+      "command": "node --test examples/node/http-request-cancellation/verify.mjs",
+      "evidenceFixture": "mdgr:fixture/examples%2Fnode%2Fhttp-request-cancellation%2Fverify.mjs"
+    },
+    {
+      "@id": "mdgr:evidence/node.http-signal.matrix",
+      "@type": "mdg:Evidence",
+      "key": "node.http-signal.matrix",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The snapshot does not include the Node 22 lifecycle bridge, Node 24.16.0, or the introduction and correction builds on Node 26."
+    },
+    {
+      "@id": "mdgr:evidence/node.sqlite-statement-lifetime.behavior",
+      "@type": "mdg:Evidence",
+      "key": "node.sqlite-statement-lifetime.behavior",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "Node 24.19.0 exposed no statement finalizers. Node 24.22.3 finalized the seed statement, rejected re-use and double close, and allowed disposal after finalization. Both preserved the seeded rows and serving connection.",
+      "command": "node --test examples/node/sqlite-statement-lifetime/verify.mjs",
+      "evidenceFixture": "mdgr:fixture/examples%2Fnode%2Fsqlite-statement-lifetime%2Fverify.mjs"
+    },
+    {
+      "@id": "mdgr:evidence/node.sqlite-statement-lifetime.matrix",
+      "@type": "mdg:Evidence",
+      "key": "node.sqlite-statement-lifetime.matrix",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The observation excludes the exact introduction patches and application-specific scope disposal."
+    },
+    {
+      "@id": "mdgr:evidence/node.temporal-calendar-dates.fallback",
+      "@type": "mdg:Evidence",
+      "key": "node.temporal-calendar-dates.fallback",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "The UTC fallback produced the expected leap, month, year and DST-transition dates and rejected invalid and out-of-contract inputs. The native path was skipped on these Node 24 runtimes.",
+      "command": "node --test examples/node/temporal-calendar-dates/verify.mjs",
+      "evidenceFixture": "mdgr:fixture/examples%2Fnode%2Ftemporal-calendar-dates%2Fverify.mjs"
+    },
+    {
+      "@id": "mdgr:evidence/node.temporal-calendar-dates.native",
+      "@type": "mdg:Evidence",
+      "key": "node.temporal-calendar-dates.native",
+      "label": "behavior",
+      "status": "pending",
+      "description": "Unflagged Node 26 and cross-time-zone runtime behavior were outside the snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/powershell.autosize.behavior",
+      "@type": "mdg:Evidence",
+      "key": "powershell.autosize.behavior",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "The opted-in implicit process table matches explicit autosizing. Explicit selected columns and unformatted process objects are preserved.",
+      "command": "pwsh -NoProfile -File examples/powershell/verify-implicit-table.ps1",
+      "evidenceFixture": "mdgr:fixture/examples%2Fpowershell%2Fverify-implicit-table.ps1"
+    },
+    {
+      "@id": "mdgr:evidence/powershell.autosize.legacy",
+      "@type": "mdg:Evidence",
+      "key": "powershell.autosize.legacy",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "The setting is absent and the explicit formatting fallback works.",
+      "command": "powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File examples/powershell/verify-implicit-table.ps1",
+      "evidenceFixture": "mdgr:fixture/examples%2Fpowershell%2Fverify-implicit-table.ps1"
+    },
+    {
+      "@id": "mdgr:evidence/powershell.autosize.matrix",
+      "@type": "mdg:Evidence",
+      "key": "powershell.autosize.matrix",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The observation covers finite process views. Other version boundaries and first-row latency were outside the snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/powershell.autosize.stable-77",
+      "@type": "mdg:Evidence",
+      "key": "powershell.autosize.stable-77",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "On the stable Windows x64 release, opting in changed the implicit process table header to match explicit autosizing. Explicit Id and ProcessName columns and the raw process object with its original ID were preserved.",
+      "command": "pwsh -NoProfile -File examples/powershell/verify-implicit-table.ps1",
+      "evidenceFixture": "mdgr:fixture/examples%2Fpowershell%2Fverify-implicit-table.ps1"
+    },
+    {
+      "@id": "mdgr:evidence/powershell.json-timestamps.round-trip",
+      "@type": "mdg:Evidence",
+      "key": "powershell.json-timestamps.round-trip",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "Default parsing converts the offset timestamp to a typed value. DateKind String preserves the full timestamp, date-only value and regular string through a JSON round trip.",
+      "command": "pwsh -NoProfile -File examples/powershell/verify-json-timestamps.ps1",
+      "evidenceFixture": "mdgr:fixture/examples%2Fpowershell%2Fverify-json-timestamps.ps1"
+    },
+    {
+      "@id": "mdgr:evidence/python.asyncio-timeout.windows",
+      "@type": "mdg:Evidence",
+      "key": "python.asyncio-timeout.windows",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "A two-phase operation succeeds. A shared deadline expires in the second phase and runs cleanup. External cancellation propagates and also runs cleanup.",
+      "command": "python -B examples/python/verify-asyncio-timeout.py",
+      "evidenceFixture": "mdgr:fixture/examples%2Fpython%2Fverify-asyncio-timeout.py"
+    },
+    {
+      "@id": "mdgr:evidence/sqlite.foreign-keys.python",
+      "@type": "mdg:Evidence",
+      "key": "sqlite.foreign-keys.python",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "Two connections preserve existing valid rows. The connection with enforcement disabled admits an orphan and foreign_key_check detects it. The enabled connection rejects it.",
+      "command": "python -B examples/sqlite/verify-foreign-keys.py",
+      "evidenceFixture": "mdgr:fixture/examples%2Fsqlite%2Fverify-foreign-keys.py"
+    },
+    {
+      "@id": "mdgr:evidence/sqlite.nullability.node",
+      "@type": "mdg:Evidence",
+      "key": "sqlite.nullability.node",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "An existing NULL causes the ALTER to fail without changing data or nullability. After backfill, valid writes and the existing index survive, new NULLs are rejected, and integrity_check succeeds.",
+      "command": "node --test examples/sqlite/alter-not-null.test.mjs",
+      "evidenceFixture": "mdgr:fixture/examples%2Fsqlite%2Falter-not-null.test.mjs"
+    },
+    {
+      "@id": "mdgr:evidence/sqlite.nullability.rebuild",
+      "@type": "mdg:Evidence",
+      "key": "sqlite.nullability.rebuild",
+      "label": "behavior",
+      "status": "pending",
+      "description": "An app-specific table rebuild, including indexes, triggers, and dependencies, was outside the recorded observation."
+    },
+    {
+      "@id": "mdgr:evidence/web.autosize.chromium",
+      "@type": "mdg:Evidence",
+      "key": "web.autosize.chromium",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "CSS is applied. Height moves 48 → 90 → 112 → 48 px with a 320 px width, scroll at cap and intact form data. Removing the declaration preserves form data and fails autosizing.",
+      "command": "node examples/web/verify.mjs --browser <CHROMIUM>",
+      "evidenceFixture": "mdgr:fixture/examples%2Fweb%2Fverify.mjs"
+    },
+    {
+      "@id": "mdgr:evidence/web.autosize.firefox",
+      "@type": "mdg:Evidence",
+      "key": "web.autosize.firefox",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The catalog snapshot has no runtime observation at the Firefox availability boundary or on an earlier Firefox build."
+    },
+    {
+      "@id": "mdgr:evidence/web.dialog-light-dismiss.chromium",
+      "@type": "mdg:Evidence",
+      "key": "web.dialog-light-dismiss.chromium",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-11-27",
+      "description": "Browser-driven input verified inside and secondary clicks keep the dialog open, primary backdrop click and Escape dismiss it, and focus returns to the opener in the native and forced fallback paths.",
+      "command": "node examples/web/dialog-light-dismiss/verify.mjs --browser <CHROME>",
+      "evidenceFixture": "mdgr:fixture/examples%2Fweb%2Fdialog-light-dismiss%2Fverify.mjs"
+    },
+    {
+      "@id": "mdgr:evidence/web.dialog-light-dismiss.matrix",
+      "@type": "mdg:Evidence",
+      "key": "web.dialog-light-dismiss.matrix",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The recorded observations do not cover touch scroll gestures or all browser targets."
+    },
+    {
+      "@id": "mdgr:evidence/windows.per-monitor-dpi.behavior",
+      "@type": "mdg:Evidence",
+      "key": "windows.per-monitor-dpi.behavior",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The guide records published API behavior and floors. Runtime display transitions and app layout were outside the snapshot."
+    },
+    {
+      "@id": "mdgr:candidate/android%2Flarge-screen-resizing%2F37%2F81bd68797ff8c2930284e101b13f745a2e774b96fce91e6326d882ea2581f0bf",
+      "@type": "mdg:Candidate",
+      "key": "android/large-screen-resizing/37/81bd68797ff8c2930284e101b13f745a2e774b96fce91e6326d882ea2581f0bf",
+      "label": "Adapt orientation-locked activities for large screens",
+      "status": "reviewed",
+      "description": "Activities that lock orientation or opt out of resizing on large displays.",
+      "version": "37",
+      "date": "2026-06-16",
+      "url": "https://developer.android.com/about/versions/17/behavior-changes-17#large-screen-ignore-constraints",
+      "reportedBy": "mdgr:source/android.target-37",
+      "foundOn": "2026-11-27",
+      "capturedOn": "2026-11-27",
+      "observedHash": "e1ae73bef93207caf3fe6df7f674b73dc3033a84290ea96b2afa5f8f97a9bac6",
+      "matchHash": "81bd68797ff8c2930284e101b13f745a2e774b96fce91e6326d882ea2581f0bf",
+      "captureId": "android-indices-2026-11-27-indices",
+      "hasReview": [
+        "mdgr:candidatereview/android.adapt-large-screen-orientation.avd"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/android%2Fflexbox-line-item-cap%2F1.13.0%2Fe0b68ceb62d72e56f758901603279d772b295a9852089072192f253d2424d96e",
+      "@type": "mdg:Candidate",
+      "key": "android/flexbox-line-item-cap/1.13.0/e0b68ceb62d72e56f758901603279d772b295a9852089072192f253d2424d96e",
+      "label": "Limit items per FlexBox line with maxItemsInEachLine",
+      "status": "reviewed",
+      "description": "A wrapped FlexBox that splits items into rows manually to cap the item count.",
+      "version": "1.13.0",
+      "date": "2026-11-18",
+      "url": "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release#stable-flexbox-and-grid",
+      "reportedBy": "mdgr:source/android.compose-november-2026",
+      "foundOn": "2026-11-28",
+      "capturedOn": "2026-11-27",
+      "observedHash": "da3e4b52e7d3da1461e4103e98d90f4c7f0a10d70986890009251feaa01df013",
+      "matchHash": "e0b68ceb62d72e56f758901603279d772b295a9852089072192f253d2424d96e",
+      "captureId": "android-indices-2026-11-27-indices",
+      "hasReview": [
+        "mdgr:candidatereview/android.compose-flexbox.line-item-cap"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/release%2Fgo.1-27-0%2Fwaitgroup-modernizer%2F1.27.0%2Fe5e5a3d801840ccfd4dba2952d6922ed27c72335f0355c9147ce3f563c616958",
+      "@type": "mdg:Candidate",
+      "key": "release/go.1-27-0/waitgroup-modernizer/1.27.0/e5e5a3d801840ccfd4dba2952d6922ed27c72335f0355c9147ce3f563c616958",
+      "label": "Launch and wait for goroutines with WaitGroup.Go",
+      "status": "reviewed",
+      "description": "A positive WaitGroup.Add precedes launching a goroutine that defers exactly one matching Done. The caller waits for the same group.",
+      "version": "1.27.0",
+      "date": "2026-08-19",
+      "url": "https://go.dev/doc/go1.27",
+      "reportedBy": "mdgr:source/go.release-127",
+      "foundOn": "2026-11-27",
+      "capturedOn": "2026-11-27",
+      "observedHash": "a4c56ba584ac26614537ac40bf07aa638314decdacf32ea96acb60dbfe57393e",
+      "matchHash": "e5e5a3d801840ccfd4dba2952d6922ed27c72335f0355c9147ce3f563c616958",
+      "captureId": "descubrimiento-2026-11-27-notes",
+      "hasReview": [
+        "mdgr:candidatereview/go.waitgroup-go.behavior"
+      ]
+    },
+    {
+      "@id": "mdgr:candidatereview/android.adapt-large-screen-orientation.avd",
+      "@type": "mdg:CandidateReview",
+      "key": "android.adapt-large-screen-orientation.avd",
+      "label": "Recorded behavior",
+      "status": "verified",
+      "date": "2026-11-30",
+      "reviewedGuide": "mdgr:guide/android.adapt-large-screen-orientation",
+      "verifiedBy": "mdgr:evidence/android.adapt-large-screen-orientation.avd",
+      "adoptedChange": "mdgr:change/android.large-screen-orientation.target-37"
+    },
+    {
+      "@id": "mdgr:candidatereview/android.compose-flexbox.line-item-cap",
+      "@type": "mdg:CandidateReview",
+      "key": "android.compose-flexbox.line-item-cap",
+      "label": "Recorded behavior",
+      "status": "verified",
+      "date": "2026-11-28",
+      "reviewedGuide": "mdgr:guide/android.compose-flexbox",
+      "verifiedBy": "mdgr:evidence/android.compose-flexbox.line-item-cap",
+      "adoptedChange": "mdgr:change/android.compose.flexbox-line-item-cap"
+    },
+    {
+      "@id": "mdgr:candidatereview/go.waitgroup-go.behavior",
+      "@type": "mdg:CandidateReview",
+      "key": "go.waitgroup-go.behavior",
+      "label": "Recorded behavior",
+      "status": "verified",
+      "date": "2026-11-30",
+      "reviewedGuide": "mdgr:guide/go.waitgroup-go",
+      "verifiedBy": "mdgr:evidence/go.waitgroup-go.behavior",
+      "adoptedChange": "mdgr:change/go.waitgroup-go.detector"
+    },
+    {
+      "@id": "mdgr:guide/acp.resume-retained-session",
+      "@type": "mdg:Guide",
+      "key": "acp.resume-retained-session",
+      "label": "ACP session resume and history replay",
+      "technology": "mdgr:technology/acp",
+      "guidePath": "catalog/acp/sessions/resume-retained-session",
+      "area": "sessions",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/acp.resume-retained-session.availability"
+      ],
+      "citesSource": [
+        "mdgr:source/acp.resume-retained-session.source-1",
+        "mdgr:source/acp.resume-retained-session.source-2",
+        "mdgr:source/acp.resume-retained-session.source-3",
+        "mdgr:source/acp.resume-retained-session.source-4",
+        "mdgr:source/acp.resume-retained-session.source-5"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/acp.resume-retained-session.behavior"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/android-build.align-agp-sdk-gradle",
+      "@type": "mdg:Guide",
+      "key": "android-build.align-agp-sdk-gradle",
+      "label": "Android compile SDK and AGP toolchain compatibility",
+      "technology": "mdgr:technology/android-build",
+      "guidePath": "catalog/android-build/toolchain/align-agp-sdk-gradle",
+      "area": "toolchain",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/android-build.align-agp-sdk-gradle.availability"
+      ],
+      "citesSource": [
+        "mdgr:source/android-build.align-agp-sdk-gradle.source-1",
+        "mdgr:source/android-build.align-agp-sdk-gradle.source-2",
+        "mdgr:source/android-build.align-agp-sdk-gradle.source-3",
+        "mdgr:source/android-build.align-agp-sdk-gradle.source-4",
+        "mdgr:source/android-build.align-agp-sdk-gradle.source-5",
+        "mdgr:source/android-build.align-agp-sdk-gradle.source-6"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/android-build.align-agp-sdk-gradle.behavior"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/android.adapt-large-screen-orientation",
+      "@type": "mdg:Guide",
+      "key": "android.adapt-large-screen-orientation",
+      "label": "Orientation and resize policy on large Android 17 displays",
+      "technology": "mdgr:technology/android-platform",
+      "guidePath": "catalog/android-platform/adaptive-layouts/adapt-large-screen-orientation",
+      "area": "adaptive-layouts",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/android.large-screen-orientation.target-37"
+      ],
+      "citesSource": [
+        "mdgr:source/android.target-37",
+        "mdgr:source/android.large-screen-37",
+        "mdgr:source/android.ga17"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/android.adapt-large-screen-orientation.avd",
+        "mdgr:evidence/android.adapt-large-screen-orientation.device"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fandroid%2Fadaptive-layouts%2Fverify.mjs"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/android.compose-flexbox",
+      "@type": "mdg:Guide",
+      "key": "android.compose-flexbox",
+      "label": "Compose FlexBox wrapping and per-line item limits",
+      "technology": "mdgr:technology/android-jetpack",
+      "guidePath": "catalog/android-jetpack/compose/compose-flexbox",
+      "area": "compose",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/android.compose.flexbox-stable",
+        "mdgr:change/android.compose.flexbox-line-item-cap"
+      ],
+      "citesSource": [
+        "mdgr:source/android.compose-november-2026",
+        "mdgr:source/android.compose-bom",
+        "mdgr:source/android.flexbox"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/android.compose-flexbox.device",
+        "mdgr:evidence/android.compose-flexbox.line-item-cap",
+        "mdgr:evidence/android.compose-flexbox.reflow",
+        "mdgr:evidence/android.compose-flexbox.sdk-floor"
+      ],
+      "hasSubject": [
+        "mdgr:subject/androidx.compose.foundation.layout.FlexBox"
+      ],
+      "usesArtifact": [
+        "mdgr:artifact/androidx.compose.foundation%3Afoundation-layout"
+      ],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fandroid%2Fflexbox-layout%2Fsrc%2Ftest%2Fjava%2Fdev%2Fmoderndev%2Fflexlayout%2FCounterCardsTest.kt",
+        "mdgr:fixture/examples%2Fandroid%2Fflexbox-layout%2Fbuild.gradle"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/android.contacts-picker",
+      "@type": "mdg:Guide",
+      "key": "android.contacts-picker",
+      "label": "Android contact picker sessions",
+      "technology": "mdgr:technology/android-platform",
+      "guidePath": "catalog/android-platform/device-apis/contacts-picker",
+      "area": "device-apis",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/android.contacts-picker.ga"
+      ],
+      "citesSource": [
+        "mdgr:source/android.ga17",
+        "mdgr:source/android.picker",
+        "mdgr:source/android.picker-api",
+        "mdgr:source/android.agp-matrix",
+        "mdgr:source/android.agp92"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/android.picker.compile",
+        "mdgr:evidence/android.picker.device"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fandroid%2Fverify.mjs"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/android.workmanager-min-sdk",
+      "@type": "mdg:Guide",
+      "key": "android.workmanager-min-sdk",
+      "label": "WorkManager 2.12.0 and Android API 24",
+      "technology": "mdgr:technology/android-jetpack",
+      "guidePath": "catalog/android-jetpack/background-work/workmanager-min-sdk",
+      "area": "background-work",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/android.workmanager.min-sdk-24",
+        "mdgr:change/android.workmanager.min-sdk-23"
+      ],
+      "citesSource": [
+        "mdgr:source/android.work-manager-releases",
+        "mdgr:source/android.work-manager-2-11-0"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/android.workmanager-min-sdk.device",
+        "mdgr:evidence/android.workmanager-min-sdk.merge"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [
+        "mdgr:artifact/androidx.work%3Awork-runtime"
+      ],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fandroid%2Fworkmanager-min-sdk%2Fverify.ps1"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/build-release.shared-build-test-presets",
+      "@type": "mdg:Guide",
+      "key": "build-release.shared-build-test-presets",
+      "label": "CMake configure, build, and test presets",
+      "technology": "mdgr:technology/build-release",
+      "guidePath": "catalog/build-release/cmake/shared-build-test-presets",
+      "area": "cmake",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/build-release.shared-build-test-presets.availability"
+      ],
+      "citesSource": [
+        "mdgr:source/build-release.shared-build-test-presets.source-1",
+        "mdgr:source/build-release.shared-build-test-presets.source-2",
+        "mdgr:source/build-release.shared-build-test-presets.source-3",
+        "mdgr:source/build-release.shared-build-test-presets.source-4",
+        "mdgr:source/build-release.shared-build-test-presets.source-5"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/build-release.shared-build-test-presets.behavior"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fbuild-release%2Fshared-build-test-presets%2Fverify.mjs"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/ci.same-repo-actions",
+      "@type": "mdg:Guide",
+      "key": "ci.same-repo-actions",
+      "label": "Commit-relative action references in GitHub Actions",
+      "technology": "mdgr:technology/ci",
+      "guidePath": "catalog/ci/workflows/same-repo-actions",
+      "area": "workflows",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/ci.same-repo-actions.introduced"
+      ],
+      "citesSource": [
+        "mdgr:source/ci.github-same-repo-announcement",
+        "mdgr:source/ci.github-same-repo-syntax"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/ci.same-repo-actions.hosted"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/express.named-route-wildcards",
+      "@type": "mdg:Guide",
+      "key": "express.named-route-wildcards",
+      "label": "Named route wildcards in Express 5",
+      "technology": "mdgr:technology/express",
+      "guidePath": "catalog/express/routing/named-route-wildcards",
+      "area": "routing",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/express.named-wildcards.5-0"
+      ],
+      "citesSource": [
+        "mdgr:source/express.release-5",
+        "mdgr:source/express.v5-default",
+        "mdgr:source/express.migrate-5",
+        "mdgr:source/express.version-support",
+        "mdgr:source/express.community"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/express.named-route-wildcards.matrix"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/fastify.full-route-schemas",
+      "@type": "mdg:Guide",
+      "key": "fastify.full-route-schemas",
+      "label": "Full route JSON Schemas in Fastify 5",
+      "technology": "mdgr:technology/fastify",
+      "guidePath": "catalog/fastify/validation/full-route-schemas",
+      "area": "validation",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/fastify.full-route-schemas.5-0"
+      ],
+      "citesSource": [
+        "mdgr:source/fastify.v5-release",
+        "mdgr:source/fastify.migrate-5",
+        "mdgr:source/fastify.version-support",
+        "mdgr:source/fastify.contributors",
+        "mdgr:source/fastify.validation-serialization"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/fastify.full-route-schemas.matrix"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/git.first-parent-oldest",
+      "@type": "mdg:Guide",
+      "key": "git.first-parent-oldest",
+      "label": "Oldest entries in first-parent Git history",
+      "technology": "mdgr:technology/git",
+      "guidePath": "catalog/git/history/first-parent-oldest",
+      "area": "history",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/git.rev-list-oldest.introduced"
+      ],
+      "citesSource": [
+        "mdgr:source/git.release-255",
+        "mdgr:source/git.rev-list-255",
+        "mdgr:source/git.version-index"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/git.first-parent-oldest.behavior",
+        "mdgr:evidence/git.first-parent-oldest.compatibility"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fgit%2Ffirst-parent-oldest%2Fverify.mjs"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/go.http-origin-protection",
+      "@type": "mdg:Guide",
+      "key": "go.http-origin-protection",
+      "label": "CrossOriginProtection in Go HTTP servers",
+      "technology": "mdgr:technology/go",
+      "guidePath": "catalog/go/http/http-origin-protection",
+      "area": "http",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/go.http-origin-protection.introduced"
+      ],
+      "citesSource": [
+        "mdgr:source/go.history",
+        "mdgr:source/go.release-125",
+        "mdgr:source/go.net-http-origin",
+        "mdgr:source/go.vulndb"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/go.http-origin-protection.behavior",
+        "mdgr:evidence/go.http-origin-protection.matrix"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fgo%2Fhttp-modernization%2Fhttp_test.go"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/go.http1-short-response-reuse",
+      "@type": "mdg:Guide",
+      "key": "go.http1-short-response-reuse",
+      "label": "Partial reads and Go HTTP/1 connection reuse",
+      "technology": "mdgr:technology/go",
+      "guidePath": "catalog/go/http/http1-short-response-reuse",
+      "area": "http",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/go.http1-body-reuse.introduced"
+      ],
+      "citesSource": [
+        "mdgr:source/go.history",
+        "mdgr:source/go.release-127",
+        "mdgr:source/go.vulndb"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/go.http1-short-response-reuse.behavior"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fgo%2Fhttp-modernization%2Fhttp_test.go"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/go.reverse-slice",
+      "@type": "mdg:Guide",
+      "key": "go.reverse-slice",
+      "label": "Reverse slice traversal with slices.Backward",
+      "technology": "mdgr:technology/go",
+      "guidePath": "catalog/go/collections/reverse-slice",
+      "area": "collections",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/go.slices-backward.introduced",
+        "mdgr:change/go.slices-backward.detector"
+      ],
+      "citesSource": [
+        "mdgr:source/go.release-123",
+        "mdgr:source/go.slices-api",
+        "mdgr:source/go.history",
+        "mdgr:source/go.release-127",
+        "mdgr:source/go.modernize",
+        "mdgr:source/go.vulndb"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/go.reverse.behavior",
+        "mdgr:evidence/go.reverse.detector",
+        "mdgr:evidence/go.reverse.floor"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fgo%2Freverse-events%2Fverify.ps1"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/go.typed-atomics",
+      "@type": "mdg:Guide",
+      "key": "go.typed-atomics",
+      "label": "Typed atomic counters in Go",
+      "technology": "mdgr:technology/go",
+      "guidePath": "catalog/go/concurrency/typed-atomics",
+      "area": "concurrency",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/go.typed-atomics.introduced",
+        "mdgr:change/go.typed-atomics.detector"
+      ],
+      "citesSource": [
+        "mdgr:source/go.history",
+        "mdgr:source/go.release-119",
+        "mdgr:source/go.atomic-api",
+        "mdgr:source/go.release-127",
+        "mdgr:source/go.modernize",
+        "mdgr:source/go.vulndb"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/go.typed-atomics.behavior",
+        "mdgr:evidence/go.typed-atomics.detector",
+        "mdgr:evidence/go.typed-atomics.minimum"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fgo%2Ftyped-atomics%2Fcounter_test.go",
+        "mdgr:fixture/examples%2Fgo%2Ftyped-atomics%2Fcounter.go"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/go.waitgroup-go",
+      "@type": "mdg:Guide",
+      "key": "go.waitgroup-go",
+      "label": "Go's WaitGroup.Go and task accounting",
+      "technology": "mdgr:technology/go",
+      "guidePath": "catalog/go/concurrency/waitgroup-go",
+      "area": "concurrency",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/go.waitgroup-go.detector"
+      ],
+      "citesSource": [
+        "mdgr:source/go.release-127"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/go.waitgroup-go.behavior"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fgo%2Fwaitgroup-go%2Fwaitgroup_test.go"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/gradle.select-jdk-toolchains",
+      "@type": "mdg:Guide",
+      "key": "gradle.select-jdk-toolchains",
+      "label": "Java toolchains in Gradle JVM builds",
+      "technology": "mdgr:technology/gradle",
+      "guidePath": "catalog/gradle/jvm-builds/select-jdk-toolchains",
+      "area": "jvm-builds",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/gradle.select-jdk-toolchains.availability"
+      ],
+      "citesSource": [
+        "mdgr:source/gradle.select-jdk-toolchains.source-1",
+        "mdgr:source/gradle.select-jdk-toolchains.source-2",
+        "mdgr:source/gradle.select-jdk-toolchains.source-3",
+        "mdgr:source/gradle.select-jdk-toolchains.source-4",
+        "mdgr:source/gradle.select-jdk-toolchains.source-5"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/gradle.select-jdk-toolchains.behavior"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/java.close-owned-resources",
+      "@type": "mdg:Guide",
+      "key": "java.close-owned-resources",
+      "label": "Java try-with-resources and close exceptions",
+      "technology": "mdgr:technology/java",
+      "guidePath": "catalog/java/resource-management/close-owned-resources",
+      "area": "resource-management",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/java.close-owned-resources.availability"
+      ],
+      "citesSource": [
+        "mdgr:source/java.close-owned-resources.source-1",
+        "mdgr:source/java.close-owned-resources.source-2",
+        "mdgr:source/java.close-owned-resources.source-3",
+        "mdgr:source/java.close-owned-resources.source-4"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/java.close-owned-resources.behavior"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/kotlin.make-public-api-explicit",
+      "@type": "mdg:Guide",
+      "key": "kotlin.make-public-api-explicit",
+      "label": "Kotlin explicit API mode",
+      "technology": "mdgr:technology/kotlin",
+      "guidePath": "catalog/kotlin/library-api/make-public-api-explicit",
+      "area": "library-api",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/kotlin.make-public-api-explicit.availability"
+      ],
+      "citesSource": [
+        "mdgr:source/kotlin.make-public-api-explicit.source-1",
+        "mdgr:source/kotlin.make-public-api-explicit.source-2",
+        "mdgr:source/kotlin.make-public-api-explicit.source-3",
+        "mdgr:source/kotlin.make-public-api-explicit.source-4"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/kotlin.make-public-api-explicit.behavior"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/mcp.negotiate-protocol-era",
+      "@type": "mdg:Guide",
+      "key": "mcp.negotiate-protocol-era",
+      "label": "Request-scoped and handshake-based MCP lifecycles",
+      "technology": "mdgr:technology/mcp",
+      "guidePath": "catalog/mcp/lifecycle/negotiate-protocol-era",
+      "area": "lifecycle",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/mcp.negotiate-protocol-era.availability"
+      ],
+      "citesSource": [
+        "mdgr:source/mcp.negotiate-protocol-era.source-1",
+        "mdgr:source/mcp.negotiate-protocol-era.source-2",
+        "mdgr:source/mcp.negotiate-protocol-era.source-3",
+        "mdgr:source/mcp.negotiate-protocol-era.source-4",
+        "mdgr:source/mcp.negotiate-protocol-era.source-5",
+        "mdgr:source/mcp.negotiate-protocol-era.source-6"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/mcp.negotiate-protocol-era.behavior"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/node.blob-stream-as-text",
+      "@type": "mdg:Guide",
+      "key": "node.blob-stream-as-text",
+      "label": "Blob.textStream() and streaming UTF-8 decoding",
+      "technology": "mdgr:technology/node",
+      "guidePath": "catalog/node/streams/blob-stream-as-text",
+      "area": "streams",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/node.blob-text-stream.26-5",
+        "mdgr:change/node.blob-text-stream.24-19"
+      ],
+      "citesSource": [
+        "mdgr:source/node.release-265",
+        "mdgr:source/node.release-2419",
+        "mdgr:source/node.buffer-2419",
+        "mdgr:source/node.schedule",
+        "mdgr:source/node.releases",
+        "mdgr:source/node.security-nov-2026"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/node.blob.behavior",
+        "mdgr:evidence/node.blob.matrix"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fnode%2Fblob-text-stream.test.mjs"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/node.http-request-cancellation",
+      "@type": "mdg:Guide",
+      "key": "node.http-request-cancellation",
+      "label": "Node HTTP request signals and client disconnects",
+      "technology": "mdgr:technology/node",
+      "guidePath": "catalog/node/http/http-request-cancellation",
+      "area": "http",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/node.request-signal.26-1",
+        "mdgr:change/node.request-signal.24-16",
+        "mdgr:change/node.request-signal.normal-close.26-7",
+        "mdgr:change/node.request-signal.normal-close.24-20"
+      ],
+      "citesSource": [
+        "mdgr:source/node.release-261",
+        "mdgr:source/node.request-signal-pr",
+        "mdgr:source/node.release-2416",
+        "mdgr:source/node.http-2420",
+        "mdgr:source/node.release-267",
+        "mdgr:source/node.http-267",
+        "mdgr:source/node.request-signal-normal-close-pr",
+        "mdgr:source/node.release-2420",
+        "mdgr:source/node.schedule",
+        "mdgr:source/node.releases",
+        "mdgr:source/node.security-nov-2026"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/node.http-signal.behavior",
+        "mdgr:evidence/node.http-signal.boundary-24-20",
+        "mdgr:evidence/node.http-signal.matrix"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fnode%2Fhttp-request-cancellation%2Fverify.mjs"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/node.sqlite-statement-lifetime",
+      "@type": "mdg:Guide",
+      "key": "node.sqlite-statement-lifetime",
+      "label": "StatementSync closure and disposal in Node SQLite",
+      "technology": "mdgr:technology/node",
+      "guidePath": "catalog/node/sqlite/sqlite-statement-lifetime",
+      "area": "sqlite",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/node.sqlite-statement-close.26-8",
+        "mdgr:change/node.sqlite-statement-close.24-22"
+      ],
+      "citesSource": [
+        "mdgr:source/node.release-268",
+        "mdgr:source/node.sqlite-268",
+        "mdgr:source/node.sqlite-statement-close-pr",
+        "mdgr:source/node.release-2422",
+        "mdgr:source/node.sqlite-24223",
+        "mdgr:source/node.schedule",
+        "mdgr:source/node.releases",
+        "mdgr:source/node.security-nov-2026"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/node.sqlite-statement-lifetime.behavior",
+        "mdgr:evidence/node.sqlite-statement-lifetime.matrix"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fnode%2Fsqlite-statement-lifetime%2Fverify.mjs"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/node.temporal-calendar-dates",
+      "@type": "mdg:Guide",
+      "key": "node.temporal-calendar-dates",
+      "label": "Temporal.PlainDate in Node.js",
+      "technology": "mdgr:technology/node",
+      "guidePath": "catalog/node/dates/temporal-calendar-dates",
+      "area": "dates",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/node.temporal.default.26-0"
+      ],
+      "citesSource": [
+        "mdgr:source/node.release-260",
+        "mdgr:source/node.temporal-default-pr",
+        "mdgr:source/tc39.temporal-plain-date",
+        "mdgr:source/node.schedule",
+        "mdgr:source/node.releases",
+        "mdgr:source/node.security-nov-2026"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/node.temporal-calendar-dates.fallback",
+        "mdgr:evidence/node.temporal-calendar-dates.native"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fnode%2Ftemporal-calendar-dates%2Fverify.mjs"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/powershell.autosize-default-tables",
+      "@type": "mdg:Guide",
+      "key": "powershell.autosize-default-tables",
+      "label": "Implicit table autosizing in PowerShell",
+      "technology": "mdgr:technology/powershell",
+      "guidePath": "catalog/powershell/formatting/autosize-default-tables",
+      "area": "formatting",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/powershell.autosize.preview",
+        "mdgr:change/powershell.autosize.lts"
+      ],
+      "citesSource": [
+        "mdgr:source/ps.preview5",
+        "mdgr:source/ps.767",
+        "mdgr:source/ps.autosize-pr",
+        "mdgr:source/ps.lifecycle",
+        "mdgr:source/ps.77-ga",
+        "mdgr:source/ps.7610",
+        "mdgr:source/ps.msrc-guide",
+        "mdgr:source/ps.msrc-nov-2026"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/powershell.autosize.behavior",
+        "mdgr:evidence/powershell.autosize.legacy",
+        "mdgr:evidence/powershell.autosize.matrix",
+        "mdgr:evidence/powershell.autosize.stable-77"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fpowershell%2Fverify-implicit-table.ps1"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/powershell.preserve-json-timestamps",
+      "@type": "mdg:Guide",
+      "key": "powershell.preserve-json-timestamps",
+      "label": "ConvertFrom-Json date parsing in PowerShell",
+      "technology": "mdgr:technology/powershell",
+      "guidePath": "catalog/powershell/serialization/preserve-json-timestamps",
+      "area": "serialization",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/powershell.json-datekind"
+      ],
+      "citesSource": [
+        "mdgr:source/ps.750",
+        "mdgr:source/ps.json-datekind-docs",
+        "mdgr:source/ps.lifecycle",
+        "mdgr:source/ps.77-ga",
+        "mdgr:source/ps.7610",
+        "mdgr:source/ps.msrc-guide",
+        "mdgr:source/ps.msrc-nov-2026"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/powershell.json-timestamps.round-trip"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fpowershell%2Fverify-json-timestamps.ps1"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/python.asyncio-timeout-scope",
+      "@type": "mdg:Guide",
+      "key": "python.asyncio-timeout-scope",
+      "label": "asyncio.timeout() and deadlines across multiple awaits",
+      "technology": "mdgr:technology/python",
+      "guidePath": "catalog/python/concurrency/asyncio-timeout-scope",
+      "area": "concurrency",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/python.asyncio-timeout"
+      ],
+      "citesSource": [
+        "mdgr:source/python.release-311",
+        "mdgr:source/python.asyncio-timeouts",
+        "mdgr:source/python.version-status"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/python.asyncio-timeout.windows"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fpython%2Fverify-asyncio-timeout.py"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/sqlite.alter-not-null",
+      "@type": "mdg:Guide",
+      "key": "sqlite.alter-not-null",
+      "label": "ALTER COLUMN SET NOT NULL in SQLite",
+      "technology": "mdgr:technology/sqlite",
+      "guidePath": "catalog/sqlite/schema/alter-not-null",
+      "area": "schema",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/sqlite.alter-column-nullability"
+      ],
+      "citesSource": [
+        "mdgr:source/sqlite.release-3530",
+        "mdgr:source/sqlite.alter-table",
+        "mdgr:source/sqlite.chronology",
+        "mdgr:source/sqlite.changes",
+        "mdgr:source/sqlite.cves"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/sqlite.nullability.node",
+        "mdgr:evidence/sqlite.nullability.rebuild"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fsqlite%2Falter-not-null.test.mjs"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/sqlite.enforce-foreign-keys",
+      "@type": "mdg:Guide",
+      "key": "sqlite.enforce-foreign-keys",
+      "label": "Foreign-key enforcement across SQLite connections",
+      "technology": "mdgr:technology/sqlite",
+      "guidePath": "catalog/sqlite/integrity/enforce-foreign-keys",
+      "area": "integrity",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/sqlite.foreign-key-enforcement"
+      ],
+      "citesSource": [
+        "mdgr:source/sqlite.release-3619",
+        "mdgr:source/sqlite.foreign-key-docs",
+        "mdgr:source/sqlite.chronology",
+        "mdgr:source/sqlite.changes",
+        "mdgr:source/sqlite.cves"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/sqlite.foreign-keys.python"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fsqlite%2Fverify-foreign-keys.py"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/web.autosize-textarea",
+      "@type": "mdg:Guide",
+      "key": "web.autosize-textarea",
+      "label": "Textarea sizing with CSS field-sizing",
+      "technology": "mdgr:technology/web",
+      "guidePath": "catalog/web/css/autosize-textarea",
+      "area": "css",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/web.field-sizing.firefox-152"
+      ],
+      "citesSource": [
+        "mdgr:source/web.firefox-152",
+        "mdgr:source/web.baseline-june",
+        "mdgr:source/web.features",
+        "mdgr:source/web.chrome-guide",
+        "mdgr:source/web.chrome-grader",
+        "mdgr:source/web.chrome-scan"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/web.autosize.chromium",
+        "mdgr:evidence/web.autosize.firefox"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fweb%2Fverify.mjs"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/web.dialog-light-dismiss",
+      "@type": "mdg:Guide",
+      "key": "web.dialog-light-dismiss",
+      "label": "Native modal dialog light dismissal",
+      "technology": "mdgr:technology/web",
+      "guidePath": "catalog/web/html/dialog-light-dismiss",
+      "area": "html",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/web.dialog-closedby.chrome-134",
+        "mdgr:change/web.dialog-closedby.firefox-141",
+        "mdgr:change/web.dialog-light-dismiss.chrome-154"
+      ],
+      "citesSource": [
+        "mdgr:source/web.chrome-134-dialog",
+        "mdgr:source/web.firefox-141-dialog",
+        "mdgr:source/web.firefox-141-date",
+        "mdgr:source/web.chrome-154-dialog",
+        "mdgr:source/web.dialog-guidance"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/web.dialog-light-dismiss.chromium",
+        "mdgr:evidence/web.dialog-light-dismiss.matrix"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fweb%2Fdialog-light-dismiss%2Fverify.mjs"
+      ]
+    },
+    {
+      "@id": "mdgr:guide/windows.per-monitor-dpi",
+      "@type": "mdg:Guide",
+      "key": "windows.per-monitor-dpi",
+      "label": "Win32 Per-Monitor V2 DPI awareness",
+      "technology": "mdgr:technology/windows",
+      "guidePath": "catalog/windows/desktop-ui/per-monitor-dpi",
+      "area": "desktop-ui",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/windows.per-monitor-dpi.availability"
+      ],
+      "citesSource": [
+        "mdgr:source/windows.per-monitor-dpi.source-1",
+        "mdgr:source/windows.per-monitor-dpi.source-2",
+        "mdgr:source/windows.per-monitor-dpi.source-3",
+        "mdgr:source/windows.per-monitor-dpi.source-4",
+        "mdgr:source/windows.per-monitor-dpi.source-5",
+        "mdgr:source/windows.per-monitor-dpi.source-6",
+        "mdgr:source/windows.per-monitor-dpi.source-7"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/windows.per-monitor-dpi.behavior"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    }
+  ]
+}
