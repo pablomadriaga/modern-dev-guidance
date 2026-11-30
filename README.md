@@ -2,7 +2,7 @@
 
 Modern Dev Guidance is an open-source catalog and Codex skill for modernizing existing code and writing new code with current APIs. Search by task or technology to find official release notes, API behavior, version requirements, and reproducible examples. The catalog covers Go, Node.js, Android, Git, Python, PowerShell, SQLite, web standards, and more.
 
-[Browse the catalog](https://pablomadriaga.github.io/modern-dev-guidance/) · [Download the Codex skill](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.15/modern-dev-guidance.zip) · [Releases](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [Español](docs/es/README.md) · [Contribute](CONTRIBUTING.md)
+[Browse the catalog](https://pablomadriaga.github.io/modern-dev-guidance/) · [Download the Codex skill](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.15/modern-dev-guidance.zip) · [Releases](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [First release announcement (EN / ES)](https://github.com/pablomadriaga/modern-dev-guidance/discussions/1) · [Español](docs/es/README.md) · [Contribute](CONTRIBUTING.md)
 
 ## Install and use in Codex
 
