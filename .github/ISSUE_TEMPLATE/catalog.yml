@@ -1,0 +1,31 @@
+name: Catalog contribution
+description: Report an official change, share a test result, or suggest a correction.
+body:
+  - type: markdown
+    attributes:
+      value: Contributions in English and Spanish are welcome. One focused report is enough.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Contribution
+      options:
+        - Report a change
+        - Share a verification result
+        - Suggest a correction
+    validations:
+      required: true
+  - type: input
+    id: technology
+    attributes:
+      label: Technology or guide ID
+      placeholder: go.reverse-slice
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What did you find?
+      description: Include the exact version or environment and the behavior you observed. For a release or API change, include the date and an official source link.
+      placeholder: Release or environment, behavior, and source or steps to reproduce.
+    validations:
+      required: true

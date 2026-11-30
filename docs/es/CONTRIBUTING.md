@@ -4,6 +4,8 @@
 
 Podés aportar en español o inglés. El catálogo usa inglés como idioma principal.
 
+Abrí un [issue](https://github.com/pablomadriaga/modern-dev-guidance/issues/new?template=catalog.yml) para compartir una fuente, un resultado o una corrección. Usá [Discussions](https://github.com/pablomadriaga/modern-dev-guidance/discussions) para preguntas o propuestas de tecnologías, o abrí un pull request si ya tenés un cambio. La [vista de cobertura](https://pablomadriaga.github.io/modern-dev-guidance/#coverage) muestra qué períodos y publicaciones faltan revisar.
+
 | Aporte | Qué incluir |
 | --- | --- |
 | Reportar una novedad | Una fuente primaria, la fecha del lanzamiento o cambio y la capacidad o el comportamiento afectado. Agregá la primera versión o entorno que conozcas. |

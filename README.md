@@ -1,11 +1,36 @@
 # modern-dev-guidance
 
-This open-source catalog provides documentation for modernizing existing code and writing new code with current APIs. It covers changes in development platforms, tools, and APIs. Each guide links to official sources and records what changed, when it changed, which versions and environments it affects, and what the catalog observed in its examples.
+Modern Dev Guidance is an open-source catalog and Codex skill for modernizing existing code and writing new code with current APIs. Search by task or technology to find official release notes, API behavior, version requirements, and reproducible examples. The catalog covers Go, Node.js, Android, Git, Python, PowerShell, SQLite, web standards, and more.
 
-[Browse the catalog](https://pablomadriaga.github.io/modern-dev-guidance/) · [Download the skill](https://pablomadriaga.github.io/modern-dev-guidance/modern-dev-guidance.zip) · [Español](docs/es/README.md) · [Contribute](CONTRIBUTING.md)
+[Browse the catalog](https://pablomadriaga.github.io/modern-dev-guidance/) · [Download the Codex skill](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.15/modern-dev-guidance.zip) · [Releases](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [Español](docs/es/README.md) · [Contribute](CONTRIBUTING.md)
 
-- **Look up a technology or task.** The Pages view and the skill retrieve the same documentation, including version requirements, official sources, examples, and historical changes.
-- **Help keep the catalog current.** [Report a change, reproduce a result, or write and review a guide](CONTRIBUTING.md).
+## Install and use in Codex
+
+1. Download `modern-dev-guidance.zip` from the [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.15).
+2. Extract the entire `modern-dev-guidance` folder into `.agents/skills/` in the root of the project you open in Codex. The entrypoint should be at `.agents/skills/modern-dev-guidance/SKILL.md`. To make it available in all your local projects, use `~/.agents/skills/` instead.
+3. Open the project in Codex and mention `$modern-dev-guidance` in a prompt. In Codex CLI or the IDE extension you can select it from `/skills` or the `$` picker. Restart Codex if the skill does not appear. [OpenAI documentation on local skills](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+
+```text
+$modern-dev-guidance What version of Go introduced slices.Backward?
+Explain how it handles the original indices and cite the official sources.
+```
+
+The ZIP includes the catalog and query scripts. Node.js 22 or later runs the local query CLI. For example, from the project root:
+
+```sh
+node .agents/skills/modern-dev-guidance/scripts/query.mjs show go.reverse-slice
+```
+
+The catalog and skill are free to download and use under Apache-2.0. Running the skill in Codex uses the access and usage limits of your own Codex account.
+
+## Contribute
+
+English and Spanish contributions are welcome. A first contribution can be one official release note with a version, a compatibility result from your environment, or a correction to a guide.
+
+- [Report a source, observation, or correction](https://github.com/pablomadriaga/modern-dev-guidance/issues/new?template=catalog.yml)
+- [Ask a question or propose a technology in Discussions](https://github.com/pablomadriaga/modern-dev-guidance/discussions)
+- [Find open source coverage gaps](https://pablomadriaga.github.io/modern-dev-guidance/#coverage)
+- [Read the contribution guide](CONTRIBUTING.md) for the catalog format, checks, and pull requests.
 
 The generated index records the current guides, areas, technology tracks, dated events and eight-month window. [Browse the catalog](catalog/README.md) · [Generated index](dist/catalog.json) · [Source selection and release history](docs/catalog-sources.md)
 
@@ -40,7 +65,7 @@ Open a technology and choose its area. The [Node.js HTTP area](catalog/node/http
 
 Every guide links to its recorded changes, official sources, tests, related guides and history in Markdown. Try the [FlexBox guide](catalog/android-jetpack/compose/compose-flexbox/guide.md) or the [WorkManager guide](catalog/android-jetpack/background-work/workmanager-min-sdk/guide.md) from an editor or Obsidian.
 
-## Open the local Pages view and use the skill
+## Preview the catalog locally
 
 ```sh
 node tools/build-surfaces.mjs
@@ -49,7 +74,7 @@ node tools/serve-pages.mjs
 
 Open [the local Pages view](http://127.0.0.1:4173/) while the server is running. The build places the static page in `dist/pages/` and the standalone skill in `dist/skill/modern-dev-guidance/`. Both packages use the same catalog snapshot. The view includes task search, technology filters, compatibility facts, sources, and recent and historical changes.
 
-The [skill entrypoint](dist/skill/modern-dev-guidance/SKILL.md) describes how to retrieve a guide, check version requirements, and consult the cited sources. The [download](https://pablomadriaga.github.io/modern-dev-guidance/modern-dev-guidance.zip) contains the complete skill folder. Extract it and run the commands in its `SKILL.md` with Node.js 22 or later.
+The [generated skill](dist/skill/modern-dev-guidance/SKILL.md) is also available in the workspace after a local build.
 
 ```sh
 node dist/skill/modern-dev-guidance/scripts/query.mjs search --query "leer Blob por partes" --technology node
