@@ -4,6 +4,12 @@ Modern Dev Guidance is an open-source catalog and Codex skill for modernizing ex
 
 [Browse the catalog](https://pablomadriaga.github.io/modern-dev-guidance/) · [Download the Codex skill](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.15/modern-dev-guidance.zip) · [Releases](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [First release announcement (EN / ES)](https://github.com/pablomadriaga/modern-dev-guidance/discussions/1) · [Español](docs/es/README.md) · [Contribute](CONTRIBUTING.md)
 
+## About the author
+
+Created and maintained by **Juan Pablo Madriaga**.
+
+[GitHub](https://github.com/pablomadriaga) · [LinkedIn](https://www.linkedin.com/in/pablomadriaga/) · [Medium](https://medium.com/@pablomadriaga)
+
 ## Install and use in Codex
 
 1. Download `modern-dev-guidance.zip` from the [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.15).

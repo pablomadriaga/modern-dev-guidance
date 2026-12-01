@@ -4,6 +4,12 @@ Este catálogo de código abierto reúne documentación para modernizar código 
 
 [Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill de Codex](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.15/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
 
+## Sobre el autor
+
+Creado y mantenido por **Juan Pablo Madriaga**.
+
+[GitHub](https://github.com/pablomadriaga) · [LinkedIn](https://www.linkedin.com/in/pablomadriaga/) · [Medium](https://medium.com/@pablomadriaga)
+
 ## Instalar y usar en Codex
 
 1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.15).
