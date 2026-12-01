@@ -10,6 +10,12 @@ Creado y mantenido por **Juan Pablo Madriaga**.
 
 [GitHub](https://github.com/pablomadriaga) · [LinkedIn](https://www.linkedin.com/in/pablomadriaga/) · [Medium](https://medium.com/@pablomadriaga)
 
+## Origen del proyecto
+
+Modern Dev Guidance se inspiró en las guías por tarea de Modern Web Guidance, de Google Chrome, y en la forma en que Context7, de Upstash, pone documentación actualizada al alcance de los agentes mientras programan. [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) · [Context7](https://github.com/upstash/context7)
+
+El objetivo es ayudar a personas y agentes de programación a modernizar código existente y a crear software con APIs y prácticas actuales. El catálogo les da una fuente más para consultar qué cambió, desde qué versión aplica y cómo se comprobó el comportamiento cuando hay un ejemplo reproducible. [Referencias y atribución](../../THIRD_PARTY_NOTICES.md)
+
 ## Instalar y usar en Codex
 
 1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.15).
