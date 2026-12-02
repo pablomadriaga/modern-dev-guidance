@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0.0",
-  "catalog_version": "0.1.0-alpha.15",
-  "source_as_of": "2026-11-30",
-  "as_of": "2026-11-30",
+  "catalog_version": "0.1.0-alpha.16",
+  "source_as_of": "2026-12-01",
+  "as_of": "2026-12-01",
   "window": {
-    "from": "2026-03-30",
-    "through": "2026-11-30"
+    "from": "2026-04-01",
+    "through": "2026-12-01"
   },
   "technologies": [
     {
@@ -38,7 +38,12 @@
         "android.agp",
         "android.kotlin",
         "android.gradle",
-        "android.jdk"
+        "android.jdk",
+        "android.emulator",
+        "os",
+        "android.emulator-mode",
+        "android.emulator-cpu-layout",
+        "android.device-api"
       ],
       "source_ids": [
         "android.agp-matrix",
@@ -50,9 +55,12 @@
         "android-build.align-agp-sdk-gradle.source-3",
         "android-build.align-agp-sdk-gradle.source-4",
         "android-build.align-agp-sdk-gradle.source-5",
-        "android-build.align-agp-sdk-gradle.source-6"
+        "android-build.align-agp-sdk-gradle.source-6",
+        "android.emulator-releases",
+        "android.emulator-snapshots",
+        "android.emulator-commandline"
       ],
-      "support_policy": "Check the supported combination of AGP, SDK, Kotlin, Gradle and JDK."
+      "support_policy": "Check the supported combination of AGP, SDK, Kotlin, Gradle and JDK. Track the Android Emulator package separately from guest API and app SDK levels."
     },
     {
       "id": "android-jetpack",
@@ -531,6 +539,24 @@
       "owner": "Android team",
       "scope": "Compose 1.13 stable FlexBox and the Compose BOM build requirements",
       "url": "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release"
+    },
+    {
+      "id": "android.emulator-commandline",
+      "owner": "Google Android",
+      "scope": "Android Emulator command-line flags and virtual device storage",
+      "url": "https://developer.android.com/studio/run/emulator-commandline#common"
+    },
+    {
+      "id": "android.emulator-releases",
+      "owner": "Google Android",
+      "scope": "Android Emulator stable versions, effective dates and release changes",
+      "url": "https://developer.android.com/studio/releases/emulator"
+    },
+    {
+      "id": "android.emulator-snapshots",
+      "owner": "Google Android",
+      "scope": "Quick Boot, snapshot compatibility and Android Studio controls",
+      "url": "https://developer.android.com/studio/run/emulator-snapshots"
     },
     {
       "id": "android.flexbox",
@@ -1473,6 +1499,18 @@
       ]
     },
     {
+      "id": "android.emulator-37-3-10.boot-snapshot-fixes",
+      "technology": "android-build",
+      "kind": "behavior_change",
+      "date": "2026-11-19",
+      "found_on": "2026-12-01",
+      "version": "37.3.10",
+      "summary": "Android Emulator 37.3.10 fixes headless cold boot on hybrid Intel Windows hosts and specific Quick Boot restore failures.",
+      "source_ids": [
+        "android.emulator-releases"
+      ]
+    },
+    {
       "id": "android.large-screen-orientation.target-37",
       "technology": "android-platform",
       "kind": "compatibility_changed",
@@ -2067,6 +2105,28 @@
       ]
     },
     {
+      "id": "android.emulator-cold-boot.versions",
+      "technology": "android-build",
+      "as_of": "2026-12-01",
+      "source_ids": [
+        "android.emulator-releases",
+        "android.emulator-snapshots",
+        "android.emulator-commandline"
+      ],
+      "versions": [
+        {
+          "line": "37.3.10",
+          "state": "stable_release",
+          "notes": "Google labels this release stable. It includes fixes for Windows hybrid Intel headless cold boot, selected Quick Boot restore failures and named snapshot saving."
+        },
+        {
+          "line": "36.5.10",
+          "state": "observed_comparator",
+          "notes": "The older stable release is a comparator for the recorded cold-boot measurements. It already supports -no-snapshot."
+        }
+      ]
+    },
+    {
       "id": "android.large-screen-orientation-support",
       "technology": "android-platform",
       "as_of": "2026-11-30",
@@ -2540,6 +2600,25 @@
       "remaining": "Inventory protocol channels and SDK changes with separate version identities."
     },
     {
+      "id": "android-build.emulator-snapshot-notes",
+      "technology": "android-build",
+      "source_ids": [
+        "android.emulator-releases",
+        "android.emulator-snapshots",
+        "android.emulator-commandline"
+      ],
+      "from": "2026-11-19",
+      "through": "2026-12-01",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "Android Emulator 37.3.10 stable release notes",
+        "Android Emulator snapshots",
+        "Android Emulator command-line options"
+      ],
+      "remaining": "Targeted review of 37.3.10 and its snapshot controls. Older and other-channel release histories remain to be triaged. Quick Boot restore and the Windows hybrid Intel fix were not reproduced."
+    },
+    {
       "id": "android-build.window",
       "technology": "android-build",
       "source_ids": [
@@ -2972,6 +3051,67 @@
         "scope": "No runtime observation in the catalog snapshot"
       },
       "result": "The guide records the published build compatibility matrix. Shipping build variants and device behavior were outside the snapshot."
+    },
+    {
+      "id": "android-build.emulator-cold-boot.benchmark",
+      "guide_id": "android-build.emulator-cold-boot",
+      "kind": "behavior",
+      "status": "passed",
+      "observed_on": "2026-12-01",
+      "environment": {
+        "os": "Windows x64",
+        "acceleration": "WHPX",
+        "mode": "headless",
+        "guest": "AOSP ATD x86_64, Android 17 / API 37",
+        "guest_ram_mib": 4096,
+        "guest_vcpus": 2,
+        "emulator_versions": [
+          "36.5.10",
+          "37.3.10"
+        ]
+      },
+      "fixture": "examples/android/emulator-cold-boot/verify.mjs",
+      "command": "node examples/android/emulator-cold-boot/verify.mjs",
+      "result": "Two cold boots per version on the same host and system image reached sys.boot_completed=1. Mean times were 36.578 s (36.5.10) and 34.807 s (37.3.10). The new release had the fastest and slowest measurements. All accepted runs recorded zero snapshot files. The command replays the captured observations offline."
+    },
+    {
+      "id": "android-build.emulator-cold-boot.release-note",
+      "guide_id": "android-build.emulator-cold-boot",
+      "kind": "source",
+      "status": "passed",
+      "observed_on": "2026-12-01",
+      "environment": {
+        "android.emulator": "37.3.10",
+        "channel": "stable"
+      },
+      "result": "Google documents specific fixes for headless cold boot on Windows with hybrid Intel CPUs and for Quick Boot migration from 37.2 to 37.3 and texture restoration on Windows at API 37.1.",
+      "review": {
+        "candidate_key": "android-build/watch/android.emulator-releases/section%3A37-3-10/37.3.10/b545e021b7885a8a1eb400a792cf6eef44b6146bb9ffcfc1bb5905b490271618",
+        "candidate_label": "37.3.10 Stable (Nov 19, 2026)",
+        "event_id": "android.emulator-37-3-10.boot-snapshot-fixes",
+        "source_id": "android.emulator-releases",
+        "source_anchor": "37-3-10",
+        "capture_id": "maintenance-2026-12-01-a346402da2b9a7dd",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "a720a6748955ebf54466b37ea423c4683c7297d26f7af4339d680334a10ed018",
+        "match_sha256": "b545e021b7885a8a1eb400a792cf6eef44b6146bb9ffcfc1bb5905b490271618"
+      }
+    },
+    {
+      "id": "android-build.emulator-cold-boot.restore-and-host-specific",
+      "guide_id": "android-build.emulator-cold-boot",
+      "kind": "behavior",
+      "status": "pending",
+      "environment": {
+        "os": "Windows",
+        "checks": [
+          "Intel hybrid headless latency regression",
+          "37.2 snapshot on 37.3",
+          "API 37.1 texture restore"
+        ]
+      },
+      "result": "The release-specific regressions and the Android Studio snapshot settings were not exercised by the cold-boot benchmark."
     },
     {
       "id": "android.adapt-large-screen-orientation.avd",
@@ -3836,6 +3976,13 @@
     },
     {
       "technology": "android-build",
+      "id": "emulator",
+      "title": "Android Emulator",
+      "path": "catalog/android-build/emulator/README.md",
+      "body": "# Android Emulator\n\n## Guides\n\n- [Android Emulator cold boot and snapshot controls](emulator-cold-boot/guide.md). Describes the Quick Boot options, the 37.3.10 fixes and a recorded cold-boot comparison on Windows.\n\n[Browse Android build](../README.md)\n"
+    },
+    {
+      "technology": "android-build",
       "id": "toolchain",
       "title": "Android SDK, Gradle and plugin alignment",
       "path": "catalog/android-build/toolchain/README.md",
@@ -4123,6 +4270,93 @@
       "area_title": "Android SDK, Gradle and plugin alignment",
       "source_path": "catalog/android-build/toolchain/align-agp-sdk-gradle",
       "body": "# Android compile SDK and AGP toolchain compatibility\n\nThe Android Gradle Plugin compatibility matrix relates a compile SDK to the AGP, Gradle and daemon JDK versions. AGP **8.13.0** supports API **36.1** and requires at least **Gradle 8.13** and **JDK 17**. In the Kotlin DSL, `compileSdk { version = release(36) { minorApiLevel = 1 } }` declares API 36.1.\n\nThe daemon JDK runs Gradle. The Java toolchain can supply a separate JDK for compilation or tests. `compileSdk` determines which Android APIs are available at build time, `minSdk` sets the installation floor, and `targetSdk` participates in platform behavior changes. Dependencies and plugins can add their own minimums.\n"
+    },
+    {
+      "id": "android-build.emulator-cold-boot",
+      "technology": "android-build",
+      "task": "Android Emulator cold boot and snapshot controls",
+      "aliases": [
+        "Android Emulator Quick Boot",
+        "disable emulator snapshots",
+        "prevent default_boot regeneration",
+        "emulator 37.3.10",
+        "ADB boot completed",
+        "restart Android virtual device without snapshots",
+        "arranque en frío del emulador Android",
+        "evitar que se guarden snapshots"
+      ],
+      "event_ids": [
+        "android.emulator-37-3-10.boot-snapshot-fixes"
+      ],
+      "support_id": "android.emulator-cold-boot.versions",
+      "status": "verified_for_observed_targets",
+      "source_ids": [
+        "android.emulator-releases",
+        "android.emulator-snapshots",
+        "android.emulator-commandline"
+      ],
+      "alternatives": [
+        {
+          "id": "observed-cold-boot",
+          "label": "Recorded no-snapshot cold boot on Windows with API 37",
+          "when": {
+            "all": [
+              {
+                "dimension": "os",
+                "equals": "windows"
+              },
+              {
+                "dimension": "android.emulator-mode",
+                "equals": "headless"
+              },
+              {
+                "dimension": "android.device-api",
+                "equals": 37
+              },
+              {
+                "any": [
+                  {
+                    "dimension": "android.emulator",
+                    "equals": "36.5.10"
+                  },
+                  {
+                    "dimension": "android.emulator",
+                    "equals": "37.3.10"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "windows-hybrid-intel-fix",
+          "label": "Documented 37.3.10 fix for headless cold boot on Windows with hybrid Intel CPUs",
+          "when": {
+            "all": [
+              {
+                "dimension": "os",
+                "equals": "windows"
+              },
+              {
+                "dimension": "android.emulator-mode",
+                "equals": "headless"
+              },
+              {
+                "dimension": "android.emulator-cpu-layout",
+                "equals": "intel-hybrid"
+              },
+              {
+                "dimension": "android.emulator",
+                "equals": "37.3.10"
+              }
+            ]
+          }
+        }
+      ],
+      "area": "emulator",
+      "area_title": "Android Emulator",
+      "source_path": "catalog/android-build/emulator/emulator-cold-boot",
+      "body": "# Android Emulator cold boot and snapshot controls\n\nQuick Boot restores a saved virtual device state. Google recommends it for interactive sessions when restoring that state is useful. Cold boot starts Android again and is appropriate when measuring startup or reproducing a problem from a full boot. Snapshot settings belong to the virtual device (AVD). [Android snapshot documentation](https://developer.android.com/studio/run/emulator-snapshots)\n\n| Task | Documented control | Result |\n| --- | --- | --- |\n| Measure startup and prevent automatic snapshot regeneration | `emulator -avd <name> -no-snapshot` | Performs a full boot and disables automatic loading and saving for that run. |\n| Do one cold boot and keep automatic saving | `-no-snapshot-load` | Ignores the saved startup state and can save the resulting state on exit. |\n| Reuse a snapshot without overwriting it | `-no-snapshot-save` | Loads Quick Boot when available and leaves the saved snapshot as it was. |\n| Keep a manually opened AVD from saving on exit | **Snapshots → Settings → Auto-save current state to Quickboot → No** | Disables automatic saving for that AVD. **Device Manager → Edit → Show Advanced Settings → Cold boot** selects a full boot for future launches. |\n\nCold boot uses the AVD's persistent data partition. Starting a benchmark with a disposable AVD also controls the starting disk state. The snapshot deletion control in Android Studio removes saved state from the selected AVD. [Command-line options](https://developer.android.com/studio/run/emulator-commandline#common) · [Snapshots in Android Studio](https://developer.android.com/studio/run/emulator-snapshots)\n\n## What changed in Android Emulator 37.3.10\n\nThe stable release fixes a slow headless cold boot on Windows with hybrid Intel CPUs. It also fixes a crash when loading a 37.2 Quick Boot snapshot after upgrading to 37.3 and corrupted launcher or wallpaper textures after snapshot restore on Windows with API 37.1. The cold-boot flags already existed in 36.5.10. [Android Emulator 37.3.10 release notes](https://developer.android.com/studio/releases/emulator#37-3-10)\n\n## Recorded Windows benchmark\n\nFour fresh AOSP ATD API 37 runs with WHPX reached `sys.boot_completed=1`. The mean was **36.6 s** on 36.5.10 and **34.8 s** on 37.3.10. The newer version recorded both the fastest and slowest run. The accepted runs left **zero files under the temporary AVD snapshot directories**. This benchmark covers cold boot on one host. Quick Boot restore and the hybrid Intel regression were outside its scope. [Benchmark setup and results](emulator-cold-boot-verification.md)\n"
     },
     {
       "id": "android.adapt-large-screen-orientation",
@@ -5884,6 +6118,7 @@
   ],
   "views": {
     "recent_event_ids": [
+      "android.emulator-37-3-10.boot-snapshot-fixes",
       "android.compose.flexbox-line-item-cap",
       "android.compose.flexbox-stable",
       "node.sqlite-statement-close.24-22",
@@ -5934,6 +6169,7 @@
     "current_guide_ids": [
       "acp.resume-retained-session",
       "android-build.align-agp-sdk-gradle",
+      "android-build.emulator-cold-boot",
       "android.adapt-large-screen-orientation",
       "android.compose-flexbox",
       "android.contacts-picker",

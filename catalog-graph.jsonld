@@ -112,8 +112,8 @@
       "@type": "mdg:Snapshot",
       "key": "catalog",
       "label": "Modern Dev Guidance",
-      "version": "0.1.0-alpha.15",
-      "date": "2026-11-30"
+      "version": "0.1.0-alpha.16",
+      "date": "2026-12-01"
     },
     {
       "@id": "mdgr:scheme/technologies",
@@ -561,6 +561,30 @@
       "label": "Compose 1.13 stable FlexBox and the Compose BOM build requirements",
       "owner": "Android team",
       "url": "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release"
+    },
+    {
+      "@id": "mdgr:source/android.emulator-commandline",
+      "@type": "mdg:Source",
+      "key": "android.emulator-commandline",
+      "label": "Android Emulator command-line flags and virtual device storage",
+      "owner": "Google Android",
+      "url": "https://developer.android.com/studio/run/emulator-commandline#common"
+    },
+    {
+      "@id": "mdgr:source/android.emulator-releases",
+      "@type": "mdg:Source",
+      "key": "android.emulator-releases",
+      "label": "Android Emulator stable versions, effective dates and release changes",
+      "owner": "Google Android",
+      "url": "https://developer.android.com/studio/releases/emulator"
+    },
+    {
+      "@id": "mdgr:source/android.emulator-snapshots",
+      "@type": "mdg:Source",
+      "key": "android.emulator-snapshots",
+      "label": "Quick Boot, snapshot compatibility and Android Studio controls",
+      "owner": "Google Android",
+      "url": "https://developer.android.com/studio/run/emulator-snapshots"
     },
     {
       "@id": "mdgr:source/android.flexbox",
@@ -1780,6 +1804,18 @@
       ]
     },
     {
+      "@id": "mdgr:change/android.emulator-37-3-10.boot-snapshot-fixes",
+      "@type": "mdg:Change",
+      "key": "android.emulator-37-3-10.boot-snapshot-fixes",
+      "label": "37.3.10",
+      "version": "37.3.10",
+      "date": "2026-11-19",
+      "description": "Android Emulator 37.3.10 fixes headless cold boot on hybrid Intel Windows hosts and specific Quick Boot restore failures.",
+      "documentedBy": [
+        "mdgr:source/android.emulator-releases"
+      ]
+    },
+    {
       "@id": "mdgr:change/android.large-screen-orientation.target-37",
       "@type": "mdg:Change",
       "key": "android.large-screen-orientation.target-37",
@@ -2318,6 +2354,12 @@
       "label": "examples/android/adaptive-layouts/verify.mjs"
     },
     {
+      "@id": "mdgr:fixture/examples%2Fandroid%2Femulator-cold-boot%2Fverify.mjs",
+      "@type": "mdg:Fixture",
+      "key": "examples/android/emulator-cold-boot/verify.mjs",
+      "label": "examples/android/emulator-cold-boot/verify.mjs"
+    },
+    {
       "@id": "mdgr:fixture/examples%2Fandroid%2Fflexbox-layout%2Fbuild.gradle",
       "@type": "mdg:Fixture",
       "key": "examples/android/flexbox-layout/build.gradle",
@@ -2464,6 +2506,34 @@
       "label": "behavior",
       "status": "pending",
       "description": "The guide records the published build compatibility matrix. Shipping build variants and device behavior were outside the snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/android-build.emulator-cold-boot.benchmark",
+      "@type": "mdg:Evidence",
+      "key": "android-build.emulator-cold-boot.benchmark",
+      "label": "behavior",
+      "status": "passed",
+      "date": "2026-12-01",
+      "description": "Two cold boots per version on the same host and system image reached sys.boot_completed=1. Mean times were 36.578 s (36.5.10) and 34.807 s (37.3.10). The new release had the fastest and slowest measurements. All accepted runs recorded zero snapshot files. The command replays the captured observations offline.",
+      "command": "node examples/android/emulator-cold-boot/verify.mjs",
+      "evidenceFixture": "mdgr:fixture/examples%2Fandroid%2Femulator-cold-boot%2Fverify.mjs"
+    },
+    {
+      "@id": "mdgr:evidence/android-build.emulator-cold-boot.release-note",
+      "@type": "mdg:Evidence",
+      "key": "android-build.emulator-cold-boot.release-note",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-01",
+      "description": "Google documents specific fixes for headless cold boot on Windows with hybrid Intel CPUs and for Quick Boot migration from 37.2 to 37.3 and texture restoration on Windows at API 37.1."
+    },
+    {
+      "@id": "mdgr:evidence/android-build.emulator-cold-boot.restore-and-host-specific",
+      "@type": "mdg:Evidence",
+      "key": "android-build.emulator-cold-boot.restore-and-host-specific",
+      "label": "behavior",
+      "status": "pending",
+      "description": "The release-specific regressions and the Android Studio snapshot settings were not exercised by the cold-boot benchmark."
     },
     {
       "@id": "mdgr:evidence/android.adapt-large-screen-orientation.avd",
@@ -2980,6 +3050,25 @@
       "description": "The guide records published API behavior and floors. Runtime display transitions and app layout were outside the snapshot."
     },
     {
+      "@id": "mdgr:candidate/android-build%2Fwatch%2Fandroid.emulator-releases%2Fsection%253A37-3-10%2F37.3.10%2Fb545e021b7885a8a1eb400a792cf6eef44b6146bb9ffcfc1bb5905b490271618",
+      "@type": "mdg:Candidate",
+      "key": "android-build/watch/android.emulator-releases/section%3A37-3-10/37.3.10/b545e021b7885a8a1eb400a792cf6eef44b6146bb9ffcfc1bb5905b490271618",
+      "label": "37.3.10 Stable (Nov 19, 2026)",
+      "status": "reviewed",
+      "version": "37.3.10",
+      "date": "2026-11-19",
+      "url": "https://developer.android.com/studio/releases/emulator#37-3-10",
+      "reportedBy": "mdgr:source/android.emulator-releases",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "a720a6748955ebf54466b37ea423c4683c7297d26f7af4339d680334a10ed018",
+      "matchHash": "b545e021b7885a8a1eb400a792cf6eef44b6146bb9ffcfc1bb5905b490271618",
+      "captureId": "maintenance-2026-12-01-a346402da2b9a7dd",
+      "hasReview": [
+        "mdgr:candidatereview/android-build.emulator-cold-boot.release-note"
+      ]
+    },
+    {
       "@id": "mdgr:candidate/android%2Flarge-screen-resizing%2F37%2F81bd68797ff8c2930284e101b13f745a2e774b96fce91e6326d882ea2581f0bf",
       "@type": "mdg:Candidate",
       "key": "android/large-screen-resizing/37/81bd68797ff8c2930284e101b13f745a2e774b96fce91e6326d882ea2581f0bf",
@@ -3038,6 +3127,17 @@
       "hasReview": [
         "mdgr:candidatereview/go.waitgroup-go.behavior"
       ]
+    },
+    {
+      "@id": "mdgr:candidatereview/android-build.emulator-cold-boot.release-note",
+      "@type": "mdg:CandidateReview",
+      "key": "android-build.emulator-cold-boot.release-note",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-01",
+      "reviewedGuide": "mdgr:guide/android-build.emulator-cold-boot",
+      "verifiedBy": "mdgr:evidence/android-build.emulator-cold-boot.release-note",
+      "adoptedChange": "mdgr:change/android.emulator-37-3-10.boot-snapshot-fixes"
     },
     {
       "@id": "mdgr:candidatereview/android.adapt-large-screen-orientation.avd",
@@ -3124,6 +3224,34 @@
       "hasSubject": [],
       "usesArtifact": [],
       "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/android-build.emulator-cold-boot",
+      "@type": "mdg:Guide",
+      "key": "android-build.emulator-cold-boot",
+      "label": "Android Emulator cold boot and snapshot controls",
+      "technology": "mdgr:technology/android-build",
+      "guidePath": "catalog/android-build/emulator/emulator-cold-boot",
+      "area": "emulator",
+      "status": "verified_for_observed_targets",
+      "hasChange": [
+        "mdgr:change/android.emulator-37-3-10.boot-snapshot-fixes"
+      ],
+      "citesSource": [
+        "mdgr:source/android.emulator-releases",
+        "mdgr:source/android.emulator-snapshots",
+        "mdgr:source/android.emulator-commandline"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/android-build.emulator-cold-boot.benchmark",
+        "mdgr:evidence/android-build.emulator-cold-boot.release-note",
+        "mdgr:evidence/android-build.emulator-cold-boot.restore-and-host-specific"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fandroid%2Femulator-cold-boot%2Fverify.mjs"
+      ]
     },
     {
       "@id": "mdgr:guide/android.adapt-large-screen-orientation",
