@@ -1,0 +1,38 @@
+{
+  "alternatives": [
+    {
+      "id": "corrected",
+      "label": "Release with the documented large-population correction",
+      "when": {
+        "dimension": "r.runtime",
+        "range": ">=4.6.2"
+      }
+    },
+    {
+      "id": "earlier",
+      "label": "Earlier R release; correction not established",
+      "when": {
+        "dimension": "r.runtime",
+        "range": "<4.6.2"
+      }
+    }
+  ],
+  "id": "r.rhyper-large-populations",
+  "technology": "r",
+  "task": "Sampling large populations with R rhyper",
+  "aliases": [
+    "hypergeometric sampling",
+    "rhyper",
+    "integer overflow in population size"
+  ],
+  "event_ids": [
+    "r.rhyper-large-populations.documented"
+  ],
+  "support_id": "r.rhyper-large-populations.support",
+  "status": "documented",
+  "source_ids": [
+    "r.rhyper-large-populations.documented.official-source",
+    "r.news-462",
+    "r.stats-hypergeometric"
+  ]
+}

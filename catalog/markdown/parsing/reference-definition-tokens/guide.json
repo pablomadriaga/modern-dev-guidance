@@ -1,0 +1,38 @@
+{
+  "alternatives": [
+    {
+      "id": "token-supported",
+      "label": "Version documents reference_definition tokens",
+      "when": {
+        "dimension": "markdown.markdown-it",
+        "range": ">=15.0.0"
+      }
+    },
+    {
+      "id": "older-parser",
+      "label": "Earlier markdown-it release",
+      "when": {
+        "dimension": "markdown.markdown-it",
+        "range": "<15.0.0"
+      }
+    }
+  ],
+  "id": "markdown.reference-definition-tokens",
+  "technology": "markdown",
+  "task": "Inspecting link reference definitions with markdown-it",
+  "aliases": [
+    "reference_definition",
+    "markdown-it token stream",
+    "reference-style links"
+  ],
+  "event_ids": [
+    "markdown.reference-definition-tokens.documented"
+  ],
+  "support_id": "markdown.reference-definition-tokens.support",
+  "status": "documented",
+  "source_ids": [
+    "markdown.reference-definition-tokens.documented.official-source",
+    "markdown.markdown-it-1500",
+    "markdown.commonmark-link-references"
+  ]
+}

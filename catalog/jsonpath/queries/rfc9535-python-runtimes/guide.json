@@ -1,0 +1,37 @@
+{
+  "alternatives": [
+    {
+      "id": "pypy-supported",
+      "label": "Package release documents PyPy 3.12 support",
+      "when": {
+        "dimension": "jsonpath.python-package",
+        "range": ">=2.1.0"
+      }
+    },
+    {
+      "id": "earlier",
+      "label": "Earlier package line; PyPy 3.12 support not established",
+      "when": {
+        "dimension": "jsonpath.python-package",
+        "range": "<2.1.0"
+      }
+    }
+  ],
+  "id": "jsonpath.rfc9535-python-runtimes",
+  "technology": "jsonpath",
+  "task": "Running RFC 9535 JSONPath queries on Python runtimes",
+  "aliases": [
+    "jsonpath-rfc9535",
+    "PyPy 3.12",
+    "portable JSONPath selectors"
+  ],
+  "event_ids": [
+    "jsonpath.rfc9535-python-runtimes.documented"
+  ],
+  "support_id": "jsonpath.rfc9535-python-runtimes.support",
+  "status": "documented",
+  "source_ids": [
+    "jsonpath.rfc9535-python-runtimes.documented.official-source",
+    "jsonpath.rfc9535"
+  ]
+}

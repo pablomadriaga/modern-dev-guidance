@@ -1,0 +1,38 @@
+{
+  "alternatives": [
+    {
+      "id": "file-loader",
+      "label": "PyLD with its documented local file loader",
+      "when": {
+        "dimension": "json-ld.pyld",
+        "range": ">=3.3.0"
+      }
+    },
+    {
+      "id": "earlier",
+      "label": "Version before the documented loader",
+      "when": {
+        "dimension": "json-ld.pyld",
+        "range": "<3.3.0"
+      }
+    }
+  ],
+  "id": "json-ld.local-context-loading",
+  "technology": "json-ld",
+  "task": "Loading local JSON-LD contexts with PyLD",
+  "aliases": [
+    "PyLD FileDocumentLoader",
+    "local JSON-LD context",
+    "offline JSON-LD expansion"
+  ],
+  "event_ids": [
+    "json-ld.local-context-loading.documented"
+  ],
+  "support_id": "json-ld.local-context-loading.support",
+  "status": "documented",
+  "source_ids": [
+    "json-ld.local-context-loading.documented.official-source",
+    "json-ld.pyld-330-changelog",
+    "json-ld.w3c-processing"
+  ]
+}

@@ -24,3 +24,17 @@ Browse by technology, area, or task. Each guide records the documented behavior,
 - [SQLite](sqlite/README.md). SQL syntax, constraint behavior and embedded engine versions.
 - [Web platform](web/README.md). Feature availability and browser and WebView versions.
 - [Windows](windows/README.md). Edition, build, servicing channel and desktop APIs.
+
+- [curl and libcurl](curl/README.md).
+
+- [JavaScript and ECMAScript](javascript/README.md).
+
+- [JSON-LD](json-ld/README.md).
+
+- [JSON Schema](json-schema/README.md).
+
+- [JSONPath](jsonpath/README.md).
+
+- [Markdown](markdown/README.md).
+
+- [R](r/README.md).

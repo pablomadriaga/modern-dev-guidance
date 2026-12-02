@@ -112,7 +112,7 @@
       "@type": "mdg:Snapshot",
       "key": "catalog",
       "label": "Modern Dev Guidance",
-      "version": "0.1.0-alpha.16",
+      "version": "0.1.0-alpha.17",
       "date": "2026-12-01"
     },
     {
@@ -210,6 +210,20 @@
       }
     },
     {
+      "@id": "mdgr:technology/curl",
+      "@type": "skos:Concept",
+      "key": "curl",
+      "label": "curl and libcurl",
+      "skos:notation": "curl",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "curl and libcurl",
+        "@language": "en"
+      }
+    },
+    {
       "@id": "mdgr:technology/express",
       "@type": "skos:Concept",
       "key": "express",
@@ -294,6 +308,62 @@
       }
     },
     {
+      "@id": "mdgr:technology/javascript",
+      "@type": "skos:Concept",
+      "key": "javascript",
+      "label": "JavaScript and ECMAScript",
+      "skos:notation": "javascript",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "JavaScript and ECMAScript",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/json-ld",
+      "@type": "skos:Concept",
+      "key": "json-ld",
+      "label": "JSON-LD",
+      "skos:notation": "json-ld",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "JSON-LD",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/json-schema",
+      "@type": "skos:Concept",
+      "key": "json-schema",
+      "label": "JSON Schema",
+      "skos:notation": "json-schema",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "JSON Schema",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/jsonpath",
+      "@type": "skos:Concept",
+      "key": "jsonpath",
+      "label": "JSONPath",
+      "skos:notation": "jsonpath",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "JSONPath",
+        "@language": "en"
+      }
+    },
+    {
       "@id": "mdgr:technology/kotlin",
       "@type": "skos:Concept",
       "key": "kotlin",
@@ -304,6 +374,20 @@
       },
       "skos:prefLabel": {
         "@value": "Kotlin",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/markdown",
+      "@type": "skos:Concept",
+      "key": "markdown",
+      "label": "Markdown",
+      "skos:notation": "markdown",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Markdown",
         "@language": "en"
       }
     },
@@ -360,6 +444,20 @@
       },
       "skos:prefLabel": {
         "@value": "Python (CPython)",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/r",
+      "@type": "skos:Concept",
+      "key": "r",
+      "label": "R",
+      "skos:notation": "r",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "R",
         "@language": "en"
       }
     },
@@ -795,6 +893,30 @@
       "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/blob/main/CHANGELOG.md"
     },
     {
+      "@id": "mdgr:source/curl.no-clobber",
+      "@type": "mdg:Source",
+      "key": "curl.no-clobber",
+      "label": "--no-clobber contract and incompatibility with --continue-at",
+      "owner": "curl project",
+      "url": "https://curl.se/docs/manpage.html#--no-clobber"
+    },
+    {
+      "@id": "mdgr:source/curl.no-clobber-output-names.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "curl.no-clobber-output-names.documented.official-source",
+      "label": "curl 8.23.0",
+      "owner": "curl.se",
+      "url": "https://curl.se/changes.html"
+    },
+    {
+      "@id": "mdgr:source/curl.release-8230",
+      "@type": "mdg:Source",
+      "key": "curl.release-8230",
+      "label": "curl 8.23.0 release and output collision changes",
+      "owner": "curl project",
+      "url": "https://curl.se/ch/8.23.0.html"
+    },
+    {
       "@id": "mdgr:source/express.community",
       "@type": "mdg:Source",
       "key": "express.community",
@@ -1099,6 +1221,94 @@
       "url": "https://www.oracle.com/java/technologies/java-se-support-roadmap.html"
     },
     {
+      "@id": "mdgr:source/javascript.deferred-module-evaluation.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "javascript.deferred-module-evaluation.documented.official-source",
+      "label": "v8.1.1",
+      "owner": "github.com",
+      "url": "https://github.com/mdn/browser-compat-data/releases/tag/v8.1.1"
+    },
+    {
+      "@id": "mdgr:source/javascript.ecma-262",
+      "@type": "mdg:Source",
+      "key": "javascript.ecma-262",
+      "label": "Published editions of the ECMAScript language specification",
+      "owner": "Ecma International",
+      "url": "https://ecma-international.org/publications-and-standards/standards/ecma-262/"
+    },
+    {
+      "@id": "mdgr:source/javascript.mdn-import-defer",
+      "@type": "mdg:Source",
+      "key": "javascript.mdn-import-defer",
+      "label": "Declaration semantics and browser compatibility",
+      "owner": "Mozilla",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import/defer"
+    },
+    {
+      "@id": "mdgr:source/json-ld.local-context-loading.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "json-ld.local-context-loading.documented.official-source",
+      "label": "v3.3.0",
+      "owner": "github.com",
+      "url": "https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0"
+    },
+    {
+      "@id": "mdgr:source/json-ld.pyld-330-changelog",
+      "@type": "mdg:Source",
+      "key": "json-ld.pyld-330-changelog",
+      "label": "Versioned PyLD changelog and documented local file loader",
+      "owner": "Digital Bazaar / PyLD",
+      "url": "https://github.com/digitalbazaar/pyld/blob/v3.3.0/CHANGELOG.md"
+    },
+    {
+      "@id": "mdgr:source/json-ld.w3c-processing",
+      "@type": "mdg:Source",
+      "key": "json-ld.w3c-processing",
+      "label": "JSON-LD 1.1 processing algorithms and API",
+      "owner": "W3C",
+      "url": "https://www.w3.org/TR/json-ld11-api/"
+    },
+    {
+      "@id": "mdgr:source/json-schema.2020-12-release-notes",
+      "@type": "mdg:Source",
+      "key": "json-schema.2020-12-release-notes",
+      "label": "Draft 2020-12 release notes and tuple keyword migration",
+      "owner": "JSON Schema project",
+      "url": "https://json-schema.org/draft/2020-12/release-notes"
+    },
+    {
+      "@id": "mdgr:source/json-schema.bowtie-report",
+      "@type": "mdg:Source",
+      "key": "json-schema.bowtie-report",
+      "label": "Compatibility by JSON Schema dialect, implementation and version",
+      "owner": "Bowtie project",
+      "url": "https://bowtie.report/"
+    },
+    {
+      "@id": "mdgr:source/json-schema.validate-tuple-by-dialect.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "json-schema.validate-tuple-by-dialect.documented.official-source",
+      "label": "draft-ietf-jsonschema-json-schema-04",
+      "owner": "datatracker.ietf.org",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04"
+    },
+    {
+      "@id": "mdgr:source/jsonpath.rfc9535",
+      "@type": "mdg:Source",
+      "key": "jsonpath.rfc9535",
+      "label": "Standards-track JSONPath syntax and semantics",
+      "owner": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc9535.html"
+    },
+    {
+      "@id": "mdgr:source/jsonpath.rfc9535-python-runtimes.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "jsonpath.rfc9535-python-runtimes.documented.official-source",
+      "label": "Version 2.1.0",
+      "owner": "github.com",
+      "url": "https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.1.0"
+    },
+    {
       "@id": "mdgr:source/kotlin.gradle-compatibility",
       "@type": "mdg:Source",
       "key": "kotlin.gradle-compatibility",
@@ -1137,6 +1347,30 @@
       "label": "Kotlin Gradle project compatibility",
       "owner": "JetBrains",
       "url": "https://kotlinlang.org/docs/gradle-configure-project.html"
+    },
+    {
+      "@id": "mdgr:source/markdown.commonmark-link-references",
+      "@type": "mdg:Source",
+      "key": "markdown.commonmark-link-references",
+      "label": "Link reference definition syntax and examples",
+      "owner": "CommonMark project",
+      "url": "https://spec.commonmark.org/0.31.2/#link-reference-definitions"
+    },
+    {
+      "@id": "mdgr:source/markdown.markdown-it-1500",
+      "@type": "mdg:Source",
+      "key": "markdown.markdown-it-1500",
+      "label": "Versioned changelog for reference_definition tokens",
+      "owner": "markdown-it project",
+      "url": "https://github.com/markdown-it/markdown-it/blob/15.0.0/CHANGELOG.md"
+    },
+    {
+      "@id": "mdgr:source/markdown.reference-definition-tokens.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "markdown.reference-definition-tokens.documented.official-source",
+      "label": "15.0.0 · Added",
+      "owner": "raw.githubusercontent.com",
+      "url": "https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md"
     },
     {
       "@id": "mdgr:source/mcp.negotiate-protocol-era.source-1",
@@ -1489,6 +1723,30 @@
       "label": "Branch phases, release schedules and release managers",
       "owner": "CPython core developers",
       "url": "https://devguide.python.org/versions/"
+    },
+    {
+      "@id": "mdgr:source/r.news-462",
+      "@type": "mdg:Source",
+      "key": "r.news-462",
+      "label": "R 4.6.2 changes and large-population fix",
+      "owner": "R Project",
+      "url": "https://cran.r-project.org/bin/windows/base/NEWS.R-4.6.2.html"
+    },
+    {
+      "@id": "mdgr:source/r.rhyper-large-populations.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "r.rhyper-large-populations.documented.official-source",
+      "label": "R 4.6.2",
+      "owner": "developer.r-project.org",
+      "url": "https://developer.r-project.org/"
+    },
+    {
+      "@id": "mdgr:source/r.stats-hypergeometric",
+      "@type": "mdg:Source",
+      "key": "r.stats-hypergeometric",
+      "label": "Hypergeometric distribution arguments and constraints",
+      "owner": "R Project",
+      "url": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Hypergeometric.html"
     },
     {
       "@id": "mdgr:source/sqlite.alter-table",
@@ -1883,6 +2141,18 @@
       ]
     },
     {
+      "@id": "mdgr:change/curl.no-clobber-output-names.documented",
+      "@type": "mdg:Change",
+      "key": "curl.no-clobber-output-names.documented",
+      "label": "8.23.0",
+      "version": "8.23.0",
+      "date": "2026-10-14",
+      "description": "curl 8.23.0 changed the collision suffix to precede the extension when --no-clobber writes to an occupied filename.",
+      "documentedBy": [
+        "mdgr:source/curl.no-clobber-output-names.documented.official-source"
+      ]
+    },
+    {
       "@id": "mdgr:change/express.named-wildcards.5-0",
       "@type": "mdg:Change",
       "key": "express.named-wildcards.5-0",
@@ -2050,6 +2320,54 @@
       ]
     },
     {
+      "@id": "mdgr:change/javascript.deferred-module-evaluation.documented",
+      "@type": "mdg:Change",
+      "key": "javascript.deferred-module-evaluation.documented",
+      "label": "8.1.1",
+      "version": "8.1.1",
+      "date": "2026-09-10",
+      "description": "MDN Browser Compat Data 8.1.1 records compatibility for the experimental JavaScript import defer declaration.",
+      "documentedBy": [
+        "mdgr:source/javascript.deferred-module-evaluation.documented.official-source"
+      ]
+    },
+    {
+      "@id": "mdgr:change/json-ld.local-context-loading.documented",
+      "@type": "mdg:Change",
+      "key": "json-ld.local-context-loading.documented",
+      "label": "3.3.0",
+      "version": "3.3.0",
+      "date": "2026-09-02",
+      "description": "PyLD 3.3.0 adds FileDocumentLoader for local file URLs with optional root confinement.",
+      "documentedBy": [
+        "mdgr:source/json-ld.local-context-loading.documented.official-source"
+      ]
+    },
+    {
+      "@id": "mdgr:change/json-schema.validate-tuple-by-dialect.documented",
+      "@type": "mdg:Change",
+      "key": "json-schema.validate-tuple-by-dialect.documented",
+      "label": "04",
+      "version": "04",
+      "date": "2026-10-14",
+      "description": "IETF JSON Schema revision -04 is an Internet-Draft. Validator compatibility for deployed dialects is documented separately.",
+      "documentedBy": [
+        "mdgr:source/json-schema.validate-tuple-by-dialect.documented.official-source"
+      ]
+    },
+    {
+      "@id": "mdgr:change/jsonpath.rfc9535-python-runtimes.documented",
+      "@type": "mdg:Change",
+      "key": "jsonpath.rfc9535-python-runtimes.documented",
+      "label": "2.1.0",
+      "version": "2.1.0",
+      "date": "2026-11-22",
+      "description": "The jsonpath-rfc9535 Python implementation added support for PyPy 3.12 in release 2.1.0.",
+      "documentedBy": [
+        "mdgr:source/jsonpath.rfc9535-python-runtimes.documented.official-source"
+      ]
+    },
+    {
       "@id": "mdgr:change/kotlin.make-public-api-explicit.availability",
       "@type": "mdg:Change",
       "key": "kotlin.make-public-api-explicit.availability",
@@ -2062,6 +2380,18 @@
         "mdgr:source/kotlin.make-public-api-explicit.source-2",
         "mdgr:source/kotlin.make-public-api-explicit.source-3",
         "mdgr:source/kotlin.make-public-api-explicit.source-4"
+      ]
+    },
+    {
+      "@id": "mdgr:change/markdown.reference-definition-tokens.documented",
+      "@type": "mdg:Change",
+      "key": "markdown.reference-definition-tokens.documented",
+      "label": "15.0.0",
+      "version": "15.0.0",
+      "date": "2026-07-30",
+      "description": "markdown-it 15.0.0 added reference_definition tokens and retains the prior default of stripping them.",
+      "documentedBy": [
+        "mdgr:source/markdown.reference-definition-tokens.documented.official-source"
       ]
     },
     {
@@ -2251,6 +2581,18 @@
       "documentedBy": [
         "mdgr:source/python.release-311",
         "mdgr:source/python.asyncio-timeouts"
+      ]
+    },
+    {
+      "@id": "mdgr:change/r.rhyper-large-populations.documented",
+      "@type": "mdg:Change",
+      "key": "r.rhyper-large-populations.documented",
+      "label": "4.6.2",
+      "version": "4.6.2",
+      "date": "2026-10-29",
+      "description": "R 4.6.2 routes hypergeometric random draws with m + n above .Machine$integer.max through the large-population path to avoid integer overflow.",
+      "documentedBy": [
+        "mdgr:source/r.rhyper-large-populations.documented.official-source"
       ]
     },
     {
@@ -2653,6 +2995,15 @@
       "description": "The snapshot includes the documented reference rules. Hosted workflow resolution and checkout behavior were outside the recorded evidence."
     },
     {
+      "@id": "mdgr:evidence/curl.no-clobber-output-names.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "curl.no-clobber-output-names.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-01",
+      "description": "Archived official publication for 8.23.0."
+    },
+    {
       "@id": "mdgr:evidence/express.named-route-wildcards.matrix",
       "@type": "mdg:Evidence",
       "key": "express.named-route-wildcards.matrix",
@@ -2808,12 +3159,57 @@
       "description": "The scope of the historical runtime observation is recorded separately. It does not generalize to project-specific resource ownership or errors."
     },
     {
+      "@id": "mdgr:evidence/javascript.deferred-module-evaluation.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "javascript.deferred-module-evaluation.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-01",
+      "description": "Archived official publication for 8.1.1."
+    },
+    {
+      "@id": "mdgr:evidence/json-ld.local-context-loading.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "json-ld.local-context-loading.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-01",
+      "description": "Archived official publication for 3.3.0."
+    },
+    {
+      "@id": "mdgr:evidence/json-schema.validate-tuple-by-dialect.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "json-schema.validate-tuple-by-dialect.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-01",
+      "description": "Archived official publication for 04."
+    },
+    {
+      "@id": "mdgr:evidence/jsonpath.rfc9535-python-runtimes.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "jsonpath.rfc9535-python-runtimes.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-01",
+      "description": "Archived official publication for 2.1.0."
+    },
+    {
       "@id": "mdgr:evidence/kotlin.make-public-api-explicit.behavior",
       "@type": "mdg:Evidence",
       "key": "kotlin.make-public-api-explicit.behavior",
       "label": "behavior",
       "status": "pending",
       "description": "The guide records official compiler behavior. The snapshot has no project-specific binary compatibility observation."
+    },
+    {
+      "@id": "mdgr:evidence/markdown.reference-definition-tokens.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "markdown.reference-definition-tokens.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-01",
+      "description": "Archived official publication for 15.0.0."
     },
     {
       "@id": "mdgr:evidence/mcp.negotiate-protocol-era.behavior",
@@ -2974,6 +3370,15 @@
       "evidenceFixture": "mdgr:fixture/examples%2Fpython%2Fverify-asyncio-timeout.py"
     },
     {
+      "@id": "mdgr:evidence/r.rhyper-large-populations.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "r.rhyper-large-populations.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-01",
+      "description": "Archived official publication for 4.6.2."
+    },
+    {
       "@id": "mdgr:evidence/sqlite.foreign-keys.python",
       "@type": "mdg:Evidence",
       "key": "sqlite.foreign-keys.python",
@@ -3109,6 +3514,25 @@
       ]
     },
     {
+      "@id": "mdgr:candidate/curl%2Fwatch%2Fcurl.official-changes%2Fcurl%253A8.23.0%2F8.23.0%2F7839a40e34a41b3df5c14a25d425fb76aca6161cb1aae23e4d02a30b7e15e334",
+      "@type": "mdg:Candidate",
+      "key": "curl/watch/curl.official-changes/curl%3A8.23.0/8.23.0/7839a40e34a41b3df5c14a25d425fb76aca6161cb1aae23e4d02a30b7e15e334",
+      "label": "curl 8.23.0",
+      "status": "reviewed",
+      "version": "8.23.0",
+      "date": "2026-10-14",
+      "url": "https://curl.se/changes.html",
+      "reportedBy": "mdgr:source/curl.no-clobber-output-names.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "7114062135a7eb9f3194a9c512d508016a8f1fbbfdaab00f1643de2107a3ba4a",
+      "matchHash": "7839a40e34a41b3df5c14a25d425fb76aca6161cb1aae23e4d02a30b7e15e334",
+      "captureId": "maintenance-2026-12-01-8b83b03eb7e2771b",
+      "hasReview": [
+        "mdgr:candidatereview/curl.no-clobber-output-names.documented.source"
+      ]
+    },
+    {
       "@id": "mdgr:candidate/release%2Fgo.1-27-0%2Fwaitgroup-modernizer%2F1.27.0%2Fe5e5a3d801840ccfd4dba2952d6922ed27c72335f0355c9147ce3f563c616958",
       "@type": "mdg:Candidate",
       "key": "release/go.1-27-0/waitgroup-modernizer/1.27.0/e5e5a3d801840ccfd4dba2952d6922ed27c72335f0355c9147ce3f563c616958",
@@ -3126,6 +3550,120 @@
       "captureId": "descubrimiento-2026-11-27-notes",
       "hasReview": [
         "mdgr:candidatereview/go.waitgroup-go.behavior"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/javascript%2Fwatch%2Fjavascript.browser-compat-data%2Frelease%253A386429544%2F8.1.1%2F48188d1b883bc1211d0a0a75ccdaa2b9c2a3c58c4d782529d6fd514a641ca7e8",
+      "@type": "mdg:Candidate",
+      "key": "javascript/watch/javascript.browser-compat-data/release%3A386429544/8.1.1/48188d1b883bc1211d0a0a75ccdaa2b9c2a3c58c4d782529d6fd514a641ca7e8",
+      "label": "v8.1.1",
+      "status": "reviewed",
+      "version": "8.1.1",
+      "date": "2026-09-10",
+      "url": "https://github.com/mdn/browser-compat-data/releases/tag/v8.1.1",
+      "reportedBy": "mdgr:source/javascript.deferred-module-evaluation.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "c2207b66f9f6400a0b488993c5b44a6956f9fe6a3a982fac95f2341e30417202",
+      "matchHash": "48188d1b883bc1211d0a0a75ccdaa2b9c2a3c58c4d782529d6fd514a641ca7e8",
+      "captureId": "maintenance-2026-12-01-8b83b03eb7e2771b",
+      "hasReview": [
+        "mdgr:candidatereview/javascript.deferred-module-evaluation.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/json-ld%2Fwatch%2Fjson-ld.pyld-releases%2Frelease%253A381034984%2F3.3.0%2F8b94f38f6160e74b6ce218250f2345811e50391b1afde7a0c590fefdb04040e8",
+      "@type": "mdg:Candidate",
+      "key": "json-ld/watch/json-ld.pyld-releases/release%3A381034984/3.3.0/8b94f38f6160e74b6ce218250f2345811e50391b1afde7a0c590fefdb04040e8",
+      "label": "v3.3.0",
+      "status": "reviewed",
+      "version": "3.3.0",
+      "date": "2026-09-02",
+      "url": "https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0",
+      "reportedBy": "mdgr:source/json-ld.local-context-loading.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
+      "matchHash": "8b94f38f6160e74b6ce218250f2345811e50391b1afde7a0c590fefdb04040e8",
+      "captureId": "maintenance-2026-12-01-8b83b03eb7e2771b",
+      "hasReview": [
+        "mdgr:candidatereview/json-ld.local-context-loading.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/json-schema%2Fwatch%2Fjson-schema.ietf-revisions%2Fietf%253Adraft-ietf-jsonschema-json-schema-04%2F04%2F0d8853a4199d6b7ed0d306885b728ae8b8759f3d517a36c4fc4dd3926b177816",
+      "@type": "mdg:Candidate",
+      "key": "json-schema/watch/json-schema.ietf-revisions/ietf%3Adraft-ietf-jsonschema-json-schema-04/04/0d8853a4199d6b7ed0d306885b728ae8b8759f3d517a36c4fc4dd3926b177816",
+      "label": "draft-ietf-jsonschema-json-schema-04",
+      "status": "reviewed",
+      "version": "04",
+      "date": "2026-10-14",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04",
+      "reportedBy": "mdgr:source/json-schema.validate-tuple-by-dialect.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "4e4e7f26d8a7221824c0170bd8b8cb5edeffd5606fbe1e26b3046cc6fa29a1c4",
+      "matchHash": "0d8853a4199d6b7ed0d306885b728ae8b8759f3d517a36c4fc4dd3926b177816",
+      "captureId": "maintenance-2026-12-01-8b83b03eb7e2771b",
+      "hasReview": [
+        "mdgr:candidatereview/json-schema.validate-tuple-by-dialect.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/jsonpath%2Fwatch%2Fjsonpath.rfc9535-implementation%2Frelease%253A454287801%2F2.1.0%2F03d1352dec8a784cd6d3594142d5f8dd9fabf38abced491103cd00830acfd4fe",
+      "@type": "mdg:Candidate",
+      "key": "jsonpath/watch/jsonpath.rfc9535-implementation/release%3A454287801/2.1.0/03d1352dec8a784cd6d3594142d5f8dd9fabf38abced491103cd00830acfd4fe",
+      "label": "Version 2.1.0",
+      "status": "reviewed",
+      "version": "2.1.0",
+      "date": "2026-11-22",
+      "url": "https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.1.0",
+      "reportedBy": "mdgr:source/jsonpath.rfc9535-python-runtimes.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "e9bc01d8b1dfc46a1d69a7457543dcd2679198a31089b6b89f13ea298c2830ac",
+      "matchHash": "03d1352dec8a784cd6d3594142d5f8dd9fabf38abced491103cd00830acfd4fe",
+      "captureId": "maintenance-2026-12-01-8b83b03eb7e2771b",
+      "hasReview": [
+        "mdgr:candidatereview/jsonpath.rfc9535-python-runtimes.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/markdown%2Fwatch%2Fmarkdown.markdown-it%2Fchangelog%253A15.0.0%253AAdded%253A237ba1922185b912fbaa5150%2F15.0.0%2Ffa78c801f54c6df68fc535e555e6992df1c9618dec4dbb523770885956fdab15",
+      "@type": "mdg:Candidate",
+      "key": "markdown/watch/markdown.markdown-it/changelog%3A15.0.0%3AAdded%3A237ba1922185b912fbaa5150/15.0.0/fa78c801f54c6df68fc535e555e6992df1c9618dec4dbb523770885956fdab15",
+      "label": "15.0.0 · Added",
+      "status": "reviewed",
+      "version": "15.0.0",
+      "date": "2026-07-30",
+      "url": "https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md#L54",
+      "reportedBy": "mdgr:source/markdown.reference-definition-tokens.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "015dd1d85af19892fa0440d6a8d51d903b118d50294a91d12e066c448e3f817f",
+      "matchHash": "fa78c801f54c6df68fc535e555e6992df1c9618dec4dbb523770885956fdab15",
+      "captureId": "maintenance-2026-12-01-8b83b03eb7e2771b",
+      "hasReview": [
+        "mdgr:candidatereview/markdown.reference-definition-tokens.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/r%2Fwatch%2Fr.official-releases%2Fr%253A4.6.2%2F4.6.2%2F1b82804b5ab2534b3c533e4cdb396122e5eb21c96e2a6a8f21b4bc4ba57f8ec1",
+      "@type": "mdg:Candidate",
+      "key": "r/watch/r.official-releases/r%3A4.6.2/4.6.2/1b82804b5ab2534b3c533e4cdb396122e5eb21c96e2a6a8f21b4bc4ba57f8ec1",
+      "label": "R 4.6.2",
+      "status": "reviewed",
+      "version": "4.6.2",
+      "date": "2026-10-29",
+      "url": "https://developer.r-project.org/",
+      "reportedBy": "mdgr:source/r.rhyper-large-populations.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "2fed6f685db31c92855ac422d1d7292d8beba6d5cb681aa2c3b1830bcd8e787a",
+      "matchHash": "1b82804b5ab2534b3c533e4cdb396122e5eb21c96e2a6a8f21b4bc4ba57f8ec1",
+      "captureId": "maintenance-2026-12-01-8b83b03eb7e2771b",
+      "hasReview": [
+        "mdgr:candidatereview/r.rhyper-large-populations.documented.source"
       ]
     },
     {
@@ -3162,6 +3700,17 @@
       "adoptedChange": "mdgr:change/android.compose.flexbox-line-item-cap"
     },
     {
+      "@id": "mdgr:candidatereview/curl.no-clobber-output-names.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "curl.no-clobber-output-names.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-01",
+      "reviewedGuide": "mdgr:guide/curl.no-clobber-output-names",
+      "verifiedBy": "mdgr:evidence/curl.no-clobber-output-names.documented.source",
+      "adoptedChange": "mdgr:change/curl.no-clobber-output-names.documented"
+    },
+    {
       "@id": "mdgr:candidatereview/go.waitgroup-go.behavior",
       "@type": "mdg:CandidateReview",
       "key": "go.waitgroup-go.behavior",
@@ -3171,6 +3720,72 @@
       "reviewedGuide": "mdgr:guide/go.waitgroup-go",
       "verifiedBy": "mdgr:evidence/go.waitgroup-go.behavior",
       "adoptedChange": "mdgr:change/go.waitgroup-go.detector"
+    },
+    {
+      "@id": "mdgr:candidatereview/javascript.deferred-module-evaluation.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "javascript.deferred-module-evaluation.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-01",
+      "reviewedGuide": "mdgr:guide/javascript.deferred-module-evaluation",
+      "verifiedBy": "mdgr:evidence/javascript.deferred-module-evaluation.documented.source",
+      "adoptedChange": "mdgr:change/javascript.deferred-module-evaluation.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/json-ld.local-context-loading.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "json-ld.local-context-loading.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-01",
+      "reviewedGuide": "mdgr:guide/json-ld.local-context-loading",
+      "verifiedBy": "mdgr:evidence/json-ld.local-context-loading.documented.source",
+      "adoptedChange": "mdgr:change/json-ld.local-context-loading.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/json-schema.validate-tuple-by-dialect.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "json-schema.validate-tuple-by-dialect.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-01",
+      "reviewedGuide": "mdgr:guide/json-schema.validate-tuple-by-dialect",
+      "verifiedBy": "mdgr:evidence/json-schema.validate-tuple-by-dialect.documented.source",
+      "adoptedChange": "mdgr:change/json-schema.validate-tuple-by-dialect.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/jsonpath.rfc9535-python-runtimes.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "jsonpath.rfc9535-python-runtimes.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-01",
+      "reviewedGuide": "mdgr:guide/jsonpath.rfc9535-python-runtimes",
+      "verifiedBy": "mdgr:evidence/jsonpath.rfc9535-python-runtimes.documented.source",
+      "adoptedChange": "mdgr:change/jsonpath.rfc9535-python-runtimes.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/markdown.reference-definition-tokens.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "markdown.reference-definition-tokens.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-01",
+      "reviewedGuide": "mdgr:guide/markdown.reference-definition-tokens",
+      "verifiedBy": "mdgr:evidence/markdown.reference-definition-tokens.documented.source",
+      "adoptedChange": "mdgr:change/markdown.reference-definition-tokens.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/r.rhyper-large-populations.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "r.rhyper-large-populations.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-01",
+      "reviewedGuide": "mdgr:guide/r.rhyper-large-populations",
+      "verifiedBy": "mdgr:evidence/r.rhyper-large-populations.documented.source",
+      "adoptedChange": "mdgr:change/r.rhyper-large-populations.documented"
     },
     {
       "@id": "mdgr:guide/acp.resume-retained-session",
@@ -3419,6 +4034,30 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/ci.same-repo-actions.hosted"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/curl.no-clobber-output-names",
+      "@type": "mdg:Guide",
+      "key": "curl.no-clobber-output-names",
+      "label": "Preserving existing downloads with curl --no-clobber",
+      "technology": "mdgr:technology/curl",
+      "guidePath": "catalog/curl/downloads/no-clobber-output-names",
+      "area": "downloads",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/curl.no-clobber-output-names.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/curl.no-clobber-output-names.documented.official-source",
+        "mdgr:source/curl.release-8230",
+        "mdgr:source/curl.no-clobber"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/curl.no-clobber-output-names.documented.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],
@@ -3698,6 +4337,101 @@
       "usesFixture": []
     },
     {
+      "@id": "mdgr:guide/javascript.deferred-module-evaluation",
+      "@type": "mdg:Guide",
+      "key": "javascript.deferred-module-evaluation",
+      "label": "Deferred module evaluation with JavaScript import defer",
+      "technology": "mdgr:technology/javascript",
+      "guidePath": "catalog/javascript/modules/deferred-module-evaluation",
+      "area": "modules",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/javascript.deferred-module-evaluation.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/javascript.deferred-module-evaluation.documented.official-source",
+        "mdgr:source/javascript.mdn-import-defer",
+        "mdgr:source/javascript.ecma-262"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/javascript.deferred-module-evaluation.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/json-ld.local-context-loading",
+      "@type": "mdg:Guide",
+      "key": "json-ld.local-context-loading",
+      "label": "Loading local JSON-LD contexts with PyLD",
+      "technology": "mdgr:technology/json-ld",
+      "guidePath": "catalog/json-ld/document-loading/local-context-loading",
+      "area": "document-loading",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/json-ld.local-context-loading.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/json-ld.local-context-loading.documented.official-source",
+        "mdgr:source/json-ld.pyld-330-changelog",
+        "mdgr:source/json-ld.w3c-processing"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/json-ld.local-context-loading.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/json-schema.validate-tuple-by-dialect",
+      "@type": "mdg:Guide",
+      "key": "json-schema.validate-tuple-by-dialect",
+      "label": "Validating JSON array tuples by JSON Schema dialect",
+      "technology": "mdgr:technology/json-schema",
+      "guidePath": "catalog/json-schema/validation/validate-tuple-by-dialect",
+      "area": "validation",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/json-schema.validate-tuple-by-dialect.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/json-schema.validate-tuple-by-dialect.documented.official-source",
+        "mdgr:source/json-schema.2020-12-release-notes",
+        "mdgr:source/json-schema.bowtie-report"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/json-schema.validate-tuple-by-dialect.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/jsonpath.rfc9535-python-runtimes",
+      "@type": "mdg:Guide",
+      "key": "jsonpath.rfc9535-python-runtimes",
+      "label": "Running RFC 9535 JSONPath queries on Python runtimes",
+      "technology": "mdgr:technology/jsonpath",
+      "guidePath": "catalog/jsonpath/queries/rfc9535-python-runtimes",
+      "area": "queries",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/jsonpath.rfc9535-python-runtimes.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/jsonpath.rfc9535-python-runtimes.documented.official-source",
+        "mdgr:source/jsonpath.rfc9535"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/jsonpath.rfc9535-python-runtimes.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/kotlin.make-public-api-explicit",
       "@type": "mdg:Guide",
       "key": "kotlin.make-public-api-explicit",
@@ -3717,6 +4451,30 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/kotlin.make-public-api-explicit.behavior"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/markdown.reference-definition-tokens",
+      "@type": "mdg:Guide",
+      "key": "markdown.reference-definition-tokens",
+      "label": "Inspecting link reference definitions with markdown-it",
+      "technology": "mdgr:technology/markdown",
+      "guidePath": "catalog/markdown/parsing/reference-definition-tokens",
+      "area": "parsing",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/markdown.reference-definition-tokens.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/markdown.reference-definition-tokens.documented.official-source",
+        "mdgr:source/markdown.markdown-it-1500",
+        "mdgr:source/markdown.commonmark-link-references"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/markdown.reference-definition-tokens.documented.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],
@@ -3972,6 +4730,30 @@
       "usesFixture": [
         "mdgr:fixture/examples%2Fpython%2Fverify-asyncio-timeout.py"
       ]
+    },
+    {
+      "@id": "mdgr:guide/r.rhyper-large-populations",
+      "@type": "mdg:Guide",
+      "key": "r.rhyper-large-populations",
+      "label": "Sampling large populations with R rhyper",
+      "technology": "mdgr:technology/r",
+      "guidePath": "catalog/r/statistics/rhyper-large-populations",
+      "area": "statistics",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/r.rhyper-large-populations.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/r.rhyper-large-populations.documented.official-source",
+        "mdgr:source/r.news-462",
+        "mdgr:source/r.stats-hypergeometric"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/r.rhyper-large-populations.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
     },
     {
       "@id": "mdgr:guide/sqlite.alter-not-null",

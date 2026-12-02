@@ -1,8 +1,8 @@
 # modern-dev-guidance
 
-Este catálogo de código abierto reúne documentación para modernizar código existente o nuevo. Cubre cambios en plataformas, herramientas y APIs de desarrollo. Cada guía enlaza fuentes oficiales y registra qué cambió, cuándo, en qué versiones y entornos aplica, y qué se observó en los ejemplos del catálogo.
+Este catálogo y skill de código abierto ayudan a personas y agentes de programación como Codex y Claude Code a modernizar código existente y escribir código nuevo con APIs actuales. Cada guía enlaza fuentes oficiales y registra qué cambió, en qué versiones y entornos aplica y cómo verificarlo.
 
-[Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill de Codex](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.16/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
+[Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill para Codex o Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.17/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
 
 ## Sobre el autor
 
@@ -18,7 +18,7 @@ El objetivo es ayudar a personas y agentes de programación a modernizar código
 
 ## Instalar y usar en Codex
 
-1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.16).
+1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.17).
 2. Extraé la carpeta completa en `.agents/skills/` en la raíz de tu proyecto. El archivo de entrada queda en `.agents/skills/modern-dev-guidance/SKILL.md`. Para usarla en todos tus proyectos locales, extraela en `~/.agents/skills/`.
 3. Abrí el proyecto en Codex y mencioná `$modern-dev-guidance` en la consulta. En la CLI o la extensión del IDE también podés seleccionarla con `/skills` o desde el selector `$`. Si no aparece, reiniciá Codex. [Documentación oficial de OpenAI](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
@@ -27,7 +27,17 @@ $modern-dev-guidance ¿Desde qué versión de Go existe slices.Backward?
 Explicá qué pasa con los índices originales y citá las fuentes oficiales.
 ```
 
-El ZIP incluye el catálogo y el script de consulta local. Ese script usa Node.js 22 o posterior. El catálogo y la skill son gratuitos bajo la licencia Apache-2.0. El uso de Codex se rige por el acceso y los límites de tu cuenta.
+El ZIP incluye el catálogo y el script de consulta local, que usa Node.js 22 o posterior.
+
+## Instalar y usar en Claude Code
+
+Extraé la carpeta completa `modern-dev-guidance` del mismo ZIP en `.claude/skills/` en tu proyecto, o en `~/.claude/skills/` para uso personal. Abrí Claude Code y usá `/modern-dev-guidance` con tu consulta. [Documentación de skills de Claude Code](https://code.claude.com/docs/en/skills)
+
+```text
+/modern-dev-guidance ¿Qué cambió en curl 8.23.0 cuando --no-clobber encuentra un archivo de salida que ya existe?
+```
+
+El catálogo y la skill son gratuitos bajo la licencia Apache-2.0. El uso de cada agente se rige por el acceso y los límites de tu cuenta.
 
 ## Colaborá con el catálogo
 
