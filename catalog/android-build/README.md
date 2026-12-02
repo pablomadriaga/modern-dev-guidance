@@ -7,5 +7,6 @@ The [WorkManager manifest observations](../android-jetpack/background-work/workm
 ## Browse by area
 
 - [Android SDK, Gradle and plugin alignment](toolchain/README.md)
+- [Android Emulator testing and snapshots](emulator/README.md)
 
 [Catalog home](../README.md)

@@ -515,5 +515,27 @@
         "state": "keep Add and Done with the existing Wait"
       }
     ]
+  },
+  {
+    "id": "android.emulator-cold-boot.versions",
+    "technology": "android-build",
+    "as_of": "2026-12-01",
+    "source_ids": [
+      "android.emulator-releases",
+      "android.emulator-snapshots",
+      "android.emulator-commandline"
+    ],
+    "versions": [
+      {
+        "line": "37.3.10",
+        "state": "stable_release",
+        "notes": "Google labels this release stable. It includes fixes for Windows hybrid Intel headless cold boot, selected Quick Boot restore failures and named snapshot saving."
+      },
+      {
+        "line": "36.5.10",
+        "state": "observed_comparator",
+        "notes": "The older stable release is a comparator for the recorded cold-boot measurements. It already supports -no-snapshot."
+      }
+    ]
   }
 ]

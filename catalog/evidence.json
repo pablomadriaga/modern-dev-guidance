@@ -870,5 +870,66 @@
       "source_sha256": "a4c56ba584ac26614537ac40bf07aa638314decdacf32ea96acb60dbfe57393e",
       "match_sha256": "e5e5a3d801840ccfd4dba2952d6922ed27c72335f0355c9147ce3f563c616958"
     }
+  },
+  {
+    "id": "android-build.emulator-cold-boot.release-note",
+    "guide_id": "android-build.emulator-cold-boot",
+    "kind": "source",
+    "status": "passed",
+    "observed_on": "2026-12-01",
+    "environment": {
+      "android.emulator": "37.3.10",
+      "channel": "stable"
+    },
+    "result": "Google documents specific fixes for headless cold boot on Windows with hybrid Intel CPUs and for Quick Boot migration from 37.2 to 37.3 and texture restoration on Windows at API 37.1.",
+    "review": {
+      "candidate_key": "android-build/watch/android.emulator-releases/section%3A37-3-10/37.3.10/b545e021b7885a8a1eb400a792cf6eef44b6146bb9ffcfc1bb5905b490271618",
+      "candidate_label": "37.3.10 Stable (Nov 19, 2026)",
+      "event_id": "android.emulator-37-3-10.boot-snapshot-fixes",
+      "source_id": "android.emulator-releases",
+      "source_anchor": "37-3-10",
+      "capture_id": "maintenance-2026-12-01-a346402da2b9a7dd",
+      "captured_on": "2026-12-01",
+      "found_on": "2026-12-01",
+      "source_sha256": "a720a6748955ebf54466b37ea423c4683c7297d26f7af4339d680334a10ed018",
+      "match_sha256": "b545e021b7885a8a1eb400a792cf6eef44b6146bb9ffcfc1bb5905b490271618"
+    }
+  },
+  {
+    "id": "android-build.emulator-cold-boot.benchmark",
+    "guide_id": "android-build.emulator-cold-boot",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-12-01",
+    "environment": {
+      "os": "Windows x64",
+      "acceleration": "WHPX",
+      "mode": "headless",
+      "guest": "AOSP ATD x86_64, Android 17 / API 37",
+      "guest_ram_mib": 4096,
+      "guest_vcpus": 2,
+      "emulator_versions": [
+        "36.5.10",
+        "37.3.10"
+      ]
+    },
+    "fixture": "examples/android/emulator-cold-boot/verify.mjs",
+    "command": "node examples/android/emulator-cold-boot/verify.mjs",
+    "result": "Two cold boots per version on the same host and system image reached sys.boot_completed=1. Mean times were 36.578 s (36.5.10) and 34.807 s (37.3.10). The new release had the fastest and slowest measurements. All accepted runs recorded zero snapshot files. The command replays the captured observations offline."
+  },
+  {
+    "id": "android-build.emulator-cold-boot.restore-and-host-specific",
+    "guide_id": "android-build.emulator-cold-boot",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "os": "Windows",
+      "checks": [
+        "Intel hybrid headless latency regression",
+        "37.2 snapshot on 37.3",
+        "API 37.1 texture restore"
+      ]
+    },
+    "result": "The release-specific regressions and the Android Studio snapshot settings were not exercised by the cold-boot benchmark."
   }
 ]

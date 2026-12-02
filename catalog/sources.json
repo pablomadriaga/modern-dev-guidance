@@ -158,5 +158,8 @@
   {"id":"build-release.shared-build-test-presets.source-4","owner":"CMake project","scope":"CMake shared and user preset files","url":"https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html#introduction"},
   {"id":"build-release.shared-build-test-presets.source-5","owner":"CMake project","scope":"Kitware announcement for CMake 3.20.0","url":"https://www.kitware.com/cmake-3-20-0-available-for-download/"},
   {"id":"android.target-37","owner":"Android team","scope":"Android 17 behavior changes for apps targeting API 37","url":"https://developer.android.com/about/versions/17/behavior-changes-17"},
-  {"id":"android.large-screen-37","owner":"Android team","scope":"Orientation, resizability, scope and exceptions","url":"https://developer.android.com/about/versions/17/changes/ff-restrictions-ignored"}
+  {"id":"android.large-screen-37","owner":"Android team","scope":"Orientation, resizability, scope and exceptions","url":"https://developer.android.com/about/versions/17/changes/ff-restrictions-ignored"},
+  {"id":"android.emulator-releases","owner":"Google Android","scope":"Android Emulator stable versions, effective dates and release changes","url":"https://developer.android.com/studio/releases/emulator"},
+  {"id":"android.emulator-snapshots","owner":"Google Android","scope":"Quick Boot, snapshot compatibility and Android Studio controls","url":"https://developer.android.com/studio/run/emulator-snapshots"},
+  {"id":"android.emulator-commandline","owner":"Google Android","scope":"Android Emulator command-line flags and virtual device storage","url":"https://developer.android.com/studio/run/emulator-commandline#common"}
 ]
