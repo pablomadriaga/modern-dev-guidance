@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "catalog_version": "0.1.0-alpha.16",
+  "catalog_version": "0.1.0-alpha.17",
   "source_as_of": "2026-12-01",
   "as_of": "2026-12-01",
   "window": {
@@ -149,6 +149,19 @@
       "support_policy": "Managed service rollout, runner software and deployed image have separate lifecycles."
     },
     {
+      "id": "curl",
+      "name": "curl and libcurl",
+      "dimensions": [
+        "curl.cli"
+      ],
+      "support_policy": "Use curl --version for the executable in use; distribution builds can have independent patch and TLS-library versions.",
+      "source_ids": [
+        "curl.no-clobber-output-names.documented.official-source",
+        "curl.release-8230",
+        "curl.no-clobber"
+      ]
+    },
+    {
       "id": "express",
       "name": "Express",
       "dimensions": [
@@ -258,6 +271,57 @@
       "support_policy": "Track the upstream feature line and the distribution's support lifecycle separately. Check the deployed JDK and the compiled release target."
     },
     {
+      "id": "javascript",
+      "name": "JavaScript and ECMAScript",
+      "dimensions": [
+        "javascript.import-defer"
+      ],
+      "support_policy": "Record engine and toolchain support separately from the ECMAScript edition and the compatibility dataset version.",
+      "source_ids": [
+        "javascript.deferred-module-evaluation.documented.official-source",
+        "javascript.mdn-import-defer",
+        "javascript.ecma-262"
+      ]
+    },
+    {
+      "id": "json-ld",
+      "name": "JSON-LD",
+      "dimensions": [
+        "json-ld.pyld"
+      ],
+      "support_policy": "Track the JSON-LD specification, exact processor release and document-loader policy separately.",
+      "source_ids": [
+        "json-ld.local-context-loading.documented.official-source",
+        "json-ld.pyld-330-changelog",
+        "json-ld.w3c-processing"
+      ]
+    },
+    {
+      "id": "json-schema",
+      "name": "JSON Schema",
+      "dimensions": [
+        "json-schema.dialect"
+      ],
+      "support_policy": "Record the declared $schema dialect and validator version separately from publication status of the IETF work.",
+      "source_ids": [
+        "json-schema.validate-tuple-by-dialect.documented.official-source",
+        "json-schema.2020-12-release-notes",
+        "json-schema.bowtie-report"
+      ]
+    },
+    {
+      "id": "jsonpath",
+      "name": "JSONPath",
+      "dimensions": [
+        "jsonpath.python-package"
+      ],
+      "support_policy": "Compare RFC syntax, library release and interpreter implementation/version independently.",
+      "source_ids": [
+        "jsonpath.rfc9535-python-runtimes.documented.official-source",
+        "jsonpath.rfc9535"
+      ]
+    },
+    {
       "id": "kotlin",
       "name": "Kotlin",
       "dimensions": [
@@ -276,6 +340,19 @@
         "kotlin.make-public-api-explicit.source-4"
       ],
       "support_policy": "Track JetBrains release channels, and check the compiler, language and API settings, JVM target and compatible Gradle or AGP versions."
+    },
+    {
+      "id": "markdown",
+      "name": "Markdown",
+      "dimensions": [
+        "markdown.markdown-it"
+      ],
+      "support_policy": "Track CommonMark syntax and renderer behavior independently; resolve the installed renderer and its options.",
+      "source_ids": [
+        "markdown.reference-definition-tokens.documented.official-source",
+        "markdown.markdown-it-1500",
+        "markdown.commonmark-link-references"
+      ]
     },
     {
       "id": "mcp",
@@ -362,6 +439,19 @@
         "python.asyncio-timeouts"
       ],
       "support_policy": "Keep the CPython support stage separate from the minimum language version and verify implementation or distribution differences."
+    },
+    {
+      "id": "r",
+      "name": "R",
+      "dimensions": [
+        "r.runtime"
+      ],
+      "support_policy": "Use the R Project release and NEWS for the installed R build and check distribution backports separately.",
+      "source_ids": [
+        "r.rhyper-large-populations.documented.official-source",
+        "r.news-462",
+        "r.stats-hypergeometric"
+      ]
     },
     {
       "id": "sqlite",
@@ -715,6 +805,24 @@
       "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/blob/main/CHANGELOG.md"
     },
     {
+      "id": "curl.no-clobber",
+      "owner": "curl project",
+      "scope": "--no-clobber contract and incompatibility with --continue-at",
+      "url": "https://curl.se/docs/manpage.html#--no-clobber"
+    },
+    {
+      "id": "curl.no-clobber-output-names.documented.official-source",
+      "owner": "curl.se",
+      "scope": "curl 8.23.0",
+      "url": "https://curl.se/changes.html"
+    },
+    {
+      "id": "curl.release-8230",
+      "owner": "curl project",
+      "scope": "curl 8.23.0 release and output collision changes",
+      "url": "https://curl.se/ch/8.23.0.html"
+    },
+    {
       "id": "express.community",
       "owner": "Express project",
       "scope": "Public Express Technical Committee membership and community governance",
@@ -943,6 +1051,72 @@
       "url": "https://www.oracle.com/java/technologies/java-se-support-roadmap.html"
     },
     {
+      "id": "javascript.deferred-module-evaluation.documented.official-source",
+      "owner": "github.com",
+      "scope": "v8.1.1",
+      "url": "https://github.com/mdn/browser-compat-data/releases/tag/v8.1.1"
+    },
+    {
+      "id": "javascript.ecma-262",
+      "owner": "Ecma International",
+      "scope": "Published editions of the ECMAScript language specification",
+      "url": "https://ecma-international.org/publications-and-standards/standards/ecma-262/"
+    },
+    {
+      "id": "javascript.mdn-import-defer",
+      "owner": "Mozilla",
+      "scope": "Declaration semantics and browser compatibility",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import/defer"
+    },
+    {
+      "id": "json-ld.local-context-loading.documented.official-source",
+      "owner": "github.com",
+      "scope": "v3.3.0",
+      "url": "https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0"
+    },
+    {
+      "id": "json-ld.pyld-330-changelog",
+      "owner": "Digital Bazaar / PyLD",
+      "scope": "Versioned PyLD changelog and documented local file loader",
+      "url": "https://github.com/digitalbazaar/pyld/blob/v3.3.0/CHANGELOG.md"
+    },
+    {
+      "id": "json-ld.w3c-processing",
+      "owner": "W3C",
+      "scope": "JSON-LD 1.1 processing algorithms and API",
+      "url": "https://www.w3.org/TR/json-ld11-api/"
+    },
+    {
+      "id": "json-schema.2020-12-release-notes",
+      "owner": "JSON Schema project",
+      "scope": "Draft 2020-12 release notes and tuple keyword migration",
+      "url": "https://json-schema.org/draft/2020-12/release-notes"
+    },
+    {
+      "id": "json-schema.bowtie-report",
+      "owner": "Bowtie project",
+      "scope": "Compatibility by JSON Schema dialect, implementation and version",
+      "url": "https://bowtie.report/"
+    },
+    {
+      "id": "json-schema.validate-tuple-by-dialect.documented.official-source",
+      "owner": "datatracker.ietf.org",
+      "scope": "draft-ietf-jsonschema-json-schema-04",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04"
+    },
+    {
+      "id": "jsonpath.rfc9535",
+      "owner": "IETF",
+      "scope": "Standards-track JSONPath syntax and semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9535.html"
+    },
+    {
+      "id": "jsonpath.rfc9535-python-runtimes.documented.official-source",
+      "owner": "github.com",
+      "scope": "Version 2.1.0",
+      "url": "https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.1.0"
+    },
+    {
       "id": "kotlin.gradle-compatibility",
       "owner": "JetBrains",
       "scope": "Kotlin Gradle plugin, toolchains and supported Gradle and AGP versions",
@@ -971,6 +1145,24 @@
       "owner": "JetBrains",
       "scope": "Kotlin Gradle project compatibility",
       "url": "https://kotlinlang.org/docs/gradle-configure-project.html"
+    },
+    {
+      "id": "markdown.commonmark-link-references",
+      "owner": "CommonMark project",
+      "scope": "Link reference definition syntax and examples",
+      "url": "https://spec.commonmark.org/0.31.2/#link-reference-definitions"
+    },
+    {
+      "id": "markdown.markdown-it-1500",
+      "owner": "markdown-it project",
+      "scope": "Versioned changelog for reference_definition tokens",
+      "url": "https://github.com/markdown-it/markdown-it/blob/15.0.0/CHANGELOG.md"
+    },
+    {
+      "id": "markdown.reference-definition-tokens.documented.official-source",
+      "owner": "raw.githubusercontent.com",
+      "scope": "15.0.0 · Added",
+      "url": "https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md"
     },
     {
       "id": "mcp.negotiate-protocol-era.source-1",
@@ -1236,6 +1428,24 @@
       "owner": "CPython core developers",
       "scope": "Branch phases, release schedules and release managers",
       "url": "https://devguide.python.org/versions/"
+    },
+    {
+      "id": "r.news-462",
+      "owner": "R Project",
+      "scope": "R 4.6.2 changes and large-population fix",
+      "url": "https://cran.r-project.org/bin/windows/base/NEWS.R-4.6.2.html"
+    },
+    {
+      "id": "r.rhyper-large-populations.documented.official-source",
+      "owner": "developer.r-project.org",
+      "scope": "R 4.6.2",
+      "url": "https://developer.r-project.org/"
+    },
+    {
+      "id": "r.stats-hypergeometric",
+      "owner": "R Project",
+      "scope": "Hypergeometric distribution arguments and constraints",
+      "url": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Hypergeometric.html"
     },
     {
       "id": "sqlite.alter-table",
@@ -1578,6 +1788,18 @@
       ]
     },
     {
+      "id": "curl.no-clobber-output-names.documented",
+      "kind": "behavior_changed",
+      "summary": "curl 8.23.0 changed the collision suffix to precede the extension when --no-clobber writes to an occupied filename.",
+      "technology": "curl",
+      "date": "2026-10-14",
+      "found_on": "2026-12-01",
+      "version": "8.23.0",
+      "source_ids": [
+        "curl.no-clobber-output-names.documented.official-source"
+      ]
+    },
+    {
       "id": "express.named-wildcards.5-0",
       "technology": "express",
       "kind": "compatibility_changed",
@@ -1745,6 +1967,54 @@
       ]
     },
     {
+      "id": "javascript.deferred-module-evaluation.documented",
+      "kind": "source_observed",
+      "summary": "MDN Browser Compat Data 8.1.1 records compatibility for the experimental JavaScript import defer declaration.",
+      "technology": "javascript",
+      "date": "2026-09-10",
+      "found_on": "2026-12-01",
+      "version": "8.1.1",
+      "source_ids": [
+        "javascript.deferred-module-evaluation.documented.official-source"
+      ]
+    },
+    {
+      "id": "json-ld.local-context-loading.documented",
+      "kind": "introduced",
+      "summary": "PyLD 3.3.0 adds FileDocumentLoader for local file URLs with optional root confinement.",
+      "technology": "json-ld",
+      "date": "2026-09-02",
+      "found_on": "2026-12-01",
+      "version": "3.3.0",
+      "source_ids": [
+        "json-ld.local-context-loading.documented.official-source"
+      ]
+    },
+    {
+      "id": "json-schema.validate-tuple-by-dialect.documented",
+      "kind": "source_observed",
+      "summary": "IETF JSON Schema revision -04 is an Internet-Draft. Validator compatibility for deployed dialects is documented separately.",
+      "technology": "json-schema",
+      "date": "2026-10-14",
+      "found_on": "2026-12-01",
+      "version": "04",
+      "source_ids": [
+        "json-schema.validate-tuple-by-dialect.documented.official-source"
+      ]
+    },
+    {
+      "id": "jsonpath.rfc9535-python-runtimes.documented",
+      "kind": "compatibility_changed",
+      "summary": "The jsonpath-rfc9535 Python implementation added support for PyPy 3.12 in release 2.1.0.",
+      "technology": "jsonpath",
+      "date": "2026-11-22",
+      "found_on": "2026-12-01",
+      "version": "2.1.0",
+      "source_ids": [
+        "jsonpath.rfc9535-python-runtimes.documented.official-source"
+      ]
+    },
+    {
       "id": "kotlin.make-public-api-explicit.availability",
       "technology": "kotlin",
       "kind": "available_on_target",
@@ -1757,6 +2027,18 @@
         "kotlin.make-public-api-explicit.source-2",
         "kotlin.make-public-api-explicit.source-3",
         "kotlin.make-public-api-explicit.source-4"
+      ]
+    },
+    {
+      "id": "markdown.reference-definition-tokens.documented",
+      "kind": "introduced",
+      "summary": "markdown-it 15.0.0 added reference_definition tokens and retains the prior default of stripping them.",
+      "technology": "markdown",
+      "date": "2026-07-30",
+      "found_on": "2026-12-01",
+      "version": "15.0.0",
+      "source_ids": [
+        "markdown.reference-definition-tokens.documented.official-source"
       ]
     },
     {
@@ -1946,6 +2228,18 @@
       "source_ids": [
         "python.release-311",
         "python.asyncio-timeouts"
+      ]
+    },
+    {
+      "id": "r.rhyper-large-populations.documented",
+      "kind": "behavior_corrected",
+      "summary": "R 4.6.2 routes hypergeometric random draws with m + n above .Machine$integer.max through the large-population path to avoid integer overflow.",
+      "technology": "r",
+      "date": "2026-10-29",
+      "found_on": "2026-12-01",
+      "version": "4.6.2",
+      "source_ids": [
+        "r.rhyper-large-populations.documented.official-source"
       ]
     },
     {
@@ -2232,6 +2526,26 @@
       ]
     },
     {
+      "id": "curl.no-clobber-output-names.support",
+      "technology": "curl",
+      "as_of": "2026-12-01",
+      "source_ids": [
+        "curl.no-clobber-output-names.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "curl 7.83.0",
+          "state": "option_added",
+          "notes": "First upstream release with --no-clobber."
+        },
+        {
+          "line": "curl 8.23.0",
+          "state": "behavior_changed",
+          "notes": "Changes the extension-aware name used for collision handling."
+        }
+      ]
+    },
+    {
       "id": "express.support",
       "technology": "express",
       "as_of": "2026-11-27",
@@ -2373,6 +2687,81 @@
       ]
     },
     {
+      "id": "javascript.deferred-module-evaluation.support",
+      "technology": "javascript",
+      "as_of": "2026-12-01",
+      "source_ids": [
+        "javascript.deferred-module-evaluation.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "MDN Browser Compat Data 8.1.1",
+          "state": "compatibility_data",
+          "notes": "Use actual engine compatibility; 8.1.1 is the dataset version."
+        }
+      ]
+    },
+    {
+      "id": "json-ld.local-context-loading.support",
+      "technology": "json-ld",
+      "as_of": "2026-12-01",
+      "source_ids": [
+        "json-ld.local-context-loading.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "PyLD 3.3.0",
+          "state": "released",
+          "notes": "The loader is part of PyLD. The document loading algorithm comes from JSON-LD 1.1."
+        }
+      ]
+    },
+    {
+      "id": "json-schema.validate-tuple-by-dialect.support",
+      "technology": "json-schema",
+      "as_of": "2026-12-01",
+      "source_ids": [
+        "json-schema.validate-tuple-by-dialect.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "Draft 2020-12",
+          "state": "published_dialect",
+          "notes": "Use prefixItems for position-specific schemas, with items governing the remaining entries."
+        },
+        {
+          "line": "Draft 7",
+          "state": "published_dialect",
+          "notes": "Tuple validation uses the array form of items, with additionalItems for remaining entries."
+        },
+        {
+          "line": "IETF revision -04",
+          "state": "internet_draft",
+          "notes": "A working draft with separate implementation evidence."
+        }
+      ]
+    },
+    {
+      "id": "jsonpath.rfc9535-python-runtimes.support",
+      "technology": "jsonpath",
+      "as_of": "2026-12-01",
+      "source_ids": [
+        "jsonpath.rfc9535-python-runtimes.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "RFC 9535",
+          "state": "published_standard",
+          "notes": "Defines syntax independent of the Python runtime."
+        },
+        {
+          "line": "jsonpath-rfc9535 2.1.0",
+          "state": "released",
+          "notes": "Documents PyPy 3.12 support."
+        }
+      ]
+    },
+    {
       "id": "kotlin.make-public-api-explicit.compatibility",
       "technology": "kotlin",
       "as_of": "2026-11-29",
@@ -2387,6 +2776,21 @@
           "line": "1.4.0",
           "state": "documented_compatibility",
           "notes": "Explicit API mode applies to production sources and excludes some declarations, including overrides and primary constructors."
+        }
+      ]
+    },
+    {
+      "id": "markdown.reference-definition-tokens.support",
+      "technology": "markdown",
+      "as_of": "2026-12-01",
+      "source_ids": [
+        "markdown.reference-definition-tokens.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "markdown-it 15.0.0",
+          "state": "released",
+          "notes": "Version refers to markdown-it rather than the CommonMark specification."
         }
       ]
     },
@@ -2495,6 +2899,21 @@
         {
           "line": "3.13, 3.12, 3.11",
           "state": "security"
+        }
+      ]
+    },
+    {
+      "id": "r.rhyper-large-populations.support",
+      "technology": "r",
+      "as_of": "2026-12-01",
+      "source_ids": [
+        "r.rhyper-large-populations.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "R 4.6.2",
+          "state": "released",
+          "notes": "The R Project NEWS associates the correction with this release."
         }
       ]
     },
@@ -3357,6 +3776,27 @@
       "result": "The snapshot includes the documented reference rules. Hosted workflow resolution and checkout behavior were outside the recorded evidence."
     },
     {
+      "id": "curl.no-clobber-output-names.documented.source",
+      "observed_on": "2026-12-01",
+      "guide_id": "curl.no-clobber-output-names",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 8.23.0.",
+      "review": {
+        "candidate_key": "curl/watch/curl.official-changes/curl%3A8.23.0/8.23.0/7839a40e34a41b3df5c14a25d425fb76aca6161cb1aae23e4d02a30b7e15e334",
+        "candidate_label": "curl 8.23.0",
+        "event_id": "curl.no-clobber-output-names.documented",
+        "source_id": "curl.no-clobber-output-names.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-8b83b03eb7e2771b",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "7114062135a7eb9f3194a9c512d508016a8f1fbbfdaab00f1643de2107a3ba4a",
+        "match_sha256": "7839a40e34a41b3df5c14a25d425fb76aca6161cb1aae23e4d02a30b7e15e334"
+      }
+    },
+    {
       "id": "express.named-route-wildcards.matrix",
       "guide_id": "express.named-route-wildcards",
       "kind": "behavior",
@@ -3600,6 +4040,90 @@
       "result": "The scope of the historical runtime observation is recorded separately. It does not generalize to project-specific resource ownership or errors."
     },
     {
+      "id": "javascript.deferred-module-evaluation.documented.source",
+      "observed_on": "2026-12-01",
+      "guide_id": "javascript.deferred-module-evaluation",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 8.1.1.",
+      "review": {
+        "candidate_key": "javascript/watch/javascript.browser-compat-data/release%3A386429544/8.1.1/48188d1b883bc1211d0a0a75ccdaa2b9c2a3c58c4d782529d6fd514a641ca7e8",
+        "candidate_label": "v8.1.1",
+        "event_id": "javascript.deferred-module-evaluation.documented",
+        "source_id": "javascript.deferred-module-evaluation.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-8b83b03eb7e2771b",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "c2207b66f9f6400a0b488993c5b44a6956f9fe6a3a982fac95f2341e30417202",
+        "match_sha256": "48188d1b883bc1211d0a0a75ccdaa2b9c2a3c58c4d782529d6fd514a641ca7e8"
+      }
+    },
+    {
+      "id": "json-ld.local-context-loading.documented.source",
+      "observed_on": "2026-12-01",
+      "guide_id": "json-ld.local-context-loading",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 3.3.0.",
+      "review": {
+        "candidate_key": "json-ld/watch/json-ld.pyld-releases/release%3A381034984/3.3.0/8b94f38f6160e74b6ce218250f2345811e50391b1afde7a0c590fefdb04040e8",
+        "candidate_label": "v3.3.0",
+        "event_id": "json-ld.local-context-loading.documented",
+        "source_id": "json-ld.local-context-loading.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-8b83b03eb7e2771b",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
+        "match_sha256": "8b94f38f6160e74b6ce218250f2345811e50391b1afde7a0c590fefdb04040e8"
+      }
+    },
+    {
+      "id": "json-schema.validate-tuple-by-dialect.documented.source",
+      "observed_on": "2026-12-01",
+      "guide_id": "json-schema.validate-tuple-by-dialect",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 04.",
+      "review": {
+        "candidate_key": "json-schema/watch/json-schema.ietf-revisions/ietf%3Adraft-ietf-jsonschema-json-schema-04/04/0d8853a4199d6b7ed0d306885b728ae8b8759f3d517a36c4fc4dd3926b177816",
+        "candidate_label": "draft-ietf-jsonschema-json-schema-04",
+        "event_id": "json-schema.validate-tuple-by-dialect.documented",
+        "source_id": "json-schema.validate-tuple-by-dialect.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-8b83b03eb7e2771b",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "4e4e7f26d8a7221824c0170bd8b8cb5edeffd5606fbe1e26b3046cc6fa29a1c4",
+        "match_sha256": "0d8853a4199d6b7ed0d306885b728ae8b8759f3d517a36c4fc4dd3926b177816"
+      }
+    },
+    {
+      "id": "jsonpath.rfc9535-python-runtimes.documented.source",
+      "observed_on": "2026-12-01",
+      "guide_id": "jsonpath.rfc9535-python-runtimes",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 2.1.0.",
+      "review": {
+        "candidate_key": "jsonpath/watch/jsonpath.rfc9535-implementation/release%3A454287801/2.1.0/03d1352dec8a784cd6d3594142d5f8dd9fabf38abced491103cd00830acfd4fe",
+        "candidate_label": "Version 2.1.0",
+        "event_id": "jsonpath.rfc9535-python-runtimes.documented",
+        "source_id": "jsonpath.rfc9535-python-runtimes.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-8b83b03eb7e2771b",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "e9bc01d8b1dfc46a1d69a7457543dcd2679198a31089b6b89f13ea298c2830ac",
+        "match_sha256": "03d1352dec8a784cd6d3594142d5f8dd9fabf38abced491103cd00830acfd4fe"
+      }
+    },
+    {
       "id": "kotlin.make-public-api-explicit.behavior",
       "guide_id": "kotlin.make-public-api-explicit",
       "kind": "behavior",
@@ -3608,6 +4132,27 @@
         "scope": "No runtime observation in the catalog snapshot"
       },
       "result": "The guide records official compiler behavior. The snapshot has no project-specific binary compatibility observation."
+    },
+    {
+      "id": "markdown.reference-definition-tokens.documented.source",
+      "observed_on": "2026-12-01",
+      "guide_id": "markdown.reference-definition-tokens",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 15.0.0.",
+      "review": {
+        "candidate_key": "markdown/watch/markdown.markdown-it/changelog%3A15.0.0%3AAdded%3A237ba1922185b912fbaa5150/15.0.0/fa78c801f54c6df68fc535e555e6992df1c9618dec4dbb523770885956fdab15",
+        "candidate_label": "15.0.0 · Added",
+        "event_id": "markdown.reference-definition-tokens.documented",
+        "source_id": "markdown.reference-definition-tokens.documented.official-source",
+        "source_anchor": "L54",
+        "capture_id": "maintenance-2026-12-01-8b83b03eb7e2771b",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "015dd1d85af19892fa0440d6a8d51d903b118d50294a91d12e066c448e3f817f",
+        "match_sha256": "fa78c801f54c6df68fc535e555e6992df1c9618dec4dbb523770885956fdab15"
+      }
     },
     {
       "id": "mcp.negotiate-protocol-era.behavior",
@@ -3861,6 +4406,27 @@
       "result": "A two-phase operation succeeds. A shared deadline expires in the second phase and runs cleanup. External cancellation propagates and also runs cleanup."
     },
     {
+      "id": "r.rhyper-large-populations.documented.source",
+      "observed_on": "2026-12-01",
+      "guide_id": "r.rhyper-large-populations",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 4.6.2.",
+      "review": {
+        "candidate_key": "r/watch/r.official-releases/r%3A4.6.2/4.6.2/1b82804b5ab2534b3c533e4cdb396122e5eb21c96e2a6a8f21b4bc4ba57f8ec1",
+        "candidate_label": "R 4.6.2",
+        "event_id": "r.rhyper-large-populations.documented",
+        "source_id": "r.rhyper-large-populations.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-8b83b03eb7e2771b",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "2fed6f685db31c92855ac422d1d7292d8beba6d5cb681aa2c3b1830bcd8e787a",
+        "match_sha256": "1b82804b5ab2534b3c533e4cdb396122e5eb21c96e2a6a8f21b4bc4ba57f8ec1"
+      }
+    },
+    {
       "id": "sqlite.foreign-keys.python",
       "guide_id": "sqlite.enforce-foreign-keys",
       "kind": "behavior",
@@ -4031,6 +4597,13 @@
       "body": "# Workflow dependencies\n\n## Guides\n\n- [Commit-relative action references in GitHub Actions](same-repo-actions/guide.md). A `$/` reference follows the containing workflow's repository and revision. A `./` reference resolves against the runner workspace.\n\n[Browse the technology](../README.md)\n"
     },
     {
+      "technology": "curl",
+      "id": "downloads",
+      "title": "Downloads",
+      "path": "catalog/curl/downloads/README.md",
+      "body": "# Downloads\n\n## Find a task\n\n- [Preserving existing downloads with curl --no-clobber](no-clobber-output-names/guide.md)\n"
+    },
+    {
       "technology": "express",
       "id": "routing",
       "title": "Routing and migration",
@@ -4087,11 +4660,46 @@
       "body": "# Resource lifetime and ownership\n\n## Guides\n\n- [Java try-with-resources and close exceptions](close-owned-resources/guide.md). The Java language defines automatic closure order and how secondary exceptions are exposed.\n\n[Browse the technology](../README.md)\n"
     },
     {
+      "technology": "javascript",
+      "id": "modules",
+      "title": "Modules",
+      "path": "catalog/javascript/modules/README.md",
+      "body": "# Modules\n\n## Find a task\n\n- [Deferred module evaluation with JavaScript import defer](deferred-module-evaluation/guide.md)\n"
+    },
+    {
+      "technology": "json-ld",
+      "id": "document-loading",
+      "title": "Document loading",
+      "path": "catalog/json-ld/document-loading/README.md",
+      "body": "# Document loading\n\n## Find a task\n\n- [Loading local JSON-LD contexts with PyLD](local-context-loading/guide.md)\n"
+    },
+    {
+      "technology": "json-schema",
+      "id": "validation",
+      "title": "Validation",
+      "path": "catalog/json-schema/validation/README.md",
+      "body": "# Validation\n\n## Find a task\n\n- [Validating JSON array tuples by JSON Schema dialect](validate-tuple-by-dialect/guide.md)\n"
+    },
+    {
+      "technology": "jsonpath",
+      "id": "queries",
+      "title": "Queries",
+      "path": "catalog/jsonpath/queries/README.md",
+      "body": "# Queries\n\n## Find a task\n\n- [Running RFC 9535 JSONPath queries on Python runtimes](rfc9535-python-runtimes/guide.md)\n"
+    },
+    {
       "technology": "kotlin",
       "id": "library-api",
       "title": "Library API design and compatibility",
       "path": "catalog/kotlin/library-api/README.md",
       "body": "# Library API design and compatibility\n\n## Guides\n\n- [Kotlin explicit API mode](make-public-api-explicit/guide.md). Explicit API mode adds diagnostics for eligible public declarations. API and binary compatibility depend on published signatures.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "markdown",
+      "id": "parsing",
+      "title": "Parsing",
+      "path": "catalog/markdown/parsing/README.md",
+      "body": "# Parsing\n\n## Find a task\n\n- [Inspecting link reference definitions with markdown-it](reference-definition-tokens/guide.md)\n"
     },
     {
       "technology": "mcp",
@@ -4148,6 +4756,13 @@
       "title": "Async work and deadlines",
       "path": "catalog/python/concurrency/README.md",
       "body": "# Async work and deadlines\n\n## Guides\n\n- [asyncio.timeout() and deadlines across multiple awaits](asyncio-timeout-scope/guide.md). A timeout scope can cover several awaits. `wait_for()` applies a timeout to one awaitable, which can contain several operations.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "r",
+      "id": "statistics",
+      "title": "Statistics",
+      "path": "catalog/r/statistics/README.md",
+      "body": "# Statistics\n\n## Find a task\n\n- [Sampling large populations with R rhyper](rhyper-large-populations/guide.md)\n"
     },
     {
       "technology": "sqlite",
@@ -4727,6 +5342,48 @@
       "body": "# Commit-relative action references in GitHub Actions\n\nOn GitHub.com with Actions runner **2.336.0** or later, `uses: $/.github/actions/<name>` resolves an action at the same repository and commit as the workflow containing the reference. The syntax has no `@ref` suffix.\n\nInside a reusable workflow, the reference follows the reusable workflow's repository and revision. This differs from `uses: ./.github/actions/...`, which resolves against the checkout in the runner workspace. Commit-relative resolution loads the action definition. Source files needed by the action or later steps still depend on workspace setup. A hosted validation run for this catalog remains pending.\n"
     },
     {
+      "alternatives": [
+        {
+          "id": "suffix-before",
+          "label": "Collision suffix before filename extension",
+          "when": {
+            "dimension": "curl.cli",
+            "range": ">=8.23.0"
+          }
+        },
+        {
+          "id": "suffix-after",
+          "label": "Earlier --no-clobber naming on an occupied filename",
+          "when": {
+            "dimension": "curl.cli",
+            "range": ">=7.83.0 <8.23.0"
+          }
+        }
+      ],
+      "id": "curl.no-clobber-output-names",
+      "technology": "curl",
+      "task": "Preserving existing downloads with curl --no-clobber",
+      "aliases": [
+        "curl output collision",
+        "no-clobber",
+        "download suffix"
+      ],
+      "event_ids": [
+        "curl.no-clobber-output-names.documented"
+      ],
+      "support_id": "curl.no-clobber-output-names.support",
+      "status": "documented",
+      "source_ids": [
+        "curl.no-clobber-output-names.documented.official-source",
+        "curl.release-8230",
+        "curl.no-clobber"
+      ],
+      "area": "downloads",
+      "area_title": "Downloads",
+      "source_path": "catalog/curl/downloads/no-clobber-output-names",
+      "body": "# Preserving existing downloads with curl --no-clobber\n\nWith `--no-clobber --output report.txt`, an existing `report.txt` keeps its contents, and curl writes to a numbered alternative. curl 8.23.0 uses `report-1.txt` when the name has an extension. The option dates to 7.83.0. In scripts that consume the downloaded file, `%{filename_effective}` reports the final output name. [curl command reference](https://curl.se/docs/manpage.html#--no-clobber)\n\n[Official source](https://curl.se/changes.html)\n"
+    },
+    {
       "id": "express.named-route-wildcards",
       "technology": "express",
       "task": "Named route wildcards in Express 5",
@@ -5257,6 +5914,175 @@
       "body": "# Java try-with-resources and close exceptions\n\nJava **7** introduced try-with-resources for `AutoCloseable` resources declared in the try header, such as `try (InputStream input = openInput())`. Java **9** added the form `try (input)` for a previously declared final or effectively final variable. These are source-language requirements.\n\nResources close in the reverse order of acquisition, including when a later acquisition fails. If the body throws and closing also throws, the body exception remains primary and the close failure is available through `getSuppressed()`. A successful body can still be followed by a primary close exception.\n"
     },
     {
+      "alternatives": [
+        {
+          "id": "supported",
+          "label": "Target accepts the deferred import declaration",
+          "when": {
+            "dimension": "javascript.import-defer",
+            "equals": true
+          }
+        },
+        {
+          "id": "unsupported",
+          "label": "Target lacks the deferred import declaration",
+          "when": {
+            "dimension": "javascript.import-defer",
+            "equals": false
+          }
+        }
+      ],
+      "id": "javascript.deferred-module-evaluation",
+      "technology": "javascript",
+      "task": "Deferred module evaluation with JavaScript import defer",
+      "aliases": [
+        "deferred imports",
+        "import defer",
+        "module side effects"
+      ],
+      "event_ids": [
+        "javascript.deferred-module-evaluation.documented"
+      ],
+      "support_id": "javascript.deferred-module-evaluation.support",
+      "status": "documented",
+      "source_ids": [
+        "javascript.deferred-module-evaluation.documented.official-source",
+        "javascript.mdn-import-defer",
+        "javascript.ecma-262"
+      ],
+      "area": "modules",
+      "area_title": "Modules",
+      "source_path": "catalog/javascript/modules/deferred-module-evaluation",
+      "body": "# Deferred module evaluation with JavaScript import defer\n\n`import defer * as ns from \"./feature.js\"` links the module before it is used. Synchronous evaluation starts when a property of the namespace is read. Dependencies with top-level `await` can run eagerly. Dynamic `import()` defers loading as well. MDN marks `import defer` experimental and of limited availability. The release dated below updates compatibility data and does not establish a minimum browser version. [MDN declaration reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import/defer)\n\n[Official source](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.1)\n"
+    },
+    {
+      "alternatives": [
+        {
+          "id": "file-loader",
+          "label": "PyLD with its documented local file loader",
+          "when": {
+            "dimension": "json-ld.pyld",
+            "range": ">=3.3.0"
+          }
+        },
+        {
+          "id": "earlier",
+          "label": "Version before the documented loader",
+          "when": {
+            "dimension": "json-ld.pyld",
+            "range": "<3.3.0"
+          }
+        }
+      ],
+      "id": "json-ld.local-context-loading",
+      "technology": "json-ld",
+      "task": "Loading local JSON-LD contexts with PyLD",
+      "aliases": [
+        "PyLD FileDocumentLoader",
+        "local JSON-LD context",
+        "offline JSON-LD expansion"
+      ],
+      "event_ids": [
+        "json-ld.local-context-loading.documented"
+      ],
+      "support_id": "json-ld.local-context-loading.support",
+      "status": "documented",
+      "source_ids": [
+        "json-ld.local-context-loading.documented.official-source",
+        "json-ld.pyld-330-changelog",
+        "json-ld.w3c-processing"
+      ],
+      "area": "document-loading",
+      "area_title": "Document loading",
+      "source_path": "catalog/json-ld/document-loading/local-context-loading",
+      "body": "# Loading local JSON-LD contexts with PyLD\n\nJSON-LD expansion can need an external context. The processor's document loader controls how that reference is resolved. PyLD 3.3.0 includes `FileDocumentLoader` for local `file:` URLs and documents optional confinement to a root directory. This is PyLD behavior. Other JSON-LD 1.1 implementations can expose a different loader interface. [PyLD 3.3.0 changelog](https://github.com/digitalbazaar/pyld/blob/v3.3.0/CHANGELOG.md) · [JSON-LD 1.1 API](https://www.w3.org/TR/json-ld11-api/)\n\n[Official source](https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0)\n"
+    },
+    {
+      "alternatives": [
+        {
+          "id": "dialect-2020",
+          "label": "Draft 2020-12 tuple keywords",
+          "when": {
+            "dimension": "json-schema.dialect",
+            "equals": "2020-12"
+          }
+        },
+        {
+          "id": "dialect-7",
+          "label": "Draft 7 tuple keywords",
+          "when": {
+            "dimension": "json-schema.dialect",
+            "equals": "draft-07"
+          }
+        }
+      ],
+      "id": "json-schema.validate-tuple-by-dialect",
+      "technology": "json-schema",
+      "task": "Validating JSON array tuples by JSON Schema dialect",
+      "aliases": [
+        "prefixItems",
+        "tuple validation",
+        "Draft 7",
+        "Draft 2020-12",
+        "Bowtie"
+      ],
+      "event_ids": [
+        "json-schema.validate-tuple-by-dialect.documented"
+      ],
+      "support_id": "json-schema.validate-tuple-by-dialect.support",
+      "status": "documented",
+      "source_ids": [
+        "json-schema.validate-tuple-by-dialect.documented.official-source",
+        "json-schema.2020-12-release-notes",
+        "json-schema.bowtie-report"
+      ],
+      "area": "validation",
+      "area_title": "Validation",
+      "source_path": "catalog/json-schema/validation/validate-tuple-by-dialect",
+      "body": "# Validating JSON array tuples by JSON Schema dialect\n\nDraft 2020-12 uses `prefixItems` for positions in a tuple, and `items` for the rest of the array. Draft 7 uses the array form of `items` and `additionalItems`. Check the `$schema` URI and configured validator before comparing results. The IETF revision is still an Internet-Draft. Bowtie reports compatibility by dialect and implementation version. [2020-12 release notes](https://json-schema.org/draft/2020-12/release-notes) · [Bowtie report](https://bowtie.report/)\n\n[Official source](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04)\n"
+    },
+    {
+      "alternatives": [
+        {
+          "id": "pypy-supported",
+          "label": "Package release documents PyPy 3.12 support",
+          "when": {
+            "dimension": "jsonpath.python-package",
+            "range": ">=2.1.0"
+          }
+        },
+        {
+          "id": "earlier",
+          "label": "Earlier package line; PyPy 3.12 support not established",
+          "when": {
+            "dimension": "jsonpath.python-package",
+            "range": "<2.1.0"
+          }
+        }
+      ],
+      "id": "jsonpath.rfc9535-python-runtimes",
+      "technology": "jsonpath",
+      "task": "Running RFC 9535 JSONPath queries on Python runtimes",
+      "aliases": [
+        "jsonpath-rfc9535",
+        "PyPy 3.12",
+        "portable JSONPath selectors"
+      ],
+      "event_ids": [
+        "jsonpath.rfc9535-python-runtimes.documented"
+      ],
+      "support_id": "jsonpath.rfc9535-python-runtimes.support",
+      "status": "documented",
+      "source_ids": [
+        "jsonpath.rfc9535-python-runtimes.documented.official-source",
+        "jsonpath.rfc9535"
+      ],
+      "area": "queries",
+      "area_title": "Queries",
+      "source_path": "catalog/jsonpath/queries/rfc9535-python-runtimes",
+      "body": "# Running RFC 9535 JSONPath queries on Python runtimes\n\nJSONPath is the query syntax defined by RFC 9535. For example, `$.items[*].name` selects names from array elements. Release 2.1.0 of `jsonpath-rfc9535` adds support for PyPy 3.12. It is an implementation compatibility change. It does not change the standard selector syntax or establish support for other JSONPath packages. [RFC 9535](https://www.rfc-editor.org/rfc/rfc9535.html)\n\n[Official source](https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.1.0)\n"
+    },
+    {
       "id": "kotlin.make-public-api-explicit",
       "technology": "kotlin",
       "task": "Kotlin explicit API mode",
@@ -5293,6 +6119,48 @@
       "area_title": "Library API design and compatibility",
       "source_path": "catalog/kotlin/library-api/make-public-api-explicit",
       "body": "# Kotlin explicit API mode\n\nThe Kotlin compiler and Kotlin Gradle plugin introduced explicit API mode in **1.4**. It checks eligible public declarations for explicit visibility and types. A declaration such as `public fun readValue(): Value` includes both. The mode applies to production sources and excludes some declarations, including overrides and primary constructors.\n\nThe Gradle DSL provides `explicitApiWarning()` and `explicitApi()`. The command-line equivalents are `-Xexplicit-api=warning` and `-Xexplicit-api=strict`. These modes affect diagnostics. Binary compatibility depends on the signatures exposed to consumers.\n"
+    },
+    {
+      "alternatives": [
+        {
+          "id": "token-supported",
+          "label": "Version documents reference_definition tokens",
+          "when": {
+            "dimension": "markdown.markdown-it",
+            "range": ">=15.0.0"
+          }
+        },
+        {
+          "id": "older-parser",
+          "label": "Earlier markdown-it release",
+          "when": {
+            "dimension": "markdown.markdown-it",
+            "range": "<15.0.0"
+          }
+        }
+      ],
+      "id": "markdown.reference-definition-tokens",
+      "technology": "markdown",
+      "task": "Inspecting link reference definitions with markdown-it",
+      "aliases": [
+        "reference_definition",
+        "markdown-it token stream",
+        "reference-style links"
+      ],
+      "event_ids": [
+        "markdown.reference-definition-tokens.documented"
+      ],
+      "support_id": "markdown.reference-definition-tokens.support",
+      "status": "documented",
+      "source_ids": [
+        "markdown.reference-definition-tokens.documented.official-source",
+        "markdown.markdown-it-1500",
+        "markdown.commonmark-link-references"
+      ],
+      "area": "parsing",
+      "area_title": "Parsing",
+      "source_path": "catalog/markdown/parsing/reference-definition-tokens",
+      "body": "# Inspecting link reference definitions with markdown-it\n\nA definition such as `[manual]: https://example.org/manual` supplies the destination for `[Read the manual][manual]`. From markdown-it 15.0.0, `reference_definition` tokens can represent definitions during parsing. The default strips those tokens to preserve prior output. Inspecting parser metadata and checking the rendered link are separate operations. [Versioned markdown-it changelog](https://github.com/markdown-it/markdown-it/blob/15.0.0/CHANGELOG.md)\n\n[Official source](https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md#L54)\n"
     },
     {
       "id": "mcp.negotiate-protocol-era",
@@ -5838,6 +6706,48 @@
       "body": "# asyncio.timeout() and deadlines across multiple awaits\n\nPython **3.11** introduced `asyncio.timeout()`. An `async with asyncio.timeout(total)` scope can apply one deadline to multiple awaits. When the scope's own timer expires, its context manager translates cancellation into `TimeoutError` at exit. External cancellation has separate semantics. [CPython asyncio documentation](https://docs.python.org/3.12/library/asyncio-task.html#timeouts)\n\n`asyncio.wait_for()` applies a timeout to one awaitable, which can be a coroutine containing several operations. From Python 3.11 it raises the built-in `TimeoutError`, also available as `asyncio.TimeoutError`. Earlier versions use the older asyncio exception.\n"
     },
     {
+      "alternatives": [
+        {
+          "id": "corrected",
+          "label": "Release with the documented large-population correction",
+          "when": {
+            "dimension": "r.runtime",
+            "range": ">=4.6.2"
+          }
+        },
+        {
+          "id": "earlier",
+          "label": "Earlier R release; correction not established",
+          "when": {
+            "dimension": "r.runtime",
+            "range": "<4.6.2"
+          }
+        }
+      ],
+      "id": "r.rhyper-large-populations",
+      "technology": "r",
+      "task": "Sampling large populations with R rhyper",
+      "aliases": [
+        "hypergeometric sampling",
+        "rhyper",
+        "integer overflow in population size"
+      ],
+      "event_ids": [
+        "r.rhyper-large-populations.documented"
+      ],
+      "support_id": "r.rhyper-large-populations.support",
+      "status": "documented",
+      "source_ids": [
+        "r.rhyper-large-populations.documented.official-source",
+        "r.news-462",
+        "r.stats-hypergeometric"
+      ],
+      "area": "statistics",
+      "area_title": "Statistics",
+      "source_path": "catalog/r/statistics/rhyper-large-populations",
+      "body": "# Sampling large populations with R rhyper\n\n`stats::rhyper(nn, m, n, k)` samples the number of successes in draws without replacement. R 4.6.2 corrected the case where the sum of the two population counts exceeds `.Machine$integer.max`. The release note establishes that boundary. It does not specify identical sequences across runtimes. [R 4.6.2 NEWS](https://cran.r-project.org/bin/windows/base/NEWS.R-4.6.2.html)\n\n[Official source](https://developer.r-project.org/)\n"
+    },
+    {
       "id": "sqlite.alter-not-null",
       "technology": "sqlite",
       "task": "ALTER COLUMN SET NOT NULL in SQLite",
@@ -6118,14 +7028,20 @@
   ],
   "views": {
     "recent_event_ids": [
+      "jsonpath.rfc9535-python-runtimes.documented",
       "android.emulator-37-3-10.boot-snapshot-fixes",
       "android.compose.flexbox-line-item-cap",
       "android.compose.flexbox-stable",
+      "r.rhyper-large-populations.documented",
+      "curl.no-clobber-output-names.documented",
+      "json-schema.validate-tuple-by-dialect.documented",
       "node.sqlite-statement-close.24-22",
       "powershell.autosize.lts",
       "android.workmanager.min-sdk-24",
       "powershell.autosize.preview",
       "web.dialog-light-dismiss.chrome-154",
+      "javascript.deferred-module-evaluation.documented",
+      "json-ld.local-context-loading.documented",
       "node.request-signal.normal-close.24-20",
       "node.sqlite-statement-close.26-8",
       "go.http1-body-reuse.introduced",
@@ -6135,6 +7051,7 @@
       "node.request-signal.normal-close.26-7",
       "node.blob-text-stream.24-19",
       "ci.same-repo-actions.introduced",
+      "markdown.reference-definition-tokens.documented",
       "mcp.negotiate-protocol-era.availability",
       "node.blob-text-stream.26-5",
       "git.rev-list-oldest.introduced",
@@ -6176,6 +7093,7 @@
       "android.workmanager-min-sdk",
       "build-release.shared-build-test-presets",
       "ci.same-repo-actions",
+      "curl.no-clobber-output-names",
       "express.named-route-wildcards",
       "fastify.full-route-schemas",
       "git.first-parent-oldest",
@@ -6186,7 +7104,12 @@
       "go.waitgroup-go",
       "gradle.select-jdk-toolchains",
       "java.close-owned-resources",
+      "javascript.deferred-module-evaluation",
+      "json-ld.local-context-loading",
+      "json-schema.validate-tuple-by-dialect",
+      "jsonpath.rfc9535-python-runtimes",
       "kotlin.make-public-api-explicit",
+      "markdown.reference-definition-tokens",
       "mcp.negotiate-protocol-era",
       "node.blob-stream-as-text",
       "node.http-request-cancellation",
@@ -6195,6 +7118,7 @@
       "powershell.autosize-default-tables",
       "powershell.preserve-json-timestamps",
       "python.asyncio-timeout-scope",
+      "r.rhyper-large-populations",
       "sqlite.alter-not-null",
       "sqlite.enforce-foreign-keys",
       "web.autosize-textarea",
