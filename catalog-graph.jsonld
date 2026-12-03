@@ -112,8 +112,8 @@
       "@type": "mdg:Snapshot",
       "key": "catalog",
       "label": "Modern Dev Guidance",
-      "version": "0.1.0-alpha.17",
-      "date": "2026-12-01"
+      "version": "0.1.0-alpha.18",
+      "date": "2026-12-02"
     },
     {
       "@id": "mdgr:scheme/technologies",
@@ -1773,6 +1773,14 @@
       "url": "https://sqlite.org/chronology.html"
     },
     {
+      "@id": "mdgr:source/sqlite.cpython-31410-build",
+      "@type": "mdg:Source",
+      "key": "sqlite.cpython-31410-build",
+      "label": "SQLite dependency of the CPython 3.14.10 Windows build",
+      "owner": "CPython project",
+      "url": "https://github.com/python/cpython/blob/v3.14.10/PCbuild/readme.txt"
+    },
+    {
       "@id": "mdgr:source/sqlite.cves",
       "@type": "mdg:Source",
       "key": "sqlite.cves",
@@ -1797,6 +1805,30 @@
       "url": "https://sqlite.org/src/timeline?t=release"
     },
     {
+      "@id": "mdgr:source/sqlite.node-api-24230",
+      "@type": "mdg:Source",
+      "key": "sqlite.node-api-24230",
+      "label": "Versioned API for the built-in SQLite module",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/download/release/v24.23.0/docs/api/sqlite.html"
+    },
+    {
+      "@id": "mdgr:source/sqlite.node-release-22235",
+      "@type": "mdg:Source",
+      "key": "sqlite.node-release-22235",
+      "label": "Node.js 22.23.5 release and SQLite 3.54.1 dependency update",
+      "owner": "Node.js project",
+      "url": "https://nodejs.org/en/blog/release/v22.23.5"
+    },
+    {
+      "@id": "mdgr:source/sqlite.python-stdlib",
+      "@type": "mdg:Source",
+      "key": "sqlite.python-stdlib",
+      "label": "Python standard-library SQLite runtime version",
+      "owner": "Python project",
+      "url": "https://docs.python.org/3.14/library/sqlite3.html#sqlite3.sqlite_version"
+    },
+    {
       "@id": "mdgr:source/sqlite.release-3530",
       "@type": "mdg:Source",
       "key": "sqlite.release-3530",
@@ -1811,6 +1843,22 @@
       "label": "Release introducing foreign key enforcement",
       "owner": "SQLite project",
       "url": "https://sqlite.org/releaselog/3_6_19.html"
+    },
+    {
+      "@id": "mdgr:source/sqlite.runtime-functions",
+      "@type": "mdg:Source",
+      "key": "sqlite.runtime-functions",
+      "label": "Runtime library version and source check-in SQL functions",
+      "owner": "SQLite project",
+      "url": "https://sqlite.org/lang_corefunc.html#sqlite_version"
+    },
+    {
+      "@id": "mdgr:source/sqlite.runtime-version.upstream-3541.official-source",
+      "@type": "mdg:Source",
+      "key": "sqlite.runtime-version.upstream-3541.official-source",
+      "label": "other problems in 3.54.0 · check-in timeline",
+      "owner": "sqlite.org",
+      "url": "https://sqlite.org/releaselog/3_54_1.html"
     },
     {
       "@id": "mdgr:source/tc39.temporal-plain-date",
@@ -2622,6 +2670,18 @@
       ]
     },
     {
+      "@id": "mdgr:change/sqlite.runtime-version.upstream-3541",
+      "@type": "mdg:Change",
+      "key": "sqlite.runtime-version.upstream-3541",
+      "label": "3.54.1",
+      "version": "3.54.1",
+      "date": "2026-10-16",
+      "description": "SQLite 3.54.1 was published as a patch to 3.54.0. The engine version available to Python or Node.js depends on the runtime distribution or driver.",
+      "documentedBy": [
+        "mdgr:source/sqlite.runtime-version.upstream-3541.official-source"
+      ]
+    },
+    {
       "@id": "mdgr:change/web.dialog-closedby.chrome-134",
       "@type": "mdg:Change",
       "key": "web.dialog-closedby.chrome-134",
@@ -3409,6 +3469,15 @@
       "description": "An app-specific table rebuild, including indexes, triggers, and dependencies, was outside the recorded observation."
     },
     {
+      "@id": "mdgr:evidence/sqlite.runtime-version.upstream-3541.source",
+      "@type": "mdg:Evidence",
+      "key": "sqlite.runtime-version.upstream-3541.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-02",
+      "description": "Archived official publication for 3.54.1."
+    },
+    {
       "@id": "mdgr:evidence/web.autosize.chromium",
       "@type": "mdg:Evidence",
       "key": "web.autosize.chromium",
@@ -3667,6 +3736,25 @@
       ]
     },
     {
+      "@id": "mdgr:candidate/release%2Fsqlite.3-54-1%2Fruntime-release-comparison%2F3.54.1%2F1762e95907a1043584bc086ebbba60c42731bc2525707a54e4c8a7514a91debe",
+      "@type": "mdg:Candidate",
+      "key": "release/sqlite.3-54-1/runtime-release-comparison/3.54.1/1762e95907a1043584bc086ebbba60c42731bc2525707a54e4c8a7514a91debe",
+      "label": "other problems in 3.54.0 · check-in timeline",
+      "status": "reviewed",
+      "version": "3.54.1",
+      "date": "2026-10-16",
+      "url": "https://sqlite.org/releaselog/3_54_1.html",
+      "reportedBy": "mdgr:source/sqlite.runtime-version.upstream-3541.official-source",
+      "foundOn": "2026-11-27",
+      "capturedOn": "2026-11-27",
+      "observedHash": "69bf98f8cb8730c88b01414cdc4436fb3c65443dae405957b40efab9976f1e12",
+      "matchHash": "1762e95907a1043584bc086ebbba60c42731bc2525707a54e4c8a7514a91debe",
+      "captureId": "descubrimiento-2026-11-27-notes",
+      "hasReview": [
+        "mdgr:candidatereview/sqlite.runtime-version.upstream-3541.source"
+      ]
+    },
+    {
       "@id": "mdgr:candidatereview/android-build.emulator-cold-boot.release-note",
       "@type": "mdg:CandidateReview",
       "key": "android-build.emulator-cold-boot.release-note",
@@ -3786,6 +3874,17 @@
       "reviewedGuide": "mdgr:guide/r.rhyper-large-populations",
       "verifiedBy": "mdgr:evidence/r.rhyper-large-populations.documented.source",
       "adoptedChange": "mdgr:change/r.rhyper-large-populations.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/sqlite.runtime-version.upstream-3541.source",
+      "@type": "mdg:CandidateReview",
+      "key": "sqlite.runtime-version.upstream-3541.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-02",
+      "reviewedGuide": "mdgr:guide/sqlite.runtime-version",
+      "verifiedBy": "mdgr:evidence/sqlite.runtime-version.upstream-3541.source",
+      "adoptedChange": "mdgr:change/sqlite.runtime-version.upstream-3541"
     },
     {
       "@id": "mdgr:guide/acp.resume-retained-session",
@@ -4811,6 +4910,33 @@
       "usesFixture": [
         "mdgr:fixture/examples%2Fsqlite%2Fverify-foreign-keys.py"
       ]
+    },
+    {
+      "@id": "mdgr:guide/sqlite.runtime-version",
+      "@type": "mdg:Guide",
+      "key": "sqlite.runtime-version",
+      "label": "Check the SQLite engine version in Python and Node.js",
+      "technology": "mdgr:technology/sqlite",
+      "guidePath": "catalog/sqlite/compatibility/runtime-version",
+      "area": "compatibility",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/sqlite.runtime-version.upstream-3541"
+      ],
+      "citesSource": [
+        "mdgr:source/sqlite.runtime-version.upstream-3541.official-source",
+        "mdgr:source/sqlite.runtime-functions",
+        "mdgr:source/sqlite.python-stdlib",
+        "mdgr:source/sqlite.cpython-31410-build",
+        "mdgr:source/sqlite.node-api-24230",
+        "mdgr:source/sqlite.node-release-22235"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/sqlite.runtime-version.upstream-3541.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
     },
     {
       "@id": "mdgr:guide/web.autosize-textarea",
