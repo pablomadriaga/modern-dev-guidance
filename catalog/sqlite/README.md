@@ -8,3 +8,5 @@ The effective SQLite engine can come from a packaged distribution or an embedded
 - [Schema and migrations](schema/README.md). Column nullability and versioned ALTER TABLE syntax.
 
 [Catalog home](../README.md)
+
+- [Runtime compatibility](compatibility/README.md)

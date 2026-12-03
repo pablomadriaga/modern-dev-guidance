@@ -1,0 +1,45 @@
+{
+  "alternatives": [
+    {
+      "id": "python-stdlib",
+      "label": "CPython standard library uses the SQLite library supplied by the distribution",
+      "when": {
+        "dimension": "sqlite.driver",
+        "equals": "python-stdlib"
+      }
+    },
+    {
+      "id": "node-builtin",
+      "label": "The built-in node:sqlite engine is supplied by the Node.js build",
+      "when": {
+        "dimension": "sqlite.driver",
+        "equals": "node:sqlite"
+      }
+    }
+  ],
+  "id": "sqlite.runtime-version",
+  "technology": "sqlite",
+  "task": "Check the SQLite engine version in Python and Node.js",
+  "aliases": [
+    "sqlite_version",
+    "sqlite3.sqlite_version",
+    "sqlite_source_id",
+    "node:sqlite",
+    "embedded SQLite",
+    "upgrade SQLite in Python or Node.js",
+    "versión real de SQLite"
+  ],
+  "event_ids": [
+    "sqlite.runtime-version.upstream-3541"
+  ],
+  "support_id": "sqlite.runtime-version-support",
+  "status": "documented",
+  "source_ids": [
+    "sqlite.runtime-version.upstream-3541.official-source",
+    "sqlite.runtime-functions",
+    "sqlite.python-stdlib",
+    "sqlite.cpython-31410-build",
+    "sqlite.node-api-24230",
+    "sqlite.node-release-22235"
+  ]
+}

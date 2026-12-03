@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0.0",
-  "catalog_version": "0.1.0-alpha.17",
-  "source_as_of": "2026-12-01",
-  "as_of": "2026-12-01",
+  "catalog_version": "0.1.0-alpha.18",
+  "source_as_of": "2026-12-02",
+  "as_of": "2026-12-02",
   "window": {
-    "from": "2026-04-01",
-    "through": "2026-12-01"
+    "from": "2026-04-02",
+    "through": "2026-12-02"
   },
   "technologies": [
     {
@@ -1466,6 +1466,12 @@
       "url": "https://sqlite.org/chronology.html"
     },
     {
+      "id": "sqlite.cpython-31410-build",
+      "owner": "CPython project",
+      "scope": "SQLite dependency of the CPython 3.14.10 Windows build",
+      "url": "https://github.com/python/cpython/blob/v3.14.10/PCbuild/readme.txt"
+    },
+    {
       "id": "sqlite.cves",
       "owner": "SQLite project",
       "scope": "Vendor advisory scope and published fixed versions",
@@ -1484,6 +1490,24 @@
       "url": "https://sqlite.org/src/timeline?t=release"
     },
     {
+      "id": "sqlite.node-api-24230",
+      "owner": "Node.js project",
+      "scope": "Versioned API for the built-in SQLite module",
+      "url": "https://nodejs.org/download/release/v24.23.0/docs/api/sqlite.html"
+    },
+    {
+      "id": "sqlite.node-release-22235",
+      "owner": "Node.js project",
+      "scope": "Node.js 22.23.5 release and SQLite 3.54.1 dependency update",
+      "url": "https://nodejs.org/en/blog/release/v22.23.5"
+    },
+    {
+      "id": "sqlite.python-stdlib",
+      "owner": "Python project",
+      "scope": "Python standard-library SQLite runtime version",
+      "url": "https://docs.python.org/3.14/library/sqlite3.html#sqlite3.sqlite_version"
+    },
+    {
       "id": "sqlite.release-3530",
       "owner": "SQLite project",
       "scope": "Version 3.53.0 release and ALTER TABLE changes",
@@ -1494,6 +1518,18 @@
       "owner": "SQLite project",
       "scope": "Release introducing foreign key enforcement",
       "url": "https://sqlite.org/releaselog/3_6_19.html"
+    },
+    {
+      "id": "sqlite.runtime-functions",
+      "owner": "SQLite project",
+      "scope": "Runtime library version and source check-in SQL functions",
+      "url": "https://sqlite.org/lang_corefunc.html#sqlite_version"
+    },
+    {
+      "id": "sqlite.runtime-version.upstream-3541.official-source",
+      "owner": "sqlite.org",
+      "scope": "other problems in 3.54.0 · check-in timeline",
+      "url": "https://sqlite.org/releaselog/3_54_1.html"
     },
     {
       "id": "tc39.temporal-plain-date",
@@ -2269,6 +2305,18 @@
       ]
     },
     {
+      "id": "sqlite.runtime-version.upstream-3541",
+      "kind": "source_observed",
+      "summary": "SQLite 3.54.1 was published as a patch to 3.54.0. The engine version available to Python or Node.js depends on the runtime distribution or driver.",
+      "technology": "sqlite",
+      "date": "2026-10-16",
+      "found_on": "2026-11-27",
+      "version": "3.54.1",
+      "source_ids": [
+        "sqlite.runtime-version.upstream-3541.official-source"
+      ]
+    },
+    {
       "id": "web.dialog-closedby.chrome-134",
       "technology": "web",
       "kind": "introduced",
@@ -2937,6 +2985,26 @@
           "line": "Embedded SQLite",
           "state": "driver_dependent",
           "notes": "SELECT sqlite_version() returns the runtime engine version. Bundled fixes depend on the driver or distributor."
+        }
+      ]
+    },
+    {
+      "id": "sqlite.runtime-version-support",
+      "technology": "sqlite",
+      "as_of": "2026-12-02",
+      "source_ids": [
+        "sqlite.runtime-version.upstream-3541.official-source"
+      ],
+      "versions": [
+        {
+          "line": "CPython on Windows",
+          "state": "distribution_dependent",
+          "notes": "Read sqlite3.sqlite_version or query the application's connection."
+        },
+        {
+          "line": "Node.js with node:sqlite",
+          "state": "runtime_dependent",
+          "notes": "Query sqlite_version() on the connection, using the Node executable deployed by the app."
         }
       ]
     },
@@ -4469,6 +4537,27 @@
       "result": "An app-specific table rebuild, including indexes, triggers, and dependencies, was outside the recorded observation."
     },
     {
+      "id": "sqlite.runtime-version.upstream-3541.source",
+      "observed_on": "2026-12-02",
+      "guide_id": "sqlite.runtime-version",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 3.54.1.",
+      "review": {
+        "candidate_key": "release/sqlite.3-54-1/runtime-release-comparison/3.54.1/1762e95907a1043584bc086ebbba60c42731bc2525707a54e4c8a7514a91debe",
+        "candidate_label": "other problems in 3.54.0 · check-in timeline",
+        "event_id": "sqlite.runtime-version.upstream-3541",
+        "source_id": "sqlite.runtime-version.upstream-3541.official-source",
+        "source_anchor": "",
+        "capture_id": "descubrimiento-2026-11-27-notes",
+        "captured_on": "2026-11-27",
+        "found_on": "2026-11-27",
+        "source_sha256": "69bf98f8cb8730c88b01414cdc4436fb3c65443dae405957b40efab9976f1e12",
+        "match_sha256": "1762e95907a1043584bc086ebbba60c42731bc2525707a54e4c8a7514a91debe"
+      }
+    },
+    {
       "id": "web.autosize.chromium",
       "guide_id": "web.autosize-textarea",
       "kind": "behavior",
@@ -4763,6 +4852,13 @@
       "title": "Statistics",
       "path": "catalog/r/statistics/README.md",
       "body": "# Statistics\n\n## Find a task\n\n- [Sampling large populations with R rhyper](rhyper-large-populations/guide.md)\n"
+    },
+    {
+      "technology": "sqlite",
+      "id": "compatibility",
+      "title": "Runtime compatibility",
+      "path": "catalog/sqlite/compatibility/README.md",
+      "body": "# Runtime compatibility\n\n## Find a task\n\n- [Check the SQLite engine version in Python and Node.js](runtime-version/guide.md)\n"
     },
     {
       "technology": "sqlite",
@@ -6850,6 +6946,55 @@
       "body": "# Foreign-key enforcement across SQLite connections\n\nSQLite has supported foreign-key enforcement since **3.6.19**. The engine's compile options and the driver's defaults affect whether it is available and enabled. `PRAGMA foreign_keys = ON` changes the setting on the connection outside a transaction. Reading the pragma returns `0` for disabled and `1` for enabled. A query returning no row indicates that the build or engine lacks enforcement support. [SQLite foreign key guide](https://sqlite.org/foreignkeys.html#fk_enable)\n\nWith enforcement enabled, an orphan insert violates the foreign-key constraint. `PRAGMA foreign_key_check` reports existing violations. The catalog note records examples across the embedded SQLite engines it exercised.\n"
     },
     {
+      "alternatives": [
+        {
+          "id": "python-stdlib",
+          "label": "CPython standard library uses the SQLite library supplied by the distribution",
+          "when": {
+            "dimension": "sqlite.driver",
+            "equals": "python-stdlib"
+          }
+        },
+        {
+          "id": "node-builtin",
+          "label": "The built-in node:sqlite engine is supplied by the Node.js build",
+          "when": {
+            "dimension": "sqlite.driver",
+            "equals": "node:sqlite"
+          }
+        }
+      ],
+      "id": "sqlite.runtime-version",
+      "technology": "sqlite",
+      "task": "Check the SQLite engine version in Python and Node.js",
+      "aliases": [
+        "sqlite_version",
+        "sqlite3.sqlite_version",
+        "sqlite_source_id",
+        "node:sqlite",
+        "embedded SQLite",
+        "upgrade SQLite in Python or Node.js",
+        "versión real de SQLite"
+      ],
+      "event_ids": [
+        "sqlite.runtime-version.upstream-3541"
+      ],
+      "support_id": "sqlite.runtime-version-support",
+      "status": "documented",
+      "source_ids": [
+        "sqlite.runtime-version.upstream-3541.official-source",
+        "sqlite.runtime-functions",
+        "sqlite.python-stdlib",
+        "sqlite.cpython-31410-build",
+        "sqlite.node-api-24230",
+        "sqlite.node-release-22235"
+      ],
+      "area": "compatibility",
+      "area_title": "Runtime compatibility",
+      "source_path": "catalog/sqlite/compatibility/runtime-version",
+      "body": "# Check the SQLite engine version in Python and Node.js\n\nSQLite is embedded in the process that opens the database. The SQLite release, the version of Python or Node.js, and the version printed by the standalone `sqlite3` program are separate identifiers. Run `SELECT sqlite_version()` on the connection that the application actually uses. `sqlite_source_id()` adds the source check-in identifier when two builds report the same version. [SQLite runtime functions](https://sqlite.org/lang_corefunc.html#sqlite_version)\n\n## CPython and the standard-library `sqlite3` module\n\nRun this with the same `python` executable or virtual environment used by the application. The in-memory connection does not create a database file.\n\n```python\nimport platform\nimport sqlite3\nfrom contextlib import closing\nwith closing(sqlite3.connect(':memory:')) as db:\n    engine, source = db.execute('SELECT sqlite_version(), sqlite_source_id()').fetchone()\n    assert engine == sqlite3.sqlite_version\n    print(platform.python_version(), engine, source)\n```\n\nOn Windows, the official CPython build includes its own SQLite library. A Python build that includes a newer SQLite updates the standard-library module's engine. Check the SQLite version in the intended distribution before switching, then rerun the command with the new interpreter. A separate driver can package another SQLite engine for a specific application. The application then uses that driver's connection. Installing a standalone `sqlite3.exe` only changes the CLI you run. [Python standard-library reference](https://docs.python.org/3.14/library/sqlite3.html#sqlite3.sqlite_version) · [CPython 3.14.10 Windows build](https://github.com/python/cpython/blob/v3.14.10/PCbuild/readme.txt)\n\n## Node.js and the built-in `node:sqlite` module\n\nSave the example as `check-sqlite.mjs` and run it with the application's `node` executable.\n\n```js\nimport { DatabaseSync } from 'node:sqlite';\nconst db = new DatabaseSync(':memory:');\ntry {\n  const row = db.prepare('SELECT sqlite_version() AS engine, sqlite_source_id() AS source').get();\n  console.log(process.version, row.engine, row.source);\n} finally {\n  db.close();\n}\n```\n\nThe official Node.js binary supplies the engine for `node:sqlite`. A different Node.js build can bundle a different SQLite patch. For example, the Node.js 22.23.5 release notes record an update to SQLite 3.54.1. When an application uses a separate npm SQLite driver, inspect its package and build options, then run the same SQL on its connection. Updating that driver and updating the built-in module are distinct operations. [Versioned Node.js API](https://nodejs.org/download/release/v24.23.0/docs/api/sqlite.html) · [Node.js 22.23.5 release notes](https://nodejs.org/en/blog/release/v22.23.5)\n\nCompare the reported engine with the minimum for the feature and rerun the relevant behavior checks after an update. For example, dedicated `ALTER COLUMN … SET NOT NULL` syntax requires SQLite 3.53.0 or later. [Column nullability guide](../../schema/alter-not-null/guide.md) · [Foreign-key guide](../../integrity/enforce-foreign-keys/guide.md)\n\n[Official source](https://sqlite.org/releaselog/3_54_1.html)\n"
+    },
+    {
       "id": "web.autosize-textarea",
       "technology": "web",
       "task": "Textarea sizing with CSS field-sizing",
@@ -7033,6 +7178,7 @@
       "android.compose.flexbox-line-item-cap",
       "android.compose.flexbox-stable",
       "r.rhyper-large-populations.documented",
+      "sqlite.runtime-version.upstream-3541",
       "curl.no-clobber-output-names.documented",
       "json-schema.validate-tuple-by-dialect.documented",
       "node.sqlite-statement-close.24-22",
@@ -7121,6 +7267,7 @@
       "r.rhyper-large-populations",
       "sqlite.alter-not-null",
       "sqlite.enforce-foreign-keys",
+      "sqlite.runtime-version",
       "web.autosize-textarea",
       "web.dialog-light-dismiss",
       "windows.per-monitor-dpi"
