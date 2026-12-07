@@ -8,3 +8,5 @@ PowerShell 7 follows Microsoft's PowerShell lifecycle. Windows PowerShell 5.1 fo
 - [Serialization and data contracts](serialization/README.md). JSON date parsing and string preservation.
 
 [Catalog home](../README.md)
+
+- [File catalog integrity](file-integrity/README.md)

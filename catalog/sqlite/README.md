@@ -10,3 +10,5 @@ The effective SQLite engine can come from a packaged distribution or an embedded
 [Catalog home](../README.md)
 
 - [Runtime compatibility](compatibility/README.md)
+
+- [Command-line interface](cli/README.md)

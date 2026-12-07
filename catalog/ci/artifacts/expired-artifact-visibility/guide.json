@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "ci.expired-artifact-visibility",
+  "technology": "ci",
+  "task": "Expired artifacts in GitHub Actions",
+  "aliases": [
+    "Expired artifacts in GitHub Actions"
+  ],
+  "event_ids": [
+    "ci.expired-artifact-visibility.documented"
+  ],
+  "support_id": "ci.expired-artifact-visibility.support",
+  "status": "documented"
+}

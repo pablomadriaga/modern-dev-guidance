@@ -1,0 +1,44 @@
+{
+  "alternatives": [
+    {
+      "id": "patch-1.25.8",
+      "label": "Published patch in the Go 1.25 line",
+      "when": {
+        "dimension": "go.toolchain",
+        "range": ">=1.25.8 <1.26.0-0"
+      }
+    },
+    {
+      "id": "patch-1.26.1",
+      "label": "Published patch in the Go 1.26 line",
+      "when": {
+        "dimension": "go.toolchain",
+        "range": ">=1.26.1 <1.27.0-0"
+      }
+    }
+  ],
+  "id": "go.os-root-directory-advisory",
+  "technology": "go",
+  "task": "Directory metadata under os.Root in GO-2026-4602",
+  "aliases": [
+    "os",
+    "GO-2026-4602",
+    "CVE-2026-27139"
+  ],
+  "support_id": "go.support",
+  "event_ids": [
+    "go.os-root-directory-advisory.fix-1.26.1",
+    "go.os-root-directory-advisory.fix-1.25.8"
+  ],
+  "status": "documented",
+  "source_ids": [
+    "go.history",
+    "go.os-root-directory-advisory.advisory",
+    "go.os-root-directory-advisory.osv-1c73b6c25b37d9e26e1ed3f3",
+    "go.os-root-directory-advisory.cve-20b668586d81d0054a590935",
+    "go.os-root-directory-advisory.cve-20b668586d81d0054a590935.record",
+    "go.os-root-directory-advisory.history-b0a0ff88156dabaf6791813b",
+    "go.os-root-directory-advisory.announcement-2762bd8a20addf7370183a5f",
+    "go.os-root-directory-advisory.release-1.25.8"
+  ]
+}

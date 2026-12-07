@@ -5,6 +5,8 @@
 - [Adaptive windows and orientation](adaptive-layouts/README.md). Device API, screen size and app target all affect window policy.
 - [Device APIs and data access](device-apis/README.md). Contact picker contracts describe supported fields and permission scope.
 
+- [Networking and profiles](networking/README.md)
+
 ## Android version and SDK identifiers
 
 The Android platform API and patch level are properties of the device. The build's `compileSdk` controls APIs visible to the compiler. The app's `targetSdk` participates in Android's behavior changes, and `minSdk` sets the app's installation floor. [Android build constraints](../android-build/toolchain/README.md)

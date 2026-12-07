@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "javascript.intl-locales-first-day-data",
+  "technology": "javascript",
+  "task": "Compatibility evidence for Intl.Locale.firstDayOfWeek",
+  "aliases": [
+    "Compatibility evidence for Intl.Locale.firstDayOfWeek"
+  ],
+  "event_ids": [
+    "javascript.intl-locales-first-day-data.documented"
+  ],
+  "support_id": "javascript.intl-locales-first-day-data.support",
+  "status": "documented"
+}

@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "gradle.settings-plugin-type-safe-accessors",
+  "technology": "gradle",
+  "task": "Type-safe accessors for Gradle settings plugins",
+  "aliases": [
+    "Type-safe accessors for Gradle settings plugins"
+  ],
+  "event_ids": [
+    "gradle.settings-plugin-type-safe-accessors.documented"
+  ],
+  "support_id": "gradle.settings-plugin-type-safe-accessors.support",
+  "status": "documented"
+}

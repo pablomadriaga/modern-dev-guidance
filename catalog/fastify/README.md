@@ -7,3 +7,5 @@ Fastify's LTS schedule covers framework versions and the Node.js lines they supp
 - [Request and response validation](validation/README.md)
 
 [Catalog home](../README.md)
+
+- [Routing and lifecycle](routing/README.md)

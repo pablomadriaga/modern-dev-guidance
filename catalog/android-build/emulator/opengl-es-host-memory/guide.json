@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "android-build.opengl-es-host-memory",
+  "technology": "android-build",
+  "task": "Host graphics memory in Android Emulator",
+  "aliases": [
+    "Host graphics memory in Android Emulator"
+  ],
+  "event_ids": [
+    "android-build.opengl-es-host-memory.documented"
+  ],
+  "support_id": "android-build.opengl-es-host-memory.support",
+  "status": "documented"
+}

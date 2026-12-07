@@ -8,3 +8,5 @@ Jetpack releases are recorded by artifact. The Compose BOM maps each BOM release
 - [Compose layouts](compose/README.md). Foundation Layout versions and width-driven wrapping.
 
 [Catalog home](../README.md)
+
+- [AppFunctions](appfunctions/README.md)

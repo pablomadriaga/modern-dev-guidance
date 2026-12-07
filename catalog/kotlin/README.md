@@ -11,3 +11,5 @@ Official sources are registered. Release coverage is pending. [Coverage record](
 - [Library API design and compatibility](library-api/README.md)
 
 [Catalog home](../README.md)
+
+- [Release lifecycle](lifecycle/README.md)

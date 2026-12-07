@@ -7,3 +7,5 @@ Express publishes supported framework majors and their current patch releases. T
 - [Routing](routing/README.md). Named wildcard syntax and root matching.
 
 [Catalog home](../README.md)
+
+- [Requests and query parsing](requests/README.md)

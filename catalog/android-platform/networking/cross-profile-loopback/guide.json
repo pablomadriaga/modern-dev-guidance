@@ -1,0 +1,18 @@
+{
+  "alternatives": [],
+  "id": "android-platform.cross-profile-loopback",
+  "technology": "android-platform",
+  "task": "Loopback across Android profiles",
+  "aliases": [
+    "Loopback across Android profiles"
+  ],
+  "event_ids": [
+    "android-platform.cross-profile-loopback.documented"
+  ],
+  "support_id": "android-platform.cross-profile-loopback.support",
+  "status": "documented",
+  "source_ids": [
+    "android.release-notes",
+    "android-platform.cross-profile-loopback.publication-date"
+  ]
+}

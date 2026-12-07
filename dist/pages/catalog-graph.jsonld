@@ -112,8 +112,8 @@
       "@type": "mdg:Snapshot",
       "key": "catalog",
       "label": "Modern Dev Guidance",
-      "version": "0.1.0-alpha.18",
-      "date": "2026-12-02"
+      "version": "0.1.0-alpha.19",
+      "date": "2026-12-07"
     },
     {
       "@id": "mdgr:scheme/technologies",
@@ -525,6 +525,14 @@
       "label": "androidx.work:work-runtime"
     },
     {
+      "@id": "mdgr:source/acp.boolean-config-types.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "acp.boolean-config-types.documented.official-source",
+      "label": "Boolean config payloads in the ACP schema",
+      "owner": "github.com",
+      "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.22.0"
+    },
+    {
       "@id": "mdgr:source/acp.changelog",
       "@type": "mdg:Source",
       "key": "acp.changelog",
@@ -627,6 +635,22 @@
       "label": "Android app manifest uses-sdk",
       "owner": "Google Android",
       "url": "https://developer.android.com/guide/topics/manifest/uses-sdk-element"
+    },
+    {
+      "@id": "mdgr:source/android-jetpack.stable-artifact-set.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "android-jetpack.stable-artifact-set.documented.official-source",
+      "label": "Stable AppFunctions artifacts in Jetpack",
+      "owner": "developer.android.com",
+      "url": "https://developer.android.com/jetpack/androidx/releases/appfunctions?hl=en"
+    },
+    {
+      "@id": "mdgr:source/android-platform.cross-profile-loopback.publication-date",
+      "@type": "mdg:Source",
+      "key": "android-platform.cross-profile-loopback.publication-date",
+      "label": "Official publication date",
+      "owner": "developer.android.com",
+      "url": "https://developer.android.com/blog/posts/android-17-is-here?hl=en"
     },
     {
       "@id": "mdgr:source/android.agp-matrix",
@@ -797,6 +821,14 @@
       "url": "https://developer.android.com/jetpack/androidx/releases/work#2.12.0"
     },
     {
+      "@id": "mdgr:source/build-release.goreleaser-zstd-settings.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "build-release.goreleaser-zstd-settings.documented.official-source",
+      "label": "GoReleaser zstd archive settings",
+      "owner": "github.com",
+      "url": "https://github.com/goreleaser/goreleaser/releases/tag/v2.19.0"
+    },
+    {
       "@id": "mdgr:source/build-release.shared-build-test-presets.source-1",
       "@type": "mdg:Source",
       "key": "build-release.shared-build-test-presets.source-1",
@@ -859,6 +891,14 @@
       "label": "GitHub Actions runner image releases",
       "owner": "GitHub",
       "url": "https://github.com/actions/runner-images/releases"
+    },
+    {
+      "@id": "mdgr:source/ci.expired-artifact-visibility.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "ci.expired-artifact-visibility.documented.official-source",
+      "label": "Expired artifacts in GitHub Actions",
+      "owner": "blog.github.com",
+      "url": "https://blog.github.com/changelog/2026-09-24-expired-github-actions-artifacts-no-longer-shown-in-ui-and-api/"
     },
     {
       "@id": "mdgr:source/ci.github-changelog",
@@ -941,6 +981,14 @@
       "url": "https://github.com/expressjs/express/releases/tag/v5.0.0"
     },
     {
+      "@id": "mdgr:source/express.repeated-query-keys.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "express.repeated-query-keys.documented.official-source",
+      "label": "Repeated query keys in Express 4",
+      "owner": "github.com",
+      "url": "https://github.com/expressjs/express/releases/tag/v4.22.2"
+    },
+    {
       "@id": "mdgr:source/express.v5-default",
       "@type": "mdg:Source",
       "key": "express.v5-default",
@@ -963,6 +1011,14 @@
       "label": "Official maintainers and active contributor listings based on public project work",
       "owner": "Fastify project",
       "url": "https://fastify.dev/contributors/"
+    },
+    {
+      "@id": "mdgr:source/fastify.find-route-method-normalization.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "fastify.find-route-method-normalization.documented.official-source",
+      "label": "HTTP method normalization in Fastify findRoute",
+      "owner": "github.com",
+      "url": "https://github.com/fastify/fastify/releases/tag/v5.11.0"
     },
     {
       "@id": "mdgr:source/fastify.migrate-5",
@@ -1037,12 +1093,100 @@
       "url": "https://github.com/git-for-windows/git/releases"
     },
     {
+      "@id": "mdgr:source/git.windows-81-compatibility.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "git.windows-81-compatibility.documented.official-source",
+      "label": "Windows compatibility in Git for Windows",
+      "owner": "github.com",
+      "url": "https://github.com/git-for-windows/git/releases/tag/v2.56.0.windows.1"
+    },
+    {
       "@id": "mdgr:source/go.atomic-api",
       "@type": "mdg:Source",
       "key": "go.atomic-api",
       "label": "Typed atomic wrappers, per-method versions and alignment notes",
       "owner": "Go project",
       "url": "https://pkg.go.dev/sync/atomic#Uint64"
+    },
+    {
+      "@id": "mdgr:source/go.cmd-go-module-build-advisory.advisory",
+      "@type": "mdg:Source",
+      "key": "go.cmd-go-module-build-advisory.advisory",
+      "label": "Go advisory and documented scope",
+      "owner": "Go project",
+      "url": "https://pkg.go.dev/vuln/GO-2026-4338"
+    },
+    {
+      "@id": "mdgr:source/go.cmd-go-module-build-advisory.announcement-bc6b28ec6c3b44993699bf03",
+      "@type": "mdg:Source",
+      "key": "go.cmd-go-module-build-advisory.announcement-bc6b28ec6c3b44993699bf03",
+      "label": "Go release announcement",
+      "owner": "Go project",
+      "url": "https://groups.google.com/g/golang-announce/c/Vd2tYVM8eUc"
+    },
+    {
+      "@id": "mdgr:source/go.cmd-go-module-build-advisory.change-37597fafcc8d1eadcdb4f8fd",
+      "@type": "mdg:Source",
+      "key": "go.cmd-go-module-build-advisory.change-37597fafcc8d1eadcdb4f8fd",
+      "label": "Gerrit metadata for the original change",
+      "owner": "Go project",
+      "url": "https://go-review.googlesource.com/changes/736710/detail?o=CURRENT_REVISION"
+    },
+    {
+      "@id": "mdgr:source/go.cmd-go-module-build-advisory.cve-fef4e21d39c8afe4dc4784ab",
+      "@type": "mdg:Source",
+      "key": "go.cmd-go-module-build-advisory.cve-fef4e21d39c8afe4dc4784ab",
+      "label": "CVE record published by Go",
+      "owner": "CVE Program, assigned by Go",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2025-68119"
+    },
+    {
+      "@id": "mdgr:source/go.cmd-go-module-build-advisory.cve-fef4e21d39c8afe4dc4784ab.record",
+      "@type": "mdg:Source",
+      "key": "go.cmd-go-module-build-advisory.cve-fef4e21d39c8afe4dc4784ab.record",
+      "label": "CVE-2025-68119",
+      "owner": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2025-68119"
+    },
+    {
+      "@id": "mdgr:source/go.cmd-go-module-build-advisory.earlier-f125fe1f228de2903a1c1ebd",
+      "@type": "mdg:Source",
+      "key": "go.cmd-go-module-build-advisory.earlier-f125fe1f228de2903a1c1ebd",
+      "label": "Go 1.24.12 repository release log",
+      "owner": "Go project",
+      "url": "https://go.googlesource.com/go/+log/refs/tags/go1.24.11..refs/tags/go1.24.12?format=JSON&n=100"
+    },
+    {
+      "@id": "mdgr:source/go.cmd-go-module-build-advisory.history-b0a0ff88156dabaf6791813b",
+      "@type": "mdg:Source",
+      "key": "go.cmd-go-module-build-advisory.history-b0a0ff88156dabaf6791813b",
+      "label": "Go release history",
+      "owner": "Go project",
+      "url": "https://go.dev/doc/devel/release"
+    },
+    {
+      "@id": "mdgr:source/go.cmd-go-module-build-advisory.later-a743e5dc50661df257b1e79c",
+      "@type": "mdg:Source",
+      "key": "go.cmd-go-module-build-advisory.later-a743e5dc50661df257b1e79c",
+      "label": "Go 1.24.13 repository release log",
+      "owner": "Go project",
+      "url": "https://go.googlesource.com/go/+log/refs/tags/go1.24.12..refs/tags/go1.24.13?format=JSON&n=100"
+    },
+    {
+      "@id": "mdgr:source/go.cmd-go-module-build-advisory.osv-5599ceb0c72778901fa0a907",
+      "@type": "mdg:Source",
+      "key": "go.cmd-go-module-build-advisory.osv-5599ceb0c72778901fa0a907",
+      "label": "Go vulnerability database (OSV)",
+      "owner": "Go project",
+      "url": "https://vuln.go.dev/ID/GO-2026-4338.json"
+    },
+    {
+      "@id": "mdgr:source/go.cmd-go-module-build-advisory.release-1.24.13",
+      "@type": "mdg:Source",
+      "key": "go.cmd-go-module-build-advisory.release-1.24.13",
+      "label": "Go 1.24.13 release note",
+      "owner": "Go project",
+      "url": "https://go.dev/doc/devel/release#go1.24.13"
     },
     {
       "@id": "mdgr:source/go.history",
@@ -1067,6 +1211,62 @@
       "label": "Versioned standard-library origin protection contract",
       "owner": "Go project",
       "url": "https://pkg.go.dev/net/http@go1.25.0#CrossOriginProtection"
+    },
+    {
+      "@id": "mdgr:source/go.os-root-directory-advisory.advisory",
+      "@type": "mdg:Source",
+      "key": "go.os-root-directory-advisory.advisory",
+      "label": "Go advisory and documented scope",
+      "owner": "Go project",
+      "url": "https://pkg.go.dev/vuln/GO-2026-4602"
+    },
+    {
+      "@id": "mdgr:source/go.os-root-directory-advisory.announcement-2762bd8a20addf7370183a5f",
+      "@type": "mdg:Source",
+      "key": "go.os-root-directory-advisory.announcement-2762bd8a20addf7370183a5f",
+      "label": "Go release announcement",
+      "owner": "Go project",
+      "url": "https://groups.google.com/g/golang-announce/c/EdhZqrQ98hk"
+    },
+    {
+      "@id": "mdgr:source/go.os-root-directory-advisory.cve-20b668586d81d0054a590935",
+      "@type": "mdg:Source",
+      "key": "go.os-root-directory-advisory.cve-20b668586d81d0054a590935",
+      "label": "CVE record published by Go",
+      "owner": "CVE Program, assigned by Go",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-27139"
+    },
+    {
+      "@id": "mdgr:source/go.os-root-directory-advisory.cve-20b668586d81d0054a590935.record",
+      "@type": "mdg:Source",
+      "key": "go.os-root-directory-advisory.cve-20b668586d81d0054a590935.record",
+      "label": "CVE-2026-27139",
+      "owner": "CVE Program",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-27139"
+    },
+    {
+      "@id": "mdgr:source/go.os-root-directory-advisory.history-b0a0ff88156dabaf6791813b",
+      "@type": "mdg:Source",
+      "key": "go.os-root-directory-advisory.history-b0a0ff88156dabaf6791813b",
+      "label": "Go release history",
+      "owner": "Go project",
+      "url": "https://go.dev/doc/devel/release"
+    },
+    {
+      "@id": "mdgr:source/go.os-root-directory-advisory.osv-1c73b6c25b37d9e26e1ed3f3",
+      "@type": "mdg:Source",
+      "key": "go.os-root-directory-advisory.osv-1c73b6c25b37d9e26e1ed3f3",
+      "label": "Go vulnerability database (OSV)",
+      "owner": "Go project",
+      "url": "https://vuln.go.dev/ID/GO-2026-4602.json"
+    },
+    {
+      "@id": "mdgr:source/go.os-root-directory-advisory.release-1.25.8",
+      "@type": "mdg:Source",
+      "key": "go.os-root-directory-advisory.release-1.25.8",
+      "label": "Go 1.25.8 release note",
+      "owner": "Go project",
+      "url": "https://go.dev/doc/devel/release#go1.25.8"
     },
     {
       "@id": "mdgr:source/go.release-119",
@@ -1165,6 +1365,14 @@
       "url": "https://docs.gradle.org/current/userguide/gradle_wrapper.html"
     },
     {
+      "@id": "mdgr:source/gradle.settings-plugin-type-safe-accessors.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "gradle.settings-plugin-type-safe-accessors.documented.official-source",
+      "label": "Type-safe accessors for Gradle settings plugins",
+      "owner": "docs.gradle.org",
+      "url": "https://docs.gradle.org/9.5.0/release-notes.html"
+    },
+    {
       "@id": "mdgr:source/gradle.version-feed",
       "@type": "mdg:Source",
       "key": "gradle.version-feed",
@@ -1205,6 +1413,14 @@
       "url": "https://docs.oracle.com/en/java/javase/13/language/try-resources.html"
     },
     {
+      "@id": "mdgr:source/java.http3-http-client.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "java.http3-http-client.documented.official-source",
+      "label": "HTTP/3 in the Java HTTP Client",
+      "owner": "www.oracle.com",
+      "url": "https://www.oracle.com/java/technologies/javase/26-relnote-issues.html"
+    },
+    {
       "@id": "mdgr:source/java.openjdk-tags",
       "@type": "mdg:Source",
       "key": "java.openjdk-tags",
@@ -1237,6 +1453,14 @@
       "url": "https://ecma-international.org/publications-and-standards/standards/ecma-262/"
     },
     {
+      "@id": "mdgr:source/javascript.intl-locales-first-day-data.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "javascript.intl-locales-first-day-data.documented.official-source",
+      "label": "Compatibility evidence for Intl.Locale.firstDayOfWeek",
+      "owner": "github.com",
+      "url": "https://github.com/mdn/browser-compat-data/releases/tag/v8.1.11"
+    },
+    {
       "@id": "mdgr:source/javascript.mdn-import-defer",
       "@type": "mdg:Source",
       "key": "javascript.mdn-import-defer",
@@ -1261,6 +1485,22 @@
       "url": "https://github.com/digitalbazaar/pyld/blob/v3.3.0/CHANGELOG.md"
     },
     {
+      "@id": "mdgr:source/json-ld.pyld-base-expansion.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "json-ld.pyld-base-expansion.documented.official-source",
+      "label": "Base IRI expansion in PyLD",
+      "owner": "github.com",
+      "url": "https://github.com/digitalbazaar/pyld/releases/tag/v3.1.0"
+    },
+    {
+      "@id": "mdgr:source/json-ld.pyld-base-expansion.reference-1",
+      "@type": "mdg:Source",
+      "key": "json-ld.pyld-base-expansion.reference-1",
+      "label": "JSON-LD processing specification",
+      "owner": "www.w3.org",
+      "url": "https://www.w3.org/TR/json-ld11-api/"
+    },
+    {
       "@id": "mdgr:source/json-ld.w3c-processing",
       "@type": "mdg:Source",
       "key": "json-ld.w3c-processing",
@@ -1277,6 +1517,14 @@
       "url": "https://json-schema.org/draft/2020-12/release-notes"
     },
     {
+      "@id": "mdgr:source/json-schema.ajv-draft-2020-12-compatibility.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "json-schema.ajv-draft-2020-12-compatibility.documented.official-source",
+      "label": "Ajv results for JSON Schema Draft 2020-12",
+      "owner": "bowtie.report",
+      "url": "https://bowtie.report/draft2020-12.json"
+    },
+    {
       "@id": "mdgr:source/json-schema.bowtie-report",
       "@type": "mdg:Source",
       "key": "json-schema.bowtie-report",
@@ -1291,6 +1539,14 @@
       "label": "draft-ietf-jsonschema-json-schema-04",
       "owner": "datatracker.ietf.org",
       "url": "https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04"
+    },
+    {
+      "@id": "mdgr:source/jsonpath.container-subclass-traversal.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "jsonpath.container-subclass-traversal.documented.official-source",
+      "label": "Python JSONPath traversal of container subclasses",
+      "owner": "github.com",
+      "url": "https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.0.2"
     },
     {
       "@id": "mdgr:source/jsonpath.rfc9535",
@@ -1435,6 +1691,14 @@
       "label": "Versioned Blob API reference",
       "owner": "Node.js project",
       "url": "https://nodejs.org/download/release/v24.19.0/docs/api/buffer.html#blobtextstream"
+    },
+    {
+      "@id": "mdgr:source/node.buffer-string-length.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "node.buffer-string-length.documented.official-source",
+      "label": "Buffer.stringLength in Node.js",
+      "owner": "nodejs.org",
+      "url": "https://nodejs.org/en/blog/release/v24.23.0"
     },
     {
       "@id": "mdgr:source/node.governance",
@@ -1709,6 +1973,22 @@
       "url": "https://docs.python.org/3.12/library/asyncio-task.html#timeouts"
     },
     {
+      "@id": "mdgr:source/python.builtin-frozendict.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "python.builtin-frozendict.documented.official-source",
+      "label": "Built-in frozendict in CPython",
+      "owner": "www.python.org",
+      "url": "https://www.python.org/downloads/release/python-3150/"
+    },
+    {
+      "@id": "mdgr:source/python.builtin-frozendict.reference-1",
+      "@type": "mdg:Source",
+      "key": "python.builtin-frozendict.reference-1",
+      "label": "PEP 814",
+      "owner": "peps.python.org",
+      "url": "https://peps.python.org/pep-0814/"
+    },
+    {
       "@id": "mdgr:source/python.release-311",
       "@type": "mdg:Source",
       "key": "python.release-311",
@@ -1787,6 +2067,14 @@
       "label": "Vendor advisory scope and published fixed versions",
       "owner": "SQLite project",
       "url": "https://sqlite.org/cves.html"
+    },
+    {
+      "@id": "mdgr:source/sqlite.diskused-dot-command.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "sqlite.diskused-dot-command.documented.official-source",
+      "label": "Disk-usage reporting in the SQLite CLI",
+      "owner": "sqlite.org",
+      "url": "https://sqlite.org/releaselog/3_54_0.html"
     },
     {
       "@id": "mdgr:source/sqlite.foreign-key-docs",
@@ -1965,6 +2253,14 @@
       "url": "https://wiki.mozilla.org/Support:Releases"
     },
     {
+      "@id": "mdgr:source/web.typed-om-baseline-evidence.documented.official-source",
+      "@type": "mdg:Source",
+      "key": "web.typed-om-baseline-evidence.documented.official-source",
+      "label": "Baseline evidence for CSS Typed OM",
+      "owner": "github.com",
+      "url": "https://github.com/web-platform-dx/web-features/releases/tag/v3.48.0"
+    },
+    {
       "@id": "mdgr:source/windows.app-sdk",
       "@type": "mdg:Source",
       "key": "windows.app-sdk",
@@ -2037,6 +2333,18 @@
       "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro"
     },
     {
+      "@id": "mdgr:change/acp.boolean-config-types.documented",
+      "@type": "mdg:Change",
+      "key": "acp.boolean-config-types.documented",
+      "label": "1.22.0",
+      "version": "1.22.0",
+      "date": "2026-11-23",
+      "description": "The v1 schema release notes record the rejection of string values for boolean configuration setters in ACP 1.22.0.",
+      "documentedBy": [
+        "mdgr:source/acp.boolean-config-types.documented.official-source"
+      ]
+    },
+    {
       "@id": "mdgr:change/acp.resume-retained-session.availability",
       "@type": "mdg:Change",
       "key": "acp.resume-retained-session.availability",
@@ -2067,6 +2375,42 @@
         "mdgr:source/android-build.align-agp-sdk-gradle.source-4",
         "mdgr:source/android-build.align-agp-sdk-gradle.source-5",
         "mdgr:source/android-build.align-agp-sdk-gradle.source-6"
+      ]
+    },
+    {
+      "@id": "mdgr:change/android-build.opengl-es-host-memory.documented",
+      "@type": "mdg:Change",
+      "key": "android-build.opengl-es-host-memory.documented",
+      "label": "37.2.13",
+      "version": "37.2.13",
+      "date": "2026-10-28",
+      "description": "Android Emulator 37.2.13 documents a host memory fix for graphics contexts, surfaces and frame buffers after guest apps or processes exit.",
+      "documentedBy": [
+        "mdgr:source/android.emulator-releases"
+      ]
+    },
+    {
+      "@id": "mdgr:change/android-jetpack.stable-artifact-set.documented",
+      "@type": "mdg:Change",
+      "key": "android-jetpack.stable-artifact-set.documented",
+      "label": "1.0.0",
+      "version": "1.0.0",
+      "date": "2026-11-18",
+      "description": "The Jetpack release notes list AppFunctions runtime, compiler and testing artifacts at stable version 1.0.0.",
+      "documentedBy": [
+        "mdgr:source/android-jetpack.stable-artifact-set.documented.official-source"
+      ]
+    },
+    {
+      "@id": "mdgr:change/android-platform.cross-profile-loopback.documented",
+      "@type": "mdg:Change",
+      "key": "android-platform.cross-profile-loopback.documented",
+      "label": "17",
+      "version": "17",
+      "date": "2026-06-16",
+      "description": "Android 17 documents a default restriction on cross-profile loopback traffic. Loopback inside one profile retains its previous behavior.",
+      "documentedBy": [
+        "mdgr:source/android.release-notes"
       ]
     },
     {
@@ -2160,6 +2504,18 @@
       ]
     },
     {
+      "@id": "mdgr:change/build-release.goreleaser-zstd-settings.documented",
+      "@type": "mdg:Change",
+      "key": "build-release.goreleaser-zstd-settings.documented",
+      "label": "2.19.0",
+      "version": "2.19.0",
+      "date": "2026-10-22",
+      "description": "GoReleaser 2.19.0 includes configuration for zstd compression level and window size in archive generation.",
+      "documentedBy": [
+        "mdgr:source/build-release.goreleaser-zstd-settings.documented.official-source"
+      ]
+    },
+    {
       "@id": "mdgr:change/build-release.shared-build-test-presets.availability",
       "@type": "mdg:Change",
       "key": "build-release.shared-build-test-presets.availability",
@@ -2176,6 +2532,18 @@
       ]
     },
     {
+      "@id": "mdgr:change/ci.expired-artifact-visibility.documented",
+      "@type": "mdg:Change",
+      "key": "ci.expired-artifact-visibility.documented",
+      "label": "2026-09-24",
+      "version": "2026-09-24",
+      "date": "2026-09-24",
+      "description": "GitHub Actions changed how expired artifacts are listed in its run summary and REST API.",
+      "documentedBy": [
+        "mdgr:source/ci.expired-artifact-visibility.documented.official-source"
+      ]
+    },
+    {
       "@id": "mdgr:change/ci.same-repo-actions.introduced",
       "@type": "mdg:Change",
       "key": "ci.same-repo-actions.introduced",
@@ -2186,6 +2554,18 @@
       "documentedBy": [
         "mdgr:source/ci.github-same-repo-announcement",
         "mdgr:source/ci.github-same-repo-syntax"
+      ]
+    },
+    {
+      "@id": "mdgr:change/curl.named-upload-globs.documented",
+      "@type": "mdg:Change",
+      "key": "curl.named-upload-globs.documented",
+      "label": "8.21.0",
+      "version": "8.21.0",
+      "date": "2026-06-24",
+      "description": "curl 8.21.0 lists named output filename globs for upload glob references.",
+      "documentedBy": [
+        "mdgr:source/curl.no-clobber-output-names.documented.official-source"
       ]
     },
     {
@@ -2212,6 +2592,30 @@
         "mdgr:source/express.release-5",
         "mdgr:source/express.v5-default",
         "mdgr:source/express.migrate-5"
+      ]
+    },
+    {
+      "@id": "mdgr:change/express.repeated-query-keys.documented",
+      "@type": "mdg:Change",
+      "key": "express.repeated-query-keys.documented",
+      "label": "4.22.2",
+      "version": "4.22.2",
+      "date": "2026-05-11",
+      "description": "The Express 4.22.2 notes document restored array parsing for repeated req.query keys beyond 20 entries.",
+      "documentedBy": [
+        "mdgr:source/express.repeated-query-keys.documented.official-source"
+      ]
+    },
+    {
+      "@id": "mdgr:change/fastify.find-route-method-normalization.documented",
+      "@type": "mdg:Change",
+      "key": "fastify.find-route-method-normalization.documented",
+      "label": "5.11.0",
+      "version": "5.11.0",
+      "date": "2026-07-30",
+      "description": "Fastify 5.11.0 records a fix for HTTP method normalization in findRoute.",
+      "documentedBy": [
+        "mdgr:source/fastify.find-route-method-normalization.documented.official-source"
       ]
     },
     {
@@ -2243,6 +2647,43 @@
       ]
     },
     {
+      "@id": "mdgr:change/git.windows-81-compatibility.documented",
+      "@type": "mdg:Change",
+      "key": "git.windows-81-compatibility.documented",
+      "label": "2.56.0.windows.1",
+      "version": "2.56.0.windows.1",
+      "date": "2026-09-28",
+      "description": "Git for Windows 2.56.0.windows.1 documents the end of Windows 8.1 support for that distribution.",
+      "documentedBy": [
+        "mdgr:source/git.windows-81-compatibility.documented.official-source"
+      ]
+    },
+    {
+      "@id": "mdgr:change/go.cmd-go-module-build-advisory.fix-1.24.13",
+      "@type": "mdg:Change",
+      "key": "go.cmd-go-module-build-advisory.fix-1.24.13",
+      "label": "1.24.13",
+      "version": "1.24.13",
+      "date": "2026-02-04",
+      "description": "Go 1.24.13 includes the correction documented in GO-2026-4338.",
+      "documentedBy": [
+        "mdgr:source/go.cmd-go-module-build-advisory.release-1.24.13",
+        "mdgr:source/go.cmd-go-module-build-advisory.advisory"
+      ]
+    },
+    {
+      "@id": "mdgr:change/go.cmd-go-module-build-advisory.fix-1.25.6",
+      "@type": "mdg:Change",
+      "key": "go.cmd-go-module-build-advisory.fix-1.25.6",
+      "label": "1.25.6",
+      "version": "1.25.6",
+      "date": "2026-01-15",
+      "description": "Go 1.25.6 includes the correction documented in GO-2026-4338.",
+      "documentedBy": [
+        "mdgr:source/go.history"
+      ]
+    },
+    {
       "@id": "mdgr:change/go.http-origin-protection.introduced",
       "@type": "mdg:Change",
       "key": "go.http-origin-protection.introduced",
@@ -2267,6 +2708,31 @@
       "documentedBy": [
         "mdgr:source/go.history",
         "mdgr:source/go.release-127"
+      ]
+    },
+    {
+      "@id": "mdgr:change/go.os-root-directory-advisory.fix-1.25.8",
+      "@type": "mdg:Change",
+      "key": "go.os-root-directory-advisory.fix-1.25.8",
+      "label": "1.25.8",
+      "version": "1.25.8",
+      "date": "2026-03-05",
+      "description": "Go 1.25.8 includes the correction documented in GO-2026-4602.",
+      "documentedBy": [
+        "mdgr:source/go.os-root-directory-advisory.release-1.25.8",
+        "mdgr:source/go.os-root-directory-advisory.advisory"
+      ]
+    },
+    {
+      "@id": "mdgr:change/go.os-root-directory-advisory.fix-1.26.1",
+      "@type": "mdg:Change",
+      "key": "go.os-root-directory-advisory.fix-1.26.1",
+      "label": "1.26.1",
+      "version": "1.26.1",
+      "date": "2026-03-05",
+      "description": "Go 1.26.1 includes the correction documented in GO-2026-4602.",
+      "documentedBy": [
+        "mdgr:source/go.history"
       ]
     },
     {
@@ -2353,6 +2819,18 @@
       ]
     },
     {
+      "@id": "mdgr:change/gradle.settings-plugin-type-safe-accessors.documented",
+      "@type": "mdg:Change",
+      "key": "gradle.settings-plugin-type-safe-accessors.documented",
+      "label": "9.5.0",
+      "version": "9.5.0",
+      "date": "2026-04-28",
+      "description": "Gradle 9.5.0 documents generated type-safe Kotlin accessors for precompiled settings plugins.",
+      "documentedBy": [
+        "mdgr:source/gradle.settings-plugin-type-safe-accessors.documented.official-source"
+      ]
+    },
+    {
       "@id": "mdgr:change/java.close-owned-resources.availability",
       "@type": "mdg:Change",
       "key": "java.close-owned-resources.availability",
@@ -2368,6 +2846,18 @@
       ]
     },
     {
+      "@id": "mdgr:change/java.http3-http-client.documented",
+      "@type": "mdg:Change",
+      "key": "java.http3-http-client.documented",
+      "label": "26",
+      "version": "26",
+      "date": "2026-03-17",
+      "description": "JDK 26 includes HTTP/3 support in the standard Java HTTP Client API through JEP 517.",
+      "documentedBy": [
+        "mdgr:source/java.http3-http-client.documented.official-source"
+      ]
+    },
+    {
       "@id": "mdgr:change/javascript.deferred-module-evaluation.documented",
       "@type": "mdg:Change",
       "key": "javascript.deferred-module-evaluation.documented",
@@ -2377,6 +2867,18 @@
       "description": "MDN Browser Compat Data 8.1.1 records compatibility for the experimental JavaScript import defer declaration.",
       "documentedBy": [
         "mdgr:source/javascript.deferred-module-evaluation.documented.official-source"
+      ]
+    },
+    {
+      "@id": "mdgr:change/javascript.intl-locales-first-day-data.documented",
+      "@type": "mdg:Change",
+      "key": "javascript.intl-locales-first-day-data.documented",
+      "label": "8.1.11",
+      "version": "8.1.11",
+      "date": "2026-11-26",
+      "description": "MDN browser-compat-data 8.1.11 includes a change record for Intl.Locale.firstDayOfWeek.",
+      "documentedBy": [
+        "mdgr:source/javascript.intl-locales-first-day-data.documented.official-source"
       ]
     },
     {
@@ -2392,6 +2894,30 @@
       ]
     },
     {
+      "@id": "mdgr:change/json-ld.pyld-base-expansion.documented",
+      "@type": "mdg:Change",
+      "key": "json-ld.pyld-base-expansion.documented",
+      "label": "3.1.0",
+      "version": "3.1.0",
+      "date": "2026-06-19",
+      "description": "PyLD 3.1.0 documents a fix for expansion with @base.",
+      "documentedBy": [
+        "mdgr:source/json-ld.pyld-base-expansion.documented.official-source"
+      ]
+    },
+    {
+      "@id": "mdgr:change/json-schema.ajv-draft-2020-12-compatibility.documented",
+      "@type": "mdg:Change",
+      "key": "json-schema.ajv-draft-2020-12-compatibility.documented",
+      "label": "8.20.0",
+      "version": "8.20.0",
+      "date": "2026-12-01",
+      "description": "The Bowtie snapshot dated 2026-12-01 records Draft 2020-12 test outcomes for Ajv 8.20.0.",
+      "documentedBy": [
+        "mdgr:source/json-schema.ajv-draft-2020-12-compatibility.documented.official-source"
+      ]
+    },
+    {
       "@id": "mdgr:change/json-schema.validate-tuple-by-dialect.documented",
       "@type": "mdg:Change",
       "key": "json-schema.validate-tuple-by-dialect.documented",
@@ -2404,6 +2930,18 @@
       ]
     },
     {
+      "@id": "mdgr:change/jsonpath.container-subclass-traversal.documented",
+      "@type": "mdg:Change",
+      "key": "jsonpath.container-subclass-traversal.documented",
+      "label": "2.0.2",
+      "version": "2.0.2",
+      "date": "2026-10-10",
+      "description": "The Python JSONPath release 2.0.2 records restored traversal through subclasses of dict and list.",
+      "documentedBy": [
+        "mdgr:source/jsonpath.container-subclass-traversal.documented.official-source"
+      ]
+    },
+    {
       "@id": "mdgr:change/jsonpath.rfc9535-python-runtimes.documented",
       "@type": "mdg:Change",
       "key": "jsonpath.rfc9535-python-runtimes.documented",
@@ -2413,6 +2951,18 @@
       "description": "The jsonpath-rfc9535 Python implementation added support for PyPy 3.12 in release 2.1.0.",
       "documentedBy": [
         "mdgr:source/jsonpath.rfc9535-python-runtimes.documented.official-source"
+      ]
+    },
+    {
+      "@id": "mdgr:change/kotlin.jvm-stdlib-security-window.documented",
+      "@type": "mdg:Change",
+      "key": "kotlin.jvm-stdlib-security-window.documented",
+      "label": "2.4.0",
+      "version": "2.4.0",
+      "date": "2026-06-03",
+      "description": "Starting in Kotlin 2.4.0, JetBrains documents an 18-month security support window per release line for the Kotlin standard library on the JVM.",
+      "documentedBy": [
+        "mdgr:source/android.kotlin"
       ]
     },
     {
@@ -2443,6 +2993,18 @@
       ]
     },
     {
+      "@id": "mdgr:change/markdown.reference-label-length.documented",
+      "@type": "mdg:Change",
+      "key": "markdown.reference-label-length.documented",
+      "label": "15.0.3",
+      "version": "15.0.3",
+      "date": "2026-10-16",
+      "description": "markdown-it 15.0.3 enforces the 999 Unicode code point limit for reference definition labels.",
+      "documentedBy": [
+        "mdgr:source/markdown.reference-definition-tokens.documented.official-source"
+      ]
+    },
+    {
       "@id": "mdgr:change/mcp.negotiate-protocol-era.availability",
       "@type": "mdg:Change",
       "key": "mcp.negotiate-protocol-era.availability",
@@ -2457,6 +3019,18 @@
         "mdgr:source/mcp.negotiate-protocol-era.source-4",
         "mdgr:source/mcp.negotiate-protocol-era.source-5",
         "mdgr:source/mcp.negotiate-protocol-era.source-6"
+      ]
+    },
+    {
+      "@id": "mdgr:change/mcp.tasks-as-extension.documented",
+      "@type": "mdg:Change",
+      "key": "mcp.tasks-as-extension.documented",
+      "label": "2026-07-28",
+      "version": "2026-07-28",
+      "date": "2026-07-28",
+      "description": "The MCP 2026-07-28 revision moves experimental tasks out of the core protocol and into a named extension.",
+      "documentedBy": [
+        "mdgr:source/mcp.negotiate-protocol-era.source-1"
       ]
     },
     {
@@ -2482,6 +3056,18 @@
       "description": "Node 26 Current added Blob.textStream().",
       "documentedBy": [
         "mdgr:source/node.release-265"
+      ]
+    },
+    {
+      "@id": "mdgr:change/node.buffer-string-length.documented",
+      "@type": "mdg:Change",
+      "key": "node.buffer-string-length.documented",
+      "label": "24.23.0",
+      "version": "24.23.0",
+      "date": "2026-11-30",
+      "description": "The Node.js 24.23.0 LTS release notes list Buffer.stringLength().",
+      "documentedBy": [
+        "mdgr:source/node.buffer-string-length.documented.official-source"
       ]
     },
     {
@@ -2619,6 +3205,18 @@
       ]
     },
     {
+      "@id": "mdgr:change/powershell.sha1-file-catalog-warning.documented",
+      "@type": "mdg:Change",
+      "key": "powershell.sha1-file-catalog-warning.documented",
+      "label": "7.6.10",
+      "version": "7.6.10",
+      "date": "2026-11-10",
+      "description": "PowerShell 7.6.10 documents a warning for SHA-1 file catalogs.",
+      "documentedBy": [
+        "mdgr:source/ps.7610"
+      ]
+    },
+    {
       "@id": "mdgr:change/python.asyncio-timeout",
       "@type": "mdg:Change",
       "key": "python.asyncio-timeout",
@@ -2629,6 +3227,30 @@
       "documentedBy": [
         "mdgr:source/python.release-311",
         "mdgr:source/python.asyncio-timeouts"
+      ]
+    },
+    {
+      "@id": "mdgr:change/python.builtin-frozendict.documented",
+      "@type": "mdg:Change",
+      "key": "python.builtin-frozendict.documented",
+      "label": "3.15.0",
+      "version": "3.15.0",
+      "date": "2026-10-09",
+      "description": "CPython 3.15.0 lists the built-in frozendict type in its stable release highlights.",
+      "documentedBy": [
+        "mdgr:source/python.builtin-frozendict.documented.official-source"
+      ]
+    },
+    {
+      "@id": "mdgr:change/r.rd2txt-paragraphs.documented",
+      "@type": "mdg:Change",
+      "key": "r.rd2txt-paragraphs.documented",
+      "label": "4.6.2",
+      "version": "4.6.2",
+      "date": "2026-10-29",
+      "description": "The R 4.6.2 NEWS records restored recognition of paragraphs in plain-text help after an unindented Rd comment.",
+      "documentedBy": [
+        "mdgr:source/r.rhyper-large-populations.documented.official-source"
       ]
     },
     {
@@ -2654,6 +3276,18 @@
       "documentedBy": [
         "mdgr:source/sqlite.release-3530",
         "mdgr:source/sqlite.alter-table"
+      ]
+    },
+    {
+      "@id": "mdgr:change/sqlite.diskused-dot-command.documented",
+      "@type": "mdg:Change",
+      "key": "sqlite.diskused-dot-command.documented",
+      "label": "3.54.0",
+      "version": "3.54.0",
+      "date": "2026-10-09",
+      "description": "SQLite 3.54.0 documents the .diskused CLI command and deprecates the separate sqlite3_analyzer utility.",
+      "documentedBy": [
+        "mdgr:source/sqlite.diskused-dot-command.documented.official-source"
       ]
     },
     {
@@ -2732,6 +3366,18 @@
       ]
     },
     {
+      "@id": "mdgr:change/web.typed-om-baseline-evidence.documented",
+      "@type": "mdg:Change",
+      "key": "web.typed-om-baseline-evidence.documented",
+      "label": "3.48.0",
+      "version": "3.48.0",
+      "date": "2026-11-26",
+      "description": "The Web Features 3.48.0 snapshot records CSS Typed OM as newly available in its Baseline data.",
+      "documentedBy": [
+        "mdgr:source/web.typed-om-baseline-evidence.documented.official-source"
+      ]
+    },
+    {
       "@id": "mdgr:change/windows.per-monitor-dpi.availability",
       "@type": "mdg:Change",
       "key": "windows.per-monitor-dpi.availability",
@@ -2747,6 +3393,18 @@
         "mdgr:source/windows.per-monitor-dpi.source-5",
         "mdgr:source/windows.per-monitor-dpi.source-6",
         "mdgr:source/windows.per-monitor-dpi.source-7"
+      ]
+    },
+    {
+      "@id": "mdgr:change/windows.windows-app-sdk-runtime-270.documented",
+      "@type": "mdg:Change",
+      "key": "windows.windows-app-sdk-runtime-270.documented",
+      "label": "2.7.0",
+      "version": "2.7.0",
+      "date": "2026-11-17",
+      "description": "Microsoft lists Windows App SDK 2.7.0 runtime installers for x64, x86 and Arm64 and a redistributable package.",
+      "documentedBy": [
+        "mdgr:source/windows.app-sdk"
       ]
     },
     {
@@ -2894,6 +3552,15 @@
       "label": "examples/web/verify.mjs"
     },
     {
+      "@id": "mdgr:evidence/acp.boolean-config-types.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "acp.boolean-config-types.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 1.22.0."
+    },
+    {
       "@id": "mdgr:evidence/acp.resume-retained-session.behavior",
       "@type": "mdg:Evidence",
       "key": "acp.resume-retained-session.behavior",
@@ -2936,6 +3603,33 @@
       "label": "behavior",
       "status": "pending",
       "description": "The release-specific regressions and the Android Studio snapshot settings were not exercised by the cold-boot benchmark."
+    },
+    {
+      "@id": "mdgr:evidence/android-build.opengl-es-host-memory.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "android-build.opengl-es-host-memory.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 37.2.13."
+    },
+    {
+      "@id": "mdgr:evidence/android-jetpack.stable-artifact-set.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "android-jetpack.stable-artifact-set.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 1.0.0."
+    },
+    {
+      "@id": "mdgr:evidence/android-platform.cross-profile-loopback.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "android-platform.cross-profile-loopback.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 17."
     },
     {
       "@id": "mdgr:evidence/android.adapt-large-screen-orientation.avd",
@@ -3036,6 +3730,15 @@
       "evidenceFixture": "mdgr:fixture/examples%2Fandroid%2Fworkmanager-min-sdk%2Fverify.ps1"
     },
     {
+      "@id": "mdgr:evidence/build-release.goreleaser-zstd-settings.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "build-release.goreleaser-zstd-settings.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 2.19.0."
+    },
+    {
       "@id": "mdgr:evidence/build-release.shared-build-test-presets.behavior",
       "@type": "mdg:Evidence",
       "key": "build-release.shared-build-test-presets.behavior",
@@ -3047,12 +3750,30 @@
       "evidenceFixture": "mdgr:fixture/examples%2Fbuild-release%2Fshared-build-test-presets%2Fverify.mjs"
     },
     {
+      "@id": "mdgr:evidence/ci.expired-artifact-visibility.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "ci.expired-artifact-visibility.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 2026-09-24."
+    },
+    {
       "@id": "mdgr:evidence/ci.same-repo-actions.hosted",
       "@type": "mdg:Evidence",
       "key": "ci.same-repo-actions.hosted",
       "label": "behavior",
       "status": "pending",
       "description": "The snapshot includes the documented reference rules. Hosted workflow resolution and checkout behavior were outside the recorded evidence."
+    },
+    {
+      "@id": "mdgr:evidence/curl.named-upload-globs.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "curl.named-upload-globs.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 8.21.0."
     },
     {
       "@id": "mdgr:evidence/curl.no-clobber-output-names.documented.source",
@@ -3070,6 +3791,24 @@
       "label": "behavior",
       "status": "pending",
       "description": "No Express runtime result was recorded in this snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/express.repeated-query-keys.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "express.repeated-query-keys.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 4.22.2."
+    },
+    {
+      "@id": "mdgr:evidence/fastify.find-route-method-normalization.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "fastify.find-route-method-normalization.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 5.11.0."
     },
     {
       "@id": "mdgr:evidence/fastify.full-route-schemas.matrix",
@@ -3097,6 +3836,24 @@
       "label": "behavior",
       "status": "pending",
       "description": "The fallback was exercised on the installed Windows 2.55 client. A separate old-client run remains pending."
+    },
+    {
+      "@id": "mdgr:evidence/git.windows-81-compatibility.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "git.windows-81-compatibility.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 2.56.0.windows.1."
+    },
+    {
+      "@id": "mdgr:evidence/go.cmd-go-module-build-advisory.fix-1.25.6.source",
+      "@type": "mdg:Evidence",
+      "key": "go.cmd-go-module-build-advisory.fix-1.25.6.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 1.25.6."
     },
     {
       "@id": "mdgr:evidence/go.http-origin-protection.behavior",
@@ -3127,6 +3884,15 @@
       "description": "Both toolchains reused the connection with explicit draining. Close alone reused it on Go 1.27.0 and required a new connection on 1.26.11. The next response returned all 2048 expected bytes in each case.",
       "command": "go -C examples/go/http-modernization test -v -run '^TestShortHTTP1BodyReuse$'",
       "evidenceFixture": "mdgr:fixture/examples%2Fgo%2Fhttp-modernization%2Fhttp_test.go"
+    },
+    {
+      "@id": "mdgr:evidence/go.os-root-directory-advisory.fix-1.26.1.source",
+      "@type": "mdg:Evidence",
+      "key": "go.os-root-directory-advisory.fix-1.26.1.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 1.26.1."
     },
     {
       "@id": "mdgr:evidence/go.reverse.behavior",
@@ -3211,12 +3977,30 @@
       "description": "The guide records documented toolchain behavior. The snapshot has no project-specific runtime observation."
     },
     {
+      "@id": "mdgr:evidence/gradle.settings-plugin-type-safe-accessors.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "gradle.settings-plugin-type-safe-accessors.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 9.5.0."
+    },
+    {
       "@id": "mdgr:evidence/java.close-owned-resources.behavior",
       "@type": "mdg:Evidence",
       "key": "java.close-owned-resources.behavior",
       "label": "behavior",
       "status": "pending",
       "description": "The scope of the historical runtime observation is recorded separately. It does not generalize to project-specific resource ownership or errors."
+    },
+    {
+      "@id": "mdgr:evidence/java.http3-http-client.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "java.http3-http-client.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 26."
     },
     {
       "@id": "mdgr:evidence/javascript.deferred-module-evaluation.documented.source",
@@ -3228,6 +4012,15 @@
       "description": "Archived official publication for 8.1.1."
     },
     {
+      "@id": "mdgr:evidence/javascript.intl-locales-first-day-data.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "javascript.intl-locales-first-day-data.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 8.1.11."
+    },
+    {
       "@id": "mdgr:evidence/json-ld.local-context-loading.documented.source",
       "@type": "mdg:Evidence",
       "key": "json-ld.local-context-loading.documented.source",
@@ -3235,6 +4028,24 @@
       "status": "passed",
       "date": "2026-12-01",
       "description": "Archived official publication for 3.3.0."
+    },
+    {
+      "@id": "mdgr:evidence/json-ld.pyld-base-expansion.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "json-ld.pyld-base-expansion.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 3.1.0."
+    },
+    {
+      "@id": "mdgr:evidence/json-schema.ajv-draft-2020-12-compatibility.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "json-schema.ajv-draft-2020-12-compatibility.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 8.20.0."
     },
     {
       "@id": "mdgr:evidence/json-schema.validate-tuple-by-dialect.documented.source",
@@ -3246,6 +4057,15 @@
       "description": "Archived official publication for 04."
     },
     {
+      "@id": "mdgr:evidence/jsonpath.container-subclass-traversal.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "jsonpath.container-subclass-traversal.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 2.0.2."
+    },
+    {
       "@id": "mdgr:evidence/jsonpath.rfc9535-python-runtimes.documented.source",
       "@type": "mdg:Evidence",
       "key": "jsonpath.rfc9535-python-runtimes.documented.source",
@@ -3253,6 +4073,15 @@
       "status": "passed",
       "date": "2026-12-01",
       "description": "Archived official publication for 2.1.0."
+    },
+    {
+      "@id": "mdgr:evidence/kotlin.jvm-stdlib-security-window.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "kotlin.jvm-stdlib-security-window.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 2.4.0."
     },
     {
       "@id": "mdgr:evidence/kotlin.make-public-api-explicit.behavior",
@@ -3272,12 +4101,30 @@
       "description": "Archived official publication for 15.0.0."
     },
     {
+      "@id": "mdgr:evidence/markdown.reference-label-length.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "markdown.reference-label-length.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 15.0.3."
+    },
+    {
       "@id": "mdgr:evidence/mcp.negotiate-protocol-era.behavior",
       "@type": "mdg:Evidence",
       "key": "mcp.negotiate-protocol-era.behavior",
       "label": "behavior",
       "status": "pending",
       "description": "The guide records the protocol documentation. Interoperability across peers and transports was outside the snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/mcp.tasks-as-extension.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "mcp.tasks-as-extension.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 2026-07-28."
     },
     {
       "@id": "mdgr:evidence/node.blob.behavior",
@@ -3297,6 +4144,15 @@
       "label": "behavior",
       "status": "pending",
       "description": "Runtime observations cover two Node 24 builds; the Node 26 implementation and its branch boundary were outside the snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/node.buffer-string-length.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "node.buffer-string-length.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 24.23.0."
     },
     {
       "@id": "mdgr:evidence/node.http-signal.behavior",
@@ -3419,6 +4275,15 @@
       "evidenceFixture": "mdgr:fixture/examples%2Fpowershell%2Fverify-json-timestamps.ps1"
     },
     {
+      "@id": "mdgr:evidence/powershell.sha1-file-catalog-warning.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "powershell.sha1-file-catalog-warning.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 7.6.10."
+    },
+    {
       "@id": "mdgr:evidence/python.asyncio-timeout.windows",
       "@type": "mdg:Evidence",
       "key": "python.asyncio-timeout.windows",
@@ -3430,6 +4295,24 @@
       "evidenceFixture": "mdgr:fixture/examples%2Fpython%2Fverify-asyncio-timeout.py"
     },
     {
+      "@id": "mdgr:evidence/python.builtin-frozendict.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "python.builtin-frozendict.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 3.15.0."
+    },
+    {
+      "@id": "mdgr:evidence/r.rd2txt-paragraphs.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "r.rd2txt-paragraphs.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 4.6.2."
+    },
+    {
       "@id": "mdgr:evidence/r.rhyper-large-populations.documented.source",
       "@type": "mdg:Evidence",
       "key": "r.rhyper-large-populations.documented.source",
@@ -3437,6 +4320,15 @@
       "status": "passed",
       "date": "2026-12-01",
       "description": "Archived official publication for 4.6.2."
+    },
+    {
+      "@id": "mdgr:evidence/sqlite.diskused-dot-command.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "sqlite.diskused-dot-command.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 3.54.0."
     },
     {
       "@id": "mdgr:evidence/sqlite.foreign-keys.python",
@@ -3516,12 +4408,49 @@
       "description": "The recorded observations do not cover touch scroll gestures or all browser targets."
     },
     {
+      "@id": "mdgr:evidence/web.typed-om-baseline-evidence.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "web.typed-om-baseline-evidence.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 3.48.0."
+    },
+    {
       "@id": "mdgr:evidence/windows.per-monitor-dpi.behavior",
       "@type": "mdg:Evidence",
       "key": "windows.per-monitor-dpi.behavior",
       "label": "behavior",
       "status": "pending",
       "description": "The guide records published API behavior and floors. Runtime display transitions and app layout were outside the snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/windows.windows-app-sdk-runtime-270.documented.source",
+      "@type": "mdg:Evidence",
+      "key": "windows.windows-app-sdk-runtime-270.documented.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-07",
+      "description": "Archived official publication for 2.7.0."
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Facp.boolean-config-types%2F1.22.0%2F72d406ee2dfc56e9dad37813fd32a9405c9f89aef091c1fadd20198c5d18dd42",
+      "@type": "mdg:Candidate",
+      "key": "documentation/acp.boolean-config-types/1.22.0/72d406ee2dfc56e9dad37813fd32a9405c9f89aef091c1fadd20198c5d18dd42",
+      "label": "Boolean config payloads in the ACP schema",
+      "status": "reviewed",
+      "version": "1.22.0",
+      "date": "2026-11-23",
+      "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.22.0",
+      "reportedBy": "mdgr:source/acp.boolean-config-types.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "b519c9b32c7631c0ab293de7d301d3b099ad104637572c7a71bfb23cc90c2c85",
+      "matchHash": "72d406ee2dfc56e9dad37813fd32a9405c9f89aef091c1fadd20198c5d18dd42",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/acp.boolean-config-types.documented.source"
+      ]
     },
     {
       "@id": "mdgr:candidate/android-build%2Fwatch%2Fandroid.emulator-releases%2Fsection%253A37-3-10%2F37.3.10%2Fb545e021b7885a8a1eb400a792cf6eef44b6146bb9ffcfc1bb5905b490271618",
@@ -3540,6 +4469,63 @@
       "captureId": "maintenance-2026-12-01-a346402da2b9a7dd",
       "hasReview": [
         "mdgr:candidatereview/android-build.emulator-cold-boot.release-note"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fandroid-build.opengl-es-host-memory%2F37.2.13%2F08444c89498f3ebf4e75d131cff6681c42c696d90104c9d9918743c72a9a6afc",
+      "@type": "mdg:Candidate",
+      "key": "documentation/android-build.opengl-es-host-memory/37.2.13/08444c89498f3ebf4e75d131cff6681c42c696d90104c9d9918743c72a9a6afc",
+      "label": "Host graphics memory in Android Emulator",
+      "status": "reviewed",
+      "version": "37.2.13",
+      "date": "2026-10-28",
+      "url": "https://developer.android.com/studio/releases/emulator#37-2-13",
+      "reportedBy": "mdgr:source/android.emulator-releases",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "3623eba95dfbf9d1e1f498db55df84c9f36af1f6186da1182805cee5fdbe012c",
+      "matchHash": "08444c89498f3ebf4e75d131cff6681c42c696d90104c9d9918743c72a9a6afc",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/android-build.opengl-es-host-memory.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fandroid-jetpack.stable-artifact-set%2F1.0.0%2Fb512f1d1e0008be150721614af57b556eaa06d08c9f392afb5ff1a7a0cdd2386",
+      "@type": "mdg:Candidate",
+      "key": "documentation/android-jetpack.stable-artifact-set/1.0.0/b512f1d1e0008be150721614af57b556eaa06d08c9f392afb5ff1a7a0cdd2386",
+      "label": "Stable AppFunctions artifacts in Jetpack",
+      "status": "reviewed",
+      "version": "1.0.0",
+      "date": "2026-11-18",
+      "url": "https://developer.android.com/jetpack/androidx/releases/appfunctions?hl=en#1.0.0",
+      "reportedBy": "mdgr:source/android-jetpack.stable-artifact-set.documented.official-source",
+      "foundOn": "2026-12-07",
+      "capturedOn": "2026-12-07",
+      "observedHash": "48aeda7741a5c6d7449c440b90edb5b920ad22705e6352aacb79ef7d369c5ee7",
+      "matchHash": "b512f1d1e0008be150721614af57b556eaa06d08c9f392afb5ff1a7a0cdd2386",
+      "captureId": "maintenance-2026-12-07-f9ecd322daf15cb3",
+      "hasReview": [
+        "mdgr:candidatereview/android-jetpack.stable-artifact-set.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fandroid-platform.cross-profile-loopback%2F17%2F17de72eeea1ba9cecddf9b167c2608c97578f28460592d8a22fdd71d47bcb618",
+      "@type": "mdg:Candidate",
+      "key": "documentation/android-platform.cross-profile-loopback/17/17de72eeea1ba9cecddf9b167c2608c97578f28460592d8a22fdd71d47bcb618",
+      "label": "Loopback across Android profiles",
+      "status": "reviewed",
+      "version": "17",
+      "date": "2026-06-16",
+      "url": "https://developer.android.com/about/versions/17/release-notes#block-cross-profile-loopback",
+      "reportedBy": "mdgr:source/android.release-notes",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "3a3b3849fa805e869b1322d9547144c682cf9c11a3b0bb6550d92f93252eaa52",
+      "matchHash": "17de72eeea1ba9cecddf9b167c2608c97578f28460592d8a22fdd71d47bcb618",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/android-platform.cross-profile-loopback.documented.source"
       ]
     },
     {
@@ -3583,6 +4569,63 @@
       ]
     },
     {
+      "@id": "mdgr:candidate/documentation%2Fbuild-release.goreleaser-zstd-settings%2F2.19.0%2Fb7baaa191a840d6b8bccd2363795988c8ae6b7fb8257eb161bde9dfcad564f90",
+      "@type": "mdg:Candidate",
+      "key": "documentation/build-release.goreleaser-zstd-settings/2.19.0/b7baaa191a840d6b8bccd2363795988c8ae6b7fb8257eb161bde9dfcad564f90",
+      "label": "GoReleaser zstd archive settings",
+      "status": "reviewed",
+      "version": "2.19.0",
+      "date": "2026-10-22",
+      "url": "https://github.com/goreleaser/goreleaser/releases/tag/v2.19.0",
+      "reportedBy": "mdgr:source/build-release.goreleaser-zstd-settings.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "1f7eea4c4a098f7071368041044fc95f3072a32419bb1a283f9e95f35ff11d57",
+      "matchHash": "b7baaa191a840d6b8bccd2363795988c8ae6b7fb8257eb161bde9dfcad564f90",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/build-release.goreleaser-zstd-settings.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fci.expired-artifact-visibility%2F2026-09-24%2F977dc70ea3ca515d0d8fa04c69f4c92e00666e4d0be1ce7bfc974cdc4ed50644",
+      "@type": "mdg:Candidate",
+      "key": "documentation/ci.expired-artifact-visibility/2026-09-24/977dc70ea3ca515d0d8fa04c69f4c92e00666e4d0be1ce7bfc974cdc4ed50644",
+      "label": "Expired artifacts in GitHub Actions",
+      "status": "reviewed",
+      "version": "2026-09-24",
+      "date": "2026-09-24",
+      "url": "https://blog.github.com/changelog/2026-09-24-expired-github-actions-artifacts-no-longer-shown-in-ui-and-api/",
+      "reportedBy": "mdgr:source/ci.expired-artifact-visibility.documented.official-source",
+      "foundOn": "2026-12-07",
+      "capturedOn": "2026-12-07",
+      "observedHash": "f5a419aa88e55d55098ebd6565163b64b499ebc609935757144dbd6f02d1d455",
+      "matchHash": "977dc70ea3ca515d0d8fa04c69f4c92e00666e4d0be1ce7bfc974cdc4ed50644",
+      "captureId": "maintenance-2026-12-07-f9ecd322daf15cb3",
+      "hasReview": [
+        "mdgr:candidatereview/ci.expired-artifact-visibility.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fcurl.named-upload-globs%2F8.21.0%2Fdb13a78fb8e062891429e532d7833aa5cc8a47ca11f405b3eafbddf738b9b5e6",
+      "@type": "mdg:Candidate",
+      "key": "documentation/curl.named-upload-globs/8.21.0/db13a78fb8e062891429e532d7833aa5cc8a47ca11f405b3eafbddf738b9b5e6",
+      "label": "Named output globs for curl uploads",
+      "status": "reviewed",
+      "version": "8.21.0",
+      "date": "2026-06-24",
+      "url": "https://curl.se/changes.html",
+      "reportedBy": "mdgr:source/curl.no-clobber-output-names.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "7114062135a7eb9f3194a9c512d508016a8f1fbbfdaab00f1643de2107a3ba4a",
+      "matchHash": "db13a78fb8e062891429e532d7833aa5cc8a47ca11f405b3eafbddf738b9b5e6",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/curl.named-upload-globs.documented.source"
+      ]
+    },
+    {
       "@id": "mdgr:candidate/curl%2Fwatch%2Fcurl.official-changes%2Fcurl%253A8.23.0%2F8.23.0%2F7839a40e34a41b3df5c14a25d425fb76aca6161cb1aae23e4d02a30b7e15e334",
       "@type": "mdg:Candidate",
       "key": "curl/watch/curl.official-changes/curl%3A8.23.0/8.23.0/7839a40e34a41b3df5c14a25d425fb76aca6161cb1aae23e4d02a30b7e15e334",
@@ -3599,6 +4642,101 @@
       "captureId": "maintenance-2026-12-01-8b83b03eb7e2771b",
       "hasReview": [
         "mdgr:candidatereview/curl.no-clobber-output-names.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fexpress.repeated-query-keys%2F4.22.2%2F06d706396854ec45db6e3ef12b28271daef9b77550aec62386a51e21d29f6589",
+      "@type": "mdg:Candidate",
+      "key": "documentation/express.repeated-query-keys/4.22.2/06d706396854ec45db6e3ef12b28271daef9b77550aec62386a51e21d29f6589",
+      "label": "Repeated query keys in Express 4",
+      "status": "reviewed",
+      "version": "4.22.2",
+      "date": "2026-05-11",
+      "url": "https://github.com/expressjs/express/releases/tag/v4.22.2",
+      "reportedBy": "mdgr:source/express.repeated-query-keys.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "0401ed8f5656b8113228251554a9e9bb278d7104948de5894344a0ab8a81c240",
+      "matchHash": "06d706396854ec45db6e3ef12b28271daef9b77550aec62386a51e21d29f6589",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/express.repeated-query-keys.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Ffastify.find-route-method-normalization%2F5.11.0%2F64bc0aa442cf61eeb33a5ce477424695a9e249b26b1f75420a1d6e96df52006a",
+      "@type": "mdg:Candidate",
+      "key": "documentation/fastify.find-route-method-normalization/5.11.0/64bc0aa442cf61eeb33a5ce477424695a9e249b26b1f75420a1d6e96df52006a",
+      "label": "HTTP method normalization in Fastify findRoute",
+      "status": "reviewed",
+      "version": "5.11.0",
+      "date": "2026-07-30",
+      "url": "https://github.com/fastify/fastify/releases/tag/v5.11.0",
+      "reportedBy": "mdgr:source/fastify.find-route-method-normalization.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "59ce1b192d9590a92d4c13774515f9fa957fff3b82e98b75188361be74fe72a5",
+      "matchHash": "64bc0aa442cf61eeb33a5ce477424695a9e249b26b1f75420a1d6e96df52006a",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/fastify.find-route-method-normalization.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fgit.windows-81-compatibility%2F2.56.0.windows.1%2F006f4a490a7bc7d80f9e553852613e6d657f5a464206ead066b6581054484310",
+      "@type": "mdg:Candidate",
+      "key": "documentation/git.windows-81-compatibility/2.56.0.windows.1/006f4a490a7bc7d80f9e553852613e6d657f5a464206ead066b6581054484310",
+      "label": "Windows compatibility in Git for Windows",
+      "status": "reviewed",
+      "version": "2.56.0.windows.1",
+      "date": "2026-09-28",
+      "url": "https://github.com/git-for-windows/git/releases/tag/v2.56.0.windows.1",
+      "reportedBy": "mdgr:source/git.windows-81-compatibility.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "635b02ecfa0d20d32b60331b4f34fc60e0c3a3edeecf5058f8e38d4926262d55",
+      "matchHash": "006f4a490a7bc7d80f9e553852613e6d657f5a464206ead066b6581054484310",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/git.windows-81-compatibility.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/go-advisory%2FGO-2026-4338%2F1.25.6%2Faf2cf0874ec98e757b8dfd304b46acaa687cefc64cb9ca2b49e74c20f5e46909",
+      "@type": "mdg:Candidate",
+      "key": "go-advisory/GO-2026-4338/1.25.6/af2cf0874ec98e757b8dfd304b46acaa687cefc64cb9ca2b49e74c20f5e46909",
+      "label": "Go 1.25.6 release note",
+      "status": "reviewed",
+      "version": "1.25.6",
+      "date": "2026-01-15",
+      "url": "https://go.dev/doc/devel/release#go1.25.6",
+      "reportedBy": "mdgr:source/go.history",
+      "foundOn": "2026-12-07",
+      "capturedOn": "2026-12-07",
+      "observedHash": "516ce7d271d59f8246610d969ccd67261573a8a3f9cae4ea525f710f984345e5",
+      "matchHash": "af2cf0874ec98e757b8dfd304b46acaa687cefc64cb9ca2b49e74c20f5e46909",
+      "captureId": "maintenance-2026-12-07-1ac82720dc3b9660",
+      "hasReview": [
+        "mdgr:candidatereview/go.cmd-go-module-build-advisory.fix-1.25.6.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/go-advisory%2FGO-2026-4602%2F1.26.1%2F91b65762e29de3b37fc9d040ed9346757de531c41987c00415e0e9c1c4401e98",
+      "@type": "mdg:Candidate",
+      "key": "go-advisory/GO-2026-4602/1.26.1/91b65762e29de3b37fc9d040ed9346757de531c41987c00415e0e9c1c4401e98",
+      "label": "Go 1.26.1 release note",
+      "status": "reviewed",
+      "version": "1.26.1",
+      "date": "2026-03-05",
+      "url": "https://go.dev/doc/devel/release#go1.26.1",
+      "reportedBy": "mdgr:source/go.history",
+      "foundOn": "2026-12-07",
+      "capturedOn": "2026-12-07",
+      "observedHash": "516ce7d271d59f8246610d969ccd67261573a8a3f9cae4ea525f710f984345e5",
+      "matchHash": "91b65762e29de3b37fc9d040ed9346757de531c41987c00415e0e9c1c4401e98",
+      "captureId": "maintenance-2026-12-07-1ac82720dc3b9660",
+      "hasReview": [
+        "mdgr:candidatereview/go.os-root-directory-advisory.fix-1.26.1.source"
       ]
     },
     {
@@ -3622,6 +4760,44 @@
       ]
     },
     {
+      "@id": "mdgr:candidate/documentation%2Fgradle.settings-plugin-type-safe-accessors%2F9.5.0%2F47e5f86bbd4471cb18ba2111f9633f7e0c77cdee87b9a73ee190da03aca8add7",
+      "@type": "mdg:Candidate",
+      "key": "documentation/gradle.settings-plugin-type-safe-accessors/9.5.0/47e5f86bbd4471cb18ba2111f9633f7e0c77cdee87b9a73ee190da03aca8add7",
+      "label": "Type-safe accessors for Gradle settings plugins",
+      "status": "reviewed",
+      "version": "9.5.0",
+      "date": "2026-04-28",
+      "url": "https://docs.gradle.org/9.5.0/release-notes.html",
+      "reportedBy": "mdgr:source/gradle.settings-plugin-type-safe-accessors.documented.official-source",
+      "foundOn": "2026-12-07",
+      "capturedOn": "2026-12-07",
+      "observedHash": "fadb287d9a48754a685d422a37125f361744ae85267b59f79d9d5b66483f3333",
+      "matchHash": "47e5f86bbd4471cb18ba2111f9633f7e0c77cdee87b9a73ee190da03aca8add7",
+      "captureId": "maintenance-2026-12-07-f9ecd322daf15cb3",
+      "hasReview": [
+        "mdgr:candidatereview/gradle.settings-plugin-type-safe-accessors.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fjava.http3-http-client%2F26%2F8d4778aaf142072fe8f3c6cc0a80a3d91aef320b022be879c16680bec736257c",
+      "@type": "mdg:Candidate",
+      "key": "documentation/java.http3-http-client/26/8d4778aaf142072fe8f3c6cc0a80a3d91aef320b022be879c16680bec736257c",
+      "label": "HTTP/3 in the Java HTTP Client",
+      "status": "reviewed",
+      "version": "26",
+      "date": "2026-03-17",
+      "url": "https://www.oracle.com/java/technologies/javase/26-relnote-issues.html",
+      "reportedBy": "mdgr:source/java.http3-http-client.documented.official-source",
+      "foundOn": "2026-12-07",
+      "capturedOn": "2026-12-07",
+      "observedHash": "c1596890b5ed95cd2fd52eab97f763f0b548bb1e2d70886e12016c0172f59d3b",
+      "matchHash": "8d4778aaf142072fe8f3c6cc0a80a3d91aef320b022be879c16680bec736257c",
+      "captureId": "maintenance-2026-12-07-f9ecd322daf15cb3",
+      "hasReview": [
+        "mdgr:candidatereview/java.http3-http-client.documented.source"
+      ]
+    },
+    {
       "@id": "mdgr:candidate/javascript%2Fwatch%2Fjavascript.browser-compat-data%2Frelease%253A386429544%2F8.1.1%2F48188d1b883bc1211d0a0a75ccdaa2b9c2a3c58c4d782529d6fd514a641ca7e8",
       "@type": "mdg:Candidate",
       "key": "javascript/watch/javascript.browser-compat-data/release%3A386429544/8.1.1/48188d1b883bc1211d0a0a75ccdaa2b9c2a3c58c4d782529d6fd514a641ca7e8",
@@ -3638,6 +4814,25 @@
       "captureId": "maintenance-2026-12-01-8b83b03eb7e2771b",
       "hasReview": [
         "mdgr:candidatereview/javascript.deferred-module-evaluation.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fjavascript.intl-locales-first-day-data%2F8.1.11%2Fd3d4ef7f5e4c91c4b09a090743dd861051001dd3bc36cdc1829a9793b7136cfb",
+      "@type": "mdg:Candidate",
+      "key": "documentation/javascript.intl-locales-first-day-data/8.1.11/d3d4ef7f5e4c91c4b09a090743dd861051001dd3bc36cdc1829a9793b7136cfb",
+      "label": "Compatibility evidence for Intl.Locale.firstDayOfWeek",
+      "status": "reviewed",
+      "version": "8.1.11",
+      "date": "2026-11-26",
+      "url": "https://github.com/mdn/browser-compat-data/releases/tag/v8.1.11",
+      "reportedBy": "mdgr:source/javascript.intl-locales-first-day-data.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "c2207b66f9f6400a0b488993c5b44a6956f9fe6a3a982fac95f2341e30417202",
+      "matchHash": "d3d4ef7f5e4c91c4b09a090743dd861051001dd3bc36cdc1829a9793b7136cfb",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/javascript.intl-locales-first-day-data.documented.source"
       ]
     },
     {
@@ -3660,6 +4855,44 @@
       ]
     },
     {
+      "@id": "mdgr:candidate/documentation%2Fjson-ld.pyld-base-expansion%2F3.1.0%2F9346de43d95c0483939ceecdcf5b3e94fe3112d0db21d066e3649d9be239d2f8",
+      "@type": "mdg:Candidate",
+      "key": "documentation/json-ld.pyld-base-expansion/3.1.0/9346de43d95c0483939ceecdcf5b3e94fe3112d0db21d066e3649d9be239d2f8",
+      "label": "Base IRI expansion in PyLD",
+      "status": "reviewed",
+      "version": "3.1.0",
+      "date": "2026-06-19",
+      "url": "https://github.com/digitalbazaar/pyld/releases/tag/v3.1.0",
+      "reportedBy": "mdgr:source/json-ld.pyld-base-expansion.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
+      "matchHash": "9346de43d95c0483939ceecdcf5b3e94fe3112d0db21d066e3649d9be239d2f8",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/json-ld.pyld-base-expansion.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fjson-schema.ajv-draft-2020-12-compatibility%2F8.20.0%2F5fb7b2c8107ed8cd6dd8ffc698214fe0fbce25c95219fd1e61750e61cda96e2f",
+      "@type": "mdg:Candidate",
+      "key": "documentation/json-schema.ajv-draft-2020-12-compatibility/8.20.0/5fb7b2c8107ed8cd6dd8ffc698214fe0fbce25c95219fd1e61750e61cda96e2f",
+      "label": "Ajv results for JSON Schema Draft 2020-12",
+      "status": "reviewed",
+      "version": "8.20.0",
+      "date": "2026-12-01",
+      "url": "https://bowtie.report/draft2020-12.json",
+      "reportedBy": "mdgr:source/json-schema.ajv-draft-2020-12-compatibility.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "040e56d2d6be79e9ef5007e1b6c7969c847d4678fcd6267dc90bda8424eb68ca",
+      "matchHash": "5fb7b2c8107ed8cd6dd8ffc698214fe0fbce25c95219fd1e61750e61cda96e2f",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/json-schema.ajv-draft-2020-12-compatibility.documented.source"
+      ]
+    },
+    {
       "@id": "mdgr:candidate/json-schema%2Fwatch%2Fjson-schema.ietf-revisions%2Fietf%253Adraft-ietf-jsonschema-json-schema-04%2F04%2F0d8853a4199d6b7ed0d306885b728ae8b8759f3d517a36c4fc4dd3926b177816",
       "@type": "mdg:Candidate",
       "key": "json-schema/watch/json-schema.ietf-revisions/ietf%3Adraft-ietf-jsonschema-json-schema-04/04/0d8853a4199d6b7ed0d306885b728ae8b8759f3d517a36c4fc4dd3926b177816",
@@ -3676,6 +4909,25 @@
       "captureId": "maintenance-2026-12-01-8b83b03eb7e2771b",
       "hasReview": [
         "mdgr:candidatereview/json-schema.validate-tuple-by-dialect.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fjsonpath.container-subclass-traversal%2F2.0.2%2F0f7e21ec6a0acdfedc8ddd5b2bf27d1946b9d338dbed75e578346c581c35b680",
+      "@type": "mdg:Candidate",
+      "key": "documentation/jsonpath.container-subclass-traversal/2.0.2/0f7e21ec6a0acdfedc8ddd5b2bf27d1946b9d338dbed75e578346c581c35b680",
+      "label": "Python JSONPath traversal of container subclasses",
+      "status": "reviewed",
+      "version": "2.0.2",
+      "date": "2026-10-10",
+      "url": "https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.0.2",
+      "reportedBy": "mdgr:source/jsonpath.container-subclass-traversal.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "e9bc01d8b1dfc46a1d69a7457543dcd2679198a31089b6b89f13ea298c2830ac",
+      "matchHash": "0f7e21ec6a0acdfedc8ddd5b2bf27d1946b9d338dbed75e578346c581c35b680",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/jsonpath.container-subclass-traversal.documented.source"
       ]
     },
     {
@@ -3698,6 +4950,25 @@
       ]
     },
     {
+      "@id": "mdgr:candidate/documentation%2Fkotlin.jvm-stdlib-security-window%2F2.4.0%2Fe979062a5dcbcc0b531ee77444871f44f0966d6b5a49dadf7d4a3ed7fb82e760",
+      "@type": "mdg:Candidate",
+      "key": "documentation/kotlin.jvm-stdlib-security-window/2.4.0/e979062a5dcbcc0b531ee77444871f44f0966d6b5a49dadf7d4a3ed7fb82e760",
+      "label": "Support window for Kotlin JVM standard library",
+      "status": "reviewed",
+      "version": "2.4.0",
+      "date": "2026-06-03",
+      "url": "https://kotlinlang.org/docs/releases.html#standard-library-security-support",
+      "reportedBy": "mdgr:source/android.kotlin",
+      "foundOn": "2026-12-07",
+      "capturedOn": "2026-12-07",
+      "observedHash": "a50234bd9174101c66085c8a19ddbaa38e258a5e59f15ec6b60a1d0ed9a4dace",
+      "matchHash": "e979062a5dcbcc0b531ee77444871f44f0966d6b5a49dadf7d4a3ed7fb82e760",
+      "captureId": "maintenance-2026-12-07-f9ecd322daf15cb3",
+      "hasReview": [
+        "mdgr:candidatereview/kotlin.jvm-stdlib-security-window.documented.source"
+      ]
+    },
+    {
       "@id": "mdgr:candidate/markdown%2Fwatch%2Fmarkdown.markdown-it%2Fchangelog%253A15.0.0%253AAdded%253A237ba1922185b912fbaa5150%2F15.0.0%2Ffa78c801f54c6df68fc535e555e6992df1c9618dec4dbb523770885956fdab15",
       "@type": "mdg:Candidate",
       "key": "markdown/watch/markdown.markdown-it/changelog%3A15.0.0%3AAdded%3A237ba1922185b912fbaa5150/15.0.0/fa78c801f54c6df68fc535e555e6992df1c9618dec4dbb523770885956fdab15",
@@ -3714,6 +4985,120 @@
       "captureId": "maintenance-2026-12-01-8b83b03eb7e2771b",
       "hasReview": [
         "mdgr:candidatereview/markdown.reference-definition-tokens.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fmarkdown.reference-label-length%2F15.0.3%2Fd195dfa156ceb62bf2fb273c184e52c2b5cae245712b09a9dd4ac86b35b2ffe6",
+      "@type": "mdg:Candidate",
+      "key": "documentation/markdown.reference-label-length/15.0.3/d195dfa156ceb62bf2fb273c184e52c2b5cae245712b09a9dd4ac86b35b2ffe6",
+      "label": "Reference label length in markdown-it",
+      "status": "reviewed",
+      "version": "15.0.3",
+      "date": "2026-10-16",
+      "url": "https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md#L14",
+      "reportedBy": "mdgr:source/markdown.reference-definition-tokens.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "015dd1d85af19892fa0440d6a8d51d903b118d50294a91d12e066c448e3f817f",
+      "matchHash": "d195dfa156ceb62bf2fb273c184e52c2b5cae245712b09a9dd4ac86b35b2ffe6",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/markdown.reference-label-length.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fmcp.tasks-as-extension%2F2026-07-28%2F3ea9df2781b3d4f16d9b1e1d1cfa31e472eb814165d339c08e7f8b4e3ddd5fb2",
+      "@type": "mdg:Candidate",
+      "key": "documentation/mcp.tasks-as-extension/2026-07-28/3ea9df2781b3d4f16d9b1e1d1cfa31e472eb814165d339c08e7f8b4e3ddd5fb2",
+      "label": "Tasks as an MCP extension",
+      "status": "reviewed",
+      "version": "2026-07-28",
+      "date": "2026-07-28",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog#major-changes",
+      "reportedBy": "mdgr:source/mcp.negotiate-protocol-era.source-1",
+      "foundOn": "2026-12-07",
+      "capturedOn": "2026-12-07",
+      "observedHash": "c4a68ede63fe4f10ee208047673f58126ce35e90c139044f632bc1200b8668d8",
+      "matchHash": "3ea9df2781b3d4f16d9b1e1d1cfa31e472eb814165d339c08e7f8b4e3ddd5fb2",
+      "captureId": "maintenance-2026-12-07-f9ecd322daf15cb3",
+      "hasReview": [
+        "mdgr:candidatereview/mcp.tasks-as-extension.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fnode.buffer-string-length%2F24.23.0%2Fa5ee639623477ede3fd647eda15e8b71006de941f7e130c3d9efc5791f2643d0",
+      "@type": "mdg:Candidate",
+      "key": "documentation/node.buffer-string-length/24.23.0/a5ee639623477ede3fd647eda15e8b71006de941f7e130c3d9efc5791f2643d0",
+      "label": "Buffer.stringLength in Node.js",
+      "status": "reviewed",
+      "version": "24.23.0",
+      "date": "2026-11-30",
+      "url": "https://nodejs.org/en/blog/release/v24.23.0#commits",
+      "reportedBy": "mdgr:source/node.buffer-string-length.documented.official-source",
+      "foundOn": "2026-12-07",
+      "capturedOn": "2026-12-07",
+      "observedHash": "b60cde542f44f04ad3b992c25d35958215adeafbef03c3123513a99c0bd52c6b",
+      "matchHash": "a5ee639623477ede3fd647eda15e8b71006de941f7e130c3d9efc5791f2643d0",
+      "captureId": "maintenance-2026-12-07-f9ecd322daf15cb3",
+      "hasReview": [
+        "mdgr:candidatereview/node.buffer-string-length.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fpowershell.sha1-file-catalog-warning%2F7.6.10%2Fbd3089f7152a9bb742eaf7450c790ffcc98658beb3afa75493cdc8ba8a8b2841",
+      "@type": "mdg:Candidate",
+      "key": "documentation/powershell.sha1-file-catalog-warning/7.6.10/bd3089f7152a9bb742eaf7450c790ffcc98658beb3afa75493cdc8ba8a8b2841",
+      "label": "SHA-1 file catalog warning in PowerShell",
+      "status": "reviewed",
+      "version": "7.6.10",
+      "date": "2026-11-10",
+      "url": "https://github.com/PowerShell/PowerShell/releases/tag/v7.6.10",
+      "reportedBy": "mdgr:source/ps.7610",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "92d9243a74cb12de0a68b9f645bb599cea65ad401e81b6b875f71e5a63dcf55e",
+      "matchHash": "bd3089f7152a9bb742eaf7450c790ffcc98658beb3afa75493cdc8ba8a8b2841",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/powershell.sha1-file-catalog-warning.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fpython.builtin-frozendict%2F3.15.0%2F2afe8400498c44fd4ad280d7cb0ad053380c821c76fd16888bbaa95be881b8d1",
+      "@type": "mdg:Candidate",
+      "key": "documentation/python.builtin-frozendict/3.15.0/2afe8400498c44fd4ad280d7cb0ad053380c821c76fd16888bbaa95be881b8d1",
+      "label": "Built-in frozendict in CPython",
+      "status": "reviewed",
+      "version": "3.15.0",
+      "date": "2026-10-09",
+      "url": "https://www.python.org/downloads/release/python-3150/",
+      "reportedBy": "mdgr:source/python.builtin-frozendict.documented.official-source",
+      "foundOn": "2026-12-07",
+      "capturedOn": "2026-12-07",
+      "observedHash": "1b5ffb8c284b10d1a61512e7f7ae68286916216d48de1b3be8c3b898583cce24",
+      "matchHash": "2afe8400498c44fd4ad280d7cb0ad053380c821c76fd16888bbaa95be881b8d1",
+      "captureId": "maintenance-2026-12-07-f9ecd322daf15cb3",
+      "hasReview": [
+        "mdgr:candidatereview/python.builtin-frozendict.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fr.rd2txt-paragraphs%2F4.6.2%2F7af2c2c994e882dfa9641d3fd8458012b74c9e2ff0f98f495b1c23c847c6fd47",
+      "@type": "mdg:Candidate",
+      "key": "documentation/r.rd2txt-paragraphs/4.6.2/7af2c2c994e882dfa9641d3fd8458012b74c9e2ff0f98f495b1c23c847c6fd47",
+      "label": "Rd2txt paragraphs following Rd comments",
+      "status": "reviewed",
+      "version": "4.6.2",
+      "date": "2026-10-29",
+      "url": "https://developer.r-project.org/",
+      "reportedBy": "mdgr:source/r.rhyper-large-populations.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "2fed6f685db31c92855ac422d1d7292d8beba6d5cb681aa2c3b1830bcd8e787a",
+      "matchHash": "7af2c2c994e882dfa9641d3fd8458012b74c9e2ff0f98f495b1c23c847c6fd47",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/r.rd2txt-paragraphs.documented.source"
       ]
     },
     {
@@ -3736,6 +5121,25 @@
       ]
     },
     {
+      "@id": "mdgr:candidate/documentation%2Fsqlite.diskused-dot-command%2F3.54.0%2Face02a48de65fd7ba4447c0ac0bf8ea11c9e47cb40fcaa417940d91d5a533048",
+      "@type": "mdg:Candidate",
+      "key": "documentation/sqlite.diskused-dot-command/3.54.0/ace02a48de65fd7ba4447c0ac0bf8ea11c9e47cb40fcaa417940d91d5a533048",
+      "label": "Disk-usage reporting in the SQLite CLI",
+      "status": "reviewed",
+      "version": "3.54.0",
+      "date": "2026-10-09",
+      "url": "https://sqlite.org/releaselog/3_54_0.html",
+      "reportedBy": "mdgr:source/sqlite.diskused-dot-command.documented.official-source",
+      "foundOn": "2026-12-07",
+      "capturedOn": "2026-12-07",
+      "observedHash": "4d165141db6131282bdca42ed9092008585b09d0e553420e13dbd12b98d3c4ed",
+      "matchHash": "ace02a48de65fd7ba4447c0ac0bf8ea11c9e47cb40fcaa417940d91d5a533048",
+      "captureId": "maintenance-2026-12-07-f9ecd322daf15cb3",
+      "hasReview": [
+        "mdgr:candidatereview/sqlite.diskused-dot-command.documented.source"
+      ]
+    },
+    {
       "@id": "mdgr:candidate/release%2Fsqlite.3-54-1%2Fruntime-release-comparison%2F3.54.1%2F1762e95907a1043584bc086ebbba60c42731bc2525707a54e4c8a7514a91debe",
       "@type": "mdg:Candidate",
       "key": "release/sqlite.3-54-1/runtime-release-comparison/3.54.1/1762e95907a1043584bc086ebbba60c42731bc2525707a54e4c8a7514a91debe",
@@ -3755,6 +5159,55 @@
       ]
     },
     {
+      "@id": "mdgr:candidate/documentation%2Fweb.typed-om-baseline-evidence%2F3.48.0%2Ff3a7e604fc1e04858d9d476a136ec6393a005e97cf2988fb48f114aa71f8d265",
+      "@type": "mdg:Candidate",
+      "key": "documentation/web.typed-om-baseline-evidence/3.48.0/f3a7e604fc1e04858d9d476a136ec6393a005e97cf2988fb48f114aa71f8d265",
+      "label": "Baseline evidence for CSS Typed OM",
+      "status": "reviewed",
+      "version": "3.48.0",
+      "date": "2026-11-26",
+      "url": "https://github.com/web-platform-dx/web-features/releases/tag/v3.48.0",
+      "reportedBy": "mdgr:source/web.typed-om-baseline-evidence.documented.official-source",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "9cfbe2cad04f5016c5f2f089251c976507e7f919a29cfd9e26e19b58f8c55bef",
+      "matchHash": "f3a7e604fc1e04858d9d476a136ec6393a005e97cf2988fb48f114aa71f8d265",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/web.typed-om-baseline-evidence.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidate/documentation%2Fwindows.windows-app-sdk-runtime-270%2F2.7.0%2Fcd0b1f5465e4b006479a13709e3292382f8b43e8576e966841a462c7e4f92535",
+      "@type": "mdg:Candidate",
+      "key": "documentation/windows.windows-app-sdk-runtime-270/2.7.0/cd0b1f5465e4b006479a13709e3292382f8b43e8576e966841a462c7e4f92535",
+      "label": "Runtime artifacts for Windows App SDK",
+      "status": "reviewed",
+      "version": "2.7.0",
+      "date": "2026-11-17",
+      "url": "https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads#windows-app-sdk-20",
+      "reportedBy": "mdgr:source/windows.app-sdk",
+      "foundOn": "2026-12-01",
+      "capturedOn": "2026-12-01",
+      "observedHash": "019e82f1f5b0bde9810f8c314d7b6c8f8601b04b715b0c68a48abd349e57766e",
+      "matchHash": "cd0b1f5465e4b006479a13709e3292382f8b43e8576e966841a462c7e4f92535",
+      "captureId": "maintenance-2026-12-01-b6b2897cda6bb803",
+      "hasReview": [
+        "mdgr:candidatereview/windows.windows-app-sdk-runtime-270.documented.source"
+      ]
+    },
+    {
+      "@id": "mdgr:candidatereview/acp.boolean-config-types.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "acp.boolean-config-types.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/acp.boolean-config-types",
+      "verifiedBy": "mdgr:evidence/acp.boolean-config-types.documented.source",
+      "adoptedChange": "mdgr:change/acp.boolean-config-types.documented"
+    },
+    {
       "@id": "mdgr:candidatereview/android-build.emulator-cold-boot.release-note",
       "@type": "mdg:CandidateReview",
       "key": "android-build.emulator-cold-boot.release-note",
@@ -3764,6 +5217,39 @@
       "reviewedGuide": "mdgr:guide/android-build.emulator-cold-boot",
       "verifiedBy": "mdgr:evidence/android-build.emulator-cold-boot.release-note",
       "adoptedChange": "mdgr:change/android.emulator-37-3-10.boot-snapshot-fixes"
+    },
+    {
+      "@id": "mdgr:candidatereview/android-build.opengl-es-host-memory.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "android-build.opengl-es-host-memory.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/android-build.opengl-es-host-memory",
+      "verifiedBy": "mdgr:evidence/android-build.opengl-es-host-memory.documented.source",
+      "adoptedChange": "mdgr:change/android-build.opengl-es-host-memory.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/android-jetpack.stable-artifact-set.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "android-jetpack.stable-artifact-set.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/android-jetpack.stable-artifact-set",
+      "verifiedBy": "mdgr:evidence/android-jetpack.stable-artifact-set.documented.source",
+      "adoptedChange": "mdgr:change/android-jetpack.stable-artifact-set.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/android-platform.cross-profile-loopback.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "android-platform.cross-profile-loopback.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/android-platform.cross-profile-loopback",
+      "verifiedBy": "mdgr:evidence/android-platform.cross-profile-loopback.documented.source",
+      "adoptedChange": "mdgr:change/android-platform.cross-profile-loopback.documented"
     },
     {
       "@id": "mdgr:candidatereview/android.adapt-large-screen-orientation.avd",
@@ -3788,6 +5274,39 @@
       "adoptedChange": "mdgr:change/android.compose.flexbox-line-item-cap"
     },
     {
+      "@id": "mdgr:candidatereview/build-release.goreleaser-zstd-settings.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "build-release.goreleaser-zstd-settings.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/build-release.goreleaser-zstd-settings",
+      "verifiedBy": "mdgr:evidence/build-release.goreleaser-zstd-settings.documented.source",
+      "adoptedChange": "mdgr:change/build-release.goreleaser-zstd-settings.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/ci.expired-artifact-visibility.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "ci.expired-artifact-visibility.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/ci.expired-artifact-visibility",
+      "verifiedBy": "mdgr:evidence/ci.expired-artifact-visibility.documented.source",
+      "adoptedChange": "mdgr:change/ci.expired-artifact-visibility.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/curl.named-upload-globs.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "curl.named-upload-globs.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/curl.named-upload-globs",
+      "verifiedBy": "mdgr:evidence/curl.named-upload-globs.documented.source",
+      "adoptedChange": "mdgr:change/curl.named-upload-globs.documented"
+    },
+    {
       "@id": "mdgr:candidatereview/curl.no-clobber-output-names.documented.source",
       "@type": "mdg:CandidateReview",
       "key": "curl.no-clobber-output-names.documented.source",
@@ -3797,6 +5316,61 @@
       "reviewedGuide": "mdgr:guide/curl.no-clobber-output-names",
       "verifiedBy": "mdgr:evidence/curl.no-clobber-output-names.documented.source",
       "adoptedChange": "mdgr:change/curl.no-clobber-output-names.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/express.repeated-query-keys.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "express.repeated-query-keys.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/express.repeated-query-keys",
+      "verifiedBy": "mdgr:evidence/express.repeated-query-keys.documented.source",
+      "adoptedChange": "mdgr:change/express.repeated-query-keys.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/fastify.find-route-method-normalization.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "fastify.find-route-method-normalization.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/fastify.find-route-method-normalization",
+      "verifiedBy": "mdgr:evidence/fastify.find-route-method-normalization.documented.source",
+      "adoptedChange": "mdgr:change/fastify.find-route-method-normalization.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/git.windows-81-compatibility.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "git.windows-81-compatibility.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/git.windows-81-compatibility",
+      "verifiedBy": "mdgr:evidence/git.windows-81-compatibility.documented.source",
+      "adoptedChange": "mdgr:change/git.windows-81-compatibility.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/go.cmd-go-module-build-advisory.fix-1.25.6.source",
+      "@type": "mdg:CandidateReview",
+      "key": "go.cmd-go-module-build-advisory.fix-1.25.6.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/go.cmd-go-module-build-advisory",
+      "verifiedBy": "mdgr:evidence/go.cmd-go-module-build-advisory.fix-1.25.6.source",
+      "adoptedChange": "mdgr:change/go.cmd-go-module-build-advisory.fix-1.25.6"
+    },
+    {
+      "@id": "mdgr:candidatereview/go.os-root-directory-advisory.fix-1.26.1.source",
+      "@type": "mdg:CandidateReview",
+      "key": "go.os-root-directory-advisory.fix-1.26.1.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/go.os-root-directory-advisory",
+      "verifiedBy": "mdgr:evidence/go.os-root-directory-advisory.fix-1.26.1.source",
+      "adoptedChange": "mdgr:change/go.os-root-directory-advisory.fix-1.26.1"
     },
     {
       "@id": "mdgr:candidatereview/go.waitgroup-go.behavior",
@@ -3810,6 +5384,28 @@
       "adoptedChange": "mdgr:change/go.waitgroup-go.detector"
     },
     {
+      "@id": "mdgr:candidatereview/gradle.settings-plugin-type-safe-accessors.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "gradle.settings-plugin-type-safe-accessors.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/gradle.settings-plugin-type-safe-accessors",
+      "verifiedBy": "mdgr:evidence/gradle.settings-plugin-type-safe-accessors.documented.source",
+      "adoptedChange": "mdgr:change/gradle.settings-plugin-type-safe-accessors.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/java.http3-http-client.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "java.http3-http-client.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/java.http3-http-client",
+      "verifiedBy": "mdgr:evidence/java.http3-http-client.documented.source",
+      "adoptedChange": "mdgr:change/java.http3-http-client.documented"
+    },
+    {
       "@id": "mdgr:candidatereview/javascript.deferred-module-evaluation.documented.source",
       "@type": "mdg:CandidateReview",
       "key": "javascript.deferred-module-evaluation.documented.source",
@@ -3819,6 +5415,17 @@
       "reviewedGuide": "mdgr:guide/javascript.deferred-module-evaluation",
       "verifiedBy": "mdgr:evidence/javascript.deferred-module-evaluation.documented.source",
       "adoptedChange": "mdgr:change/javascript.deferred-module-evaluation.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/javascript.intl-locales-first-day-data.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "javascript.intl-locales-first-day-data.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/javascript.intl-locales-first-day-data",
+      "verifiedBy": "mdgr:evidence/javascript.intl-locales-first-day-data.documented.source",
+      "adoptedChange": "mdgr:change/javascript.intl-locales-first-day-data.documented"
     },
     {
       "@id": "mdgr:candidatereview/json-ld.local-context-loading.documented.source",
@@ -3832,6 +5439,28 @@
       "adoptedChange": "mdgr:change/json-ld.local-context-loading.documented"
     },
     {
+      "@id": "mdgr:candidatereview/json-ld.pyld-base-expansion.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "json-ld.pyld-base-expansion.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/json-ld.pyld-base-expansion",
+      "verifiedBy": "mdgr:evidence/json-ld.pyld-base-expansion.documented.source",
+      "adoptedChange": "mdgr:change/json-ld.pyld-base-expansion.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/json-schema.ajv-draft-2020-12-compatibility.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "json-schema.ajv-draft-2020-12-compatibility.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/json-schema.ajv-draft-2020-12-compatibility",
+      "verifiedBy": "mdgr:evidence/json-schema.ajv-draft-2020-12-compatibility.documented.source",
+      "adoptedChange": "mdgr:change/json-schema.ajv-draft-2020-12-compatibility.documented"
+    },
+    {
       "@id": "mdgr:candidatereview/json-schema.validate-tuple-by-dialect.documented.source",
       "@type": "mdg:CandidateReview",
       "key": "json-schema.validate-tuple-by-dialect.documented.source",
@@ -3841,6 +5470,17 @@
       "reviewedGuide": "mdgr:guide/json-schema.validate-tuple-by-dialect",
       "verifiedBy": "mdgr:evidence/json-schema.validate-tuple-by-dialect.documented.source",
       "adoptedChange": "mdgr:change/json-schema.validate-tuple-by-dialect.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/jsonpath.container-subclass-traversal.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "jsonpath.container-subclass-traversal.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/jsonpath.container-subclass-traversal",
+      "verifiedBy": "mdgr:evidence/jsonpath.container-subclass-traversal.documented.source",
+      "adoptedChange": "mdgr:change/jsonpath.container-subclass-traversal.documented"
     },
     {
       "@id": "mdgr:candidatereview/jsonpath.rfc9535-python-runtimes.documented.source",
@@ -3854,6 +5494,17 @@
       "adoptedChange": "mdgr:change/jsonpath.rfc9535-python-runtimes.documented"
     },
     {
+      "@id": "mdgr:candidatereview/kotlin.jvm-stdlib-security-window.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "kotlin.jvm-stdlib-security-window.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/kotlin.jvm-stdlib-security-window",
+      "verifiedBy": "mdgr:evidence/kotlin.jvm-stdlib-security-window.documented.source",
+      "adoptedChange": "mdgr:change/kotlin.jvm-stdlib-security-window.documented"
+    },
+    {
       "@id": "mdgr:candidatereview/markdown.reference-definition-tokens.documented.source",
       "@type": "mdg:CandidateReview",
       "key": "markdown.reference-definition-tokens.documented.source",
@@ -3863,6 +5514,72 @@
       "reviewedGuide": "mdgr:guide/markdown.reference-definition-tokens",
       "verifiedBy": "mdgr:evidence/markdown.reference-definition-tokens.documented.source",
       "adoptedChange": "mdgr:change/markdown.reference-definition-tokens.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/markdown.reference-label-length.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "markdown.reference-label-length.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/markdown.reference-label-length",
+      "verifiedBy": "mdgr:evidence/markdown.reference-label-length.documented.source",
+      "adoptedChange": "mdgr:change/markdown.reference-label-length.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/mcp.tasks-as-extension.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "mcp.tasks-as-extension.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/mcp.tasks-as-extension",
+      "verifiedBy": "mdgr:evidence/mcp.tasks-as-extension.documented.source",
+      "adoptedChange": "mdgr:change/mcp.tasks-as-extension.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/node.buffer-string-length.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "node.buffer-string-length.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/node.buffer-string-length",
+      "verifiedBy": "mdgr:evidence/node.buffer-string-length.documented.source",
+      "adoptedChange": "mdgr:change/node.buffer-string-length.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/powershell.sha1-file-catalog-warning.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "powershell.sha1-file-catalog-warning.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/powershell.sha1-file-catalog-warning",
+      "verifiedBy": "mdgr:evidence/powershell.sha1-file-catalog-warning.documented.source",
+      "adoptedChange": "mdgr:change/powershell.sha1-file-catalog-warning.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/python.builtin-frozendict.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "python.builtin-frozendict.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/python.builtin-frozendict",
+      "verifiedBy": "mdgr:evidence/python.builtin-frozendict.documented.source",
+      "adoptedChange": "mdgr:change/python.builtin-frozendict.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/r.rd2txt-paragraphs.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "r.rd2txt-paragraphs.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/r.rd2txt-paragraphs",
+      "verifiedBy": "mdgr:evidence/r.rd2txt-paragraphs.documented.source",
+      "adoptedChange": "mdgr:change/r.rd2txt-paragraphs.documented"
     },
     {
       "@id": "mdgr:candidatereview/r.rhyper-large-populations.documented.source",
@@ -3876,6 +5593,17 @@
       "adoptedChange": "mdgr:change/r.rhyper-large-populations.documented"
     },
     {
+      "@id": "mdgr:candidatereview/sqlite.diskused-dot-command.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "sqlite.diskused-dot-command.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/sqlite.diskused-dot-command",
+      "verifiedBy": "mdgr:evidence/sqlite.diskused-dot-command.documented.source",
+      "adoptedChange": "mdgr:change/sqlite.diskused-dot-command.documented"
+    },
+    {
       "@id": "mdgr:candidatereview/sqlite.runtime-version.upstream-3541.source",
       "@type": "mdg:CandidateReview",
       "key": "sqlite.runtime-version.upstream-3541.source",
@@ -3885,6 +5613,50 @@
       "reviewedGuide": "mdgr:guide/sqlite.runtime-version",
       "verifiedBy": "mdgr:evidence/sqlite.runtime-version.upstream-3541.source",
       "adoptedChange": "mdgr:change/sqlite.runtime-version.upstream-3541"
+    },
+    {
+      "@id": "mdgr:candidatereview/web.typed-om-baseline-evidence.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "web.typed-om-baseline-evidence.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/web.typed-om-baseline-evidence",
+      "verifiedBy": "mdgr:evidence/web.typed-om-baseline-evidence.documented.source",
+      "adoptedChange": "mdgr:change/web.typed-om-baseline-evidence.documented"
+    },
+    {
+      "@id": "mdgr:candidatereview/windows.windows-app-sdk-runtime-270.documented.source",
+      "@type": "mdg:CandidateReview",
+      "key": "windows.windows-app-sdk-runtime-270.documented.source",
+      "label": "Recorded official source",
+      "status": "documented",
+      "date": "2026-12-07",
+      "reviewedGuide": "mdgr:guide/windows.windows-app-sdk-runtime-270",
+      "verifiedBy": "mdgr:evidence/windows.windows-app-sdk-runtime-270.documented.source",
+      "adoptedChange": "mdgr:change/windows.windows-app-sdk-runtime-270.documented"
+    },
+    {
+      "@id": "mdgr:guide/acp.boolean-config-types",
+      "@type": "mdg:Guide",
+      "key": "acp.boolean-config-types",
+      "label": "Boolean config payloads in the ACP schema",
+      "technology": "mdgr:technology/acp",
+      "guidePath": "catalog/acp/schema/boolean-config-types",
+      "area": "schema",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/acp.boolean-config-types.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/acp.boolean-config-types.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/acp.boolean-config-types.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
     },
     {
       "@id": "mdgr:guide/acp.resume-retained-session",
@@ -3966,6 +5738,73 @@
       "usesFixture": [
         "mdgr:fixture/examples%2Fandroid%2Femulator-cold-boot%2Fverify.mjs"
       ]
+    },
+    {
+      "@id": "mdgr:guide/android-build.opengl-es-host-memory",
+      "@type": "mdg:Guide",
+      "key": "android-build.opengl-es-host-memory",
+      "label": "Host graphics memory in Android Emulator",
+      "technology": "mdgr:technology/android-build",
+      "guidePath": "catalog/android-build/emulator/opengl-es-host-memory",
+      "area": "emulator",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/android-build.opengl-es-host-memory.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/android.emulator-releases"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/android-build.opengl-es-host-memory.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/android-jetpack.stable-artifact-set",
+      "@type": "mdg:Guide",
+      "key": "android-jetpack.stable-artifact-set",
+      "label": "Stable AppFunctions artifacts in Jetpack",
+      "technology": "mdgr:technology/android-jetpack",
+      "guidePath": "catalog/android-jetpack/appfunctions/stable-artifact-set",
+      "area": "appfunctions",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/android-jetpack.stable-artifact-set.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/android-jetpack.stable-artifact-set.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/android-jetpack.stable-artifact-set.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/android-platform.cross-profile-loopback",
+      "@type": "mdg:Guide",
+      "key": "android-platform.cross-profile-loopback",
+      "label": "Loopback across Android profiles",
+      "technology": "mdgr:technology/android-platform",
+      "guidePath": "catalog/android-platform/networking/cross-profile-loopback",
+      "area": "networking",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/android-platform.cross-profile-loopback.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/android.release-notes",
+        "mdgr:source/android-platform.cross-profile-loopback.publication-date"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/android-platform.cross-profile-loopback.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
     },
     {
       "@id": "mdgr:guide/android.adapt-large-screen-orientation",
@@ -4088,6 +5927,28 @@
       ]
     },
     {
+      "@id": "mdgr:guide/build-release.goreleaser-zstd-settings",
+      "@type": "mdg:Guide",
+      "key": "build-release.goreleaser-zstd-settings",
+      "label": "GoReleaser zstd archive settings",
+      "technology": "mdgr:technology/build-release",
+      "guidePath": "catalog/build-release/archives/goreleaser-zstd-settings",
+      "area": "archives",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/build-release.goreleaser-zstd-settings.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/build-release.goreleaser-zstd-settings.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/build-release.goreleaser-zstd-settings.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/build-release.shared-build-test-presets",
       "@type": "mdg:Guide",
       "key": "build-release.shared-build-test-presets",
@@ -4116,6 +5977,28 @@
       ]
     },
     {
+      "@id": "mdgr:guide/ci.expired-artifact-visibility",
+      "@type": "mdg:Guide",
+      "key": "ci.expired-artifact-visibility",
+      "label": "Expired artifacts in GitHub Actions",
+      "technology": "mdgr:technology/ci",
+      "guidePath": "catalog/ci/artifacts/expired-artifact-visibility",
+      "area": "artifacts",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/ci.expired-artifact-visibility.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/ci.expired-artifact-visibility.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/ci.expired-artifact-visibility.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/ci.same-repo-actions",
       "@type": "mdg:Guide",
       "key": "ci.same-repo-actions",
@@ -4133,6 +6016,28 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/ci.same-repo-actions.hosted"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/curl.named-upload-globs",
+      "@type": "mdg:Guide",
+      "key": "curl.named-upload-globs",
+      "label": "Named output globs for curl uploads",
+      "technology": "mdgr:technology/curl",
+      "guidePath": "catalog/curl/files/named-upload-globs",
+      "area": "files",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/curl.named-upload-globs.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/curl.no-clobber-output-names.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/curl.named-upload-globs.documented.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],
@@ -4183,6 +6088,50 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/express.named-route-wildcards.matrix"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/express.repeated-query-keys",
+      "@type": "mdg:Guide",
+      "key": "express.repeated-query-keys",
+      "label": "Repeated query keys in Express 4",
+      "technology": "mdgr:technology/express",
+      "guidePath": "catalog/express/requests/repeated-query-keys",
+      "area": "requests",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/express.repeated-query-keys.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/express.repeated-query-keys.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/express.repeated-query-keys.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/fastify.find-route-method-normalization",
+      "@type": "mdg:Guide",
+      "key": "fastify.find-route-method-normalization",
+      "label": "HTTP method normalization in Fastify findRoute",
+      "technology": "mdgr:technology/fastify",
+      "guidePath": "catalog/fastify/routing/find-route-method-normalization",
+      "area": "routing",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/fastify.find-route-method-normalization.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/fastify.find-route-method-normalization.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/fastify.find-route-method-normalization.documented.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],
@@ -4242,6 +6191,62 @@
       ]
     },
     {
+      "@id": "mdgr:guide/git.windows-81-compatibility",
+      "@type": "mdg:Guide",
+      "key": "git.windows-81-compatibility",
+      "label": "Windows compatibility in Git for Windows",
+      "technology": "mdgr:technology/git",
+      "guidePath": "catalog/git/distribution/windows-81-compatibility",
+      "area": "distribution",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/git.windows-81-compatibility.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/git.windows-81-compatibility.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/git.windows-81-compatibility.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/go.cmd-go-module-build-advisory",
+      "@type": "mdg:Guide",
+      "key": "go.cmd-go-module-build-advisory",
+      "label": "Go module downloads and builds in GO-2026-4338",
+      "technology": "mdgr:technology/go",
+      "guidePath": "catalog/go/toolchain/cmd-go-module-build-advisory",
+      "area": "toolchain",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/go.cmd-go-module-build-advisory.fix-1.25.6",
+        "mdgr:change/go.cmd-go-module-build-advisory.fix-1.24.13"
+      ],
+      "citesSource": [
+        "mdgr:source/go.history",
+        "mdgr:source/go.cmd-go-module-build-advisory.release-1.24.13",
+        "mdgr:source/go.cmd-go-module-build-advisory.advisory",
+        "mdgr:source/go.vulndb",
+        "mdgr:source/go.cmd-go-module-build-advisory.osv-5599ceb0c72778901fa0a907",
+        "mdgr:source/go.cmd-go-module-build-advisory.cve-fef4e21d39c8afe4dc4784ab",
+        "mdgr:source/go.cmd-go-module-build-advisory.cve-fef4e21d39c8afe4dc4784ab.record",
+        "mdgr:source/go.cmd-go-module-build-advisory.history-b0a0ff88156dabaf6791813b",
+        "mdgr:source/go.cmd-go-module-build-advisory.announcement-bc6b28ec6c3b44993699bf03",
+        "mdgr:source/go.cmd-go-module-build-advisory.earlier-f125fe1f228de2903a1c1ebd",
+        "mdgr:source/go.cmd-go-module-build-advisory.later-a743e5dc50661df257b1e79c",
+        "mdgr:source/go.cmd-go-module-build-advisory.change-37597fafcc8d1eadcdb4f8fd"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/go.cmd-go-module-build-advisory.fix-1.25.6.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/go.http-origin-protection",
       "@type": "mdg:Guide",
       "key": "go.http-origin-protection",
@@ -4294,6 +6299,37 @@
       "usesFixture": [
         "mdgr:fixture/examples%2Fgo%2Fhttp-modernization%2Fhttp_test.go"
       ]
+    },
+    {
+      "@id": "mdgr:guide/go.os-root-directory-advisory",
+      "@type": "mdg:Guide",
+      "key": "go.os-root-directory-advisory",
+      "label": "Directory metadata under os.Root in GO-2026-4602",
+      "technology": "mdgr:technology/go",
+      "guidePath": "catalog/go/filesystem/os-root-directory-advisory",
+      "area": "filesystem",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/go.os-root-directory-advisory.fix-1.26.1",
+        "mdgr:change/go.os-root-directory-advisory.fix-1.25.8"
+      ],
+      "citesSource": [
+        "mdgr:source/go.history",
+        "mdgr:source/go.os-root-directory-advisory.release-1.25.8",
+        "mdgr:source/go.os-root-directory-advisory.advisory",
+        "mdgr:source/go.vulndb",
+        "mdgr:source/go.os-root-directory-advisory.osv-1c73b6c25b37d9e26e1ed3f3",
+        "mdgr:source/go.os-root-directory-advisory.cve-20b668586d81d0054a590935",
+        "mdgr:source/go.os-root-directory-advisory.cve-20b668586d81d0054a590935.record",
+        "mdgr:source/go.os-root-directory-advisory.history-b0a0ff88156dabaf6791813b",
+        "mdgr:source/go.os-root-directory-advisory.announcement-2762bd8a20addf7370183a5f"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/go.os-root-directory-advisory.fix-1.26.1.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
     },
     {
       "@id": "mdgr:guide/go.reverse-slice",
@@ -4411,6 +6447,28 @@
       "usesFixture": []
     },
     {
+      "@id": "mdgr:guide/gradle.settings-plugin-type-safe-accessors",
+      "@type": "mdg:Guide",
+      "key": "gradle.settings-plugin-type-safe-accessors",
+      "label": "Type-safe accessors for Gradle settings plugins",
+      "technology": "mdgr:technology/gradle",
+      "guidePath": "catalog/gradle/plugins/settings-plugin-type-safe-accessors",
+      "area": "plugins",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/gradle.settings-plugin-type-safe-accessors.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/gradle.settings-plugin-type-safe-accessors.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/gradle.settings-plugin-type-safe-accessors.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/java.close-owned-resources",
       "@type": "mdg:Guide",
       "key": "java.close-owned-resources",
@@ -4430,6 +6488,28 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/java.close-owned-resources.behavior"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/java.http3-http-client",
+      "@type": "mdg:Guide",
+      "key": "java.http3-http-client",
+      "label": "HTTP/3 in the Java HTTP Client",
+      "technology": "mdgr:technology/java",
+      "guidePath": "catalog/java/networking/http3-http-client",
+      "area": "networking",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/java.http3-http-client.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/java.http3-http-client.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/java.http3-http-client.documented.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],
@@ -4460,6 +6540,28 @@
       "usesFixture": []
     },
     {
+      "@id": "mdgr:guide/javascript.intl-locales-first-day-data",
+      "@type": "mdg:Guide",
+      "key": "javascript.intl-locales-first-day-data",
+      "label": "Compatibility evidence for Intl.Locale.firstDayOfWeek",
+      "technology": "mdgr:technology/javascript",
+      "guidePath": "catalog/javascript/compatibility/intl-locales-first-day-data",
+      "area": "compatibility",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/javascript.intl-locales-first-day-data.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/javascript.intl-locales-first-day-data.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/javascript.intl-locales-first-day-data.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/json-ld.local-context-loading",
       "@type": "mdg:Guide",
       "key": "json-ld.local-context-loading",
@@ -4478,6 +6580,51 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/json-ld.local-context-loading.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/json-ld.pyld-base-expansion",
+      "@type": "mdg:Guide",
+      "key": "json-ld.pyld-base-expansion",
+      "label": "Base IRI expansion in PyLD",
+      "technology": "mdgr:technology/json-ld",
+      "guidePath": "catalog/json-ld/processing/pyld-base-expansion",
+      "area": "processing",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/json-ld.pyld-base-expansion.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/json-ld.pyld-base-expansion.documented.official-source",
+        "mdgr:source/json-ld.pyld-base-expansion.reference-1"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/json-ld.pyld-base-expansion.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/json-schema.ajv-draft-2020-12-compatibility",
+      "@type": "mdg:Guide",
+      "key": "json-schema.ajv-draft-2020-12-compatibility",
+      "label": "Ajv results for JSON Schema Draft 2020-12",
+      "technology": "mdgr:technology/json-schema",
+      "guidePath": "catalog/json-schema/compatibility/ajv-draft-2020-12-compatibility",
+      "area": "compatibility",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/json-schema.ajv-draft-2020-12-compatibility.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/json-schema.ajv-draft-2020-12-compatibility.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/json-schema.ajv-draft-2020-12-compatibility.documented.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],
@@ -4508,6 +6655,28 @@
       "usesFixture": []
     },
     {
+      "@id": "mdgr:guide/jsonpath.container-subclass-traversal",
+      "@type": "mdg:Guide",
+      "key": "jsonpath.container-subclass-traversal",
+      "label": "Python JSONPath traversal of container subclasses",
+      "technology": "mdgr:technology/jsonpath",
+      "guidePath": "catalog/jsonpath/python/container-subclass-traversal",
+      "area": "python",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/jsonpath.container-subclass-traversal.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/jsonpath.container-subclass-traversal.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/jsonpath.container-subclass-traversal.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/jsonpath.rfc9535-python-runtimes",
       "@type": "mdg:Guide",
       "key": "jsonpath.rfc9535-python-runtimes",
@@ -4525,6 +6694,28 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/jsonpath.rfc9535-python-runtimes.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/kotlin.jvm-stdlib-security-window",
+      "@type": "mdg:Guide",
+      "key": "kotlin.jvm-stdlib-security-window",
+      "label": "Support window for Kotlin JVM standard library",
+      "technology": "mdgr:technology/kotlin",
+      "guidePath": "catalog/kotlin/lifecycle/jvm-stdlib-security-window",
+      "area": "lifecycle",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/kotlin.jvm-stdlib-security-window.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/android.kotlin"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/kotlin.jvm-stdlib-security-window.documented.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],
@@ -4580,6 +6771,28 @@
       "usesFixture": []
     },
     {
+      "@id": "mdgr:guide/markdown.reference-label-length",
+      "@type": "mdg:Guide",
+      "key": "markdown.reference-label-length",
+      "label": "Reference label length in markdown-it",
+      "technology": "mdgr:technology/markdown",
+      "guidePath": "catalog/markdown/links/reference-label-length",
+      "area": "links",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/markdown.reference-label-length.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/markdown.reference-definition-tokens.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/markdown.reference-label-length.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/mcp.negotiate-protocol-era",
       "@type": "mdg:Guide",
       "key": "mcp.negotiate-protocol-era",
@@ -4601,6 +6814,28 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/mcp.negotiate-protocol-era.behavior"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/mcp.tasks-as-extension",
+      "@type": "mdg:Guide",
+      "key": "mcp.tasks-as-extension",
+      "label": "Tasks as an MCP extension",
+      "technology": "mdgr:technology/mcp",
+      "guidePath": "catalog/mcp/extensions/tasks-as-extension",
+      "area": "extensions",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/mcp.tasks-as-extension.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/mcp.negotiate-protocol-era.source-1"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/mcp.tasks-as-extension.documented.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],
@@ -4636,6 +6871,28 @@
       "usesFixture": [
         "mdgr:fixture/examples%2Fnode%2Fblob-text-stream.test.mjs"
       ]
+    },
+    {
+      "@id": "mdgr:guide/node.buffer-string-length",
+      "@type": "mdg:Guide",
+      "key": "node.buffer-string-length",
+      "label": "Buffer.stringLength in Node.js",
+      "technology": "mdgr:technology/node",
+      "guidePath": "catalog/node/buffers/buffer-string-length",
+      "area": "buffers",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/node.buffer-string-length.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/node.buffer-string-length.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/node.buffer-string-length.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
     },
     {
       "@id": "mdgr:guide/node.http-request-cancellation",
@@ -4805,6 +7062,28 @@
       ]
     },
     {
+      "@id": "mdgr:guide/powershell.sha1-file-catalog-warning",
+      "@type": "mdg:Guide",
+      "key": "powershell.sha1-file-catalog-warning",
+      "label": "SHA-1 file catalog warning in PowerShell",
+      "technology": "mdgr:technology/powershell",
+      "guidePath": "catalog/powershell/file-integrity/sha1-file-catalog-warning",
+      "area": "file-integrity",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/powershell.sha1-file-catalog-warning.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/ps.7610"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/powershell.sha1-file-catalog-warning.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/python.asyncio-timeout-scope",
       "@type": "mdg:Guide",
       "key": "python.asyncio-timeout-scope",
@@ -4829,6 +7108,51 @@
       "usesFixture": [
         "mdgr:fixture/examples%2Fpython%2Fverify-asyncio-timeout.py"
       ]
+    },
+    {
+      "@id": "mdgr:guide/python.builtin-frozendict",
+      "@type": "mdg:Guide",
+      "key": "python.builtin-frozendict",
+      "label": "Built-in frozendict in CPython",
+      "technology": "mdgr:technology/python",
+      "guidePath": "catalog/python/collections/builtin-frozendict",
+      "area": "collections",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/python.builtin-frozendict.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/python.builtin-frozendict.documented.official-source",
+        "mdgr:source/python.builtin-frozendict.reference-1"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/python.builtin-frozendict.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/r.rd2txt-paragraphs",
+      "@type": "mdg:Guide",
+      "key": "r.rd2txt-paragraphs",
+      "label": "Rd2txt paragraphs following Rd comments",
+      "technology": "mdgr:technology/r",
+      "guidePath": "catalog/r/help/rd2txt-paragraphs",
+      "area": "help",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/r.rd2txt-paragraphs.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/r.rhyper-large-populations.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/r.rd2txt-paragraphs.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
     },
     {
       "@id": "mdgr:guide/r.rhyper-large-populations",
@@ -4882,6 +7206,28 @@
       "usesFixture": [
         "mdgr:fixture/examples%2Fsqlite%2Falter-not-null.test.mjs"
       ]
+    },
+    {
+      "@id": "mdgr:guide/sqlite.diskused-dot-command",
+      "@type": "mdg:Guide",
+      "key": "sqlite.diskused-dot-command",
+      "label": "Disk-usage reporting in the SQLite CLI",
+      "technology": "mdgr:technology/sqlite",
+      "guidePath": "catalog/sqlite/cli/diskused-dot-command",
+      "area": "cli",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/sqlite.diskused-dot-command.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/sqlite.diskused-dot-command.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/sqlite.diskused-dot-command.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
     },
     {
       "@id": "mdgr:guide/sqlite.enforce-foreign-keys",
@@ -5000,6 +7346,28 @@
       ]
     },
     {
+      "@id": "mdgr:guide/web.typed-om-baseline-evidence",
+      "@type": "mdg:Guide",
+      "key": "web.typed-om-baseline-evidence",
+      "label": "Baseline evidence for CSS Typed OM",
+      "technology": "mdgr:technology/web",
+      "guidePath": "catalog/web/css/typed-om-baseline-evidence",
+      "area": "css",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/web.typed-om-baseline-evidence.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/web.typed-om-baseline-evidence.documented.official-source"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/web.typed-om-baseline-evidence.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/windows.per-monitor-dpi",
       "@type": "mdg:Guide",
       "key": "windows.per-monitor-dpi",
@@ -5022,6 +7390,28 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/windows.per-monitor-dpi.behavior"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/windows.windows-app-sdk-runtime-270",
+      "@type": "mdg:Guide",
+      "key": "windows.windows-app-sdk-runtime-270",
+      "label": "Runtime artifacts for Windows App SDK",
+      "technology": "mdgr:technology/windows",
+      "guidePath": "catalog/windows/distribution/windows-app-sdk-runtime-270",
+      "area": "distribution",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/windows.windows-app-sdk-runtime-270.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/windows.app-sdk"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/windows.windows-app-sdk-runtime-270.documented.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],

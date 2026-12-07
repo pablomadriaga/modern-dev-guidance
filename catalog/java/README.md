@@ -11,3 +11,5 @@ Official sources are registered. Release coverage is pending. [Coverage record](
 - [Resource lifetime and ownership](resource-management/README.md)
 
 [Catalog home](../README.md)
+
+- [Networking](networking/README.md)

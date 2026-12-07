@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "java.http3-http-client",
+  "technology": "java",
+  "task": "HTTP/3 in the Java HTTP Client",
+  "aliases": [
+    "HTTP/3 in the Java HTTP Client"
+  ],
+  "event_ids": [
+    "java.http3-http-client.documented"
+  ],
+  "support_id": "java.http3-http-client.support",
+  "status": "documented"
+}

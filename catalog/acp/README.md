@@ -7,3 +7,5 @@ The Agent Client Protocol connects editors and coding agents. Each peer's negoti
 - [Session lifecycle and interoperability](sessions/README.md)
 
 [Catalog home](../README.md)
+
+- [Schema and capabilities](schema/README.md)

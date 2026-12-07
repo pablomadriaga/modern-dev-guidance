@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0.0",
-  "catalog_version": "0.1.0-alpha.18",
-  "source_as_of": "2026-12-02",
-  "as_of": "2026-12-02",
+  "catalog_version": "0.1.0-alpha.19",
+  "source_as_of": "2026-12-07",
+  "as_of": "2026-12-07",
   "window": {
-    "from": "2026-04-02",
-    "through": "2026-12-02"
+    "from": "2026-04-07",
+    "through": "2026-12-07"
   },
   "technologies": [
     {
@@ -529,6 +529,12 @@
   ],
   "sources": [
     {
+      "id": "acp.boolean-config-types.documented.official-source",
+      "owner": "github.com",
+      "scope": "Boolean config payloads in the ACP schema",
+      "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.22.0"
+    },
+    {
       "id": "acp.changelog",
       "owner": "Agent Client Protocol project",
       "scope": "Official protocol repository changelog",
@@ -605,6 +611,18 @@
       "owner": "Google Android",
       "scope": "Android app manifest uses-sdk",
       "url": "https://developer.android.com/guide/topics/manifest/uses-sdk-element"
+    },
+    {
+      "id": "android-jetpack.stable-artifact-set.documented.official-source",
+      "owner": "developer.android.com",
+      "scope": "Stable AppFunctions artifacts in Jetpack",
+      "url": "https://developer.android.com/jetpack/androidx/releases/appfunctions?hl=en"
+    },
+    {
+      "id": "android-platform.cross-profile-loopback.publication-date",
+      "owner": "developer.android.com",
+      "scope": "Official publication date",
+      "url": "https://developer.android.com/blog/posts/android-17-is-here?hl=en"
     },
     {
       "id": "android.agp-matrix",
@@ -733,6 +751,12 @@
       "url": "https://developer.android.com/jetpack/androidx/releases/work#2.12.0"
     },
     {
+      "id": "build-release.goreleaser-zstd-settings.documented.official-source",
+      "owner": "github.com",
+      "scope": "GoReleaser zstd archive settings",
+      "url": "https://github.com/goreleaser/goreleaser/releases/tag/v2.19.0"
+    },
+    {
       "id": "build-release.shared-build-test-presets.source-1",
       "owner": "CMake project",
       "scope": "CMake 3.20 release notes",
@@ -779,6 +803,12 @@
       "owner": "GitHub",
       "scope": "GitHub Actions runner image releases",
       "url": "https://github.com/actions/runner-images/releases"
+    },
+    {
+      "id": "ci.expired-artifact-visibility.documented.official-source",
+      "owner": "blog.github.com",
+      "scope": "Expired artifacts in GitHub Actions",
+      "url": "https://blog.github.com/changelog/2026-09-24-expired-github-actions-artifacts-no-longer-shown-in-ui-and-api/"
     },
     {
       "id": "ci.github-changelog",
@@ -841,6 +871,12 @@
       "url": "https://github.com/expressjs/express/releases/tag/v5.0.0"
     },
     {
+      "id": "express.repeated-query-keys.documented.official-source",
+      "owner": "github.com",
+      "scope": "Repeated query keys in Express 4",
+      "url": "https://github.com/expressjs/express/releases/tag/v4.22.2"
+    },
+    {
       "id": "express.v5-default",
       "owner": "Express Technical Committee",
       "scope": "Initial v5.0.0 date and v5.1.0 becoming the default npm release",
@@ -857,6 +893,12 @@
       "owner": "Fastify project",
       "scope": "Official maintainers and active contributor listings based on public project work",
       "url": "https://fastify.dev/contributors/"
+    },
+    {
+      "id": "fastify.find-route-method-normalization.documented.official-source",
+      "owner": "github.com",
+      "scope": "HTTP method normalization in Fastify findRoute",
+      "url": "https://github.com/fastify/fastify/releases/tag/v5.11.0"
     },
     {
       "id": "fastify.migrate-5",
@@ -913,10 +955,76 @@
       "url": "https://github.com/git-for-windows/git/releases"
     },
     {
+      "id": "git.windows-81-compatibility.documented.official-source",
+      "owner": "github.com",
+      "scope": "Windows compatibility in Git for Windows",
+      "url": "https://github.com/git-for-windows/git/releases/tag/v2.56.0.windows.1"
+    },
+    {
       "id": "go.atomic-api",
       "owner": "Go project",
       "scope": "Typed atomic wrappers, per-method versions and alignment notes",
       "url": "https://pkg.go.dev/sync/atomic#Uint64"
+    },
+    {
+      "id": "go.cmd-go-module-build-advisory.advisory",
+      "owner": "Go project",
+      "scope": "Go advisory and documented scope",
+      "url": "https://pkg.go.dev/vuln/GO-2026-4338"
+    },
+    {
+      "id": "go.cmd-go-module-build-advisory.announcement-bc6b28ec6c3b44993699bf03",
+      "owner": "Go project",
+      "scope": "Go release announcement",
+      "url": "https://groups.google.com/g/golang-announce/c/Vd2tYVM8eUc"
+    },
+    {
+      "id": "go.cmd-go-module-build-advisory.change-37597fafcc8d1eadcdb4f8fd",
+      "owner": "Go project",
+      "scope": "Gerrit metadata for the original change",
+      "url": "https://go-review.googlesource.com/changes/736710/detail?o=CURRENT_REVISION"
+    },
+    {
+      "id": "go.cmd-go-module-build-advisory.cve-fef4e21d39c8afe4dc4784ab",
+      "owner": "CVE Program, assigned by Go",
+      "scope": "CVE record published by Go",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2025-68119"
+    },
+    {
+      "id": "go.cmd-go-module-build-advisory.cve-fef4e21d39c8afe4dc4784ab.record",
+      "owner": "CVE Program",
+      "scope": "CVE-2025-68119",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2025-68119"
+    },
+    {
+      "id": "go.cmd-go-module-build-advisory.earlier-f125fe1f228de2903a1c1ebd",
+      "owner": "Go project",
+      "scope": "Go 1.24.12 repository release log",
+      "url": "https://go.googlesource.com/go/+log/refs/tags/go1.24.11..refs/tags/go1.24.12?format=JSON&n=100"
+    },
+    {
+      "id": "go.cmd-go-module-build-advisory.history-b0a0ff88156dabaf6791813b",
+      "owner": "Go project",
+      "scope": "Go release history",
+      "url": "https://go.dev/doc/devel/release"
+    },
+    {
+      "id": "go.cmd-go-module-build-advisory.later-a743e5dc50661df257b1e79c",
+      "owner": "Go project",
+      "scope": "Go 1.24.13 repository release log",
+      "url": "https://go.googlesource.com/go/+log/refs/tags/go1.24.12..refs/tags/go1.24.13?format=JSON&n=100"
+    },
+    {
+      "id": "go.cmd-go-module-build-advisory.osv-5599ceb0c72778901fa0a907",
+      "owner": "Go project",
+      "scope": "Go vulnerability database (OSV)",
+      "url": "https://vuln.go.dev/ID/GO-2026-4338.json"
+    },
+    {
+      "id": "go.cmd-go-module-build-advisory.release-1.24.13",
+      "owner": "Go project",
+      "scope": "Go 1.24.13 release note",
+      "url": "https://go.dev/doc/devel/release#go1.24.13"
     },
     {
       "id": "go.history",
@@ -935,6 +1043,48 @@
       "owner": "Go project",
       "scope": "Versioned standard-library origin protection contract",
       "url": "https://pkg.go.dev/net/http@go1.25.0#CrossOriginProtection"
+    },
+    {
+      "id": "go.os-root-directory-advisory.advisory",
+      "owner": "Go project",
+      "scope": "Go advisory and documented scope",
+      "url": "https://pkg.go.dev/vuln/GO-2026-4602"
+    },
+    {
+      "id": "go.os-root-directory-advisory.announcement-2762bd8a20addf7370183a5f",
+      "owner": "Go project",
+      "scope": "Go release announcement",
+      "url": "https://groups.google.com/g/golang-announce/c/EdhZqrQ98hk"
+    },
+    {
+      "id": "go.os-root-directory-advisory.cve-20b668586d81d0054a590935",
+      "owner": "CVE Program, assigned by Go",
+      "scope": "CVE record published by Go",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-27139"
+    },
+    {
+      "id": "go.os-root-directory-advisory.cve-20b668586d81d0054a590935.record",
+      "owner": "CVE Program",
+      "scope": "CVE-2026-27139",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-27139"
+    },
+    {
+      "id": "go.os-root-directory-advisory.history-b0a0ff88156dabaf6791813b",
+      "owner": "Go project",
+      "scope": "Go release history",
+      "url": "https://go.dev/doc/devel/release"
+    },
+    {
+      "id": "go.os-root-directory-advisory.osv-1c73b6c25b37d9e26e1ed3f3",
+      "owner": "Go project",
+      "scope": "Go vulnerability database (OSV)",
+      "url": "https://vuln.go.dev/ID/GO-2026-4602.json"
+    },
+    {
+      "id": "go.os-root-directory-advisory.release-1.25.8",
+      "owner": "Go project",
+      "scope": "Go 1.25.8 release note",
+      "url": "https://go.dev/doc/devel/release#go1.25.8"
     },
     {
       "id": "go.release-119",
@@ -1009,6 +1159,12 @@
       "url": "https://docs.gradle.org/current/userguide/gradle_wrapper.html"
     },
     {
+      "id": "gradle.settings-plugin-type-safe-accessors.documented.official-source",
+      "owner": "docs.gradle.org",
+      "scope": "Type-safe accessors for Gradle settings plugins",
+      "url": "https://docs.gradle.org/9.5.0/release-notes.html"
+    },
+    {
       "id": "gradle.version-feed",
       "owner": "Gradle project",
       "scope": "Machine-readable Gradle release listings and channels",
@@ -1039,6 +1195,12 @@
       "url": "https://docs.oracle.com/en/java/javase/13/language/try-resources.html"
     },
     {
+      "id": "java.http3-http-client.documented.official-source",
+      "owner": "www.oracle.com",
+      "scope": "HTTP/3 in the Java HTTP Client",
+      "url": "https://www.oracle.com/java/technologies/javase/26-relnote-issues.html"
+    },
+    {
       "id": "java.openjdk-tags",
       "owner": "OpenJDK project",
       "scope": "Upstream JDK development and release tags",
@@ -1063,6 +1225,12 @@
       "url": "https://ecma-international.org/publications-and-standards/standards/ecma-262/"
     },
     {
+      "id": "javascript.intl-locales-first-day-data.documented.official-source",
+      "owner": "github.com",
+      "scope": "Compatibility evidence for Intl.Locale.firstDayOfWeek",
+      "url": "https://github.com/mdn/browser-compat-data/releases/tag/v8.1.11"
+    },
+    {
       "id": "javascript.mdn-import-defer",
       "owner": "Mozilla",
       "scope": "Declaration semantics and browser compatibility",
@@ -1081,6 +1249,18 @@
       "url": "https://github.com/digitalbazaar/pyld/blob/v3.3.0/CHANGELOG.md"
     },
     {
+      "id": "json-ld.pyld-base-expansion.documented.official-source",
+      "owner": "github.com",
+      "scope": "Base IRI expansion in PyLD",
+      "url": "https://github.com/digitalbazaar/pyld/releases/tag/v3.1.0"
+    },
+    {
+      "id": "json-ld.pyld-base-expansion.reference-1",
+      "owner": "www.w3.org",
+      "scope": "JSON-LD processing specification",
+      "url": "https://www.w3.org/TR/json-ld11-api/"
+    },
+    {
       "id": "json-ld.w3c-processing",
       "owner": "W3C",
       "scope": "JSON-LD 1.1 processing algorithms and API",
@@ -1093,6 +1273,12 @@
       "url": "https://json-schema.org/draft/2020-12/release-notes"
     },
     {
+      "id": "json-schema.ajv-draft-2020-12-compatibility.documented.official-source",
+      "owner": "bowtie.report",
+      "scope": "Ajv results for JSON Schema Draft 2020-12",
+      "url": "https://bowtie.report/draft2020-12.json"
+    },
+    {
       "id": "json-schema.bowtie-report",
       "owner": "Bowtie project",
       "scope": "Compatibility by JSON Schema dialect, implementation and version",
@@ -1103,6 +1289,12 @@
       "owner": "datatracker.ietf.org",
       "scope": "draft-ietf-jsonschema-json-schema-04",
       "url": "https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04"
+    },
+    {
+      "id": "jsonpath.container-subclass-traversal.documented.official-source",
+      "owner": "github.com",
+      "scope": "Python JSONPath traversal of container subclasses",
+      "url": "https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.0.2"
     },
     {
       "id": "jsonpath.rfc9535",
@@ -1211,6 +1403,12 @@
       "owner": "Node.js project",
       "scope": "Versioned Blob API reference",
       "url": "https://nodejs.org/download/release/v24.19.0/docs/api/buffer.html#blobtextstream"
+    },
+    {
+      "id": "node.buffer-string-length.documented.official-source",
+      "owner": "nodejs.org",
+      "scope": "Buffer.stringLength in Node.js",
+      "url": "https://nodejs.org/en/blog/release/v24.23.0"
     },
     {
       "id": "node.governance",
@@ -1418,6 +1616,18 @@
       "url": "https://docs.python.org/3.12/library/asyncio-task.html#timeouts"
     },
     {
+      "id": "python.builtin-frozendict.documented.official-source",
+      "owner": "www.python.org",
+      "scope": "Built-in frozendict in CPython",
+      "url": "https://www.python.org/downloads/release/python-3150/"
+    },
+    {
+      "id": "python.builtin-frozendict.reference-1",
+      "owner": "peps.python.org",
+      "scope": "PEP 814",
+      "url": "https://peps.python.org/pep-0814/"
+    },
+    {
       "id": "python.release-311",
       "owner": "Python Software Foundation / CPython release team",
       "scope": "First stable Python 3.11 release and date",
@@ -1476,6 +1686,12 @@
       "owner": "SQLite project",
       "scope": "Vendor advisory scope and published fixed versions",
       "url": "https://sqlite.org/cves.html"
+    },
+    {
+      "id": "sqlite.diskused-dot-command.documented.official-source",
+      "owner": "sqlite.org",
+      "scope": "Disk-usage reporting in the SQLite CLI",
+      "url": "https://sqlite.org/releaselog/3_54_0.html"
     },
     {
       "id": "sqlite.foreign-key-docs",
@@ -1616,6 +1832,12 @@
       "url": "https://wiki.mozilla.org/Support:Releases"
     },
     {
+      "id": "web.typed-om-baseline-evidence.documented.official-source",
+      "owner": "github.com",
+      "scope": "Baseline evidence for CSS Typed OM",
+      "url": "https://github.com/web-platform-dx/web-features/releases/tag/v3.48.0"
+    },
+    {
       "id": "windows.app-sdk",
       "owner": "Microsoft",
       "scope": "Windows App SDK channels and releases",
@@ -1672,6 +1894,18 @@
   ],
   "events": [
     {
+      "id": "acp.boolean-config-types.documented",
+      "kind": "source_observed",
+      "summary": "The v1 schema release notes record the rejection of string values for boolean configuration setters in ACP 1.22.0.",
+      "technology": "acp",
+      "date": "2026-11-23",
+      "found_on": "2026-12-01",
+      "version": "1.22.0",
+      "source_ids": [
+        "acp.boolean-config-types.documented.official-source"
+      ]
+    },
+    {
       "id": "acp.resume-retained-session.availability",
       "technology": "acp",
       "kind": "available_on_target",
@@ -1702,6 +1936,42 @@
         "android-build.align-agp-sdk-gradle.source-4",
         "android-build.align-agp-sdk-gradle.source-5",
         "android-build.align-agp-sdk-gradle.source-6"
+      ]
+    },
+    {
+      "id": "android-build.opengl-es-host-memory.documented",
+      "kind": "source_observed",
+      "summary": "Android Emulator 37.2.13 documents a host memory fix for graphics contexts, surfaces and frame buffers after guest apps or processes exit.",
+      "technology": "android-build",
+      "date": "2026-10-28",
+      "found_on": "2026-12-01",
+      "version": "37.2.13",
+      "source_ids": [
+        "android.emulator-releases"
+      ]
+    },
+    {
+      "id": "android-jetpack.stable-artifact-set.documented",
+      "kind": "source_observed",
+      "summary": "The Jetpack release notes list AppFunctions runtime, compiler and testing artifacts at stable version 1.0.0.",
+      "technology": "android-jetpack",
+      "date": "2026-11-18",
+      "found_on": "2026-12-07",
+      "version": "1.0.0",
+      "source_ids": [
+        "android-jetpack.stable-artifact-set.documented.official-source"
+      ]
+    },
+    {
+      "id": "android-platform.cross-profile-loopback.documented",
+      "kind": "source_observed",
+      "summary": "Android 17 documents a default restriction on cross-profile loopback traffic. Loopback inside one profile retains its previous behavior.",
+      "technology": "android-platform",
+      "date": "2026-06-16",
+      "found_on": "2026-12-01",
+      "version": "17",
+      "source_ids": [
+        "android.release-notes"
       ]
     },
     {
@@ -1795,6 +2065,18 @@
       ]
     },
     {
+      "id": "build-release.goreleaser-zstd-settings.documented",
+      "kind": "source_observed",
+      "summary": "GoReleaser 2.19.0 includes configuration for zstd compression level and window size in archive generation.",
+      "technology": "build-release",
+      "date": "2026-10-22",
+      "found_on": "2026-12-01",
+      "version": "2.19.0",
+      "source_ids": [
+        "build-release.goreleaser-zstd-settings.documented.official-source"
+      ]
+    },
+    {
       "id": "build-release.shared-build-test-presets.availability",
       "technology": "build-release",
       "kind": "available_on_target",
@@ -1811,6 +2093,18 @@
       ]
     },
     {
+      "id": "ci.expired-artifact-visibility.documented",
+      "kind": "service_change",
+      "summary": "GitHub Actions changed how expired artifacts are listed in its run summary and REST API.",
+      "technology": "ci",
+      "date": "2026-09-24",
+      "found_on": "2026-12-07",
+      "version": "2026-09-24",
+      "source_ids": [
+        "ci.expired-artifact-visibility.documented.official-source"
+      ]
+    },
+    {
       "id": "ci.same-repo-actions.introduced",
       "technology": "ci",
       "kind": "available_on_target",
@@ -1821,6 +2115,18 @@
       "source_ids": [
         "ci.github-same-repo-announcement",
         "ci.github-same-repo-syntax"
+      ]
+    },
+    {
+      "id": "curl.named-upload-globs.documented",
+      "kind": "source_observed",
+      "summary": "curl 8.21.0 lists named output filename globs for upload glob references.",
+      "technology": "curl",
+      "date": "2026-06-24",
+      "found_on": "2026-12-01",
+      "version": "8.21.0",
+      "source_ids": [
+        "curl.no-clobber-output-names.documented.official-source"
       ]
     },
     {
@@ -1847,6 +2153,30 @@
         "express.release-5",
         "express.v5-default",
         "express.migrate-5"
+      ]
+    },
+    {
+      "id": "express.repeated-query-keys.documented",
+      "kind": "source_observed",
+      "summary": "The Express 4.22.2 notes document restored array parsing for repeated req.query keys beyond 20 entries.",
+      "technology": "express",
+      "date": "2026-05-11",
+      "found_on": "2026-12-01",
+      "version": "4.22.2",
+      "source_ids": [
+        "express.repeated-query-keys.documented.official-source"
+      ]
+    },
+    {
+      "id": "fastify.find-route-method-normalization.documented",
+      "kind": "source_observed",
+      "summary": "Fastify 5.11.0 records a fix for HTTP method normalization in findRoute.",
+      "technology": "fastify",
+      "date": "2026-07-30",
+      "found_on": "2026-12-01",
+      "version": "5.11.0",
+      "source_ids": [
+        "fastify.find-route-method-normalization.documented.official-source"
       ]
     },
     {
@@ -1878,6 +2208,43 @@
       ]
     },
     {
+      "id": "git.windows-81-compatibility.documented",
+      "kind": "source_observed",
+      "summary": "Git for Windows 2.56.0.windows.1 documents the end of Windows 8.1 support for that distribution.",
+      "technology": "git",
+      "date": "2026-09-28",
+      "found_on": "2026-12-01",
+      "version": "2.56.0.windows.1",
+      "source_ids": [
+        "git.windows-81-compatibility.documented.official-source"
+      ]
+    },
+    {
+      "id": "go.cmd-go-module-build-advisory.fix-1.24.13",
+      "kind": "fix_changes_decision",
+      "date": "2026-02-04",
+      "version": "1.24.13",
+      "summary": "Go 1.24.13 includes the correction documented in GO-2026-4338.",
+      "source_ids": [
+        "go.cmd-go-module-build-advisory.release-1.24.13",
+        "go.cmd-go-module-build-advisory.advisory"
+      ],
+      "technology": "go",
+      "found_on": "2026-12-07"
+    },
+    {
+      "id": "go.cmd-go-module-build-advisory.fix-1.25.6",
+      "kind": "fix_changes_decision",
+      "summary": "Go 1.25.6 includes the correction documented in GO-2026-4338.",
+      "technology": "go",
+      "date": "2026-01-15",
+      "found_on": "2026-12-07",
+      "version": "1.25.6",
+      "source_ids": [
+        "go.history"
+      ]
+    },
+    {
       "id": "go.http-origin-protection.introduced",
       "technology": "go",
       "kind": "introduced",
@@ -1902,6 +2269,31 @@
       "source_ids": [
         "go.history",
         "go.release-127"
+      ]
+    },
+    {
+      "id": "go.os-root-directory-advisory.fix-1.25.8",
+      "kind": "fix_changes_decision",
+      "date": "2026-03-05",
+      "version": "1.25.8",
+      "summary": "Go 1.25.8 includes the correction documented in GO-2026-4602.",
+      "source_ids": [
+        "go.os-root-directory-advisory.release-1.25.8",
+        "go.os-root-directory-advisory.advisory"
+      ],
+      "technology": "go",
+      "found_on": "2026-12-07"
+    },
+    {
+      "id": "go.os-root-directory-advisory.fix-1.26.1",
+      "kind": "fix_changes_decision",
+      "summary": "Go 1.26.1 includes the correction documented in GO-2026-4602.",
+      "technology": "go",
+      "date": "2026-03-05",
+      "found_on": "2026-12-07",
+      "version": "1.26.1",
+      "source_ids": [
+        "go.history"
       ]
     },
     {
@@ -1988,6 +2380,18 @@
       ]
     },
     {
+      "id": "gradle.settings-plugin-type-safe-accessors.documented",
+      "kind": "source_observed",
+      "summary": "Gradle 9.5.0 documents generated type-safe Kotlin accessors for precompiled settings plugins.",
+      "technology": "gradle",
+      "date": "2026-04-28",
+      "found_on": "2026-12-07",
+      "version": "9.5.0",
+      "source_ids": [
+        "gradle.settings-plugin-type-safe-accessors.documented.official-source"
+      ]
+    },
+    {
       "id": "java.close-owned-resources.availability",
       "technology": "java",
       "kind": "available_on_target",
@@ -2003,6 +2407,18 @@
       ]
     },
     {
+      "id": "java.http3-http-client.documented",
+      "kind": "source_observed",
+      "summary": "JDK 26 includes HTTP/3 support in the standard Java HTTP Client API through JEP 517.",
+      "technology": "java",
+      "date": "2026-03-17",
+      "found_on": "2026-12-07",
+      "version": "26",
+      "source_ids": [
+        "java.http3-http-client.documented.official-source"
+      ]
+    },
+    {
       "id": "javascript.deferred-module-evaluation.documented",
       "kind": "source_observed",
       "summary": "MDN Browser Compat Data 8.1.1 records compatibility for the experimental JavaScript import defer declaration.",
@@ -2012,6 +2428,18 @@
       "version": "8.1.1",
       "source_ids": [
         "javascript.deferred-module-evaluation.documented.official-source"
+      ]
+    },
+    {
+      "id": "javascript.intl-locales-first-day-data.documented",
+      "kind": "source_observed",
+      "summary": "MDN browser-compat-data 8.1.11 includes a change record for Intl.Locale.firstDayOfWeek.",
+      "technology": "javascript",
+      "date": "2026-11-26",
+      "found_on": "2026-12-01",
+      "version": "8.1.11",
+      "source_ids": [
+        "javascript.intl-locales-first-day-data.documented.official-source"
       ]
     },
     {
@@ -2027,6 +2455,30 @@
       ]
     },
     {
+      "id": "json-ld.pyld-base-expansion.documented",
+      "kind": "source_observed",
+      "summary": "PyLD 3.1.0 documents a fix for expansion with @base.",
+      "technology": "json-ld",
+      "date": "2026-06-19",
+      "found_on": "2026-12-01",
+      "version": "3.1.0",
+      "source_ids": [
+        "json-ld.pyld-base-expansion.documented.official-source"
+      ]
+    },
+    {
+      "id": "json-schema.ajv-draft-2020-12-compatibility.documented",
+      "kind": "compatibility_observed",
+      "summary": "The Bowtie snapshot dated 2026-12-01 records Draft 2020-12 test outcomes for Ajv 8.20.0.",
+      "technology": "json-schema",
+      "date": "2026-12-01",
+      "found_on": "2026-12-01",
+      "version": "8.20.0",
+      "source_ids": [
+        "json-schema.ajv-draft-2020-12-compatibility.documented.official-source"
+      ]
+    },
+    {
       "id": "json-schema.validate-tuple-by-dialect.documented",
       "kind": "source_observed",
       "summary": "IETF JSON Schema revision -04 is an Internet-Draft. Validator compatibility for deployed dialects is documented separately.",
@@ -2039,6 +2491,18 @@
       ]
     },
     {
+      "id": "jsonpath.container-subclass-traversal.documented",
+      "kind": "source_observed",
+      "summary": "The Python JSONPath release 2.0.2 records restored traversal through subclasses of dict and list.",
+      "technology": "jsonpath",
+      "date": "2026-10-10",
+      "found_on": "2026-12-01",
+      "version": "2.0.2",
+      "source_ids": [
+        "jsonpath.container-subclass-traversal.documented.official-source"
+      ]
+    },
+    {
       "id": "jsonpath.rfc9535-python-runtimes.documented",
       "kind": "compatibility_changed",
       "summary": "The jsonpath-rfc9535 Python implementation added support for PyPy 3.12 in release 2.1.0.",
@@ -2048,6 +2512,18 @@
       "version": "2.1.0",
       "source_ids": [
         "jsonpath.rfc9535-python-runtimes.documented.official-source"
+      ]
+    },
+    {
+      "id": "kotlin.jvm-stdlib-security-window.documented",
+      "kind": "source_observed",
+      "summary": "Starting in Kotlin 2.4.0, JetBrains documents an 18-month security support window per release line for the Kotlin standard library on the JVM.",
+      "technology": "kotlin",
+      "date": "2026-06-03",
+      "found_on": "2026-12-07",
+      "version": "2.4.0",
+      "source_ids": [
+        "android.kotlin"
       ]
     },
     {
@@ -2078,6 +2554,18 @@
       ]
     },
     {
+      "id": "markdown.reference-label-length.documented",
+      "kind": "source_observed",
+      "summary": "markdown-it 15.0.3 enforces the 999 Unicode code point limit for reference definition labels.",
+      "technology": "markdown",
+      "date": "2026-10-16",
+      "found_on": "2026-12-01",
+      "version": "15.0.3",
+      "source_ids": [
+        "markdown.reference-definition-tokens.documented.official-source"
+      ]
+    },
+    {
       "id": "mcp.negotiate-protocol-era.availability",
       "technology": "mcp",
       "kind": "available_on_target",
@@ -2092,6 +2580,18 @@
         "mcp.negotiate-protocol-era.source-4",
         "mcp.negotiate-protocol-era.source-5",
         "mcp.negotiate-protocol-era.source-6"
+      ]
+    },
+    {
+      "id": "mcp.tasks-as-extension.documented",
+      "kind": "source_observed",
+      "summary": "The MCP 2026-07-28 revision moves experimental tasks out of the core protocol and into a named extension.",
+      "technology": "mcp",
+      "date": "2026-07-28",
+      "found_on": "2026-12-07",
+      "version": "2026-07-28",
+      "source_ids": [
+        "mcp.negotiate-protocol-era.source-1"
       ]
     },
     {
@@ -2117,6 +2617,18 @@
       "summary": "Node 26 Current added Blob.textStream().",
       "source_ids": [
         "node.release-265"
+      ]
+    },
+    {
+      "id": "node.buffer-string-length.documented",
+      "kind": "source_observed",
+      "summary": "The Node.js 24.23.0 LTS release notes list Buffer.stringLength().",
+      "technology": "node",
+      "date": "2026-11-30",
+      "found_on": "2026-12-07",
+      "version": "24.23.0",
+      "source_ids": [
+        "node.buffer-string-length.documented.official-source"
       ]
     },
     {
@@ -2254,6 +2766,18 @@
       ]
     },
     {
+      "id": "powershell.sha1-file-catalog-warning.documented",
+      "kind": "source_observed",
+      "summary": "PowerShell 7.6.10 documents a warning for SHA-1 file catalogs.",
+      "technology": "powershell",
+      "date": "2026-11-10",
+      "found_on": "2026-12-01",
+      "version": "7.6.10",
+      "source_ids": [
+        "ps.7610"
+      ]
+    },
+    {
       "id": "python.asyncio-timeout",
       "technology": "python",
       "kind": "introduced",
@@ -2264,6 +2788,30 @@
       "source_ids": [
         "python.release-311",
         "python.asyncio-timeouts"
+      ]
+    },
+    {
+      "id": "python.builtin-frozendict.documented",
+      "kind": "source_observed",
+      "summary": "CPython 3.15.0 lists the built-in frozendict type in its stable release highlights.",
+      "technology": "python",
+      "date": "2026-10-09",
+      "found_on": "2026-12-07",
+      "version": "3.15.0",
+      "source_ids": [
+        "python.builtin-frozendict.documented.official-source"
+      ]
+    },
+    {
+      "id": "r.rd2txt-paragraphs.documented",
+      "kind": "source_observed",
+      "summary": "The R 4.6.2 NEWS records restored recognition of paragraphs in plain-text help after an unindented Rd comment.",
+      "technology": "r",
+      "date": "2026-10-29",
+      "found_on": "2026-12-01",
+      "version": "4.6.2",
+      "source_ids": [
+        "r.rhyper-large-populations.documented.official-source"
       ]
     },
     {
@@ -2289,6 +2837,18 @@
       "source_ids": [
         "sqlite.release-3530",
         "sqlite.alter-table"
+      ]
+    },
+    {
+      "id": "sqlite.diskused-dot-command.documented",
+      "kind": "source_observed",
+      "summary": "SQLite 3.54.0 documents the .diskused CLI command and deprecates the separate sqlite3_analyzer utility.",
+      "technology": "sqlite",
+      "date": "2026-10-09",
+      "found_on": "2026-12-07",
+      "version": "3.54.0",
+      "source_ids": [
+        "sqlite.diskused-dot-command.documented.official-source"
       ]
     },
     {
@@ -2367,6 +2927,18 @@
       ]
     },
     {
+      "id": "web.typed-om-baseline-evidence.documented",
+      "kind": "source_observed",
+      "summary": "The Web Features 3.48.0 snapshot records CSS Typed OM as newly available in its Baseline data.",
+      "technology": "web",
+      "date": "2026-11-26",
+      "found_on": "2026-12-01",
+      "version": "3.48.0",
+      "source_ids": [
+        "web.typed-om-baseline-evidence.documented.official-source"
+      ]
+    },
+    {
       "id": "windows.per-monitor-dpi.availability",
       "technology": "windows",
       "kind": "available_on_target",
@@ -2383,9 +2955,36 @@
         "windows.per-monitor-dpi.source-6",
         "windows.per-monitor-dpi.source-7"
       ]
+    },
+    {
+      "id": "windows.windows-app-sdk-runtime-270.documented",
+      "kind": "source_observed",
+      "summary": "Microsoft lists Windows App SDK 2.7.0 runtime installers for x64, x86 and Arm64 and a redistributable package.",
+      "technology": "windows",
+      "date": "2026-11-17",
+      "found_on": "2026-12-01",
+      "version": "2.7.0",
+      "source_ids": [
+        "windows.app-sdk"
+      ]
     }
   ],
   "support": [
+    {
+      "id": "acp.boolean-config-types.support",
+      "technology": "acp",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "acp.boolean-config-types.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "1.22.0",
+          "state": "documented",
+          "notes": "Documented version 1.22.0"
+        }
+      ]
+    },
     {
       "id": "acp.resume-retained-session.compatibility",
       "technology": "acp",
@@ -2422,6 +3021,51 @@
           "line": "36.1",
           "state": "documented_compatibility",
           "notes": "AGP 8.13.0 is the documented compatibility boundary for SDK 36.1. Dependencies can impose a higher floor."
+        }
+      ]
+    },
+    {
+      "id": "android-build.opengl-es-host-memory.support",
+      "technology": "android-build",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "android.emulator-releases"
+      ],
+      "versions": [
+        {
+          "line": "37.2.13",
+          "state": "documented",
+          "notes": "Documented version 37.2.13"
+        }
+      ]
+    },
+    {
+      "id": "android-jetpack.stable-artifact-set.support",
+      "technology": "android-jetpack",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "android-jetpack.stable-artifact-set.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "1.0.0",
+          "state": "documented",
+          "notes": "Documented version 1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "android-platform.cross-profile-loopback.support",
+      "technology": "android-platform",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "android.release-notes"
+      ],
+      "versions": [
+        {
+          "line": "17",
+          "state": "documented",
+          "notes": "Documented version 17"
         }
       ]
     },
@@ -2535,6 +3179,21 @@
       ]
     },
     {
+      "id": "build-release.goreleaser-zstd-settings.support",
+      "technology": "build-release",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "build-release.goreleaser-zstd-settings.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "2.19.0",
+          "state": "documented",
+          "notes": "Documented version 2.19.0"
+        }
+      ]
+    },
+    {
       "id": "build-release.shared-build-test-presets.compatibility",
       "technology": "build-release",
       "as_of": "2026-11-29",
@@ -2550,6 +3209,21 @@
           "line": "3.20.0",
           "state": "documented_compatibility",
           "notes": "Configure presets begin in CMake 3.19 with schema 1. Schema 2 adds build and test presets in 3.20, schema 3 adds conditions and toolchainFile in 3.21, and schema 4 adds include in 3.23. Package and workflow presets start at schema 6 with CMake 3.25."
+        }
+      ]
+    },
+    {
+      "id": "ci.expired-artifact-visibility.support",
+      "technology": "ci",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "ci.expired-artifact-visibility.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "2026-09-24",
+          "state": "documented",
+          "notes": "Service publication on 2026-09-24"
         }
       ]
     },
@@ -2574,6 +3248,21 @@
       ]
     },
     {
+      "id": "curl.named-upload-globs.support",
+      "technology": "curl",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "curl.no-clobber-output-names.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "8.21.0",
+          "state": "documented",
+          "notes": "Documented version 8.21.0"
+        }
+      ]
+    },
+    {
       "id": "curl.no-clobber-output-names.support",
       "technology": "curl",
       "as_of": "2026-12-01",
@@ -2594,6 +3283,21 @@
       ]
     },
     {
+      "id": "express.repeated-query-keys.support",
+      "technology": "express",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "express.repeated-query-keys.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "4.22.2",
+          "state": "documented",
+          "notes": "Documented version 4.22.2"
+        }
+      ]
+    },
+    {
       "id": "express.support",
       "technology": "express",
       "as_of": "2026-11-27",
@@ -2610,6 +3314,21 @@
         {
           "line": "4.x",
           "state": "supported"
+        }
+      ]
+    },
+    {
+      "id": "fastify.find-route-method-normalization.support",
+      "technology": "fastify",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "fastify.find-route-method-normalization.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "5.11.0",
+          "state": "documented",
+          "notes": "Documented version 5.11.0"
         }
       ]
     },
@@ -2651,6 +3370,21 @@
         {
           "line": "Below 2.55",
           "state": "fallback_required"
+        }
+      ]
+    },
+    {
+      "id": "git.windows-81-compatibility.support",
+      "technology": "git",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "git.windows-81-compatibility.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "2.56.0.windows.1",
+          "state": "documented",
+          "notes": "Documented version 2.56.0.windows.1"
         }
       ]
     },
@@ -2717,6 +3451,21 @@
       ]
     },
     {
+      "id": "gradle.settings-plugin-type-safe-accessors.support",
+      "technology": "gradle",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "gradle.settings-plugin-type-safe-accessors.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "9.5.0",
+          "state": "documented",
+          "notes": "Documented version 9.5.0"
+        }
+      ]
+    },
+    {
       "id": "java.close-owned-resources.compatibility",
       "technology": "java",
       "as_of": "2026-11-29",
@@ -2731,6 +3480,21 @@
           "line": "7",
           "state": "documented_compatibility",
           "notes": "Java 7 is the syntax floor for declaring a resource in the header. Deployment support follows vendor policy."
+        }
+      ]
+    },
+    {
+      "id": "java.http3-http-client.support",
+      "technology": "java",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "java.http3-http-client.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "26",
+          "state": "documented",
+          "notes": "Documented version 26"
         }
       ]
     },
@@ -2750,6 +3514,21 @@
       ]
     },
     {
+      "id": "javascript.intl-locales-first-day-data.support",
+      "technology": "javascript",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "javascript.intl-locales-first-day-data.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "8.1.11",
+          "state": "documented",
+          "notes": "Compatibility dataset version 8.1.11"
+        }
+      ]
+    },
+    {
       "id": "json-ld.local-context-loading.support",
       "technology": "json-ld",
       "as_of": "2026-12-01",
@@ -2761,6 +3540,36 @@
           "line": "PyLD 3.3.0",
           "state": "released",
           "notes": "The loader is part of PyLD. The document loading algorithm comes from JSON-LD 1.1."
+        }
+      ]
+    },
+    {
+      "id": "json-ld.pyld-base-expansion.support",
+      "technology": "json-ld",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "json-ld.pyld-base-expansion.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "3.1.0",
+          "state": "documented",
+          "notes": "Documented version 3.1.0"
+        }
+      ]
+    },
+    {
+      "id": "json-schema.ajv-draft-2020-12-compatibility.support",
+      "technology": "json-schema",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "json-schema.ajv-draft-2020-12-compatibility.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "8.20.0",
+          "state": "documented",
+          "notes": "Validator version 8.20.0, measured on 2026-12-01"
         }
       ]
     },
@@ -2790,6 +3599,21 @@
       ]
     },
     {
+      "id": "jsonpath.container-subclass-traversal.support",
+      "technology": "jsonpath",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "jsonpath.container-subclass-traversal.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "2.0.2",
+          "state": "documented",
+          "notes": "Documented version 2.0.2"
+        }
+      ]
+    },
+    {
       "id": "jsonpath.rfc9535-python-runtimes.support",
       "technology": "jsonpath",
       "as_of": "2026-12-01",
@@ -2806,6 +3630,21 @@
           "line": "jsonpath-rfc9535 2.1.0",
           "state": "released",
           "notes": "Documents PyPy 3.12 support."
+        }
+      ]
+    },
+    {
+      "id": "kotlin.jvm-stdlib-security-window.support",
+      "technology": "kotlin",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "android.kotlin"
+      ],
+      "versions": [
+        {
+          "line": "2.4.0",
+          "state": "documented",
+          "notes": "Documented version 2.4.0"
         }
       ]
     },
@@ -2843,6 +3682,21 @@
       ]
     },
     {
+      "id": "markdown.reference-label-length.support",
+      "technology": "markdown",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "markdown.reference-definition-tokens.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "15.0.3",
+          "state": "documented",
+          "notes": "Documented version 15.0.3"
+        }
+      ]
+    },
+    {
       "id": "mcp.negotiate-protocol-era.compatibility",
       "technology": "mcp",
       "as_of": "2026-11-29",
@@ -2859,6 +3713,36 @@
           "line": "2026-07-28",
           "state": "documented_compatibility",
           "notes": "The 2026-07-28 wire revision and the SDK package version are separate."
+        }
+      ]
+    },
+    {
+      "id": "mcp.tasks-as-extension.support",
+      "technology": "mcp",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "mcp.negotiate-protocol-era.source-1"
+      ],
+      "versions": [
+        {
+          "line": "2026-07-28",
+          "state": "documented",
+          "notes": "Protocol revision 2026-07-28"
+        }
+      ]
+    },
+    {
+      "id": "node.buffer-string-length.support",
+      "technology": "node",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "node.buffer-string-length.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "24.23.0",
+          "state": "documented",
+          "notes": "Documented version 24.23.0"
         }
       ]
     },
@@ -2886,6 +3770,21 @@
           "line": "22",
           "state": "maintenance_lts",
           "observed_patch": "22.23.5"
+        }
+      ]
+    },
+    {
+      "id": "powershell.sha1-file-catalog-warning.support",
+      "technology": "powershell",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "ps.7610"
+      ],
+      "versions": [
+        {
+          "line": "7.6.10",
+          "state": "documented",
+          "notes": "Documented version 7.6.10"
         }
       ]
     },
@@ -2929,6 +3828,21 @@
       ]
     },
     {
+      "id": "python.builtin-frozendict.support",
+      "technology": "python",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "python.builtin-frozendict.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "3.15.0",
+          "state": "documented",
+          "notes": "Documented version 3.15.0"
+        }
+      ]
+    },
+    {
       "id": "python.cpython-support",
       "technology": "python",
       "as_of": "2026-11-27",
@@ -2951,6 +3865,21 @@
       ]
     },
     {
+      "id": "r.rd2txt-paragraphs.support",
+      "technology": "r",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "r.rhyper-large-populations.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "4.6.2",
+          "state": "documented",
+          "notes": "Documented version 4.6.2"
+        }
+      ]
+    },
+    {
       "id": "r.rhyper-large-populations.support",
       "technology": "r",
       "as_of": "2026-12-01",
@@ -2962,6 +3891,21 @@
           "line": "R 4.6.2",
           "state": "released",
           "notes": "The R Project NEWS associates the correction with this release."
+        }
+      ]
+    },
+    {
+      "id": "sqlite.diskused-dot-command.support",
+      "technology": "sqlite",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "sqlite.diskused-dot-command.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "3.54.0",
+          "state": "documented",
+          "notes": "Documented version 3.54.0"
         }
       ]
     },
@@ -3050,6 +3994,21 @@
       ]
     },
     {
+      "id": "web.typed-om-baseline-evidence.support",
+      "technology": "web",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "web.typed-om-baseline-evidence.documented.official-source"
+      ],
+      "versions": [
+        {
+          "line": "3.48.0",
+          "state": "documented",
+          "notes": "Compatibility dataset version 3.48.0"
+        }
+      ]
+    },
+    {
       "id": "windows.per-monitor-dpi.compatibility",
       "technology": "windows",
       "as_of": "2026-11-29",
@@ -3067,6 +4026,21 @@
           "line": "Windows 10 1703 (15063)",
           "state": "documented_compatibility",
           "notes": "Per-Monitor V2 starts at Windows 10 1703. The newer manifest element and GetDpiForWindow start at 1607. WM_DPICHANGED is documented from Windows 8.1 for per-monitor scenarios."
+        }
+      ]
+    },
+    {
+      "id": "windows.windows-app-sdk-runtime-270.support",
+      "technology": "windows",
+      "as_of": "2026-12-07",
+      "source_ids": [
+        "windows.app-sdk"
+      ],
+      "versions": [
+        {
+          "line": "2.7.0",
+          "state": "documented",
+          "notes": "Documented version 2.7.0"
         }
       ]
     }
@@ -3520,6 +4494,27 @@
   ],
   "evidence": [
     {
+      "id": "acp.boolean-config-types.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "acp.boolean-config-types",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 1.22.0.",
+      "review": {
+        "candidate_key": "documentation/acp.boolean-config-types/1.22.0/72d406ee2dfc56e9dad37813fd32a9405c9f89aef091c1fadd20198c5d18dd42",
+        "candidate_label": "Boolean config payloads in the ACP schema",
+        "event_id": "acp.boolean-config-types.documented",
+        "source_id": "acp.boolean-config-types.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "b519c9b32c7631c0ab293de7d301d3b099ad104637572c7a71bfb23cc90c2c85",
+        "match_sha256": "72d406ee2dfc56e9dad37813fd32a9405c9f89aef091c1fadd20198c5d18dd42"
+      }
+    },
+    {
       "id": "acp.resume-retained-session.behavior",
       "guide_id": "acp.resume-retained-session",
       "kind": "behavior",
@@ -3599,6 +4594,69 @@
         ]
       },
       "result": "The release-specific regressions and the Android Studio snapshot settings were not exercised by the cold-boot benchmark."
+    },
+    {
+      "id": "android-build.opengl-es-host-memory.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "android-build.opengl-es-host-memory",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 37.2.13.",
+      "review": {
+        "candidate_key": "documentation/android-build.opengl-es-host-memory/37.2.13/08444c89498f3ebf4e75d131cff6681c42c696d90104c9d9918743c72a9a6afc",
+        "candidate_label": "Host graphics memory in Android Emulator",
+        "event_id": "android-build.opengl-es-host-memory.documented",
+        "source_id": "android.emulator-releases",
+        "source_anchor": "37-2-13",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "3623eba95dfbf9d1e1f498db55df84c9f36af1f6186da1182805cee5fdbe012c",
+        "match_sha256": "08444c89498f3ebf4e75d131cff6681c42c696d90104c9d9918743c72a9a6afc"
+      }
+    },
+    {
+      "id": "android-jetpack.stable-artifact-set.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "android-jetpack.stable-artifact-set",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 1.0.0.",
+      "review": {
+        "candidate_key": "documentation/android-jetpack.stable-artifact-set/1.0.0/b512f1d1e0008be150721614af57b556eaa06d08c9f392afb5ff1a7a0cdd2386",
+        "candidate_label": "Stable AppFunctions artifacts in Jetpack",
+        "event_id": "android-jetpack.stable-artifact-set.documented",
+        "source_id": "android-jetpack.stable-artifact-set.documented.official-source",
+        "source_anchor": "1.0.0",
+        "capture_id": "maintenance-2026-12-07-f9ecd322daf15cb3",
+        "captured_on": "2026-12-07",
+        "found_on": "2026-12-07",
+        "source_sha256": "48aeda7741a5c6d7449c440b90edb5b920ad22705e6352aacb79ef7d369c5ee7",
+        "match_sha256": "b512f1d1e0008be150721614af57b556eaa06d08c9f392afb5ff1a7a0cdd2386"
+      }
+    },
+    {
+      "id": "android-platform.cross-profile-loopback.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "android-platform.cross-profile-loopback",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 17.",
+      "review": {
+        "candidate_key": "documentation/android-platform.cross-profile-loopback/17/17de72eeea1ba9cecddf9b167c2608c97578f28460592d8a22fdd71d47bcb618",
+        "candidate_label": "Loopback across Android profiles",
+        "event_id": "android-platform.cross-profile-loopback.documented",
+        "source_id": "android.release-notes",
+        "source_anchor": "block-cross-profile-loopback",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "3a3b3849fa805e869b1322d9547144c682cf9c11a3b0bb6550d92f93252eaa52",
+        "match_sha256": "17de72eeea1ba9cecddf9b167c2608c97578f28460592d8a22fdd71d47bcb618"
+      }
     },
     {
       "id": "android.adapt-large-screen-orientation.avd",
@@ -3817,6 +4875,27 @@
       "result": "The existing app copy and standalone fixture accepted 2.11.2 at minSdk 23, reported a minSdk 24 error for 2.12.0 at minSdk 23, and accepted 2.12.0 at minSdk 24. The accepted manifests contain the expected minimum and WorkManager service."
     },
     {
+      "id": "build-release.goreleaser-zstd-settings.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "build-release.goreleaser-zstd-settings",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 2.19.0.",
+      "review": {
+        "candidate_key": "documentation/build-release.goreleaser-zstd-settings/2.19.0/b7baaa191a840d6b8bccd2363795988c8ae6b7fb8257eb161bde9dfcad564f90",
+        "candidate_label": "GoReleaser zstd archive settings",
+        "event_id": "build-release.goreleaser-zstd-settings.documented",
+        "source_id": "build-release.goreleaser-zstd-settings.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "1f7eea4c4a098f7071368041044fc95f3072a32419bb1a283f9e95f35ff11d57",
+        "match_sha256": "b7baaa191a840d6b8bccd2363795988c8ae6b7fb8257eb161bde9dfcad564f90"
+      }
+    },
+    {
       "id": "build-release.shared-build-test-presets.behavior",
       "guide_id": "build-release.shared-build-test-presets",
       "kind": "behavior",
@@ -3833,6 +4912,27 @@
       "command": "node examples/build-release/shared-build-test-presets/verify.mjs"
     },
     {
+      "id": "ci.expired-artifact-visibility.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "ci.expired-artifact-visibility",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 2026-09-24.",
+      "review": {
+        "candidate_key": "documentation/ci.expired-artifact-visibility/2026-09-24/977dc70ea3ca515d0d8fa04c69f4c92e00666e4d0be1ce7bfc974cdc4ed50644",
+        "candidate_label": "Expired artifacts in GitHub Actions",
+        "event_id": "ci.expired-artifact-visibility.documented",
+        "source_id": "ci.expired-artifact-visibility.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-07-f9ecd322daf15cb3",
+        "captured_on": "2026-12-07",
+        "found_on": "2026-12-07",
+        "source_sha256": "f5a419aa88e55d55098ebd6565163b64b499ebc609935757144dbd6f02d1d455",
+        "match_sha256": "977dc70ea3ca515d0d8fa04c69f4c92e00666e4d0be1ce7bfc974cdc4ed50644"
+      }
+    },
+    {
       "id": "ci.same-repo-actions.hosted",
       "guide_id": "ci.same-repo-actions",
       "kind": "behavior",
@@ -3842,6 +4942,27 @@
         "runner": ">=2.336.0"
       },
       "result": "The snapshot includes the documented reference rules. Hosted workflow resolution and checkout behavior were outside the recorded evidence."
+    },
+    {
+      "id": "curl.named-upload-globs.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "curl.named-upload-globs",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 8.21.0.",
+      "review": {
+        "candidate_key": "documentation/curl.named-upload-globs/8.21.0/db13a78fb8e062891429e532d7833aa5cc8a47ca11f405b3eafbddf738b9b5e6",
+        "candidate_label": "Named output globs for curl uploads",
+        "event_id": "curl.named-upload-globs.documented",
+        "source_id": "curl.no-clobber-output-names.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "7114062135a7eb9f3194a9c512d508016a8f1fbbfdaab00f1643de2107a3ba4a",
+        "match_sha256": "db13a78fb8e062891429e532d7833aa5cc8a47ca11f405b3eafbddf738b9b5e6"
+      }
     },
     {
       "id": "curl.no-clobber-output-names.documented.source",
@@ -3877,6 +4998,48 @@
         "node": "Currently supported branch common to the declared deployment targets"
       },
       "result": "No Express runtime result was recorded in this snapshot."
+    },
+    {
+      "id": "express.repeated-query-keys.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "express.repeated-query-keys",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 4.22.2.",
+      "review": {
+        "candidate_key": "documentation/express.repeated-query-keys/4.22.2/06d706396854ec45db6e3ef12b28271daef9b77550aec62386a51e21d29f6589",
+        "candidate_label": "Repeated query keys in Express 4",
+        "event_id": "express.repeated-query-keys.documented",
+        "source_id": "express.repeated-query-keys.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "0401ed8f5656b8113228251554a9e9bb278d7104948de5894344a0ab8a81c240",
+        "match_sha256": "06d706396854ec45db6e3ef12b28271daef9b77550aec62386a51e21d29f6589"
+      }
+    },
+    {
+      "id": "fastify.find-route-method-normalization.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "fastify.find-route-method-normalization",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 5.11.0.",
+      "review": {
+        "candidate_key": "documentation/fastify.find-route-method-normalization/5.11.0/64bc0aa442cf61eeb33a5ce477424695a9e249b26b1f75420a1d6e96df52006a",
+        "candidate_label": "HTTP method normalization in Fastify findRoute",
+        "event_id": "fastify.find-route-method-normalization.documented",
+        "source_id": "fastify.find-route-method-normalization.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "59ce1b192d9590a92d4c13774515f9fa957fff3b82e98b75188361be74fe72a5",
+        "match_sha256": "64bc0aa442cf61eeb33a5ce477424695a9e249b26b1f75420a1d6e96df52006a"
+      }
     },
     {
       "id": "fastify.full-route-schemas.matrix",
@@ -3917,6 +5080,48 @@
         "git": "<2.55.0 and other packaged distributions"
       },
       "result": "The fallback was exercised on the installed Windows 2.55 client. A separate old-client run remains pending."
+    },
+    {
+      "id": "git.windows-81-compatibility.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "git.windows-81-compatibility",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 2.56.0.windows.1.",
+      "review": {
+        "candidate_key": "documentation/git.windows-81-compatibility/2.56.0.windows.1/006f4a490a7bc7d80f9e553852613e6d657f5a464206ead066b6581054484310",
+        "candidate_label": "Windows compatibility in Git for Windows",
+        "event_id": "git.windows-81-compatibility.documented",
+        "source_id": "git.windows-81-compatibility.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "635b02ecfa0d20d32b60331b4f34fc60e0c3a3edeecf5058f8e38d4926262d55",
+        "match_sha256": "006f4a490a7bc7d80f9e553852613e6d657f5a464206ead066b6581054484310"
+      }
+    },
+    {
+      "id": "go.cmd-go-module-build-advisory.fix-1.25.6.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "go.cmd-go-module-build-advisory",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 1.25.6.",
+      "review": {
+        "candidate_key": "go-advisory/GO-2026-4338/1.25.6/af2cf0874ec98e757b8dfd304b46acaa687cefc64cb9ca2b49e74c20f5e46909",
+        "candidate_label": "Go 1.25.6 release note",
+        "event_id": "go.cmd-go-module-build-advisory.fix-1.25.6",
+        "source_id": "go.history",
+        "source_anchor": "go1.25.6",
+        "capture_id": "maintenance-2026-12-07-1ac82720dc3b9660",
+        "captured_on": "2026-12-07",
+        "found_on": "2026-12-07",
+        "source_sha256": "516ce7d271d59f8246610d969ccd67261573a8a3f9cae4ea525f710f984345e5",
+        "match_sha256": "af2cf0874ec98e757b8dfd304b46acaa687cefc64cb9ca2b49e74c20f5e46909"
+      }
     },
     {
       "id": "go.http-origin-protection.behavior",
@@ -3966,6 +5171,27 @@
       "fixture": "examples/go/http-modernization/http_test.go",
       "command": "go -C examples/go/http-modernization test -v -run '^TestShortHTTP1BodyReuse$'",
       "result": "Both toolchains reused the connection with explicit draining. Close alone reused it on Go 1.27.0 and required a new connection on 1.26.11. The next response returned all 2048 expected bytes in each case."
+    },
+    {
+      "id": "go.os-root-directory-advisory.fix-1.26.1.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "go.os-root-directory-advisory",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 1.26.1.",
+      "review": {
+        "candidate_key": "go-advisory/GO-2026-4602/1.26.1/91b65762e29de3b37fc9d040ed9346757de531c41987c00415e0e9c1c4401e98",
+        "candidate_label": "Go 1.26.1 release note",
+        "event_id": "go.os-root-directory-advisory.fix-1.26.1",
+        "source_id": "go.history",
+        "source_anchor": "go1.26.1",
+        "capture_id": "maintenance-2026-12-07-1ac82720dc3b9660",
+        "captured_on": "2026-12-07",
+        "found_on": "2026-12-07",
+        "source_sha256": "516ce7d271d59f8246610d969ccd67261573a8a3f9cae4ea525f710f984345e5",
+        "match_sha256": "91b65762e29de3b37fc9d040ed9346757de531c41987c00415e0e9c1c4401e98"
+      }
     },
     {
       "id": "go.reverse.behavior",
@@ -4098,6 +5324,27 @@
       "result": "The guide records documented toolchain behavior. The snapshot has no project-specific runtime observation."
     },
     {
+      "id": "gradle.settings-plugin-type-safe-accessors.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "gradle.settings-plugin-type-safe-accessors",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 9.5.0.",
+      "review": {
+        "candidate_key": "documentation/gradle.settings-plugin-type-safe-accessors/9.5.0/47e5f86bbd4471cb18ba2111f9633f7e0c77cdee87b9a73ee190da03aca8add7",
+        "candidate_label": "Type-safe accessors for Gradle settings plugins",
+        "event_id": "gradle.settings-plugin-type-safe-accessors.documented",
+        "source_id": "gradle.settings-plugin-type-safe-accessors.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-07-f9ecd322daf15cb3",
+        "captured_on": "2026-12-07",
+        "found_on": "2026-12-07",
+        "source_sha256": "fadb287d9a48754a685d422a37125f361744ae85267b59f79d9d5b66483f3333",
+        "match_sha256": "47e5f86bbd4471cb18ba2111f9633f7e0c77cdee87b9a73ee190da03aca8add7"
+      }
+    },
+    {
       "id": "java.close-owned-resources.behavior",
       "guide_id": "java.close-owned-resources",
       "kind": "behavior",
@@ -4106,6 +5353,27 @@
         "scope": "No runtime observation in the catalog snapshot"
       },
       "result": "The scope of the historical runtime observation is recorded separately. It does not generalize to project-specific resource ownership or errors."
+    },
+    {
+      "id": "java.http3-http-client.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "java.http3-http-client",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 26.",
+      "review": {
+        "candidate_key": "documentation/java.http3-http-client/26/8d4778aaf142072fe8f3c6cc0a80a3d91aef320b022be879c16680bec736257c",
+        "candidate_label": "HTTP/3 in the Java HTTP Client",
+        "event_id": "java.http3-http-client.documented",
+        "source_id": "java.http3-http-client.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-07-f9ecd322daf15cb3",
+        "captured_on": "2026-12-07",
+        "found_on": "2026-12-07",
+        "source_sha256": "c1596890b5ed95cd2fd52eab97f763f0b548bb1e2d70886e12016c0172f59d3b",
+        "match_sha256": "8d4778aaf142072fe8f3c6cc0a80a3d91aef320b022be879c16680bec736257c"
+      }
     },
     {
       "id": "javascript.deferred-module-evaluation.documented.source",
@@ -4126,6 +5394,27 @@
         "found_on": "2026-12-01",
         "source_sha256": "c2207b66f9f6400a0b488993c5b44a6956f9fe6a3a982fac95f2341e30417202",
         "match_sha256": "48188d1b883bc1211d0a0a75ccdaa2b9c2a3c58c4d782529d6fd514a641ca7e8"
+      }
+    },
+    {
+      "id": "javascript.intl-locales-first-day-data.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "javascript.intl-locales-first-day-data",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 8.1.11.",
+      "review": {
+        "candidate_key": "documentation/javascript.intl-locales-first-day-data/8.1.11/d3d4ef7f5e4c91c4b09a090743dd861051001dd3bc36cdc1829a9793b7136cfb",
+        "candidate_label": "Compatibility evidence for Intl.Locale.firstDayOfWeek",
+        "event_id": "javascript.intl-locales-first-day-data.documented",
+        "source_id": "javascript.intl-locales-first-day-data.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "c2207b66f9f6400a0b488993c5b44a6956f9fe6a3a982fac95f2341e30417202",
+        "match_sha256": "d3d4ef7f5e4c91c4b09a090743dd861051001dd3bc36cdc1829a9793b7136cfb"
       }
     },
     {
@@ -4150,6 +5439,48 @@
       }
     },
     {
+      "id": "json-ld.pyld-base-expansion.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "json-ld.pyld-base-expansion",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 3.1.0.",
+      "review": {
+        "candidate_key": "documentation/json-ld.pyld-base-expansion/3.1.0/9346de43d95c0483939ceecdcf5b3e94fe3112d0db21d066e3649d9be239d2f8",
+        "candidate_label": "Base IRI expansion in PyLD",
+        "event_id": "json-ld.pyld-base-expansion.documented",
+        "source_id": "json-ld.pyld-base-expansion.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
+        "match_sha256": "9346de43d95c0483939ceecdcf5b3e94fe3112d0db21d066e3649d9be239d2f8"
+      }
+    },
+    {
+      "id": "json-schema.ajv-draft-2020-12-compatibility.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "json-schema.ajv-draft-2020-12-compatibility",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 8.20.0.",
+      "review": {
+        "candidate_key": "documentation/json-schema.ajv-draft-2020-12-compatibility/8.20.0/5fb7b2c8107ed8cd6dd8ffc698214fe0fbce25c95219fd1e61750e61cda96e2f",
+        "candidate_label": "Ajv results for JSON Schema Draft 2020-12",
+        "event_id": "json-schema.ajv-draft-2020-12-compatibility.documented",
+        "source_id": "json-schema.ajv-draft-2020-12-compatibility.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "040e56d2d6be79e9ef5007e1b6c7969c847d4678fcd6267dc90bda8424eb68ca",
+        "match_sha256": "5fb7b2c8107ed8cd6dd8ffc698214fe0fbce25c95219fd1e61750e61cda96e2f"
+      }
+    },
+    {
       "id": "json-schema.validate-tuple-by-dialect.documented.source",
       "observed_on": "2026-12-01",
       "guide_id": "json-schema.validate-tuple-by-dialect",
@@ -4171,6 +5502,27 @@
       }
     },
     {
+      "id": "jsonpath.container-subclass-traversal.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "jsonpath.container-subclass-traversal",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 2.0.2.",
+      "review": {
+        "candidate_key": "documentation/jsonpath.container-subclass-traversal/2.0.2/0f7e21ec6a0acdfedc8ddd5b2bf27d1946b9d338dbed75e578346c581c35b680",
+        "candidate_label": "Python JSONPath traversal of container subclasses",
+        "event_id": "jsonpath.container-subclass-traversal.documented",
+        "source_id": "jsonpath.container-subclass-traversal.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "e9bc01d8b1dfc46a1d69a7457543dcd2679198a31089b6b89f13ea298c2830ac",
+        "match_sha256": "0f7e21ec6a0acdfedc8ddd5b2bf27d1946b9d338dbed75e578346c581c35b680"
+      }
+    },
+    {
       "id": "jsonpath.rfc9535-python-runtimes.documented.source",
       "observed_on": "2026-12-01",
       "guide_id": "jsonpath.rfc9535-python-runtimes",
@@ -4189,6 +5541,27 @@
         "found_on": "2026-12-01",
         "source_sha256": "e9bc01d8b1dfc46a1d69a7457543dcd2679198a31089b6b89f13ea298c2830ac",
         "match_sha256": "03d1352dec8a784cd6d3594142d5f8dd9fabf38abced491103cd00830acfd4fe"
+      }
+    },
+    {
+      "id": "kotlin.jvm-stdlib-security-window.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "kotlin.jvm-stdlib-security-window",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 2.4.0.",
+      "review": {
+        "candidate_key": "documentation/kotlin.jvm-stdlib-security-window/2.4.0/e979062a5dcbcc0b531ee77444871f44f0966d6b5a49dadf7d4a3ed7fb82e760",
+        "candidate_label": "Support window for Kotlin JVM standard library",
+        "event_id": "kotlin.jvm-stdlib-security-window.documented",
+        "source_id": "android.kotlin",
+        "source_anchor": "standard-library-security-support",
+        "capture_id": "maintenance-2026-12-07-f9ecd322daf15cb3",
+        "captured_on": "2026-12-07",
+        "found_on": "2026-12-07",
+        "source_sha256": "a50234bd9174101c66085c8a19ddbaa38e258a5e59f15ec6b60a1d0ed9a4dace",
+        "match_sha256": "e979062a5dcbcc0b531ee77444871f44f0966d6b5a49dadf7d4a3ed7fb82e760"
       }
     },
     {
@@ -4223,6 +5596,27 @@
       }
     },
     {
+      "id": "markdown.reference-label-length.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "markdown.reference-label-length",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 15.0.3.",
+      "review": {
+        "candidate_key": "documentation/markdown.reference-label-length/15.0.3/d195dfa156ceb62bf2fb273c184e52c2b5cae245712b09a9dd4ac86b35b2ffe6",
+        "candidate_label": "Reference label length in markdown-it",
+        "event_id": "markdown.reference-label-length.documented",
+        "source_id": "markdown.reference-definition-tokens.documented.official-source",
+        "source_anchor": "L14",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "015dd1d85af19892fa0440d6a8d51d903b118d50294a91d12e066c448e3f817f",
+        "match_sha256": "d195dfa156ceb62bf2fb273c184e52c2b5cae245712b09a9dd4ac86b35b2ffe6"
+      }
+    },
+    {
       "id": "mcp.negotiate-protocol-era.behavior",
       "guide_id": "mcp.negotiate-protocol-era",
       "kind": "behavior",
@@ -4231,6 +5625,27 @@
         "scope": "No runtime observation in the catalog snapshot"
       },
       "result": "The guide records the protocol documentation. Interoperability across peers and transports was outside the snapshot."
+    },
+    {
+      "id": "mcp.tasks-as-extension.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "mcp.tasks-as-extension",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 2026-07-28.",
+      "review": {
+        "candidate_key": "documentation/mcp.tasks-as-extension/2026-07-28/3ea9df2781b3d4f16d9b1e1d1cfa31e472eb814165d339c08e7f8b4e3ddd5fb2",
+        "candidate_label": "Tasks as an MCP extension",
+        "event_id": "mcp.tasks-as-extension.documented",
+        "source_id": "mcp.negotiate-protocol-era.source-1",
+        "source_anchor": "major-changes",
+        "capture_id": "maintenance-2026-12-07-f9ecd322daf15cb3",
+        "captured_on": "2026-12-07",
+        "found_on": "2026-12-07",
+        "source_sha256": "c4a68ede63fe4f10ee208047673f58126ce35e90c139044f632bc1200b8668d8",
+        "match_sha256": "3ea9df2781b3d4f16d9b1e1d1cfa31e472eb814165d339c08e7f8b4e3ddd5fb2"
+      }
     },
     {
       "id": "node.blob.behavior",
@@ -4263,6 +5678,27 @@
         ]
       },
       "result": "Runtime observations cover two Node 24 builds; the Node 26 implementation and its branch boundary were outside the snapshot."
+    },
+    {
+      "id": "node.buffer-string-length.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "node.buffer-string-length",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 24.23.0.",
+      "review": {
+        "candidate_key": "documentation/node.buffer-string-length/24.23.0/a5ee639623477ede3fd647eda15e8b71006de941f7e130c3d9efc5791f2643d0",
+        "candidate_label": "Buffer.stringLength in Node.js",
+        "event_id": "node.buffer-string-length.documented",
+        "source_id": "node.buffer-string-length.documented.official-source",
+        "source_anchor": "commits",
+        "capture_id": "maintenance-2026-12-07-f9ecd322daf15cb3",
+        "captured_on": "2026-12-07",
+        "found_on": "2026-12-07",
+        "source_sha256": "b60cde542f44f04ad3b992c25d35958215adeafbef03c3123513a99c0bd52c6b",
+        "match_sha256": "a5ee639623477ede3fd647eda15e8b71006de941f7e130c3d9efc5791f2643d0"
+      }
     },
     {
       "id": "node.http-signal.behavior",
@@ -4459,6 +5895,27 @@
       "result": "Default parsing converts the offset timestamp to a typed value. DateKind String preserves the full timestamp, date-only value and regular string through a JSON round trip."
     },
     {
+      "id": "powershell.sha1-file-catalog-warning.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "powershell.sha1-file-catalog-warning",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 7.6.10.",
+      "review": {
+        "candidate_key": "documentation/powershell.sha1-file-catalog-warning/7.6.10/bd3089f7152a9bb742eaf7450c790ffcc98658beb3afa75493cdc8ba8a8b2841",
+        "candidate_label": "SHA-1 file catalog warning in PowerShell",
+        "event_id": "powershell.sha1-file-catalog-warning.documented",
+        "source_id": "ps.7610",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "92d9243a74cb12de0a68b9f645bb599cea65ad401e81b6b875f71e5a63dcf55e",
+        "match_sha256": "bd3089f7152a9bb742eaf7450c790ffcc98658beb3afa75493cdc8ba8a8b2841"
+      }
+    },
+    {
       "id": "python.asyncio-timeout.windows",
       "guide_id": "python.asyncio-timeout-scope",
       "kind": "behavior",
@@ -4472,6 +5929,48 @@
       "fixture": "examples/python/verify-asyncio-timeout.py",
       "command": "python -B examples/python/verify-asyncio-timeout.py",
       "result": "A two-phase operation succeeds. A shared deadline expires in the second phase and runs cleanup. External cancellation propagates and also runs cleanup."
+    },
+    {
+      "id": "python.builtin-frozendict.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "python.builtin-frozendict",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 3.15.0.",
+      "review": {
+        "candidate_key": "documentation/python.builtin-frozendict/3.15.0/2afe8400498c44fd4ad280d7cb0ad053380c821c76fd16888bbaa95be881b8d1",
+        "candidate_label": "Built-in frozendict in CPython",
+        "event_id": "python.builtin-frozendict.documented",
+        "source_id": "python.builtin-frozendict.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-07-f9ecd322daf15cb3",
+        "captured_on": "2026-12-07",
+        "found_on": "2026-12-07",
+        "source_sha256": "1b5ffb8c284b10d1a61512e7f7ae68286916216d48de1b3be8c3b898583cce24",
+        "match_sha256": "2afe8400498c44fd4ad280d7cb0ad053380c821c76fd16888bbaa95be881b8d1"
+      }
+    },
+    {
+      "id": "r.rd2txt-paragraphs.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "r.rd2txt-paragraphs",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 4.6.2.",
+      "review": {
+        "candidate_key": "documentation/r.rd2txt-paragraphs/4.6.2/7af2c2c994e882dfa9641d3fd8458012b74c9e2ff0f98f495b1c23c847c6fd47",
+        "candidate_label": "Rd2txt paragraphs following Rd comments",
+        "event_id": "r.rd2txt-paragraphs.documented",
+        "source_id": "r.rhyper-large-populations.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "2fed6f685db31c92855ac422d1d7292d8beba6d5cb681aa2c3b1830bcd8e787a",
+        "match_sha256": "7af2c2c994e882dfa9641d3fd8458012b74c9e2ff0f98f495b1c23c847c6fd47"
+      }
     },
     {
       "id": "r.rhyper-large-populations.documented.source",
@@ -4492,6 +5991,27 @@
         "found_on": "2026-12-01",
         "source_sha256": "2fed6f685db31c92855ac422d1d7292d8beba6d5cb681aa2c3b1830bcd8e787a",
         "match_sha256": "1b82804b5ab2534b3c533e4cdb396122e5eb21c96e2a6a8f21b4bc4ba57f8ec1"
+      }
+    },
+    {
+      "id": "sqlite.diskused-dot-command.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "sqlite.diskused-dot-command",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 3.54.0.",
+      "review": {
+        "candidate_key": "documentation/sqlite.diskused-dot-command/3.54.0/ace02a48de65fd7ba4447c0ac0bf8ea11c9e47cb40fcaa417940d91d5a533048",
+        "candidate_label": "Disk-usage reporting in the SQLite CLI",
+        "event_id": "sqlite.diskused-dot-command.documented",
+        "source_id": "sqlite.diskused-dot-command.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-07-f9ecd322daf15cb3",
+        "captured_on": "2026-12-07",
+        "found_on": "2026-12-07",
+        "source_sha256": "4d165141db6131282bdca42ed9092008585b09d0e553420e13dbd12b98d3c4ed",
+        "match_sha256": "ace02a48de65fd7ba4447c0ac0bf8ea11c9e47cb40fcaa417940d91d5a533048"
       }
     },
     {
@@ -4611,6 +6131,27 @@
       "result": "The recorded observations do not cover touch scroll gestures or all browser targets."
     },
     {
+      "id": "web.typed-om-baseline-evidence.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "web.typed-om-baseline-evidence",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 3.48.0.",
+      "review": {
+        "candidate_key": "documentation/web.typed-om-baseline-evidence/3.48.0/f3a7e604fc1e04858d9d476a136ec6393a005e97cf2988fb48f114aa71f8d265",
+        "candidate_label": "Baseline evidence for CSS Typed OM",
+        "event_id": "web.typed-om-baseline-evidence.documented",
+        "source_id": "web.typed-om-baseline-evidence.documented.official-source",
+        "source_anchor": "",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "9cfbe2cad04f5016c5f2f089251c976507e7f919a29cfd9e26e19b58f8c55bef",
+        "match_sha256": "f3a7e604fc1e04858d9d476a136ec6393a005e97cf2988fb48f114aa71f8d265"
+      }
+    },
+    {
       "id": "windows.per-monitor-dpi.behavior",
       "guide_id": "windows.per-monitor-dpi",
       "kind": "behavior",
@@ -4619,9 +6160,37 @@
         "scope": "No runtime observation in the catalog snapshot"
       },
       "result": "The guide records published API behavior and floors. Runtime display transitions and app layout were outside the snapshot."
+    },
+    {
+      "id": "windows.windows-app-sdk-runtime-270.documented.source",
+      "observed_on": "2026-12-07",
+      "guide_id": "windows.windows-app-sdk-runtime-270",
+      "kind": "source",
+      "status": "passed",
+      "environment": {},
+      "result": "Archived official publication for 2.7.0.",
+      "review": {
+        "candidate_key": "documentation/windows.windows-app-sdk-runtime-270/2.7.0/cd0b1f5465e4b006479a13709e3292382f8b43e8576e966841a462c7e4f92535",
+        "candidate_label": "Runtime artifacts for Windows App SDK",
+        "event_id": "windows.windows-app-sdk-runtime-270.documented",
+        "source_id": "windows.app-sdk",
+        "source_anchor": "windows-app-sdk-20",
+        "capture_id": "maintenance-2026-12-01-b6b2897cda6bb803",
+        "captured_on": "2026-12-01",
+        "found_on": "2026-12-01",
+        "source_sha256": "019e82f1f5b0bde9810f8c314d7b6c8f8601b04b715b0c68a48abd349e57766e",
+        "match_sha256": "cd0b1f5465e4b006479a13709e3292382f8b43e8576e966841a462c7e4f92535"
+      }
     }
   ],
   "areas": [
+    {
+      "technology": "acp",
+      "id": "schema",
+      "title": "Schema and capabilities",
+      "path": "catalog/acp/schema/README.md",
+      "body": "# Schema and capabilities\n\n## Find a task\n\n- [Boolean config payloads in the ACP schema](boolean-config-types/guide.md)\n"
+    },
     {
       "technology": "acp",
       "id": "sessions",
@@ -4634,7 +6203,7 @@
       "id": "emulator",
       "title": "Android Emulator",
       "path": "catalog/android-build/emulator/README.md",
-      "body": "# Android Emulator\n\n## Guides\n\n- [Android Emulator cold boot and snapshot controls](emulator-cold-boot/guide.md). Describes the Quick Boot options, the 37.3.10 fixes and a recorded cold-boot comparison on Windows.\n\n[Browse Android build](../README.md)\n"
+      "body": "# Android Emulator\n\n## Guides\n\n- [Android Emulator cold boot and snapshot controls](emulator-cold-boot/guide.md). Describes the Quick Boot options, the 37.3.10 fixes and a recorded cold-boot comparison on Windows.\n\n[Browse Android build](../README.md)\n\n## Find a task\n\n- [Host graphics memory in Android Emulator](opengl-es-host-memory/guide.md)\n"
     },
     {
       "technology": "android-build",
@@ -4642,6 +6211,13 @@
       "title": "Android SDK, Gradle and plugin alignment",
       "path": "catalog/android-build/toolchain/README.md",
       "body": "# Android SDK, Gradle and plugin alignment\n\n## Guides\n\n- [Android compile SDK and AGP toolchain compatibility](align-agp-sdk-gradle/guide.md). AAR metadata can state a minimum compile SDK, including a minor API level. The manifest merger separately enforces dependency `minSdk` requirements. The Gradle daemon JVM, Java toolchain and Kotlin compiler have distinct roles. [AGP compatibility tables](https://developer.android.com/build/releases/about-agp) · [WorkManager manifest results](../../android-jetpack/background-work/workmanager-min-sdk/workmanager-min-sdk-verification.md) · [Android target behavior](../../android-platform/README.md#orientation-and-resize-policy)\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "android-jetpack",
+      "id": "appfunctions",
+      "title": "AppFunctions",
+      "path": "catalog/android-jetpack/appfunctions/README.md",
+      "body": "# AppFunctions\n\n## Find a task\n\n- [Stable AppFunctions artifacts in Jetpack](stable-artifact-set/guide.md)\n"
     },
     {
       "technology": "android-jetpack",
@@ -4672,11 +6248,32 @@
       "body": "# Device APIs and data access\n\n## Guides\n\n- [Android contact picker sessions](contacts-picker/guide.md). Android 17 automatically routes legacy `ACTION_PICK` through the system picker interface for apps targeting API 37 or higher. `ContactsPickerSessionContract` can request multiple data types and returns a temporary session URI. [Android contact picker](https://developer.android.com/about/versions/17/features/contact-picker) · [Compile probe](contacts-picker/contacts-picker-verification.md)\n\n[Browse the technology](../README.md)\n"
     },
     {
+      "technology": "android-platform",
+      "id": "networking",
+      "title": "Networking and profiles",
+      "path": "catalog/android-platform/networking/README.md",
+      "body": "# Networking and profiles\n\n## Find a task\n\n- [Loopback across Android profiles](cross-profile-loopback/guide.md)\n"
+    },
+    {
+      "technology": "build-release",
+      "id": "archives",
+      "title": "Build archives",
+      "path": "catalog/build-release/archives/README.md",
+      "body": "# Build archives\n\n## Find a task\n\n- [GoReleaser zstd archive settings](goreleaser-zstd-settings/guide.md)\n"
+    },
+    {
       "technology": "build-release",
       "id": "cmake",
       "title": "CMake configuration and delivery",
       "path": "catalog/build-release/cmake/README.md",
       "body": "# CMake configuration and delivery\n\n## Guides\n\n- [CMake configure, build, and test presets](shared-build-test-presets/guide.md). CMake 3.20 supports all three kinds of preset through schema 2. User-specific settings have a separate file in the CMake preset model.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "ci",
+      "id": "artifacts",
+      "title": "GitHub Actions artifacts",
+      "path": "catalog/ci/artifacts/README.md",
+      "body": "# GitHub Actions artifacts\n\n## Find a task\n\n- [Expired artifacts in GitHub Actions](expired-artifact-visibility/guide.md)\n"
     },
     {
       "technology": "ci",
@@ -4693,6 +6290,20 @@
       "body": "# Downloads\n\n## Find a task\n\n- [Preserving existing downloads with curl --no-clobber](no-clobber-output-names/guide.md)\n"
     },
     {
+      "technology": "curl",
+      "id": "files",
+      "title": "File transfers",
+      "path": "catalog/curl/files/README.md",
+      "body": "# File transfers\n\n## Find a task\n\n- [Named output globs for curl uploads](named-upload-globs/guide.md)\n"
+    },
+    {
+      "technology": "express",
+      "id": "requests",
+      "title": "Requests and query parsing",
+      "path": "catalog/express/requests/README.md",
+      "body": "# Requests and query parsing\n\n## Find a task\n\n- [Repeated query keys in Express 4](repeated-query-keys/guide.md)\n"
+    },
+    {
       "technology": "express",
       "id": "routing",
       "title": "Routing and migration",
@@ -4701,10 +6312,24 @@
     },
     {
       "technology": "fastify",
+      "id": "routing",
+      "title": "Routing and lifecycle",
+      "path": "catalog/fastify/routing/README.md",
+      "body": "# Routing and lifecycle\n\n## Find a task\n\n- [HTTP method normalization in Fastify findRoute](find-route-method-normalization/guide.md)\n"
+    },
+    {
+      "technology": "fastify",
       "id": "validation",
       "title": "Request and response validation",
       "path": "catalog/fastify/validation/README.md",
       "body": "# Request and response validation\n\n## Guides\n\n- [Full route JSON Schemas in Fastify 5](full-route-schemas/guide.md). Default validation and serialization use full schemas. A route may use custom compilers for either stage.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "git",
+      "id": "distribution",
+      "title": "Git distributions",
+      "path": "catalog/git/distribution/README.md",
+      "body": "# Git distributions\n\n## Find a task\n\n- [Windows compatibility in Git for Windows](windows-81-compatibility/guide.md)\n"
     },
     {
       "technology": "git",
@@ -4729,10 +6354,24 @@
     },
     {
       "technology": "go",
+      "id": "filesystem",
+      "title": "Files and directories",
+      "path": "catalog/go/filesystem/README.md",
+      "body": "# Files and directories\n\n## Find a task\n\n- [Directory metadata under os.Root in GO-2026-4602](os-root-directory-advisory/guide.md)\n"
+    },
+    {
+      "technology": "go",
       "id": "http",
       "title": "HTTP servers and clients",
       "path": "catalog/go/http/README.md",
       "body": "# HTTP servers and clients\n\n## Guides\n\n- [CrossOriginProtection in Go HTTP servers](http-origin-protection/guide.md). Go 1.25 added the standard browser-origin middleware. The linked fixture records the default policy for safe requests, same-origin POSTs, and rejected cross-origin POSTs.\n- [Partial reads and Go HTTP/1 connection reuse](http1-short-response-reuse/guide.md). Go 1.27 added a bounded drain on body closure in the standard transport. The fixture compares connection identity across toolchain versions.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "go",
+      "id": "toolchain",
+      "title": "Toolchain and modules",
+      "path": "catalog/go/toolchain/README.md",
+      "body": "# Toolchain and modules\n\n## Find a task\n\n- [Go module downloads and builds in GO-2026-4338](cmd-go-module-build-advisory/guide.md)\n"
     },
     {
       "technology": "gradle",
@@ -4742,11 +6381,32 @@
       "body": "# JVM builds and reproducible toolchains\n\n## Guides\n\n- [Java toolchains in Gradle JVM builds](select-jdk-toolchains/guide.md). The wrapper selects Gradle, the daemon runs the build, and toolchains supply compilers and launchers. `options.release` limits the language and APIs exposed to the compiler.\n\n[Browse the technology](../README.md)\n"
     },
     {
+      "technology": "gradle",
+      "id": "plugins",
+      "title": "Plugins and DSL",
+      "path": "catalog/gradle/plugins/README.md",
+      "body": "# Plugins and DSL\n\n## Find a task\n\n- [Type-safe accessors for Gradle settings plugins](settings-plugin-type-safe-accessors/guide.md)\n"
+    },
+    {
+      "technology": "java",
+      "id": "networking",
+      "title": "Networking",
+      "path": "catalog/java/networking/README.md",
+      "body": "# Networking\n\n## Find a task\n\n- [HTTP/3 in the Java HTTP Client](http3-http-client/guide.md)\n"
+    },
+    {
       "technology": "java",
       "id": "resource-management",
       "title": "Resource lifetime and ownership",
       "path": "catalog/java/resource-management/README.md",
       "body": "# Resource lifetime and ownership\n\n## Guides\n\n- [Java try-with-resources and close exceptions](close-owned-resources/guide.md). The Java language defines automatic closure order and how secondary exceptions are exposed.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "javascript",
+      "id": "compatibility",
+      "title": "Browser and runtime compatibility",
+      "path": "catalog/javascript/compatibility/README.md",
+      "body": "# Browser and runtime compatibility\n\n## Find a task\n\n- [Compatibility evidence for Intl.Locale.firstDayOfWeek](intl-locales-first-day-data/guide.md)\n"
     },
     {
       "technology": "javascript",
@@ -4763,11 +6423,32 @@
       "body": "# Document loading\n\n## Find a task\n\n- [Loading local JSON-LD contexts with PyLD](local-context-loading/guide.md)\n"
     },
     {
+      "technology": "json-ld",
+      "id": "processing",
+      "title": "JSON-LD processing",
+      "path": "catalog/json-ld/processing/README.md",
+      "body": "# JSON-LD processing\n\n## Find a task\n\n- [Base IRI expansion in PyLD](pyld-base-expansion/guide.md)\n"
+    },
+    {
+      "technology": "json-schema",
+      "id": "compatibility",
+      "title": "Validator compatibility",
+      "path": "catalog/json-schema/compatibility/README.md",
+      "body": "# Validator compatibility\n\n## Find a task\n\n- [Ajv results for JSON Schema Draft 2020-12](ajv-draft-2020-12-compatibility/guide.md)\n"
+    },
+    {
       "technology": "json-schema",
       "id": "validation",
       "title": "Validation",
       "path": "catalog/json-schema/validation/README.md",
       "body": "# Validation\n\n## Find a task\n\n- [Validating JSON array tuples by JSON Schema dialect](validate-tuple-by-dialect/guide.md)\n"
+    },
+    {
+      "technology": "jsonpath",
+      "id": "python",
+      "title": "Python JSONPath",
+      "path": "catalog/jsonpath/python/README.md",
+      "body": "# Python JSONPath\n\n## Find a task\n\n- [Python JSONPath traversal of container subclasses](container-subclass-traversal/guide.md)\n"
     },
     {
       "technology": "jsonpath",
@@ -4784,6 +6465,20 @@
       "body": "# Library API design and compatibility\n\n## Guides\n\n- [Kotlin explicit API mode](make-public-api-explicit/guide.md). Explicit API mode adds diagnostics for eligible public declarations. API and binary compatibility depend on published signatures.\n\n[Browse the technology](../README.md)\n"
     },
     {
+      "technology": "kotlin",
+      "id": "lifecycle",
+      "title": "Release lifecycle",
+      "path": "catalog/kotlin/lifecycle/README.md",
+      "body": "# Release lifecycle\n\n## Find a task\n\n- [Support window for Kotlin JVM standard library](jvm-stdlib-security-window/guide.md)\n"
+    },
+    {
+      "technology": "markdown",
+      "id": "links",
+      "title": "Links and references",
+      "path": "catalog/markdown/links/README.md",
+      "body": "# Links and references\n\n## Find a task\n\n- [Reference label length in markdown-it](reference-label-length/guide.md)\n"
+    },
+    {
       "technology": "markdown",
       "id": "parsing",
       "title": "Parsing",
@@ -4792,10 +6487,24 @@
     },
     {
       "technology": "mcp",
+      "id": "extensions",
+      "title": "Protocol extensions",
+      "path": "catalog/mcp/extensions/README.md",
+      "body": "# Protocol extensions\n\n## Find a task\n\n- [Tasks as an MCP extension](tasks-as-extension/guide.md)\n"
+    },
+    {
+      "technology": "mcp",
       "id": "lifecycle",
       "title": "Lifecycle, transport and compatibility",
       "path": "catalog/mcp/lifecycle/README.md",
       "body": "# Lifecycle, transport and compatibility\n\n## Guides\n\n- [Request-scoped and handshake-based MCP lifecycles](negotiate-protocol-era/guide.md). Wire revisions, transports, and SDK releases have independent compatibility boundaries.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "node",
+      "id": "buffers",
+      "title": "Buffers and encodings",
+      "path": "catalog/node/buffers/README.md",
+      "body": "# Buffers and encodings\n\n## Find a task\n\n- [Buffer.stringLength in Node.js](buffer-string-length/guide.md)\n"
     },
     {
       "technology": "node",
@@ -4827,6 +6536,13 @@
     },
     {
       "technology": "powershell",
+      "id": "file-integrity",
+      "title": "File catalog integrity",
+      "path": "catalog/powershell/file-integrity/README.md",
+      "body": "# File catalog integrity\n\n## Find a task\n\n- [SHA-1 file catalog warning in PowerShell](sha1-file-catalog-warning/guide.md)\n"
+    },
+    {
+      "technology": "powershell",
       "id": "formatting",
       "title": "Formatting and the object pipeline",
       "path": "catalog/powershell/formatting/README.md",
@@ -4841,6 +6557,13 @@
     },
     {
       "technology": "python",
+      "id": "collections",
+      "title": "Collections and data types",
+      "path": "catalog/python/collections/README.md",
+      "body": "# Collections and data types\n\n## Find a task\n\n- [Built-in frozendict in CPython](builtin-frozendict/guide.md)\n"
+    },
+    {
+      "technology": "python",
       "id": "concurrency",
       "title": "Async work and deadlines",
       "path": "catalog/python/concurrency/README.md",
@@ -4848,10 +6571,24 @@
     },
     {
       "technology": "r",
+      "id": "help",
+      "title": "Help and documentation",
+      "path": "catalog/r/help/README.md",
+      "body": "# Help and documentation\n\n## Find a task\n\n- [Rd2txt paragraphs following Rd comments](rd2txt-paragraphs/guide.md)\n"
+    },
+    {
+      "technology": "r",
       "id": "statistics",
       "title": "Statistics",
       "path": "catalog/r/statistics/README.md",
       "body": "# Statistics\n\n## Find a task\n\n- [Sampling large populations with R rhyper](rhyper-large-populations/guide.md)\n"
+    },
+    {
+      "technology": "sqlite",
+      "id": "cli",
+      "title": "Command-line interface",
+      "path": "catalog/sqlite/cli/README.md",
+      "body": "# Command-line interface\n\n## Find a task\n\n- [Disk-usage reporting in the SQLite CLI](diskused-dot-command/guide.md)\n"
     },
     {
       "technology": "sqlite",
@@ -4879,7 +6616,7 @@
       "id": "css",
       "title": "CSS layout and styling",
       "path": "catalog/web/css/README.md",
-      "body": "# CSS layout and styling\n\n## Guides\n\n- [Textarea sizing with CSS field-sizing](autosize-textarea/guide.md). The CSS property affects intrinsic sizing. The fixture records rendered size, scrolling, and submitted values.\n\n## Related upstream references\n\n- [container queries](https://github.com/GoogleChrome/modern-web-guidance/blob/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/skills/modern-web-guidance/guides/css/size-aware-styling.md)\n- [Parent-state styling](https://github.com/GoogleChrome/modern-web-guidance/blob/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/skills/modern-web-guidance/guides/css/style-parent-with-has.md)\n- [CSS architecture](https://github.com/GoogleChrome/modern-web-guidance/blob/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/skills/modern-web-guidance/guides/css/css.md)\n- [Intrinsic sizes](https://github.com/GoogleChrome/modern-web-guidance/blob/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/skills/modern-web-guidance/guides/css/animate-to-intrinsic-sizes.md)\n\n[Browse the technology](../README.md)\n"
+      "body": "# CSS layout and styling\n\n## Guides\n\n- [Textarea sizing with CSS field-sizing](autosize-textarea/guide.md). The CSS property affects intrinsic sizing. The fixture records rendered size, scrolling, and submitted values.\n\n## Related upstream references\n\n- [container queries](https://github.com/GoogleChrome/modern-web-guidance/blob/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/skills/modern-web-guidance/guides/css/size-aware-styling.md)\n- [Parent-state styling](https://github.com/GoogleChrome/modern-web-guidance/blob/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/skills/modern-web-guidance/guides/css/style-parent-with-has.md)\n- [CSS architecture](https://github.com/GoogleChrome/modern-web-guidance/blob/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/skills/modern-web-guidance/guides/css/css.md)\n- [Intrinsic sizes](https://github.com/GoogleChrome/modern-web-guidance/blob/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/skills/modern-web-guidance/guides/css/animate-to-intrinsic-sizes.md)\n\n[Browse the technology](../README.md)\n\n## Find a task\n\n- [Baseline evidence for CSS Typed OM](typed-om-baseline-evidence/guide.md)\n"
     },
     {
       "technology": "web",
@@ -4894,9 +6631,34 @@
       "title": "Win32 desktop UI",
       "path": "catalog/windows/desktop-ui/README.md",
       "body": "# Win32 desktop UI\n\n## Guides\n\n- [Win32 Per-Monitor V2 DPI awareness](per-monitor-dpi/guide.md). The process awareness mode, per-window DPI and `WM_DPICHANGED` determine which scaling information Win32 provides.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "windows",
+      "id": "distribution",
+      "title": "Windows App SDK distribution",
+      "path": "catalog/windows/distribution/README.md",
+      "body": "# Windows App SDK distribution\n\n## Find a task\n\n- [Runtime artifacts for Windows App SDK](windows-app-sdk-runtime-270/guide.md)\n"
     }
   ],
   "guides": [
+    {
+      "alternatives": [],
+      "id": "acp.boolean-config-types",
+      "technology": "acp",
+      "task": "Boolean config payloads in the ACP schema",
+      "aliases": [
+        "Boolean config payloads in the ACP schema"
+      ],
+      "event_ids": [
+        "acp.boolean-config-types.documented"
+      ],
+      "support_id": "acp.boolean-config-types.support",
+      "status": "documented",
+      "area": "schema",
+      "area_title": "Schema and capabilities",
+      "source_path": "catalog/acp/schema/boolean-config-types",
+      "body": "# Boolean config payloads in the ACP schema\n\nThe v1 schema release notes record the rejection of string values for boolean configuration setters in ACP 1.22.0.\n\n## Version and scope\n\nDocumented version 1.22.0.\n\nThis is a schema validation change for boolean setters in the v1 shape. Runtime behavior depends on the implementation and schema version it uses.\n\n[Official source](https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.22.0)\n"
+    },
     {
       "id": "acp.resume-retained-session",
       "technology": "acp",
@@ -5068,6 +6830,64 @@
       "area_title": "Android Emulator",
       "source_path": "catalog/android-build/emulator/emulator-cold-boot",
       "body": "# Android Emulator cold boot and snapshot controls\n\nQuick Boot restores a saved virtual device state. Google recommends it for interactive sessions when restoring that state is useful. Cold boot starts Android again and is appropriate when measuring startup or reproducing a problem from a full boot. Snapshot settings belong to the virtual device (AVD). [Android snapshot documentation](https://developer.android.com/studio/run/emulator-snapshots)\n\n| Task | Documented control | Result |\n| --- | --- | --- |\n| Measure startup and prevent automatic snapshot regeneration | `emulator -avd <name> -no-snapshot` | Performs a full boot and disables automatic loading and saving for that run. |\n| Do one cold boot and keep automatic saving | `-no-snapshot-load` | Ignores the saved startup state and can save the resulting state on exit. |\n| Reuse a snapshot without overwriting it | `-no-snapshot-save` | Loads Quick Boot when available and leaves the saved snapshot as it was. |\n| Keep a manually opened AVD from saving on exit | **Snapshots → Settings → Auto-save current state to Quickboot → No** | Disables automatic saving for that AVD. **Device Manager → Edit → Show Advanced Settings → Cold boot** selects a full boot for future launches. |\n\nCold boot uses the AVD's persistent data partition. Starting a benchmark with a disposable AVD also controls the starting disk state. The snapshot deletion control in Android Studio removes saved state from the selected AVD. [Command-line options](https://developer.android.com/studio/run/emulator-commandline#common) · [Snapshots in Android Studio](https://developer.android.com/studio/run/emulator-snapshots)\n\n## What changed in Android Emulator 37.3.10\n\nThe stable release fixes a slow headless cold boot on Windows with hybrid Intel CPUs. It also fixes a crash when loading a 37.2 Quick Boot snapshot after upgrading to 37.3 and corrupted launcher or wallpaper textures after snapshot restore on Windows with API 37.1. The cold-boot flags already existed in 36.5.10. [Android Emulator 37.3.10 release notes](https://developer.android.com/studio/releases/emulator#37-3-10)\n\n## Recorded Windows benchmark\n\nFour fresh AOSP ATD API 37 runs with WHPX reached `sys.boot_completed=1`. The mean was **36.6 s** on 36.5.10 and **34.8 s** on 37.3.10. The newer version recorded both the fastest and slowest run. The accepted runs left **zero files under the temporary AVD snapshot directories**. This benchmark covers cold boot on one host. Quick Boot restore and the hybrid Intel regression were outside its scope. [Benchmark setup and results](emulator-cold-boot-verification.md)\n"
+    },
+    {
+      "alternatives": [],
+      "id": "android-build.opengl-es-host-memory",
+      "technology": "android-build",
+      "task": "Host graphics memory in Android Emulator",
+      "aliases": [
+        "Host graphics memory in Android Emulator"
+      ],
+      "event_ids": [
+        "android-build.opengl-es-host-memory.documented"
+      ],
+      "support_id": "android-build.opengl-es-host-memory.support",
+      "status": "documented",
+      "area": "emulator",
+      "area_title": "Android Emulator",
+      "source_path": "catalog/android-build/emulator/opengl-es-host-memory",
+      "body": "# Host graphics memory in Android Emulator\n\nAndroid Emulator 37.2.13 documents a host memory fix for graphics contexts, surfaces and frame buffers after guest apps or processes exit.\n\n## Version and scope\n\nDocumented version 37.2.13.\n\nThe version is the host Emulator package. The note covers OpenGL ES resource cleanup on guest exit.\n\n[Official source](https://developer.android.com/studio/releases/emulator#37-2-13)\n"
+    },
+    {
+      "alternatives": [],
+      "id": "android-jetpack.stable-artifact-set",
+      "technology": "android-jetpack",
+      "task": "Stable AppFunctions artifacts in Jetpack",
+      "aliases": [
+        "Stable AppFunctions artifacts in Jetpack"
+      ],
+      "event_ids": [
+        "android-jetpack.stable-artifact-set.documented"
+      ],
+      "support_id": "android-jetpack.stable-artifact-set.support",
+      "status": "documented",
+      "area": "appfunctions",
+      "area_title": "AppFunctions",
+      "source_path": "catalog/android-jetpack/appfunctions/stable-artifact-set",
+      "body": "# Stable AppFunctions artifacts in Jetpack\n\nThe Jetpack release notes list AppFunctions runtime, compiler and testing artifacts at stable version 1.0.0.\n\n## Version and scope\n\nDocumented version 1.0.0.\n\nThe version describes the AndroidX artifacts. Platform availability and Android API requirements need to be checked separately.\n\n[Official source](https://developer.android.com/jetpack/androidx/releases/appfunctions?hl=en#1.0.0)\n"
+    },
+    {
+      "alternatives": [],
+      "id": "android-platform.cross-profile-loopback",
+      "technology": "android-platform",
+      "task": "Loopback across Android profiles",
+      "aliases": [
+        "Loopback across Android profiles"
+      ],
+      "event_ids": [
+        "android-platform.cross-profile-loopback.documented"
+      ],
+      "support_id": "android-platform.cross-profile-loopback.support",
+      "status": "documented",
+      "source_ids": [
+        "android.release-notes",
+        "android-platform.cross-profile-loopback.publication-date"
+      ],
+      "area": "networking",
+      "area_title": "Networking and profiles",
+      "source_path": "catalog/android-platform/networking/cross-profile-loopback",
+      "body": "# Loopback across Android profiles\n\nAndroid 17 documents a default restriction on cross-profile loopback traffic. Loopback inside one profile retains its previous behavior.\n\n## Version and scope\n\nDocumented version 17.\n\nThis entry covers the Android operating-system behavior described in the release notes.\n\n[Official source](https://developer.android.com/about/versions/17/release-notes#block-cross-profile-loopback)\n"
     },
     {
       "id": "android.adapt-large-screen-orientation",
@@ -5334,6 +7154,24 @@
       "body": "# WorkManager 2.12.0 and Android API 24\n\nWorkManager **2.12.0** raises the library minimum to Android **API 24**. The Android manifest merger enforces the minimum as part of the build. A per-library manifest override changes merger behavior and leaves the device's API surface unchanged. [Release change](workmanager-min-sdk-changes.md#workmanager-2120)\n\nOn Windows, the standalone fixture and an existing app copy both accepted **2.11.2 with API 23** and **2.12.0 with API 24**. The merger rejected **2.12.0 with API 23**. The [manifest merger results](workmanager-min-sdk-verification.md) record the observed combinations and the cases still open on a device.\n"
     },
     {
+      "alternatives": [],
+      "id": "build-release.goreleaser-zstd-settings",
+      "technology": "build-release",
+      "task": "GoReleaser zstd archive settings",
+      "aliases": [
+        "GoReleaser zstd archive settings"
+      ],
+      "event_ids": [
+        "build-release.goreleaser-zstd-settings.documented"
+      ],
+      "support_id": "build-release.goreleaser-zstd-settings.support",
+      "status": "documented",
+      "area": "archives",
+      "area_title": "Build archives",
+      "source_path": "catalog/build-release/archives/goreleaser-zstd-settings",
+      "body": "# GoReleaser zstd archive settings\n\nGoReleaser 2.19.0 includes configuration for zstd compression level and window size in archive generation.\n\n## Version and scope\n\nDocumented version 2.19.0.\n\nThe release note concerns GoReleaser archive settings for zstd. It supplies no compression or throughput benchmark.\n\n[Official source](https://github.com/goreleaser/goreleaser/releases/tag/v2.19.0)\n"
+    },
+    {
       "id": "build-release.shared-build-test-presets",
       "technology": "build-release",
       "task": "CMake configure, build, and test presets",
@@ -5370,6 +7208,24 @@
       "area_title": "CMake configuration and delivery",
       "source_path": "catalog/build-release/cmake/shared-build-test-presets",
       "body": "# CMake configure, build, and test presets\n\nCMake reads shared presets from `CMakePresets.json` and user-specific presets from `CMakeUserPresets.json`. Build and test presets can refer to a named configure preset, sharing its generator and configured build directory. For example, a preset named `ci` can supply the names used by `cmake --preset ci`, `cmake --build --preset ci` and `ctest --preset ci`.\n\nConfigure presets arrived with schema 1 in **CMake 3.19**. Schema 2, introduced in **3.20**, added build and test presets. Schema 3 in **3.21** added conditions and `toolchainFile`, and schema 4 in **3.23** added `include`. Package and workflow presets arrived with schema 6 in **3.25**. A preset can name a generator and toolchain that must be installed in the execution environment.\n\nIn the Windows fixture with CMake 4.3.2 and Ninja, explicit commands and the schema 2 presets produced identical file bytes and both passed CTest. The 3.20 boundary comes from the release notes.\n"
+    },
+    {
+      "alternatives": [],
+      "id": "ci.expired-artifact-visibility",
+      "technology": "ci",
+      "task": "Expired artifacts in GitHub Actions",
+      "aliases": [
+        "Expired artifacts in GitHub Actions"
+      ],
+      "event_ids": [
+        "ci.expired-artifact-visibility.documented"
+      ],
+      "support_id": "ci.expired-artifact-visibility.support",
+      "status": "documented",
+      "area": "artifacts",
+      "area_title": "GitHub Actions artifacts",
+      "source_path": "catalog/ci/artifacts/expired-artifact-visibility",
+      "body": "# Expired artifacts in GitHub Actions\n\nGitHub Actions changed how expired artifacts are listed in its run summary and REST API.\n\n## Version and scope\n\nService publication on 2026-09-24.\n\nThe change concerns visibility of expired artifacts. The announcement leaves retention settings and billing policy as before.\n\n[Official source](https://blog.github.com/changelog/2026-09-24-expired-github-actions-artifacts-no-longer-shown-in-ui-and-api/)\n"
     },
     {
       "id": "ci.same-repo-actions",
@@ -5436,6 +7292,24 @@
       "area_title": "Workflow dependencies",
       "source_path": "catalog/ci/workflows/same-repo-actions",
       "body": "# Commit-relative action references in GitHub Actions\n\nOn GitHub.com with Actions runner **2.336.0** or later, `uses: $/.github/actions/<name>` resolves an action at the same repository and commit as the workflow containing the reference. The syntax has no `@ref` suffix.\n\nInside a reusable workflow, the reference follows the reusable workflow's repository and revision. This differs from `uses: ./.github/actions/...`, which resolves against the checkout in the runner workspace. Commit-relative resolution loads the action definition. Source files needed by the action or later steps still depend on workspace setup. A hosted validation run for this catalog remains pending.\n"
+    },
+    {
+      "alternatives": [],
+      "id": "curl.named-upload-globs",
+      "technology": "curl",
+      "task": "Named output globs for curl uploads",
+      "aliases": [
+        "Named output globs for curl uploads"
+      ],
+      "event_ids": [
+        "curl.named-upload-globs.documented"
+      ],
+      "support_id": "curl.named-upload-globs.support",
+      "status": "documented",
+      "area": "files",
+      "area_title": "File transfers",
+      "source_path": "catalog/curl/files/named-upload-globs",
+      "body": "# Named output globs for curl uploads\n\ncurl 8.21.0 lists named output filename globs for upload glob references.\n\n## Version and scope\n\nDocumented version 8.21.0.\n\nThe release note concerns curl file-transfer globbing. Confirm the configured CLI and its man page before attributing the syntax to another client.\n\n[Official source](https://curl.se/changes.html)\n"
     },
     {
       "alternatives": [
@@ -5531,6 +7405,42 @@
       "area_title": "Routing and migration",
       "source_path": "catalog/express/routing/named-route-wildcards",
       "body": "# Named route wildcards in Express 5\n\nExpress 5 requires names for path wildcards. `/*splat` matches non-root paths, and `/{*splat}` also matches `/`. Named wildcard captures are part of the Express 5 route matching contract. Express 4 accepted an unnamed `*` route, which can also match the root. [Express 5 migration reference](https://expressjs.com/en/guide/migrating-5/#path-route-matching-syntax)\n\nExpress 5.0.0 first shipped in September 2024 and requires **Node.js 18 or later**. Express 5.1 became the npm default in March 2025. The Express and Node.js support schedules apply independently. [Express 5.1 announcement](https://expressjs.com/en/blog/2025-03-31-v5-1-latest-release/) · [Version support](https://expressjs.com/en/support/)\n\nThe catalog's loopback fixture exercises an explicit route, the root, and a nested path. The Express 5 case also exercises a wildcard without braces. [Fixture](../../../../examples/express/named-route-wildcards/verify.mjs)\n"
+    },
+    {
+      "alternatives": [],
+      "id": "express.repeated-query-keys",
+      "technology": "express",
+      "task": "Repeated query keys in Express 4",
+      "aliases": [
+        "Repeated query keys in Express 4"
+      ],
+      "event_ids": [
+        "express.repeated-query-keys.documented"
+      ],
+      "support_id": "express.repeated-query-keys.support",
+      "status": "documented",
+      "area": "requests",
+      "area_title": "Requests and query parsing",
+      "source_path": "catalog/express/requests/repeated-query-keys",
+      "body": "# Repeated query keys in Express 4\n\nThe Express 4.22.2 notes document restored array parsing for repeated req.query keys beyond 20 entries.\n\n## Version and scope\n\nDocumented version 4.22.2.\n\nThe note applies to the Express 4 release and the repeated-key parsing case. Query parser configuration forms part of the environment.\n\n[Official source](https://github.com/expressjs/express/releases/tag/v4.22.2)\n"
+    },
+    {
+      "alternatives": [],
+      "id": "fastify.find-route-method-normalization",
+      "technology": "fastify",
+      "task": "HTTP method normalization in Fastify findRoute",
+      "aliases": [
+        "HTTP method normalization in Fastify findRoute"
+      ],
+      "event_ids": [
+        "fastify.find-route-method-normalization.documented"
+      ],
+      "support_id": "fastify.find-route-method-normalization.support",
+      "status": "documented",
+      "area": "routing",
+      "area_title": "Routing and lifecycle",
+      "source_path": "catalog/fastify/routing/find-route-method-normalization",
+      "body": "# HTTP method normalization in Fastify findRoute\n\nFastify 5.11.0 records a fix for HTTP method normalization in findRoute.\n\n## Version and scope\n\nDocumented version 5.11.0.\n\nThe change concerns route lookup through findRoute in the documented release.\n\n[Official source](https://github.com/fastify/fastify/releases/tag/v5.11.0)\n"
     },
     {
       "id": "fastify.full-route-schemas",
@@ -5685,6 +7595,75 @@
       "body": "# Oldest entries in first-parent Git history\n\nGit **2.55** adds `git rev-list --first-parent --max-count-oldest=N --reverse <ref>`. The limit selects the oldest end of the chosen traversal before the output is reversed. A regular `-n N` selects the other end, including when paired with `--reverse`. The first-parent path follows one parent at each merge and has different semantics from selecting arbitrary commits by author date.\n\nThe catalog fixture builds a temporary history with a side merge. It compares the native flag with truncating the output of `git rev-list --first-parent --reverse <ref>` and confirms that `-n 3` produces a different selection.\n"
     },
     {
+      "alternatives": [],
+      "id": "git.windows-81-compatibility",
+      "technology": "git",
+      "task": "Windows compatibility in Git for Windows",
+      "aliases": [
+        "Windows compatibility in Git for Windows"
+      ],
+      "event_ids": [
+        "git.windows-81-compatibility.documented"
+      ],
+      "support_id": "git.windows-81-compatibility.support",
+      "status": "documented",
+      "area": "distribution",
+      "area_title": "Git distributions",
+      "source_path": "catalog/git/distribution/windows-81-compatibility",
+      "body": "# Windows compatibility in Git for Windows\n\nGit for Windows 2.56.0.windows.1 documents the end of Windows 8.1 support for that distribution.\n\n## Version and scope\n\nDocumented version 2.56.0.windows.1.\n\nThe version identifies Git for Windows. Compatibility in upstream Git and other distributions is separate.\n\n[Official source](https://github.com/git-for-windows/git/releases/tag/v2.56.0.windows.1)\n"
+    },
+    {
+      "alternatives": [
+        {
+          "id": "patch-1.24.13",
+          "label": "Published patch in the Go 1.24 line",
+          "when": {
+            "dimension": "go.toolchain",
+            "range": ">=1.24.13 <1.25.0-0"
+          }
+        },
+        {
+          "id": "patch-1.25.6",
+          "label": "Published patch in the Go 1.25 line",
+          "when": {
+            "dimension": "go.toolchain",
+            "range": ">=1.25.6 <1.26.0-0"
+          }
+        }
+      ],
+      "id": "go.cmd-go-module-build-advisory",
+      "technology": "go",
+      "task": "Go module downloads and builds in GO-2026-4338",
+      "aliases": [
+        "cmd/go",
+        "GO-2026-4338",
+        "CVE-2025-68119"
+      ],
+      "support_id": "go.support",
+      "event_ids": [
+        "go.cmd-go-module-build-advisory.fix-1.25.6",
+        "go.cmd-go-module-build-advisory.fix-1.24.13"
+      ],
+      "status": "documented",
+      "source_ids": [
+        "go.history",
+        "go.cmd-go-module-build-advisory.advisory",
+        "go.cmd-go-module-build-advisory.osv-5599ceb0c72778901fa0a907",
+        "go.cmd-go-module-build-advisory.cve-fef4e21d39c8afe4dc4784ab",
+        "go.cmd-go-module-build-advisory.cve-fef4e21d39c8afe4dc4784ab.record",
+        "go.cmd-go-module-build-advisory.history-b0a0ff88156dabaf6791813b",
+        "go.cmd-go-module-build-advisory.announcement-bc6b28ec6c3b44993699bf03",
+        "go.cmd-go-module-build-advisory.earlier-f125fe1f228de2903a1c1ebd",
+        "go.cmd-go-module-build-advisory.later-a743e5dc50661df257b1e79c",
+        "go.cmd-go-module-build-advisory.change-37597fafcc8d1eadcdb4f8fd",
+        "go.cmd-go-module-build-advisory.release-1.24.13"
+      ],
+      "area": "toolchain",
+      "area_title": "Toolchain and modules",
+      "source_path": "catalog/go/toolchain/cmd-go-module-build-advisory",
+      "body": "# Go module downloads and builds in GO-2026-4338\n\nThis guide documents `GO-2026-4338` (`CVE-2025-68119`). The Go vulnerability database published the advisory on 2026-01-28.\n\n## Advisory scope\n\nThe advisory covers module downloads and builds performed by the Go command. Its version ranges apply to the Go toolchain used for the operation.\n\n## Confirmed patch releases\n\n| Release line | Confirmed patch | Published |\n| --- | --- | --- |\n| 1.24 | [1.24.13](https://go.dev/doc/devel/release#go1.24.13) | 2026-02-04 |\n| 1.25 | [1.25.6](https://go.dev/doc/devel/release#go1.25.6) | 2026-01-15 |\n\n## Published affected ranges\n\n- Earlier versions covered by the advisory up to, excluding, `1.24.13`.\n- From `1.25.0` up to, excluding, `1.25.6`.\n\n## Release announcement discrepancy\n\nThe original announcement listed `1.24.12`. The official Go release log ties the exact backport to `1.24.13`, in agreement with the reviewed OSV and CVE ranges.\n\n[Official source](https://go.dev/doc/devel/release#go1.25.6)\n"
+    },
+    {
       "id": "go.http-origin-protection",
       "technology": "go",
       "task": "CrossOriginProtection in Go HTTP servers",
@@ -5814,6 +7793,54 @@
       "area_title": "HTTP servers and clients",
       "source_path": "catalog/go/http/http1-short-response-reuse",
       "body": "# Partial reads and Go HTTP/1 connection reuse\n\nStarting in Go **1.27.0**, the standard HTTP transport can drain a bounded remainder of a short HTTP/1 response when the caller closes its body. Keep-alive settings and use of a shared transport also affect reuse. The documented change concerns the standard transport and a bounded body. [Go 1.27 release notes](https://go.dev/doc/go1.27#nethttp)\n\nOn Windows amd64, the catalog fixture partially reads a **2 KiB** response before closing it. The next request reused the connection under Go **1.27.0** and opened a new one under **1.26.11**. Explicitly draining the body allowed reuse on both. The fixture checked `httptrace.GotConn` and the next response body.\n"
+    },
+    {
+      "alternatives": [
+        {
+          "id": "patch-1.25.8",
+          "label": "Published patch in the Go 1.25 line",
+          "when": {
+            "dimension": "go.toolchain",
+            "range": ">=1.25.8 <1.26.0-0"
+          }
+        },
+        {
+          "id": "patch-1.26.1",
+          "label": "Published patch in the Go 1.26 line",
+          "when": {
+            "dimension": "go.toolchain",
+            "range": ">=1.26.1 <1.27.0-0"
+          }
+        }
+      ],
+      "id": "go.os-root-directory-advisory",
+      "technology": "go",
+      "task": "Directory metadata under os.Root in GO-2026-4602",
+      "aliases": [
+        "os",
+        "GO-2026-4602",
+        "CVE-2026-27139"
+      ],
+      "support_id": "go.support",
+      "event_ids": [
+        "go.os-root-directory-advisory.fix-1.26.1",
+        "go.os-root-directory-advisory.fix-1.25.8"
+      ],
+      "status": "documented",
+      "source_ids": [
+        "go.history",
+        "go.os-root-directory-advisory.advisory",
+        "go.os-root-directory-advisory.osv-1c73b6c25b37d9e26e1ed3f3",
+        "go.os-root-directory-advisory.cve-20b668586d81d0054a590935",
+        "go.os-root-directory-advisory.cve-20b668586d81d0054a590935.record",
+        "go.os-root-directory-advisory.history-b0a0ff88156dabaf6791813b",
+        "go.os-root-directory-advisory.announcement-2762bd8a20addf7370183a5f",
+        "go.os-root-directory-advisory.release-1.25.8"
+      ],
+      "area": "filesystem",
+      "area_title": "Files and directories",
+      "source_path": "catalog/go/filesystem/os-root-directory-advisory",
+      "body": "# Directory metadata under os.Root in GO-2026-4602\n\nThis guide documents `GO-2026-4602` (`CVE-2026-27139`). The Go vulnerability database published the advisory on 2026-03-06.\n\n## Advisory scope\n\nThe documented impact concerns file metadata when listing directories under a Root on Unix with File.ReadDir or File.Readdir. The advisory limits the impact to reading metadata. The advisory names `OpenInRoot`, `Root.Open`, `Root.ReadFile` among its affected symbols.\n\n## Confirmed patch releases\n\n| Release line | Confirmed patch | Published |\n| --- | --- | --- |\n| 1.25 | [1.25.8](https://go.dev/doc/devel/release#go1.25.8) | 2026-03-05 |\n| 1.26 | [1.26.1](https://go.dev/doc/devel/release#go1.26.1) | 2026-03-05 |\n\n## Published affected ranges\n\n- Earlier versions covered by the advisory up to, excluding, `1.25.8`.\n- From `1.26.0-0` up to, excluding, `1.26.1`.\n\n[Official source](https://go.dev/doc/devel/release#go1.26.1)\n"
     },
     {
       "id": "go.reverse-slice",
@@ -5972,6 +7999,24 @@
       "body": "# Java toolchains in Gradle JVM builds\n\nGradle **6.7** introduced Java toolchains. A declaration such as `java { toolchain { languageVersion.set(JavaLanguageVersion.of(17)) } }` selects Java 17 for JVM tasks that use the project's toolchain. Task-specific configuration can override it. The wrapper's supported daemon JVM and the compilation and test JVMs are separate. The language version constraint by itself leaves vendor and patch level open.\n\n`options.release` restricts Java language features, available APIs, and bytecode to the specified release when the selected compiler supports it. Offline toolchain selection depends on locally available, discoverable JDKs. `./gradlew --version` shows the Gradle and JVM versions, and `./gradlew -q javaToolchains` lists discovered toolchains.\n"
     },
     {
+      "alternatives": [],
+      "id": "gradle.settings-plugin-type-safe-accessors",
+      "technology": "gradle",
+      "task": "Type-safe accessors for Gradle settings plugins",
+      "aliases": [
+        "Type-safe accessors for Gradle settings plugins"
+      ],
+      "event_ids": [
+        "gradle.settings-plugin-type-safe-accessors.documented"
+      ],
+      "support_id": "gradle.settings-plugin-type-safe-accessors.support",
+      "status": "documented",
+      "area": "plugins",
+      "area_title": "Plugins and DSL",
+      "source_path": "catalog/gradle/plugins/settings-plugin-type-safe-accessors",
+      "body": "# Type-safe accessors for Gradle settings plugins\n\nGradle 9.5.0 documents generated type-safe Kotlin accessors for precompiled settings plugins.\n\n## Version and scope\n\nDocumented version 9.5.0.\n\nThe feature is documented for precompiled Kotlin settings convention plugins. Wrapper and daemon choices are independent.\n\n[Official source](https://docs.gradle.org/9.5.0/release-notes.html)\n"
+    },
+    {
       "id": "java.close-owned-resources",
       "technology": "java",
       "task": "Java try-with-resources and close exceptions",
@@ -6008,6 +8053,24 @@
       "area_title": "Resource lifetime and ownership",
       "source_path": "catalog/java/resource-management/close-owned-resources",
       "body": "# Java try-with-resources and close exceptions\n\nJava **7** introduced try-with-resources for `AutoCloseable` resources declared in the try header, such as `try (InputStream input = openInput())`. Java **9** added the form `try (input)` for a previously declared final or effectively final variable. These are source-language requirements.\n\nResources close in the reverse order of acquisition, including when a later acquisition fails. If the body throws and closing also throws, the body exception remains primary and the close failure is available through `getSuppressed()`. A successful body can still be followed by a primary close exception.\n"
+    },
+    {
+      "alternatives": [],
+      "id": "java.http3-http-client",
+      "technology": "java",
+      "task": "HTTP/3 in the Java HTTP Client",
+      "aliases": [
+        "HTTP/3 in the Java HTTP Client"
+      ],
+      "event_ids": [
+        "java.http3-http-client.documented"
+      ],
+      "support_id": "java.http3-http-client.support",
+      "status": "documented",
+      "area": "networking",
+      "area_title": "Networking",
+      "source_path": "catalog/java/networking/http3-http-client",
+      "body": "# HTTP/3 in the Java HTTP Client\n\nJDK 26 includes HTTP/3 support in the standard Java HTTP Client API through JEP 517.\n\n## Version and scope\n\nDocumented version 26.\n\nThis is a Java HTTP Client capability. The protocol negotiated by a request depends on the client settings and endpoint support.\n\n[Official source](https://www.oracle.com/java/technologies/javase/26-relnote-issues.html)\n"
     },
     {
       "alternatives": [
@@ -6052,6 +8115,24 @@
       "body": "# Deferred module evaluation with JavaScript import defer\n\n`import defer * as ns from \"./feature.js\"` links the module before it is used. Synchronous evaluation starts when a property of the namespace is read. Dependencies with top-level `await` can run eagerly. Dynamic `import()` defers loading as well. MDN marks `import defer` experimental and of limited availability. The release dated below updates compatibility data and does not establish a minimum browser version. [MDN declaration reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import/defer)\n\n[Official source](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.1)\n"
     },
     {
+      "alternatives": [],
+      "id": "javascript.intl-locales-first-day-data",
+      "technology": "javascript",
+      "task": "Compatibility evidence for Intl.Locale.firstDayOfWeek",
+      "aliases": [
+        "Compatibility evidence for Intl.Locale.firstDayOfWeek"
+      ],
+      "event_ids": [
+        "javascript.intl-locales-first-day-data.documented"
+      ],
+      "support_id": "javascript.intl-locales-first-day-data.support",
+      "status": "documented",
+      "area": "compatibility",
+      "area_title": "Browser and runtime compatibility",
+      "source_path": "catalog/javascript/compatibility/intl-locales-first-day-data",
+      "body": "# Compatibility evidence for Intl.Locale.firstDayOfWeek\n\nMDN browser-compat-data 8.1.11 includes a change record for Intl.Locale.firstDayOfWeek.\n\n## Version and scope\n\nCompatibility dataset version 8.1.11.\n\nThe version identifies the compatibility dataset. Check the runtime rows before making claims about browser or engine versions.\n\n[Official source](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.11)\n"
+    },
+    {
       "alternatives": [
         {
           "id": "file-loader",
@@ -6092,6 +8173,46 @@
       "area_title": "Document loading",
       "source_path": "catalog/json-ld/document-loading/local-context-loading",
       "body": "# Loading local JSON-LD contexts with PyLD\n\nJSON-LD expansion can need an external context. The processor's document loader controls how that reference is resolved. PyLD 3.3.0 includes `FileDocumentLoader` for local `file:` URLs and documents optional confinement to a root directory. This is PyLD behavior. Other JSON-LD 1.1 implementations can expose a different loader interface. [PyLD 3.3.0 changelog](https://github.com/digitalbazaar/pyld/blob/v3.3.0/CHANGELOG.md) · [JSON-LD 1.1 API](https://www.w3.org/TR/json-ld11-api/)\n\n[Official source](https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0)\n"
+    },
+    {
+      "alternatives": [],
+      "id": "json-ld.pyld-base-expansion",
+      "technology": "json-ld",
+      "task": "Base IRI expansion in PyLD",
+      "aliases": [
+        "Base IRI expansion in PyLD"
+      ],
+      "event_ids": [
+        "json-ld.pyld-base-expansion.documented"
+      ],
+      "support_id": "json-ld.pyld-base-expansion.support",
+      "status": "documented",
+      "source_ids": [
+        "json-ld.pyld-base-expansion.documented.official-source",
+        "json-ld.pyld-base-expansion.reference-1"
+      ],
+      "area": "processing",
+      "area_title": "JSON-LD processing",
+      "source_path": "catalog/json-ld/processing/pyld-base-expansion",
+      "body": "# Base IRI expansion in PyLD\n\nPyLD 3.1.0 documents a fix for expansion with @base.\n\n## Version and scope\n\nDocumented version 3.1.0.\n\nThe release concerns the PyLD processor. The processor version and the JSON-LD specification are separate.\n\n[Official source](https://github.com/digitalbazaar/pyld/releases/tag/v3.1.0)\n"
+    },
+    {
+      "alternatives": [],
+      "id": "json-schema.ajv-draft-2020-12-compatibility",
+      "technology": "json-schema",
+      "task": "Ajv results for JSON Schema Draft 2020-12",
+      "aliases": [
+        "Ajv results for JSON Schema Draft 2020-12"
+      ],
+      "event_ids": [
+        "json-schema.ajv-draft-2020-12-compatibility.documented"
+      ],
+      "support_id": "json-schema.ajv-draft-2020-12-compatibility.support",
+      "status": "documented",
+      "area": "compatibility",
+      "area_title": "Validator compatibility",
+      "source_path": "catalog/json-schema/compatibility/ajv-draft-2020-12-compatibility",
+      "body": "# Ajv results for JSON Schema Draft 2020-12\n\nThe Bowtie snapshot dated 2026-12-01 records Draft 2020-12 test outcomes for Ajv 8.20.0.\n\n## Version and scope\n\nValidator version 8.20.0, measured on 2026-12-01.\n\nThe report covers the test suite and harness in that captured run. Its counts are measured results for that run.\n\nThe archived run reports 1056 passes, 27 failures, 236 errors and 0 skipped results.\n\n[Official source](https://bowtie.report/draft2020-12.json)\n"
     },
     {
       "alternatives": [
@@ -6138,6 +8259,24 @@
       "body": "# Validating JSON array tuples by JSON Schema dialect\n\nDraft 2020-12 uses `prefixItems` for positions in a tuple, and `items` for the rest of the array. Draft 7 uses the array form of `items` and `additionalItems`. Check the `$schema` URI and configured validator before comparing results. The IETF revision is still an Internet-Draft. Bowtie reports compatibility by dialect and implementation version. [2020-12 release notes](https://json-schema.org/draft/2020-12/release-notes) · [Bowtie report](https://bowtie.report/)\n\n[Official source](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04)\n"
     },
     {
+      "alternatives": [],
+      "id": "jsonpath.container-subclass-traversal",
+      "technology": "jsonpath",
+      "task": "Python JSONPath traversal of container subclasses",
+      "aliases": [
+        "Python JSONPath traversal of container subclasses"
+      ],
+      "event_ids": [
+        "jsonpath.container-subclass-traversal.documented"
+      ],
+      "support_id": "jsonpath.container-subclass-traversal.support",
+      "status": "documented",
+      "area": "python",
+      "area_title": "Python JSONPath",
+      "source_path": "catalog/jsonpath/python/container-subclass-traversal",
+      "body": "# Python JSONPath traversal of container subclasses\n\nThe Python JSONPath release 2.0.2 records restored traversal through subclasses of dict and list.\n\n## Version and scope\n\nDocumented version 2.0.2.\n\nThis is behavior of the Python implementation. The RFC and interpreter requirements have separate version histories.\n\n[Official source](https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.0.2)\n"
+    },
+    {
       "alternatives": [
         {
           "id": "pypy-supported",
@@ -6177,6 +8316,24 @@
       "area_title": "Queries",
       "source_path": "catalog/jsonpath/queries/rfc9535-python-runtimes",
       "body": "# Running RFC 9535 JSONPath queries on Python runtimes\n\nJSONPath is the query syntax defined by RFC 9535. For example, `$.items[*].name` selects names from array elements. Release 2.1.0 of `jsonpath-rfc9535` adds support for PyPy 3.12. It is an implementation compatibility change. It does not change the standard selector syntax or establish support for other JSONPath packages. [RFC 9535](https://www.rfc-editor.org/rfc/rfc9535.html)\n\n[Official source](https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.1.0)\n"
+    },
+    {
+      "alternatives": [],
+      "id": "kotlin.jvm-stdlib-security-window",
+      "technology": "kotlin",
+      "task": "Support window for Kotlin JVM standard library",
+      "aliases": [
+        "Support window for Kotlin JVM standard library"
+      ],
+      "event_ids": [
+        "kotlin.jvm-stdlib-security-window.documented"
+      ],
+      "support_id": "kotlin.jvm-stdlib-security-window.support",
+      "status": "documented",
+      "area": "lifecycle",
+      "area_title": "Release lifecycle",
+      "source_path": "catalog/kotlin/lifecycle/jvm-stdlib-security-window",
+      "body": "# Support window for Kotlin JVM standard library\n\nStarting in Kotlin 2.4.0, JetBrains documents an 18-month security support window per release line for the Kotlin standard library on the JVM.\n\n## Version and scope\n\nDocumented version 2.4.0.\n\nThe policy covers the JVM standard library. Match the release line and platform before applying the window.\n\n[Official source](https://kotlinlang.org/docs/releases.html#standard-library-security-support)\n"
     },
     {
       "id": "kotlin.make-public-api-explicit",
@@ -6259,6 +8416,24 @@
       "body": "# Inspecting link reference definitions with markdown-it\n\nA definition such as `[manual]: https://example.org/manual` supplies the destination for `[Read the manual][manual]`. From markdown-it 15.0.0, `reference_definition` tokens can represent definitions during parsing. The default strips those tokens to preserve prior output. Inspecting parser metadata and checking the rendered link are separate operations. [Versioned markdown-it changelog](https://github.com/markdown-it/markdown-it/blob/15.0.0/CHANGELOG.md)\n\n[Official source](https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md#L54)\n"
     },
     {
+      "alternatives": [],
+      "id": "markdown.reference-label-length",
+      "technology": "markdown",
+      "task": "Reference label length in markdown-it",
+      "aliases": [
+        "Reference label length in markdown-it"
+      ],
+      "event_ids": [
+        "markdown.reference-label-length.documented"
+      ],
+      "support_id": "markdown.reference-label-length.support",
+      "status": "documented",
+      "area": "links",
+      "area_title": "Links and references",
+      "source_path": "catalog/markdown/links/reference-label-length",
+      "body": "# Reference label length in markdown-it\n\nmarkdown-it 15.0.3 enforces the 999 Unicode code point limit for reference definition labels.\n\n## Version and scope\n\nDocumented version 15.0.3.\n\nThe entry covers reference definitions in this renderer. Renderer options and other Markdown engines may differ.\n\n[Official source](https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md#L14)\n"
+    },
+    {
       "id": "mcp.negotiate-protocol-era",
       "technology": "mcp",
       "task": "Request-scoped and handshake-based MCP lifecycles",
@@ -6296,6 +8471,24 @@
       "area_title": "Lifecycle, transport and compatibility",
       "source_path": "catalog/mcp/lifecycle/negotiate-protocol-era",
       "body": "# Request-scoped and handshake-based MCP lifecycles\n\nMCP revision **2026-07-28** carries protocol version, identity, and capability metadata with requests. The official stdio binding uses `server/discover`; the Streamable HTTP binding describes how to recognize a modern protocol-version error from the response body. Version selection depends on a revision both peers support.\n\nThe **2025-11-25** lifecycle uses `initialize` and `notifications/initialized` for connection setup. Protocol revision, SDK package version, and transport coverage are distinct. The linked notes identify the official binding and the catalog's open verification cases.\n"
+    },
+    {
+      "alternatives": [],
+      "id": "mcp.tasks-as-extension",
+      "technology": "mcp",
+      "task": "Tasks as an MCP extension",
+      "aliases": [
+        "Tasks as an MCP extension"
+      ],
+      "event_ids": [
+        "mcp.tasks-as-extension.documented"
+      ],
+      "support_id": "mcp.tasks-as-extension.support",
+      "status": "documented",
+      "area": "extensions",
+      "area_title": "Protocol extensions",
+      "source_path": "catalog/mcp/extensions/tasks-as-extension",
+      "body": "# Tasks as an MCP extension\n\nThe MCP 2026-07-28 revision moves experimental tasks out of the core protocol and into a named extension.\n\n## Version and scope\n\nProtocol revision 2026-07-28.\n\nThe revision and extension capability are separate checks. Client and server support depend on their implementations.\n\n[Official source](https://modelcontextprotocol.io/specification/2026-07-28/changelog#major-changes)\n"
     },
     {
       "id": "node.blob-stream-as-text",
@@ -6351,6 +8544,24 @@
       "area_title": "Streams and data encoding",
       "source_path": "catalog/node/streams/blob-stream-as-text",
       "body": "# Blob.textStream() and streaming UTF-8 decoding\n\n`blob.textStream()` streams decoded UTF-8 text. It is available from **24.19.0** in Node.js 24 and **26.5.0** in Node.js 26. The form `blob.stream().pipeThrough(new TextDecoderStream())` streams decoding through an explicit decoder on runtimes with that API. The decoder accepts encoding and error options.\n\nThe catalog fixture splits a multibyte character across chunks and includes invalid bytes. The decoding paths produce UTF-8 text with replacement characters for invalid sequences in their default modes. Chunk counts are observations specific to the run.\n"
+    },
+    {
+      "alternatives": [],
+      "id": "node.buffer-string-length",
+      "technology": "node",
+      "task": "Buffer.stringLength in Node.js",
+      "aliases": [
+        "Buffer.stringLength in Node.js"
+      ],
+      "event_ids": [
+        "node.buffer-string-length.documented"
+      ],
+      "support_id": "node.buffer-string-length.support",
+      "status": "documented",
+      "area": "buffers",
+      "area_title": "Buffers and encodings",
+      "source_path": "catalog/node/buffers/buffer-string-length",
+      "body": "# Buffer.stringLength in Node.js\n\nThe Node.js 24.23.0 LTS release notes list Buffer.stringLength().\n\n## Version and scope\n\nDocumented version 24.23.0.\n\nThis records the API in the Node 24 line. Check availability and the API contract independently for other release lines.\n\n[Official source](https://nodejs.org/en/blog/release/v24.23.0#commits)\n"
     },
     {
       "id": "node.http-request-cancellation",
@@ -6743,6 +8954,24 @@
       "body": "# ConvertFrom-Json date parsing in PowerShell\n\nPowerShell **7.5** introduced `ConvertFrom-Json -DateKind`. The `String` mode preserves timestamp values as strings, including their written offset and fractional digits when serialized as string values. Default parsing can normalize offset timestamps before reserialization. [Microsoft PowerShell command reference](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/convertfrom-json?view=powershell-7.5#-datekind)\n\nThe example compares parsed strings after a JSON round trip with an explicit-offset timestamp, a date, and ordinary text. The linked verification note records the behavior in PowerShell 7.6.9.\n"
     },
     {
+      "alternatives": [],
+      "id": "powershell.sha1-file-catalog-warning",
+      "technology": "powershell",
+      "task": "SHA-1 file catalog warning in PowerShell",
+      "aliases": [
+        "SHA-1 file catalog warning in PowerShell"
+      ],
+      "event_ids": [
+        "powershell.sha1-file-catalog-warning.documented"
+      ],
+      "support_id": "powershell.sha1-file-catalog-warning.support",
+      "status": "documented",
+      "area": "file-integrity",
+      "area_title": "File catalog integrity",
+      "source_path": "catalog/powershell/file-integrity/sha1-file-catalog-warning",
+      "body": "# SHA-1 file catalog warning in PowerShell\n\nPowerShell 7.6.10 documents a warning for SHA-1 file catalogs.\n\n## Version and scope\n\nDocumented version 7.6.10.\n\nThe release note records a warning in the file catalog workflow. It supplies no claim about enforcement or changes to catalog contents.\n\n[Official source](https://github.com/PowerShell/PowerShell/releases/tag/v7.6.10)\n"
+    },
+    {
       "id": "python.asyncio-timeout-scope",
       "technology": "python",
       "task": "asyncio.timeout() and deadlines across multiple awaits",
@@ -6800,6 +9029,46 @@
       "area_title": "Async work and deadlines",
       "source_path": "catalog/python/concurrency/asyncio-timeout-scope",
       "body": "# asyncio.timeout() and deadlines across multiple awaits\n\nPython **3.11** introduced `asyncio.timeout()`. An `async with asyncio.timeout(total)` scope can apply one deadline to multiple awaits. When the scope's own timer expires, its context manager translates cancellation into `TimeoutError` at exit. External cancellation has separate semantics. [CPython asyncio documentation](https://docs.python.org/3.12/library/asyncio-task.html#timeouts)\n\n`asyncio.wait_for()` applies a timeout to one awaitable, which can be a coroutine containing several operations. From Python 3.11 it raises the built-in `TimeoutError`, also available as `asyncio.TimeoutError`. Earlier versions use the older asyncio exception.\n"
+    },
+    {
+      "alternatives": [],
+      "id": "python.builtin-frozendict",
+      "technology": "python",
+      "task": "Built-in frozendict in CPython",
+      "aliases": [
+        "Built-in frozendict in CPython"
+      ],
+      "event_ids": [
+        "python.builtin-frozendict.documented"
+      ],
+      "support_id": "python.builtin-frozendict.support",
+      "status": "documented",
+      "source_ids": [
+        "python.builtin-frozendict.documented.official-source",
+        "python.builtin-frozendict.reference-1"
+      ],
+      "area": "collections",
+      "area_title": "Collections and data types",
+      "source_path": "catalog/python/collections/builtin-frozendict",
+      "body": "# Built-in frozendict in CPython\n\nCPython 3.15.0 lists the built-in frozendict type in its stable release highlights.\n\n## Version and scope\n\nDocumented version 3.15.0.\n\nThe confirmed version refers to the CPython release. Availability from other Python implementations is a separate question.\n\n[Official source](https://www.python.org/downloads/release/python-3150/)\n"
+    },
+    {
+      "alternatives": [],
+      "id": "r.rd2txt-paragraphs",
+      "technology": "r",
+      "task": "Rd2txt paragraphs following Rd comments",
+      "aliases": [
+        "Rd2txt paragraphs following Rd comments"
+      ],
+      "event_ids": [
+        "r.rd2txt-paragraphs.documented"
+      ],
+      "support_id": "r.rd2txt-paragraphs.support",
+      "status": "documented",
+      "area": "help",
+      "area_title": "Help and documentation",
+      "source_path": "catalog/r/help/rd2txt-paragraphs",
+      "body": "# Rd2txt paragraphs following Rd comments\n\nThe R 4.6.2 NEWS records restored recognition of paragraphs in plain-text help after an unindented Rd comment.\n\n## Version and scope\n\nDocumented version 4.6.2.\n\nThe fix concerns plain-text help conversion by Rd2txt.\n\n[Official source](https://developer.r-project.org/)\n"
     },
     {
       "alternatives": [
@@ -6885,6 +9154,24 @@
       "area_title": "Schema and migrations",
       "source_path": "catalog/sqlite/schema/alter-not-null",
       "body": "# ALTER COLUMN SET NOT NULL in SQLite\n\nSQLite **3.53.0** added `ALTER TABLE … ALTER COLUMN … SET NOT NULL` on April 9, 2026. Existing NULL values conflict with the new constraint. Earlier releases can express equivalent schema changes through the documented transactional table rebuild. [Release 3.53.0](https://www.sqlite.org/releaselog/3_53_0.html) · [Table rebuild procedure](https://www.sqlite.org/lang_altertable.html#making_other_kinds_of_table_schema_changes)\n\n`SELECT sqlite_version()` reports the engine version on the connection executing the statement. Node.js, CPython, and the system CLI can embed or load different versions. The verification note records the native and earlier-engine fixtures.\n"
+    },
+    {
+      "alternatives": [],
+      "id": "sqlite.diskused-dot-command",
+      "technology": "sqlite",
+      "task": "Disk-usage reporting in the SQLite CLI",
+      "aliases": [
+        "Disk-usage reporting in the SQLite CLI"
+      ],
+      "event_ids": [
+        "sqlite.diskused-dot-command.documented"
+      ],
+      "support_id": "sqlite.diskused-dot-command.support",
+      "status": "documented",
+      "area": "cli",
+      "area_title": "Command-line interface",
+      "source_path": "catalog/sqlite/cli/diskused-dot-command",
+      "body": "# Disk-usage reporting in the SQLite CLI\n\nSQLite 3.54.0 documents the .diskused CLI command and deprecates the separate sqlite3_analyzer utility.\n\n## Version and scope\n\nDocumented version 3.54.0.\n\nThe dot-command belongs to the sqlite3 shell. The optional SQL extension and embedded engine builds have separate availability.\n\n[Official source](https://sqlite.org/releaselog/3_54_0.html)\n"
     },
     {
       "id": "sqlite.enforce-foreign-keys",
@@ -7141,6 +9428,24 @@
       "body": "# Native modal dialog light dismissal\n\nA native `<dialog>` opened with `showModal()` can use `closedby=\"any\"` to permit outside-click dismissal. Chrome **134** and Firefox **141** added the attribute. Chrome **154** changed the light-dismiss handling of secondary clicks and touch scrolling. [Chrome dialog guide](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-components/dialog) · [Chrome 134](https://developer.chrome.com/blog/new-in-chrome-134/) · [Firefox 141](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/141) · [Chrome 154](https://developer.chrome.com/release-notes/154)\n\nThe Windows x64 fixture on Chrome **158** observed native and fallback behavior. Inside and secondary backdrop clicks kept the dialog open. A primary backdrop click or Escape closed it and returned focus to the opener. Touch-device and other browser cases remain open.\n"
     },
     {
+      "alternatives": [],
+      "id": "web.typed-om-baseline-evidence",
+      "technology": "web",
+      "task": "Baseline evidence for CSS Typed OM",
+      "aliases": [
+        "Baseline evidence for CSS Typed OM"
+      ],
+      "event_ids": [
+        "web.typed-om-baseline-evidence.documented"
+      ],
+      "support_id": "web.typed-om-baseline-evidence.support",
+      "status": "documented",
+      "area": "css",
+      "area_title": "CSS layout and styling",
+      "source_path": "catalog/web/css/typed-om-baseline-evidence",
+      "body": "# Baseline evidence for CSS Typed OM\n\nThe Web Features 3.48.0 snapshot records CSS Typed OM as newly available in its Baseline data.\n\n## Version and scope\n\nCompatibility dataset version 3.48.0.\n\nThe version identifies the compatibility dataset. Check browser and WebView versions against the feature data.\n\n[Official source](https://github.com/web-platform-dx/web-features/releases/tag/v3.48.0)\n"
+    },
+    {
       "id": "windows.per-monitor-dpi",
       "technology": "windows",
       "task": "Win32 Per-Monitor V2 DPI awareness",
@@ -7169,20 +9474,55 @@
       "area_title": "Win32 desktop UI",
       "source_path": "catalog/windows/desktop-ui/per-monitor-dpi",
       "body": "# Win32 Per-Monitor V2 DPI awareness\n\nPer-Monitor V2 starts in Windows **10 version 1703** (build 15063). The manifest `dpiAwareness` element and `GetDpiForWindow` start in **1607**. `WM_DPICHANGED` is documented from Windows **8.1** for per-monitor scenarios. These are different boundaries from the editions' servicing policy.\n\nAn ordered manifest value such as `PerMonitorV2, system` models the modes supported by systems parsing `dpiAwareness`. `WM_DPICHANGED` supplies the new DPI and suggested window rectangle. PMv2 provides scaling for certain system and common-control elements. Application-owned layout and drawing use the window DPI. For example, `MulDiv(basePixels, dpi, 96)` converts a distance defined at 96 DPI.\n"
+    },
+    {
+      "alternatives": [],
+      "id": "windows.windows-app-sdk-runtime-270",
+      "technology": "windows",
+      "task": "Runtime artifacts for Windows App SDK",
+      "aliases": [
+        "Runtime artifacts for Windows App SDK"
+      ],
+      "event_ids": [
+        "windows.windows-app-sdk-runtime-270.documented"
+      ],
+      "support_id": "windows.windows-app-sdk-runtime-270.support",
+      "status": "documented",
+      "area": "distribution",
+      "area_title": "Windows App SDK distribution",
+      "source_path": "catalog/windows/distribution/windows-app-sdk-runtime-270",
+      "body": "# Runtime artifacts for Windows App SDK\n\nMicrosoft lists Windows App SDK 2.7.0 runtime installers for x64, x86 and Arm64 and a redistributable package.\n\n## Version and scope\n\nDocumented version 2.7.0.\n\nThe version identifies Windows App SDK, independently of the Windows OS build and the app deployment model.\n\n[Official source](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads#windows-app-sdk-20)\n"
     }
   ],
   "views": {
     "recent_event_ids": [
+      "json-schema.ajv-draft-2020-12-compatibility.documented",
+      "node.buffer-string-length.documented",
+      "javascript.intl-locales-first-day-data.documented",
+      "web.typed-om-baseline-evidence.documented",
+      "acp.boolean-config-types.documented",
       "jsonpath.rfc9535-python-runtimes.documented",
       "android.emulator-37-3-10.boot-snapshot-fixes",
+      "android-jetpack.stable-artifact-set.documented",
       "android.compose.flexbox-line-item-cap",
       "android.compose.flexbox-stable",
+      "windows.windows-app-sdk-runtime-270.documented",
+      "powershell.sha1-file-catalog-warning.documented",
+      "r.rd2txt-paragraphs.documented",
       "r.rhyper-large-populations.documented",
+      "android-build.opengl-es-host-memory.documented",
+      "build-release.goreleaser-zstd-settings.documented",
+      "markdown.reference-label-length.documented",
       "sqlite.runtime-version.upstream-3541",
       "curl.no-clobber-output-names.documented",
       "json-schema.validate-tuple-by-dialect.documented",
       "node.sqlite-statement-close.24-22",
       "powershell.autosize.lts",
+      "jsonpath.container-subclass-traversal.documented",
+      "python.builtin-frozendict.documented",
+      "sqlite.diskused-dot-command.documented",
+      "git.windows-81-compatibility.documented",
+      "ci.expired-artifact-visibility.documented",
       "android.workmanager.min-sdk-24",
       "powershell.autosize.preview",
       "web.dialog-light-dismiss.chrome-154",
@@ -7197,20 +9537,33 @@
       "node.request-signal.normal-close.26-7",
       "node.blob-text-stream.24-19",
       "ci.same-repo-actions.introduced",
+      "fastify.find-route-method-normalization.documented",
       "markdown.reference-definition-tokens.documented",
       "mcp.negotiate-protocol-era.availability",
+      "mcp.tasks-as-extension.documented",
       "node.blob-text-stream.26-5",
       "git.rev-list-oldest.introduced",
+      "curl.named-upload-globs.documented",
+      "json-ld.pyld-base-expansion.documented",
+      "android-platform.cross-profile-loopback.documented",
       "android.contacts-picker.ga",
       "android.large-screen-orientation.target-37",
       "web.field-sizing.firefox-152",
+      "kotlin.jvm-stdlib-security-window.documented",
       "node.request-signal.24-16",
+      "express.repeated-query-keys.documented",
       "node.request-signal.26-1",
       "node.temporal.default.26-0",
+      "gradle.settings-plugin-type-safe-accessors.documented",
       "acp.resume-retained-session.availability",
       "sqlite.alter-column-nullability"
     ],
     "historical_event_ids": [
+      "java.http3-http-client.documented",
+      "go.os-root-directory-advisory.fix-1.25.8",
+      "go.os-root-directory-advisory.fix-1.26.1",
+      "go.cmd-go-module-build-advisory.fix-1.24.13",
+      "go.cmd-go-module-build-advisory.fix-1.25.6",
       "android-build.align-agp-sdk-gradle.availability",
       "android.workmanager.min-sdk-23",
       "go.http-origin-protection.introduced",
@@ -7230,47 +9583,75 @@
       "sqlite.foreign-key-enforcement"
     ],
     "current_guide_ids": [
+      "acp.boolean-config-types",
       "acp.resume-retained-session",
       "android-build.align-agp-sdk-gradle",
       "android-build.emulator-cold-boot",
+      "android-build.opengl-es-host-memory",
+      "android-jetpack.stable-artifact-set",
+      "android-platform.cross-profile-loopback",
       "android.adapt-large-screen-orientation",
       "android.compose-flexbox",
       "android.contacts-picker",
       "android.workmanager-min-sdk",
+      "build-release.goreleaser-zstd-settings",
       "build-release.shared-build-test-presets",
+      "ci.expired-artifact-visibility",
       "ci.same-repo-actions",
+      "curl.named-upload-globs",
       "curl.no-clobber-output-names",
       "express.named-route-wildcards",
+      "express.repeated-query-keys",
+      "fastify.find-route-method-normalization",
       "fastify.full-route-schemas",
       "git.first-parent-oldest",
+      "git.windows-81-compatibility",
+      "go.cmd-go-module-build-advisory",
       "go.http-origin-protection",
       "go.http1-short-response-reuse",
+      "go.os-root-directory-advisory",
       "go.reverse-slice",
       "go.typed-atomics",
       "go.waitgroup-go",
       "gradle.select-jdk-toolchains",
+      "gradle.settings-plugin-type-safe-accessors",
       "java.close-owned-resources",
+      "java.http3-http-client",
       "javascript.deferred-module-evaluation",
+      "javascript.intl-locales-first-day-data",
       "json-ld.local-context-loading",
+      "json-ld.pyld-base-expansion",
+      "json-schema.ajv-draft-2020-12-compatibility",
       "json-schema.validate-tuple-by-dialect",
+      "jsonpath.container-subclass-traversal",
       "jsonpath.rfc9535-python-runtimes",
+      "kotlin.jvm-stdlib-security-window",
       "kotlin.make-public-api-explicit",
       "markdown.reference-definition-tokens",
+      "markdown.reference-label-length",
       "mcp.negotiate-protocol-era",
+      "mcp.tasks-as-extension",
       "node.blob-stream-as-text",
+      "node.buffer-string-length",
       "node.http-request-cancellation",
       "node.sqlite-statement-lifetime",
       "node.temporal-calendar-dates",
       "powershell.autosize-default-tables",
       "powershell.preserve-json-timestamps",
+      "powershell.sha1-file-catalog-warning",
       "python.asyncio-timeout-scope",
+      "python.builtin-frozendict",
+      "r.rd2txt-paragraphs",
       "r.rhyper-large-populations",
       "sqlite.alter-not-null",
+      "sqlite.diskused-dot-command",
       "sqlite.enforce-foreign-keys",
       "sqlite.runtime-version",
       "web.autosize-textarea",
       "web.dialog-light-dismiss",
-      "windows.per-monitor-dpi"
+      "web.typed-om-baseline-evidence",
+      "windows.per-monitor-dpi",
+      "windows.windows-app-sdk-runtime-270"
     ]
   }
 }

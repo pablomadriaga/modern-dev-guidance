@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "sqlite.diskused-dot-command",
+  "technology": "sqlite",
+  "task": "Disk-usage reporting in the SQLite CLI",
+  "aliases": [
+    "Disk-usage reporting in the SQLite CLI"
+  ],
+  "event_ids": [
+    "sqlite.diskused-dot-command.documented"
+  ],
+  "support_id": "sqlite.diskused-dot-command.support",
+  "status": "documented"
+}

@@ -1,0 +1,47 @@
+{
+  "alternatives": [
+    {
+      "id": "patch-1.24.13",
+      "label": "Published patch in the Go 1.24 line",
+      "when": {
+        "dimension": "go.toolchain",
+        "range": ">=1.24.13 <1.25.0-0"
+      }
+    },
+    {
+      "id": "patch-1.25.6",
+      "label": "Published patch in the Go 1.25 line",
+      "when": {
+        "dimension": "go.toolchain",
+        "range": ">=1.25.6 <1.26.0-0"
+      }
+    }
+  ],
+  "id": "go.cmd-go-module-build-advisory",
+  "technology": "go",
+  "task": "Go module downloads and builds in GO-2026-4338",
+  "aliases": [
+    "cmd/go",
+    "GO-2026-4338",
+    "CVE-2025-68119"
+  ],
+  "support_id": "go.support",
+  "event_ids": [
+    "go.cmd-go-module-build-advisory.fix-1.25.6",
+    "go.cmd-go-module-build-advisory.fix-1.24.13"
+  ],
+  "status": "documented",
+  "source_ids": [
+    "go.history",
+    "go.cmd-go-module-build-advisory.advisory",
+    "go.cmd-go-module-build-advisory.osv-5599ceb0c72778901fa0a907",
+    "go.cmd-go-module-build-advisory.cve-fef4e21d39c8afe4dc4784ab",
+    "go.cmd-go-module-build-advisory.cve-fef4e21d39c8afe4dc4784ab.record",
+    "go.cmd-go-module-build-advisory.history-b0a0ff88156dabaf6791813b",
+    "go.cmd-go-module-build-advisory.announcement-bc6b28ec6c3b44993699bf03",
+    "go.cmd-go-module-build-advisory.earlier-f125fe1f228de2903a1c1ebd",
+    "go.cmd-go-module-build-advisory.later-a743e5dc50661df257b1e79c",
+    "go.cmd-go-module-build-advisory.change-37597fafcc8d1eadcdb4f8fd",
+    "go.cmd-go-module-build-advisory.release-1.24.13"
+  ]
+}

@@ -7,3 +7,5 @@ The Model Context Protocol connects applications and agents to tools and resourc
 - [Lifecycle, transport and compatibility](lifecycle/README.md)
 
 [Catalog home](../README.md)
+
+- [Protocol extensions](extensions/README.md)

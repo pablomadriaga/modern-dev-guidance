@@ -8,6 +8,8 @@
 - [Streams and data encoding](streams/README.md). UTF-8 decoding and stream consumption.
 - [Module-relative paths](#resolve-a-path-beside-an-es-module). Location metadata for ES modules.
 
+- [Buffers and encodings](buffers/README.md)
+
 ## Runtime versions
 
 The running Node.js version is exposed as `process.versions.node`. Built-in API availability and behavior can differ by patch. The official release schedule records Current, Active LTS, Maintenance LTS and end-of-life by branch. [Node.js release schedule](https://nodejs.org/en/about/previous-releases)

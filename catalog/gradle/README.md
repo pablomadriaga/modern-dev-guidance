@@ -11,3 +11,5 @@ Official sources are registered. Release coverage is pending. [Coverage record](
 - [JVM builds and reproducible toolchains](jvm-builds/README.md)
 
 [Catalog home](../README.md)
+
+- [Plugins and DSL](plugins/README.md)

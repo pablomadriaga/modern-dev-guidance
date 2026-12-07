@@ -1,0 +1,18 @@
+{
+  "alternatives": [],
+  "id": "json-ld.pyld-base-expansion",
+  "technology": "json-ld",
+  "task": "Base IRI expansion in PyLD",
+  "aliases": [
+    "Base IRI expansion in PyLD"
+  ],
+  "event_ids": [
+    "json-ld.pyld-base-expansion.documented"
+  ],
+  "support_id": "json-ld.pyld-base-expansion.support",
+  "status": "documented",
+  "source_ids": [
+    "json-ld.pyld-base-expansion.documented.official-source",
+    "json-ld.pyld-base-expansion.reference-1"
+  ]
+}

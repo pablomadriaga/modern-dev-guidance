@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "acp.boolean-config-types",
+  "technology": "acp",
+  "task": "Boolean config payloads in the ACP schema",
+  "aliases": [
+    "Boolean config payloads in the ACP schema"
+  ],
+  "event_ids": [
+    "acp.boolean-config-types.documented"
+  ],
+  "support_id": "acp.boolean-config-types.support",
+  "status": "documented"
+}

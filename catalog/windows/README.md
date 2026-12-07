@@ -7,3 +7,5 @@ Windows availability depends on edition, build, and servicing channel. The API i
 - [Win32 desktop UI](desktop-ui/README.md). Per-monitor DPI awareness and scale changes.
 
 [Catalog home](../README.md)
+
+- [Windows App SDK distribution](distribution/README.md)

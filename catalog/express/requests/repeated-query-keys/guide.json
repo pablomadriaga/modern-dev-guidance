@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "express.repeated-query-keys",
+  "technology": "express",
+  "task": "Repeated query keys in Express 4",
+  "aliases": [
+    "Repeated query keys in Express 4"
+  ],
+  "event_ids": [
+    "express.repeated-query-keys.documented"
+  ],
+  "support_id": "express.repeated-query-keys.support",
+  "status": "documented"
+}

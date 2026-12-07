@@ -7,3 +7,5 @@ Managed service rollout, runner software and hosted images have separate lifecyc
 - [Workflow dependencies](workflows/README.md). Commit-relative action resolution and runner workspace references.
 
 [Catalog home](../README.md)
+
+- [GitHub Actions artifacts](artifacts/README.md)

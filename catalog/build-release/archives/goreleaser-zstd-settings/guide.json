@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "build-release.goreleaser-zstd-settings",
+  "technology": "build-release",
+  "task": "GoReleaser zstd archive settings",
+  "aliases": [
+    "GoReleaser zstd archive settings"
+  ],
+  "event_ids": [
+    "build-release.goreleaser-zstd-settings.documented"
+  ],
+  "support_id": "build-release.goreleaser-zstd-settings.support",
+  "status": "documented"
+}
