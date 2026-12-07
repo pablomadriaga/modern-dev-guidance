@@ -2,7 +2,7 @@
 
 Este catálogo y skill de código abierto ayudan a personas y agentes de programación como Codex y Claude Code a modernizar código existente y escribir código nuevo con APIs actuales. Cada guía enlaza fuentes oficiales y registra qué cambió, en qué versiones y entornos aplica y cómo verificarlo.
 
-[Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill para Codex o Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.19/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
+[Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill para Codex o Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.20/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
 
 ## Sobre el autor
 
@@ -18,7 +18,7 @@ El objetivo es ayudar a personas y agentes de programación a modernizar código
 
 ## Instalar y usar en Codex
 
-1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.19).
+1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.20).
 2. Extraé la carpeta completa en `.agents/skills/` en la raíz de tu proyecto. El archivo de entrada queda en `.agents/skills/modern-dev-guidance/SKILL.md`. Para usarla en todos tus proyectos locales, extraela en `~/.agents/skills/`.
 3. Abrí el proyecto en Codex y mencioná `$modern-dev-guidance` en la consulta. En la CLI o la extensión del IDE también podés seleccionarla con `/skills` o desde el selector `$`. Si no aparece, reiniciá Codex. [Documentación oficial de OpenAI](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 

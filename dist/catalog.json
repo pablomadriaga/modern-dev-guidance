@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "catalog_version": "0.1.0-alpha.19",
+  "catalog_version": "0.1.0-alpha.20",
   "source_as_of": "2026-12-07",
   "as_of": "2026-12-07",
   "window": {
@@ -8060,7 +8060,8 @@
       "technology": "java",
       "task": "HTTP/3 in the Java HTTP Client",
       "aliases": [
-        "HTTP/3 in the Java HTTP Client"
+        "HTTP/3 in the Java HTTP Client",
+        "java.net.http.HttpClient HTTP/3"
       ],
       "event_ids": [
         "java.http3-http-client.documented"
@@ -8959,7 +8960,8 @@
       "technology": "powershell",
       "task": "SHA-1 file catalog warning in PowerShell",
       "aliases": [
-        "SHA-1 file catalog warning in PowerShell"
+        "SHA-1 file catalog warning in PowerShell",
+        "New-FileCatalog"
       ],
       "event_ids": [
         "powershell.sha1-file-catalog-warning.documented"

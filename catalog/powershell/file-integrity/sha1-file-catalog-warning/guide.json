@@ -4,7 +4,8 @@
   "technology": "powershell",
   "task": "SHA-1 file catalog warning in PowerShell",
   "aliases": [
-    "SHA-1 file catalog warning in PowerShell"
+    "SHA-1 file catalog warning in PowerShell",
+    "New-FileCatalog"
   ],
   "event_ids": [
     "powershell.sha1-file-catalog-warning.documented"

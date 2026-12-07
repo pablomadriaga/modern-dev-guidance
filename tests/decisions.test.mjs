@@ -149,3 +149,15 @@ test('search folds accents and supports aliases plus technology filtering', () =
   assert.deepEqual(ids({ query: 'leer Blob por partes', technology: 'go' }), []);
   assert.deepEqual(ids({ query: node }), [node]);
 });
+
+test('search finds the Java HTTP client and PowerShell cmdlet by their API names', () => {
+  const cases = [
+    ['HttpClient HTTP/3', 'java', 'java.http3-http-client'],
+    ['New-FileCatalog', 'powershell', 'powershell.sha1-file-catalog-warning'],
+    ['New-FileCatalog SHA-1', 'powershell', 'powershell.sha1-file-catalog-warning'],
+  ];
+  for (const [query, technology, expected] of cases) {
+    assert.equal(searchCatalog(catalog, { query, technology })[0]?.id, expected, query);
+    assert.equal(searchCatalog(catalog, { query })[0]?.id, expected, query);
+  }
+});
