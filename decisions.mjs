@@ -5,19 +5,42 @@ const isObject = (value) => value !== null && typeof value === 'object' && !Arra
 const words = (value) => String(value ?? '').normalize('NFD').replace(/\p{M}/gu, '')
   .toLowerCase().match(/[a-z0-9]+/g) ?? [];
 
+// Keep strict matches and filters. Only offer partial leads when the full query misses.
+const common = new Set(words('a an and are as at be by can could do does for from how i in is it my of on or the to use using what when which with would version project change ' +
+  'al como con cual cuando de del el en es esta hace hacer hay la las lo los me mi necesito o para por puedo que se sin sobre su un una unos unas usa usar y proyecto cambio necesita'));
+
 export function searchCatalog(catalog, { query = '', technology = '', area = '' } = {}) {
-  const terms = words(query);
-  const matches = [];
-  for (const guide of catalog.guides) {
-    if (technology && guide.technology !== technology) continue;
-    if (area && guide.area !== area) continue;
-    const title = words([guide.id, guide.task, guide.area_title, ...guide.aliases].join(' '));
-    const body = words(guide.body);
-    const hits = terms.map((term) => title.includes(term) ? 2 : Number(body.includes(term)));
-    if (hits.every(Boolean)) matches.push({ guide, score: hits.reduce((sum, hit) => sum + hit, 0) });
+  const terms = [...new Set(words(query))];
+  const rows = catalog.guides.filter(g => (!technology || g.technology === technology) && (!area || g.area === area))
+    .map(guide => ({
+      guide,
+      title: new Set(words([guide.id, guide.task, guide.area_title, ...guide.aliases].join(' '))),
+      body: new Set(words(guide.body)),
+    }));
+  const ranked = hits => hits.sort((a, b) => b.score - a.score || a.guide.id.localeCompare(b.guide.id)).map(x => x.guide);
+  const exact = [];
+  for (const { guide, title, body } of rows) {
+    const hits = terms.map(t => title.has(t) ? 2 : Number(body.has(t)));
+    if (hits.every(Boolean)) exact.push({ guide, score: hits.reduce((a,b) => a+b,0) + (query.trim().toLowerCase() === guide.id ? 1000 : 0) });
   }
-  return matches.sort((a, b) => b.score - a.score || a.guide.id.localeCompare(b.guide.id))
-    .map(({ guide }) => guide);
+  if (exact.length || !terms.length) return ranked(exact);
+
+  const keys = terms.filter(t => !common.has(t));
+  const frequency = new Map(keys.map(t => [t, rows.filter(r => r.title.has(t)).length]));
+  const languages = new Set(catalog.guides.flatMap(g => words(g.technology)));
+  const suggestions = [];
+  for (const { guide, title, body } of rows) {
+    const anchors = keys.filter(t => title.has(t));
+    const matched = keys.filter(t => title.has(t) || body.has(t));
+    // An area label alone (for example "pipeline") is too broad to identify a task.
+    const identifiers = words(guide.id + ' ' + guide.task);
+    const distinctive = anchors.some(t => t.length >= 4 && identifiers.includes(t) &&
+      !languages.has(t) && frequency.get(t) <= 3);
+    if (!distinctive && (anchors.length < 2 || matched.length * 2 < keys.length)) continue;
+    const score = anchors.reduce((n,t) => n + 2 + 1 / frequency.get(t), 0) + matched.length;
+    suggestions.push({ guide: { ...guide, match: 'partial', matched_terms: matched }, score });
+  }
+  return ranked(suggestions).slice(0,5);
 }
 
 function readFact(facts, dimension) {
@@ -127,5 +150,7 @@ export function describeGuide(catalog, guideId, profile) {
     support,
     guide_status: guide.status,
     body: guide.body,
+    document: guide.document,
+    links: guide.links,
   };
 }
