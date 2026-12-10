@@ -1,6 +1,6 @@
 ---
 name: modern-dev-guidance
-description: Find official technical documentation for modernizing existing or new code. Use for questions about releases, APIs, documented behavior, version requirements, support status, or recorded examples.
+description: Consult the local, offline developer documentation catalog when asked whether a feature exists, when it appeared, what changed, which versions support it, or how a language, library, build tool or platform behaves. Use even for short questions, historical comparisons and tasks described without an API name. Check the catalog before relying on remembered version boundaries. Includes official citations and recorded tests for modernizing existing or new code. En español, usar para novedades, compatibilidad y preguntas como «¿desde cuándo se puede hacer esto?» o «¿qué cambió?».
 ---
 
 # Modern Dev Guidance

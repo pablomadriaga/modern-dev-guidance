@@ -69,4 +69,5 @@ test('all local Markdown links stay inside the package and resolve, including an
   const seen=new Set(['SKILL.md']);
   for (const p of seen) for (const q of graph.get(p)??[]) seen.add(q);
   for (const g of catalog.guides) assert.ok(seen.has(join('references',g.source_path,'guide.md')),g.id);
+  for (const p of docs) assert.ok(seen.has(p),'Unreachable document '+p);
 });

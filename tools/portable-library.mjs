@@ -41,6 +41,8 @@ export function packageLibrary(root, skill, catalog) {
     '',
     '[Browse by technology and task](catalog/README.md) · [Search instructions](../SKILL.md) · [Recorded checks](VALIDACION.md)',
     '',
+    'For example commands that refer to examples/ or catalog/, use this references directory as the working directory. Run build tools in a separate copy if they create files.',
+    '',
     'The guides link to releases, sources, evidence, history and related tasks. The original validation report describes an earlier design. Use its observations within their recorded environments. Project decisions belong to the caller.',
     '',
     '## Build the catalog',
