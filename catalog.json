@@ -10483,6 +10483,7 @@
       "task": "Built-in frozendict in CPython",
       "aliases": [
         "diccionario inmutable claves valores Python",
+        "immutable dictionary frozen mapping hashable keys",
         "Built-in frozendict in CPython"
       ],
       "event_ids": [
