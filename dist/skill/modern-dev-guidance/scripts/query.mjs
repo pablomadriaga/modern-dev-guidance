@@ -70,12 +70,20 @@ async function main([command, ...args]) {
   const matches = searchCatalog(catalog, values).map(({ id, task, technology, area, area_title, source_path, status, document, match, matched_terms }) => ({
     id, task, technology, area, area_title, source_path, status, document, match, matched_terms,
   }));
+  const technology = catalog.technologies.find(t => t.id === values.technology);
+  const browse = matches.length ? undefined : {
+    note: 'An empty search does not establish absence. Browse by task or retry without the guessed name and filters.',
+    index: technology ? 'references/catalog/' + technology.id + '/README.md' : 'references/catalog/README.md',
+    areas: technology ? catalog.areas.filter(a => a.technology === technology.id)
+      .slice(0, 8).map(a => ({ title: a.title, document: 'references/' + a.path })) : undefined,
+  };
   console.log(JSON.stringify({
     catalog_version: catalog.catalog_version,
     as_of: catalog.as_of,
     area_references: values.area ? catalog.areas?.filter(({ technology, id }) => id === values.area &&
       (!values.technology || technology === values.technology)) : undefined,
     matches,
+    browse,
   }, null, 2));
 }
 

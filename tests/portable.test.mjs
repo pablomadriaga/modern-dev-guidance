@@ -20,12 +20,17 @@ test('Spanish questions, paraphrases, English questions and explicit symbols sha
     ['iterar desde el final de una colección en Go', 'go.reverse-slice'],
     ['¿Cómo mantener fechas como texto al leer JSON en PowerShell?', 'powershell.preserve-json-timestamps'],
     ['How can I use frozendict on my Python version?', 'python.builtin-frozendict'],
+    ['Python immutable dictionary mappingproxy MappingProxyType hashable', 'python.builtin-frozendict'],
     ['New-FileCatalog', 'powershell.sha1-file-catalog-warning'],
   ]) assert.equal(searchCatalog(catalog,{query:question})[0]?.id,id,question);
   const result=query('search','--query','How can I use frozendict on my Python version?');
   assert.equal(result.matches[0].match,'partial');
   assert.ok(result.matches.length<=5);
   assert.ok(existsSync(join(root,result.matches[0].document)));
+  const miss=query('search','--query','MappingProxyType','--technology','python');
+  assert.deepEqual(miss.matches,[]);
+  assert.ok(existsSync(join(root,miss.browse.index)));
+  assert.ok(miss.browse.areas.length>0 && miss.browse.areas.every(a=>existsSync(join(root,a.document))));
   assert.deepEqual(searchCatalog(catalog,{query:'WorkManager',technology:'go'}),[]);
   assert.deepEqual(searchCatalog(catalog,{query:'WorkManager',area:'compose'}),[]);
   for (const q of ['horarios del tren', 'how do I deploy a lunar telescope with Java', 'la versión del proyecto', 'unsupported Blender rendering pipeline'])

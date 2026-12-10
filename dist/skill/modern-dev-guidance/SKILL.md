@@ -50,6 +50,8 @@ Use search for discovery and show for one promising ID. Open the returned docume
 
 Partial matches are leads. Check that the operation and environment actually match. If necessary try a shorter task, a symbol, or a translation. When Node is unavailable follow the local Markdown links. Report the catalog cutoff and any official checks that remain pending when working offline. Historical examples document observations within their own scope.
 
+An empty result cannot establish that a feature is absent. Before answering a question about availability, check the technology index or search its guides without the guessed symbol. A familiar older alternative can hide a newer feature. If the guide covers only the release, keep other behavior unverified until a suitable source is available.
+
 Run these examples from the packaged skill directory with Node.js 22 or later.
 
 ```sh
