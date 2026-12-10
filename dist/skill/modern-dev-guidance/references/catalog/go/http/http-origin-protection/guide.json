@@ -1,0 +1,71 @@
+{
+  "id": "go.http-origin-protection",
+  "technology": "go",
+  "task": "CrossOriginProtection in Go HTTP servers",
+  "aliases": [
+    "seguridad",
+    "CSRF protection",
+    "cross-origin POST",
+    "origin-check middleware",
+    "Origin checks for browser writes in Go HTTP"
+  ],
+  "event_ids": [
+    "go.http-origin-protection.introduced"
+  ],
+  "support_id": "go.support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "standard-middleware",
+      "label": "Documented standard middleware behavior",
+      "when": {
+        "all": [
+          {
+            "dimension": "go.toolchain",
+            "range": ">=1.25.0"
+          },
+          {
+            "dimension": "go.language",
+            "range": ">=1.25.0"
+          },
+          {
+            "dimension": "go.origin-metadata-adequate",
+            "equals": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "keep-origin-policy",
+      "label": "Policy outside the documented middleware contract",
+      "when": {
+        "dimension": "go.origin-metadata-adequate",
+        "equals": false
+      }
+    },
+    {
+      "id": "keep-compatibility-policy",
+      "label": "Earlier Go versions",
+      "when": {
+        "all": [
+          {
+            "dimension": "go.origin-metadata-adequate",
+            "equals": true
+          },
+          {
+            "any": [
+              {
+                "dimension": "go.toolchain",
+                "range": "<1.25.0"
+              },
+              {
+                "dimension": "go.language",
+                "range": "<1.25.0"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

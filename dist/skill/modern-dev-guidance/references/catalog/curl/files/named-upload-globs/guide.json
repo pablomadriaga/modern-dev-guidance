@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "curl.named-upload-globs",
+  "technology": "curl",
+  "task": "Named output globs for curl uploads",
+  "aliases": [
+    "Named output globs for curl uploads"
+  ],
+  "event_ids": [
+    "curl.named-upload-globs.documented"
+  ],
+  "support_id": "curl.named-upload-globs.support",
+  "status": "documented"
+}

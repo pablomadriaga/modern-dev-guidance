@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "r.rd2txt-paragraphs",
+  "technology": "r",
+  "task": "Rd2txt paragraphs following Rd comments",
+  "aliases": [
+    "Rd2txt paragraphs following Rd comments"
+  ],
+  "event_ids": [
+    "r.rd2txt-paragraphs.documented"
+  ],
+  "support_id": "r.rd2txt-paragraphs.support",
+  "status": "documented"
+}

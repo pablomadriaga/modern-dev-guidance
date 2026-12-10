@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "windows.windows-app-sdk-runtime-270",
+  "technology": "windows",
+  "task": "Runtime artifacts for Windows App SDK",
+  "aliases": [
+    "Runtime artifacts for Windows App SDK"
+  ],
+  "event_ids": [
+    "windows.windows-app-sdk-runtime-270.documented"
+  ],
+  "support_id": "windows.windows-app-sdk-runtime-270.support",
+  "status": "documented"
+}

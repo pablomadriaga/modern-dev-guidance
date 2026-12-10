@@ -1,0 +1,42 @@
+{
+  "id": "android.contacts-picker",
+  "technology": "android-platform",
+  "task": "Android contact picker sessions",
+  "aliases": [
+    "contact session URI",
+    "select phone and email",
+    "seleccionar datos de un contacto",
+    "Pick a contact's phone and email with limited access"
+  ],
+  "event_ids": [
+    "android.contacts-picker.ga"
+  ],
+  "support_id": "android.picker-support",
+  "status": "documented",
+  "alternatives": [
+    {
+      "id": "system-picker",
+      "label": "System contacts picker",
+      "when": {
+        "all": [
+          {
+            "dimension": "android.compile-sdk",
+            "range": ">=37"
+          },
+          {
+            "dimension": "android.device-api",
+            "range": ">=37"
+          }
+        ]
+      }
+    },
+    {
+      "id": "legacy-picker",
+      "label": "Legacy contact selection conditions",
+      "when": {
+        "dimension": "android.device-api",
+        "range": ">=1"
+      }
+    }
+  ]
+}

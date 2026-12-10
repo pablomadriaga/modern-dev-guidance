@@ -3,6 +3,7 @@
   "technology": "git",
   "task": "Oldest entries in first-parent Git history",
   "aliases": [
+    "primeros commits más antiguos rama principal",
     "git rev-list max-count-oldest",
     "first-parent changelog bootstrap",
     "primeros commits de la rama principal",

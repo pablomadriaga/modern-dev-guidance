@@ -3,6 +3,7 @@
   "technology": "web",
   "task": "Native modal dialog light dismissal",
   "aliases": [
+    "cerrar ventana modal pulsar exterior",
     "UI",
     "cerrar diálogo al hacer clic afuera",
     "backdrop click",

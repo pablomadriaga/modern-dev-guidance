@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "web.typed-om-baseline-evidence",
+  "technology": "web",
+  "task": "Baseline evidence for CSS Typed OM",
+  "aliases": [
+    "Baseline evidence for CSS Typed OM"
+  ],
+  "event_ids": [
+    "web.typed-om-baseline-evidence.documented"
+  ],
+  "support_id": "web.typed-om-baseline-evidence.support",
+  "status": "documented"
+}

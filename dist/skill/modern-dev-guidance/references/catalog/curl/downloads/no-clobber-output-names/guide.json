@@ -1,0 +1,39 @@
+{
+  "alternatives": [
+    {
+      "id": "suffix-before",
+      "label": "Collision suffix before filename extension",
+      "when": {
+        "dimension": "curl.cli",
+        "range": ">=8.23.0"
+      }
+    },
+    {
+      "id": "suffix-after",
+      "label": "Earlier --no-clobber naming on an occupied filename",
+      "when": {
+        "dimension": "curl.cli",
+        "range": ">=7.83.0 <8.23.0"
+      }
+    }
+  ],
+  "id": "curl.no-clobber-output-names",
+  "technology": "curl",
+  "task": "Preserving existing downloads with curl --no-clobber",
+  "aliases": [
+    "descargar sin sobrescribir archivo existente sufijo nombre",
+    "curl output collision",
+    "no-clobber",
+    "download suffix"
+  ],
+  "event_ids": [
+    "curl.no-clobber-output-names.documented"
+  ],
+  "support_id": "curl.no-clobber-output-names.support",
+  "status": "documented",
+  "source_ids": [
+    "curl.no-clobber-output-names.documented.official-source",
+    "curl.release-8230",
+    "curl.no-clobber"
+  ]
+}

@@ -3,6 +3,7 @@
   "technology": "android-jetpack",
   "task": "WorkManager 2.12.0 and Android API 24",
   "aliases": [
+    "versión mínima Android tareas en segundo plano compatibilidad dispositivos",
     "work-runtime",
     "manifest merger",
     "minSdk 23",

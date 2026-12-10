@@ -1,0 +1,42 @@
+[
+  {
+    "Run": "01-37.3.10",
+    "Version": "37.3.10",
+    "Status": "booted",
+    "BootSeconds": 30.443,
+    "GuestApi": "37",
+    "Fingerprint": "Android/sdk_slim_x86_64/emu64x:17/CE2A.260420.051.A3/16571990:userdebug/test-keys",
+    "EmulatorExitCode": null,
+    "SnapshotFiles": 0
+  },
+  {
+    "Run": "02-36.5.10",
+    "Version": "36.5.10",
+    "Status": "booted",
+    "BootSeconds": 37.564,
+    "GuestApi": "37",
+    "Fingerprint": "Android/sdk_slim_x86_64/emu64x:17/CE2A.260420.051.A3/16571990:userdebug/test-keys",
+    "EmulatorExitCode": null,
+    "SnapshotFiles": 0
+  },
+  {
+    "Run": "03-36.5.10",
+    "Version": "36.5.10",
+    "Status": "booted",
+    "BootSeconds": 35.592,
+    "GuestApi": "37",
+    "Fingerprint": "Android/sdk_slim_x86_64/emu64x:17/CE2A.260420.051.A3/16571990:userdebug/test-keys",
+    "EmulatorExitCode": null,
+    "SnapshotFiles": 0
+  },
+  {
+    "Run": "04-37.3.10",
+    "Version": "37.3.10",
+    "Status": "booted",
+    "BootSeconds": 39.17,
+    "GuestApi": "37",
+    "Fingerprint": "Android/sdk_slim_x86_64/emu64x:17/CE2A.260420.051.A3/16571990:userdebug/test-keys",
+    "EmulatorExitCode": null,
+    "SnapshotFiles": 0
+  }
+]

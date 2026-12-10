@@ -3,6 +3,9 @@
   "technology": "go",
   "task": "Reverse slice traversal with slices.Backward",
   "aliases": [
+    "recorrer una lista al revés",
+    "iterar colección desde el final en orden inverso índices originales",
+    "backwards traversal reverse list",
     "reverse loop",
     "newest event first",
     "recorrer eventos del más reciente al más antiguo",

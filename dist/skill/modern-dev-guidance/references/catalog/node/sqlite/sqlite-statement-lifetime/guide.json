@@ -1,0 +1,84 @@
+{
+  "id": "node.sqlite-statement-lifetime",
+  "technology": "node",
+  "task": "StatementSync closure and disposal in Node SQLite",
+  "aliases": [
+    "node:sqlite StatementSync close",
+    "SQLite statement finalize dispose",
+    "liberar sentencias SQLite de carga inicial",
+    "Release a short-lived Node SQLite statement without closing the database"
+  ],
+  "event_ids": [
+    "node.sqlite-statement-close.26-8",
+    "node.sqlite-statement-close.24-22"
+  ],
+  "support_id": "node.support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "finalize-temporary",
+      "label": "StatementSync disposal",
+      "when": {
+        "all": [
+          {
+            "dimension": "node.sqlite-statement-lifetime",
+            "equals": "temporary"
+          },
+          {
+            "any": [
+              {
+                "dimension": "node.runtime",
+                "range": ">=24.22.0 <25.0.0"
+              },
+              {
+                "dimension": "node.runtime",
+                "range": ">=26.8.0 <27.0.0"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "preserve-reuse",
+      "label": "Repeated use of a prepared statement",
+      "when": {
+        "dimension": "node.sqlite-statement-lifetime",
+        "equals": "reused"
+      }
+    },
+    {
+      "id": "keep-connection-lifetime",
+      "label": "Branches without StatementSync disposal",
+      "when": {
+        "all": [
+          {
+            "dimension": "node.sqlite-statement-lifetime",
+            "equals": "temporary"
+          },
+          {
+            "any": [
+              {
+                "dimension": "node.runtime",
+                "range": ">=22.5.0 <23.0.0"
+              },
+              {
+                "dimension": "node.runtime",
+                "range": ">=24.0.0 <24.22.0"
+              },
+              {
+                "dimension": "node.runtime",
+                "range": ">=26.0.0 <26.8.0"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "source_ids": [
+    "node.sqlite-24223",
+    "node.sqlite-268",
+    "node.sqlite-statement-close-pr"
+  ]
+}

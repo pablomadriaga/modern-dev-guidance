@@ -100,6 +100,8 @@
           "area":{"type":["string","null"]},
           "area_title":{"type":"string"},
           "source_path":{"type":"string"},
+          "document":{"type":"string"},
+          "links":{"type":"array","items":{"type":"object","required":["label","document"],"properties":{"label":{"type":"string"},"document":{"type":"string"}}}},
           "technology":{"$ref":"#/$defs/id"},
           "task":{"type":"string"},
           "aliases":{"type":"array","items":{"type":"string"}},

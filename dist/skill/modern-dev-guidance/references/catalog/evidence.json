@@ -1,0 +1,971 @@
+[
+  {
+    "id": "web.dialog-light-dismiss.chromium",
+    "guide_id": "web.dialog-light-dismiss",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "chrome": "158.0.8127.36"
+    },
+    "fixture": "examples/web/dialog-light-dismiss/verify.mjs",
+    "command": "node examples/web/dialog-light-dismiss/verify.mjs --browser <CHROME>",
+    "result": "Browser-driven input verified inside and secondary clicks keep the dialog open, primary backdrop click and Escape dismiss it, and focus returns to the opener in the native and forced fallback paths."
+  },
+  {
+    "id": "web.dialog-light-dismiss.matrix",
+    "guide_id": "web.dialog-light-dismiss",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "targets": "Chrome 154 exact floor, Firefox, Safari, WebViews and physical touch devices"
+    },
+    "result": "The recorded observations do not cover touch scroll gestures or all browser targets."
+  },
+  {
+    "id": "go.http-origin-protection.behavior",
+    "guide_id": "go.http-origin-protection",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "amd64",
+      "go": [
+        "1.26.11",
+        "1.27.0"
+      ],
+      "module_language": "1.25.0"
+    },
+    "fixture": "examples/go/http-modernization/http_test.go",
+    "command": "go -C examples/go/http-modernization test -v -run '^TestOriginPolicy$'",
+    "result": "In both toolchains the same-origin POST reached the write handler and cross-origin POST returned 403 with no write. GET remained read-only and the client without origin metadata followed the published default."
+  },
+  {
+    "id": "go.http-origin-protection.matrix",
+    "guide_id": "go.http-origin-protection",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "targets": "Go 1.25.0 exact floor and application-specific browser and proxy policies"
+    },
+    "result": "The recorded fixture does not cover production origin, authentication, or stricter missing-header policies."
+  },
+  {
+    "id": "go.http1-short-response-reuse.behavior",
+    "guide_id": "go.http1-short-response-reuse",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "amd64",
+      "go": [
+        "1.26.11",
+        "1.27.0"
+      ],
+      "protocol": "HTTP/1.1",
+      "response_bytes": 2048
+    },
+    "fixture": "examples/go/http-modernization/http_test.go",
+    "command": "go -C examples/go/http-modernization test -v -run '^TestShortHTTP1BodyReuse$'",
+    "result": "Both toolchains reused the connection with explicit draining. Close alone reused it on Go 1.27.0 and required a new connection on 1.26.11. The next response returned all 2048 expected bytes in each case."
+  },
+  {
+    "id": "go.reverse.behavior",
+    "guide_id": "go.reverse-slice",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "amd64",
+      "go": "1.27.0",
+      "module_language": "1.23.0"
+    },
+    "fixture": "examples/go/reverse-events/verify.ps1",
+    "command": "pwsh -NoProfile -File examples/go/reverse-events/verify.ps1",
+    "result": "Baseline and rewrite preserve reverse order, original indices, empty inputs, early termination and input data. Forward iterator mutation fails the order test."
+  },
+  {
+    "id": "go.reverse.detector",
+    "guide_id": "go.reverse-slice",
+    "kind": "detector",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "amd64",
+      "go": "1.27.0"
+    },
+    "fixture": "examples/go/reverse-events/verify.ps1",
+    "command": "pwsh -NoProfile -File examples/go/reverse-events/verify.ps1",
+    "result": "The selected slicesbackward analyzer rewrites the isolated baseline and produces a range over slices.Backward."
+  },
+  {
+    "id": "go.reverse.floor",
+    "guide_id": "go.reverse-slice",
+    "kind": "compile",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "amd64",
+      "go": "1.27.0",
+      "module_language": "1.22.0"
+    },
+    "fixture": "examples/go/reverse-events/verify.ps1",
+    "command": "pwsh -NoProfile -File examples/go/reverse-events/verify.ps1",
+    "result": "The modern variant fails compilation with the expected language floor diagnostic. The compiler itself is 1.27.0."
+  },
+  {
+    "id": "node.blob.behavior",
+    "guide_id": "node.blob-stream-as-text",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "node": [
+        "24.19.0",
+        "24.22.3"
+      ]
+    },
+    "fixture": "examples/node/blob-text-stream.test.mjs",
+    "command": "node --test examples/node/blob-text-stream.test.mjs",
+    "result": "Three tests passed on each binary. Native and compatible paths preserved split UTF-8, replacement characters and streamed text."
+  },
+  {
+    "id": "node.blob.matrix",
+    "guide_id": "node.blob-stream-as-text",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "node": [
+        "22.x",
+        "24.18.x",
+        "26.x"
+      ]
+    },
+    "result": "Runtime observations cover two Node 24 builds; the Node 26 implementation and its branch boundary were outside the snapshot."
+  },
+  {
+    "id": "powershell.autosize.behavior",
+    "guide_id": "powershell.autosize-default-tables",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "powershell": [
+        "7.6.9",
+        "7.6.10"
+      ],
+      "edition": "Core"
+    },
+    "fixture": "examples/powershell/verify-implicit-table.ps1",
+    "command": "pwsh -NoProfile -File examples/powershell/verify-implicit-table.ps1",
+    "result": "The opted-in implicit process table matches explicit autosizing. Explicit selected columns and unformatted process objects are preserved."
+  },
+  {
+    "id": "powershell.autosize.stable-77",
+    "guide_id": "powershell.autosize-default-tables",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "powershell": "7.7.0",
+      "edition": "Core"
+    },
+    "fixture": "examples/powershell/verify-implicit-table.ps1",
+    "command": "pwsh -NoProfile -File examples/powershell/verify-implicit-table.ps1",
+    "result": "On the stable Windows x64 release, opting in changed the implicit process table header to match explicit autosizing. Explicit Id and ProcessName columns and the raw process object with its original ID were preserved."
+  },
+  {
+    "id": "powershell.autosize.legacy",
+    "guide_id": "powershell.autosize-default-tables",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "powershell": "5.1.26100.9818",
+      "edition": "Desktop"
+    },
+    "fixture": "examples/powershell/verify-implicit-table.ps1",
+    "command": "powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File examples/powershell/verify-implicit-table.ps1",
+    "result": "The setting is absent and the explicit formatting fallback works."
+  },
+  {
+    "id": "powershell.autosize.matrix",
+    "guide_id": "powershell.autosize-default-tables",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "powershell": [
+        "7.6.6",
+        "7.6.7"
+      ],
+      "scenario": "Boundaries and latency of long streams"
+    },
+    "result": "The observation covers finite process views. Other version boundaries and first-row latency were outside the snapshot."
+  },
+  {
+    "id": "android.workmanager-min-sdk.merge",
+    "guide_id": "android.workmanager-min-sdk",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "gradle": "9.6.0",
+      "agp": "9.5.3",
+      "compile_sdk": "37.0",
+      "workmanager": [
+        "2.11.2",
+        "2.12.0"
+      ],
+      "app_min_sdk": [
+        23,
+        24
+      ],
+      "scope": "manifest merger"
+    },
+    "fixture": "examples/android/workmanager-min-sdk/verify.ps1",
+    "command": "pwsh -NoProfile -File examples/android/workmanager-min-sdk/verify.ps1",
+    "result": "The existing app copy and standalone fixture accepted 2.11.2 at minSdk 23, reported a minSdk 24 error for 2.12.0 at minSdk 23, and accepted 2.12.0 at minSdk 24. The accepted manifests contain the expected minimum and WorkManager service."
+  },
+  {
+    "id": "android.workmanager-min-sdk.device",
+    "guide_id": "android.workmanager-min-sdk",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "device_api": [
+        23,
+        24
+      ],
+      "scope": "workers and upgrade paths"
+    },
+    "result": "Device behavior for enqueue, constraints, retry, and scheduled work across an update was outside the manifest-merger observation."
+  },
+  {
+    "id": "android.compose-flexbox.reflow",
+    "guide_id": "android.compose-flexbox",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "gradle": "9.6.0",
+      "agp": "9.5.3",
+      "kotlin": "2.2.10",
+      "compile_sdk": "37.1",
+      "foundation_layout": "1.13.0",
+      "compose_bom": "2026.11.01",
+      "robolectric": "4.18.1",
+      "simulated_api": 37,
+      "tested_width_dp": [
+        200,
+        340
+      ]
+    },
+    "fixture": "examples/android/flexbox-layout/src/test/java/dev/moderndev/flexlayout/CounterCardsTest.kt",
+    "command": "gradle -p examples/android/flexbox-layout :testDebugUnitTest",
+    "result": "In the existing app's counter component, the cards stacked at 200dp and reflowed onto one row at 340dp. The labels and both values remained visible after resizing."
+  },
+  {
+    "id": "android.compose-flexbox.line-item-cap",
+    "guide_id": "android.compose-flexbox",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-28",
+    "environment": {
+      "app": "the Android lab app local copy and portable fixture",
+      "os": "Windows",
+      "jdk": "21",
+      "gradle": "9.6.0",
+      "agp": "9.5.3",
+      "kotlin": "2.2.10",
+      "compile_sdk": "37.1",
+      "foundation_layout": "1.13.0",
+      "compose_bom": "2026.11.01",
+      "robolectric": "4.18.1",
+      "simulated_api": 37,
+      "tested_width_dp": [
+        200,
+        340
+      ],
+      "cap": 1
+    },
+    "fixture": "examples/android/flexbox-layout/src/test/java/dev/moderndev/flexlayout/CounterCardsTest.kt",
+    "command": "gradle -p examples/android/flexbox-layout :testDebugUnitTest --tests '*CounterCardsTest.lineCapWrapsCountersEvenWhenTheyFit'",
+    "result": "In the Android lab app on simulated API 37, both counters shared a line at 340dp without a cap. A cap of 1 put the second counter on the next line at 340dp and 200dp, keeping both labels, values and order. Omitting the API call failed the wide-width assertion.",
+    "review": {
+      "candidate_key": "android/flexbox-line-item-cap/1.13.0/e0b68ceb62d72e56f758901603279d772b295a9852089072192f253d2424d96e",
+      "candidate_label": "Limit items per FlexBox line with maxItemsInEachLine",
+      "pattern": "A wrapped FlexBox that splits items into rows manually to cap the item count.",
+      "event_id": "android.compose.flexbox-line-item-cap",
+      "source_id": "android.compose-november-2026",
+      "source_anchor": "stable-flexbox-and-grid",
+      "capture_id": "android-indices-2026-11-27-indices",
+      "captured_on": "2026-11-27",
+      "found_on": "2026-11-28",
+      "source_sha256": "da3e4b52e7d3da1461e4103e98d90f4c7f0a10d70986890009251feaa01df013",
+      "match_sha256": "e0b68ceb62d72e56f758901603279d772b295a9852089072192f253d2424d96e"
+    }
+  },
+  {
+    "id": "android.compose-flexbox.sdk-floor",
+    "guide_id": "android.compose-flexbox",
+    "kind": "compile",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "agp": "9.5.3",
+      "gradle": "9.6.0",
+      "compile_sdk": [
+        "37.0",
+        "37.1"
+      ],
+      "foundation_layout": "1.13.0"
+    },
+    "fixture": "examples/android/flexbox-layout/build.gradle",
+    "command": "gradle -p examples/android/flexbox-layout -PsdkMinor=0 :checkDebugAarMetadata",
+    "result": "Build metadata rejected SDK 37.0 with the November Compose BOM and named 37.1 as the floor. SDK 37.1 built the app and ran the layout test."
+  },
+  {
+    "id": "android.compose-flexbox.device",
+    "guide_id": "android.compose-flexbox",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "scope": "physical devices, keyboard focus and TalkBack"
+    },
+    "result": "The observed layout measurements do not cover split-screen resizing, font scaling, keyboard focus, TalkBack, or the app minimum device API."
+  },
+  {
+    "id": "android.picker.compile",
+    "guide_id": "android.contacts-picker",
+    "kind": "compile",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "javac": "21.0.10",
+      "java_release": 17,
+      "sdk_jars": [
+        "37.0",
+        "36.1"
+      ]
+    },
+    "fixture": "examples/android/verify.mjs",
+    "command": "node examples/android/verify.mjs --sdk-root <SDK> --javac <JAVAC>",
+    "result": "The guarded variant compiles with SDK 37.0. The legacy-only variant compiles with 36.1, which rejects the modern contract with the expected unresolved class."
+  },
+  {
+    "id": "android.picker.device",
+    "guide_id": "android.contacts-picker",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "device_api": [
+        36,
+        37
+      ],
+      "target_sdk": [
+        36,
+        37
+      ]
+    },
+    "result": "Device selection, cancellation and fallback were outside the snapshot because the installed emulator lacked host acceleration."
+  },
+  {
+    "id": "web.autosize.chromium",
+    "guide_id": "web.autosize-textarea",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "chrome": "158.0.8127.36"
+    },
+    "fixture": "examples/web/verify.mjs",
+    "command": "node examples/web/verify.mjs --browser <CHROMIUM>",
+    "result": "CSS is applied. Height moves 48 → 90 → 112 → 48 px with a 320 px width, scroll at cap and intact form data. Removing the declaration preserves form data and fails autosizing."
+  },
+  {
+    "id": "web.autosize.firefox",
+    "guide_id": "web.autosize-textarea",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "firefox": [
+        "151",
+        "152"
+      ]
+    },
+    "result": "The catalog snapshot has no runtime observation at the Firefox availability boundary or on an earlier Firefox build."
+  },
+  {
+    "id": "sqlite.nullability.node",
+    "guide_id": "sqlite.alter-not-null",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "node": "24.19.0",
+      "sqlite": "3.53.3"
+    },
+    "fixture": "examples/sqlite/alter-not-null.test.mjs",
+    "command": "node --test examples/sqlite/alter-not-null.test.mjs",
+    "result": "An existing NULL causes the ALTER to fail without changing data or nullability. After backfill, valid writes and the existing index survive, new NULLs are rejected, and integrity_check succeeds."
+  },
+  {
+    "id": "sqlite.nullability.rebuild",
+    "guide_id": "sqlite.alter-not-null",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "sqlite": "<3.53.0"
+    },
+    "result": "An app-specific table rebuild, including indexes, triggers, and dependencies, was outside the recorded observation."
+  },
+  {
+    "id": "sqlite.foreign-keys.python",
+    "guide_id": "sqlite.enforce-foreign-keys",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "python": "3.12.10",
+      "sqlite": "3.49.1"
+    },
+    "fixture": "examples/sqlite/verify-foreign-keys.py",
+    "command": "python -B examples/sqlite/verify-foreign-keys.py",
+    "result": "Two connections preserve existing valid rows. The connection with enforcement disabled admits an orphan and foreign_key_check detects it. The enabled connection rejects it."
+  },
+  {
+    "id": "powershell.json-timestamps.round-trip",
+    "guide_id": "powershell.preserve-json-timestamps",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "powershell": "7.6.9"
+    },
+    "fixture": "examples/powershell/verify-json-timestamps.ps1",
+    "command": "pwsh -NoProfile -File examples/powershell/verify-json-timestamps.ps1",
+    "result": "Default parsing converts the offset timestamp to a typed value. DateKind String preserves the full timestamp, date-only value and regular string through a JSON round trip."
+  },
+  {
+    "id": "python.asyncio-timeout.windows",
+    "guide_id": "python.asyncio-timeout-scope",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "python": "3.12.10"
+    },
+    "fixture": "examples/python/verify-asyncio-timeout.py",
+    "command": "python -B examples/python/verify-asyncio-timeout.py",
+    "result": "A two-phase operation succeeds. A shared deadline expires in the second phase and runs cleanup. External cancellation propagates and also runs cleanup."
+  },
+  {
+    "id": "go.typed-atomics.behavior",
+    "guide_id": "go.typed-atomics",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "amd64",
+      "go": "1.27.0",
+      "module_language": "1.19"
+    },
+    "fixture": "examples/go/typed-atomics/counter_test.go",
+    "command": "go -C examples/go/typed-atomics test -p=1 -count=1 ./...",
+    "result": "The legacy and typed counters both started at zero and reached the same expected total after eight goroutines performed 1,000 increments each."
+  },
+  {
+    "id": "go.typed-atomics.detector",
+    "guide_id": "go.typed-atomics",
+    "kind": "detector",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "amd64",
+      "go": "1.27.0",
+      "module_language": "1.19"
+    },
+    "fixture": "examples/go/typed-atomics/counter.go",
+    "command": "go -C examples/go/typed-atomics fix -p=1 -diff -atomictypes ./...",
+    "result": "The diff changed the private primitive field and its AddUint64/LoadUint64 calls to the typed Uint64 field and methods. The expected diff status was 1."
+  },
+  {
+    "id": "go.typed-atomics.minimum",
+    "guide_id": "go.typed-atomics",
+    "kind": "compile",
+    "status": "pending",
+    "environment": {
+      "go": "1.19.x",
+      "arch": [
+        "amd64",
+        "386"
+      ]
+    },
+    "result": "The current toolchain used a Go 1.19 module declaration. A native Go 1.19 toolchain and a 32-bit run were outside this snapshot."
+  },
+  {
+    "id": "git.first-parent-oldest.behavior",
+    "guide_id": "git.first-parent-oldest",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "git": "2.55.0.windows.3",
+      "node": "24.19.0"
+    },
+    "fixture": "examples/git/first-parent-oldest/verify.mjs",
+    "command": "node examples/git/first-parent-oldest/verify.mjs",
+    "result": "The native path and caller-side fallback selected the same earliest three first-parent commits, excluded the side branch, and matched when the limit exceeded the history. The ordinary max-count selected different IDs."
+  },
+  {
+    "id": "git.first-parent-oldest.compatibility",
+    "guide_id": "git.first-parent-oldest",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "git": "<2.55.0 and other packaged distributions"
+    },
+    "result": "The fallback was exercised on the installed Windows 2.55 client. A separate old-client run remains pending."
+  },
+  {
+    "id": "ci.same-repo-actions.hosted",
+    "guide_id": "ci.same-repo-actions",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "ci": "github.com",
+      "runner": ">=2.336.0"
+    },
+    "result": "The snapshot includes the documented reference rules. Hosted workflow resolution and checkout behavior were outside the recorded evidence."
+  },
+  {
+    "id": "express.named-route-wildcards.matrix",
+    "guide_id": "express.named-route-wildcards",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "express": [
+        "4.x",
+        "5.x"
+      ],
+      "node": "Currently supported branch common to the declared deployment targets"
+    },
+    "result": "No Express runtime result was recorded in this snapshot."
+  },
+  {
+    "id": "fastify.full-route-schemas.matrix",
+    "guide_id": "fastify.full-route-schemas",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "fastify": [
+        "4.x",
+        "5.x"
+      ],
+      "node": "Version common to both baselines for the migration probe",
+      "schema_compiler": "Default"
+    },
+    "result": "No Fastify runtime result was recorded in this snapshot."
+  },
+  {
+    "id": "node.http-signal.behavior",
+    "guide_id": "node.http-request-cancellation",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "node": [
+        "24.19.0",
+        "24.22.3"
+      ]
+    },
+    "fixture": "examples/node/http-request-cancellation/verify.mjs",
+    "command": "node --test examples/node/http-request-cancellation/verify.mjs",
+    "result": "Two loopback HTTP tests passed per runtime. Node 24.19.0's raw signal aborted on normal completion while the fallback kept the lookup alive. Node 24.22.3's native signal preserved the lookup. Both selected paths cancelled downstream asynchronous work after the client disconnected."
+  },
+  {
+    "id": "node.http-signal.boundary-24-20",
+    "guide_id": "node.http-request-cancellation",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "node": [
+        "24.19.0",
+        "24.20.0"
+      ]
+    },
+    "fixture": "examples/node/http-request-cancellation/verify.mjs",
+    "command": "node --test examples/node/http-request-cancellation/verify.mjs",
+    "result": "Both tests passed on each exact version. On 24.20.0 the native signal remained active after normal request-body completion and the handler returned HTTP 200 with the original JSON. A disconnect after the complete body caused downstream work to reject with AbortError. On 24.19.0 the raw signal aborted early and the response-based fallback preserved normal completion and disconnect cancellation."
+  },
+  {
+    "id": "node.http-signal.matrix",
+    "guide_id": "node.http-request-cancellation",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "node": [
+        "22.x",
+        "24.16.0",
+        "26.1.0",
+        "26.7.0"
+      ]
+    },
+    "result": "The snapshot does not include the Node 22 lifecycle bridge, Node 24.16.0, or the introduction and correction builds on Node 26."
+  },
+  {
+    "id": "node.sqlite-statement-lifetime.behavior",
+    "guide_id": "node.sqlite-statement-lifetime",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "node": [
+        "24.19.0",
+        "24.22.3"
+      ]
+    },
+    "fixture": "examples/node/sqlite-statement-lifetime/verify.mjs",
+    "command": "node --test examples/node/sqlite-statement-lifetime/verify.mjs",
+    "result": "Node 24.19.0 exposed no statement finalizers. Node 24.22.3 finalized the seed statement, rejected re-use and double close, and allowed disposal after finalization. Both preserved the seeded rows and serving connection."
+  },
+  {
+    "id": "node.sqlite-statement-lifetime.matrix",
+    "guide_id": "node.sqlite-statement-lifetime",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "node": [
+        "24.22.0",
+        "26.8.0"
+      ]
+    },
+    "result": "The observation excludes the exact introduction patches and application-specific scope disposal."
+  },
+  {
+    "id": "node.temporal-calendar-dates.fallback",
+    "guide_id": "node.temporal-calendar-dates",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-27",
+    "environment": {
+      "os": "Windows",
+      "arch": "x64",
+      "node": [
+        "24.19.0",
+        "24.22.3"
+      ]
+    },
+    "fixture": "examples/node/temporal-calendar-dates/verify.mjs",
+    "command": "node --test examples/node/temporal-calendar-dates/verify.mjs",
+    "result": "The UTC fallback produced the expected leap, month, year and DST-transition dates and rejected invalid and out-of-contract inputs. The native path was skipped on these Node 24 runtimes."
+  },
+  {
+    "id": "node.temporal-calendar-dates.native",
+    "guide_id": "node.temporal-calendar-dates",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "node": [
+        "26.0.0",
+        "26.x LTS"
+      ],
+      "flags": "default"
+    },
+    "result": "Unflagged Node 26 and cross-time-zone runtime behavior were outside the snapshot."
+  },
+  {
+    "id": "java.close-owned-resources.behavior",
+    "guide_id": "java.close-owned-resources",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "scope": "No runtime observation in the catalog snapshot"
+    },
+    "result": "The scope of the historical runtime observation is recorded separately. It does not generalize to project-specific resource ownership or errors."
+  },
+  {
+    "id": "kotlin.make-public-api-explicit.behavior",
+    "guide_id": "kotlin.make-public-api-explicit",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "scope": "No runtime observation in the catalog snapshot"
+    },
+    "result": "The guide records official compiler behavior. The snapshot has no project-specific binary compatibility observation."
+  },
+  {
+    "id": "gradle.select-jdk-toolchains.behavior",
+    "guide_id": "gradle.select-jdk-toolchains",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "scope": "No runtime observation in the catalog snapshot"
+    },
+    "result": "The guide records documented toolchain behavior. The snapshot has no project-specific runtime observation."
+  },
+  {
+    "id": "android-build.align-agp-sdk-gradle.behavior",
+    "guide_id": "android-build.align-agp-sdk-gradle",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "scope": "No runtime observation in the catalog snapshot"
+    },
+    "result": "The guide records the published build compatibility matrix. Shipping build variants and device behavior were outside the snapshot."
+  },
+  {
+    "id": "acp.resume-retained-session.behavior",
+    "guide_id": "acp.resume-retained-session",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "scope": "No runtime observation in the catalog snapshot"
+    },
+    "result": "The guide records the published ACP lifecycle. Interoperability across agents and transcripts was outside the snapshot."
+  },
+  {
+    "id": "mcp.negotiate-protocol-era.behavior",
+    "guide_id": "mcp.negotiate-protocol-era",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "scope": "No runtime observation in the catalog snapshot"
+    },
+    "result": "The guide records the protocol documentation. Interoperability across peers and transports was outside the snapshot."
+  },
+  {
+    "id": "windows.per-monitor-dpi.behavior",
+    "guide_id": "windows.per-monitor-dpi",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "scope": "No runtime observation in the catalog snapshot"
+    },
+    "result": "The guide records published API behavior and floors. Runtime display transitions and app layout were outside the snapshot."
+  },
+  {
+    "id": "build-release.shared-build-test-presets.behavior",
+    "guide_id": "build-release.shared-build-test-presets",
+    "kind": "behavior",
+    "status": "passed",
+    "environment": {
+      "os": "Windows",
+      "cmake": "4.3.2",
+      "generator": "Ninja",
+      "preset_schema": 2
+    },
+    "result": "The explicit CLI and the schema 2 configure, build and test presets each passed CTest and produced the same file bytes.",
+    "observed_on": "2026-11-29",
+    "fixture": "examples/build-release/shared-build-test-presets/verify.mjs",
+    "command": "node examples/build-release/shared-build-test-presets/verify.mjs"
+  },
+  {
+    "id": "android.adapt-large-screen-orientation.avd",
+    "guide_id": "android.adapt-large-screen-orientation",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-11-30",
+    "environment": {
+      "device": "Android 17 / API 37 AOSP ATD (WHPX)",
+      "target_sdk": [
+        36,
+        37
+      ],
+      "smallest_width_dp": [
+        320,
+        800
+      ]
+    },
+    "fixture": "examples/android/adaptive-layouts/verify.mjs",
+    "command": "node examples/android/adaptive-layouts/verify.mjs",
+    "result": "Archived emulator run: at sw800 the target 36 locked activity stayed 800 × 1280 dp, while the same lock on target 37 became 1280 × 800 dp. At sw320 both locked builds stayed portrait. The command replays captured measurements and does not start an emulator.",
+    "review": {
+      "candidate_key": "android/large-screen-resizing/37/81bd68797ff8c2930284e101b13f745a2e774b96fce91e6326d882ea2581f0bf",
+      "candidate_label": "Adapt orientation-locked activities for large screens",
+      "pattern": "Activities that lock orientation or opt out of resizing on large displays.",
+      "event_id": "android.large-screen-orientation.target-37",
+      "source_id": "android.target-37",
+      "source_anchor": "large-screen-ignore-constraints",
+      "capture_id": "android-indices-2026-11-27-indices",
+      "captured_on": "2026-11-27",
+      "found_on": "2026-11-27",
+      "source_sha256": "e1ae73bef93207caf3fe6df7f674b73dc3033a84290ea96b2afa5f8f97a9bac6",
+      "match_sha256": "81bd68797ff8c2930284e101b13f745a2e774b96fce91e6326d882ea2581f0bf"
+    }
+  },
+  {
+    "id": "android.adapt-large-screen-orientation.device",
+    "guide_id": "android.adapt-large-screen-orientation",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "device": "Real Android phone and large-screen or foldable device"
+    },
+    "result": "The exact 600 dp threshold, two-app split screen, restoration with nontrivial state and accessibility remain open."
+  },
+  {
+    "id": "go.waitgroup-go.behavior",
+    "fixture": "examples/go/waitgroup-go/waitgroup_test.go",
+    "command": "go -C examples/go/waitgroup-go test -json -count=1 -timeout=15s .",
+    "observed_on": "2026-11-30",
+    "environment": {
+      "go": "Toolchain with WaitGroup.Go (both tests executed)",
+      "goVersion": "go1.27.0"
+    },
+    "result": "Both the explicit Add/Done and WaitGroup.Go implementations completed all registered worker tasks and exposed their results after Wait.",
+    "guide_id": "go.waitgroup-go",
+    "kind": "behavior",
+    "status": "passed",
+    "review": {
+      "candidate_key": "release/go.1-27-0/waitgroup-modernizer/1.27.0/e5e5a3d801840ccfd4dba2952d6922ed27c72335f0355c9147ce3f563c616958",
+      "candidate_label": "Launch and wait for goroutines with WaitGroup.Go",
+      "pattern": "A positive WaitGroup.Add precedes launching a goroutine that defers exactly one matching Done. The caller waits for the same group.",
+      "event_id": "go.waitgroup-go.detector",
+      "source_id": "go.release-127",
+      "source_anchor": "",
+      "capture_id": "descubrimiento-2026-11-27-notes",
+      "captured_on": "2026-11-27",
+      "found_on": "2026-11-27",
+      "source_sha256": "a4c56ba584ac26614537ac40bf07aa638314decdacf32ea96acb60dbfe57393e",
+      "match_sha256": "e5e5a3d801840ccfd4dba2952d6922ed27c72335f0355c9147ce3f563c616958"
+    }
+  },
+  {
+    "id": "android-build.emulator-cold-boot.release-note",
+    "guide_id": "android-build.emulator-cold-boot",
+    "kind": "source",
+    "status": "passed",
+    "observed_on": "2026-12-01",
+    "environment": {
+      "android.emulator": "37.3.10",
+      "channel": "stable"
+    },
+    "result": "Google documents specific fixes for headless cold boot on Windows with hybrid Intel CPUs and for Quick Boot migration from 37.2 to 37.3 and texture restoration on Windows at API 37.1.",
+    "review": {
+      "candidate_key": "android-build/watch/android.emulator-releases/section%3A37-3-10/37.3.10/b545e021b7885a8a1eb400a792cf6eef44b6146bb9ffcfc1bb5905b490271618",
+      "candidate_label": "37.3.10 Stable (Nov 19, 2026)",
+      "event_id": "android.emulator-37-3-10.boot-snapshot-fixes",
+      "source_id": "android.emulator-releases",
+      "source_anchor": "37-3-10",
+      "capture_id": "maintenance-2026-12-01-a346402da2b9a7dd",
+      "captured_on": "2026-12-01",
+      "found_on": "2026-12-01",
+      "source_sha256": "a720a6748955ebf54466b37ea423c4683c7297d26f7af4339d680334a10ed018",
+      "match_sha256": "b545e021b7885a8a1eb400a792cf6eef44b6146bb9ffcfc1bb5905b490271618"
+    }
+  },
+  {
+    "id": "android-build.emulator-cold-boot.benchmark",
+    "guide_id": "android-build.emulator-cold-boot",
+    "kind": "behavior",
+    "status": "passed",
+    "observed_on": "2026-12-01",
+    "environment": {
+      "os": "Windows x64",
+      "acceleration": "WHPX",
+      "mode": "headless",
+      "guest": "AOSP ATD x86_64, Android 17 / API 37",
+      "guest_ram_mib": 4096,
+      "guest_vcpus": 2,
+      "emulator_versions": [
+        "36.5.10",
+        "37.3.10"
+      ]
+    },
+    "fixture": "examples/android/emulator-cold-boot/verify.mjs",
+    "command": "node examples/android/emulator-cold-boot/verify.mjs",
+    "result": "Two cold boots per version on the same host and system image reached sys.boot_completed=1. Mean times were 36.578 s (36.5.10) and 34.807 s (37.3.10). The new release had the fastest and slowest measurements. All accepted runs recorded zero snapshot files. The command replays the captured observations offline."
+  },
+  {
+    "id": "android-build.emulator-cold-boot.restore-and-host-specific",
+    "guide_id": "android-build.emulator-cold-boot",
+    "kind": "behavior",
+    "status": "pending",
+    "environment": {
+      "os": "Windows",
+      "checks": [
+        "Intel hybrid headless latency regression",
+        "37.2 snapshot on 37.3",
+        "API 37.1 texture restore"
+      ]
+    },
+    "result": "The release-specific regressions and the Android Studio snapshot settings were not exercised by the cold-boot benchmark."
+  },
+  {"id":"curl.no-clobber-output-names.documented.source","observed_on":"2026-12-01","guide_id":"curl.no-clobber-output-names","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 8.23.0.","review":{"candidate_key":"curl/watch/curl.official-changes/curl%3A8.23.0/8.23.0/7839a40e34a41b3df5c14a25d425fb76aca6161cb1aae23e4d02a30b7e15e334","candidate_label":"curl 8.23.0","event_id":"curl.no-clobber-output-names.documented","source_id":"curl.no-clobber-output-names.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-8b83b03eb7e2771b","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"7114062135a7eb9f3194a9c512d508016a8f1fbbfdaab00f1643de2107a3ba4a","match_sha256":"7839a40e34a41b3df5c14a25d425fb76aca6161cb1aae23e4d02a30b7e15e334"}},
+  {"id":"javascript.deferred-module-evaluation.documented.source","observed_on":"2026-12-01","guide_id":"javascript.deferred-module-evaluation","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 8.1.1.","review":{"candidate_key":"javascript/watch/javascript.browser-compat-data/release%3A386429544/8.1.1/48188d1b883bc1211d0a0a75ccdaa2b9c2a3c58c4d782529d6fd514a641ca7e8","candidate_label":"v8.1.1","event_id":"javascript.deferred-module-evaluation.documented","source_id":"javascript.deferred-module-evaluation.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-8b83b03eb7e2771b","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"c2207b66f9f6400a0b488993c5b44a6956f9fe6a3a982fac95f2341e30417202","match_sha256":"48188d1b883bc1211d0a0a75ccdaa2b9c2a3c58c4d782529d6fd514a641ca7e8"}},
+  {"id":"json-ld.local-context-loading.documented.source","observed_on":"2026-12-01","guide_id":"json-ld.local-context-loading","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 3.3.0.","review":{"candidate_key":"json-ld/watch/json-ld.pyld-releases/release%3A381034984/3.3.0/8b94f38f6160e74b6ce218250f2345811e50391b1afde7a0c590fefdb04040e8","candidate_label":"v3.3.0","event_id":"json-ld.local-context-loading.documented","source_id":"json-ld.local-context-loading.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-8b83b03eb7e2771b","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb","match_sha256":"8b94f38f6160e74b6ce218250f2345811e50391b1afde7a0c590fefdb04040e8"}},
+  {"id":"json-schema.validate-tuple-by-dialect.documented.source","observed_on":"2026-12-01","guide_id":"json-schema.validate-tuple-by-dialect","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 04.","review":{"candidate_key":"json-schema/watch/json-schema.ietf-revisions/ietf%3Adraft-ietf-jsonschema-json-schema-04/04/0d8853a4199d6b7ed0d306885b728ae8b8759f3d517a36c4fc4dd3926b177816","candidate_label":"draft-ietf-jsonschema-json-schema-04","event_id":"json-schema.validate-tuple-by-dialect.documented","source_id":"json-schema.validate-tuple-by-dialect.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-8b83b03eb7e2771b","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"4e4e7f26d8a7221824c0170bd8b8cb5edeffd5606fbe1e26b3046cc6fa29a1c4","match_sha256":"0d8853a4199d6b7ed0d306885b728ae8b8759f3d517a36c4fc4dd3926b177816"}},
+  {"id":"jsonpath.rfc9535-python-runtimes.documented.source","observed_on":"2026-12-01","guide_id":"jsonpath.rfc9535-python-runtimes","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 2.1.0.","review":{"candidate_key":"jsonpath/watch/jsonpath.rfc9535-implementation/release%3A454287801/2.1.0/03d1352dec8a784cd6d3594142d5f8dd9fabf38abced491103cd00830acfd4fe","candidate_label":"Version 2.1.0","event_id":"jsonpath.rfc9535-python-runtimes.documented","source_id":"jsonpath.rfc9535-python-runtimes.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-8b83b03eb7e2771b","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"e9bc01d8b1dfc46a1d69a7457543dcd2679198a31089b6b89f13ea298c2830ac","match_sha256":"03d1352dec8a784cd6d3594142d5f8dd9fabf38abced491103cd00830acfd4fe"}},
+  {"id":"markdown.reference-definition-tokens.documented.source","observed_on":"2026-12-01","guide_id":"markdown.reference-definition-tokens","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 15.0.0.","review":{"candidate_key":"markdown/watch/markdown.markdown-it/changelog%3A15.0.0%3AAdded%3A237ba1922185b912fbaa5150/15.0.0/fa78c801f54c6df68fc535e555e6992df1c9618dec4dbb523770885956fdab15","candidate_label":"15.0.0 · Added","event_id":"markdown.reference-definition-tokens.documented","source_id":"markdown.reference-definition-tokens.documented.official-source","source_anchor":"L54","capture_id":"maintenance-2026-12-01-8b83b03eb7e2771b","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"015dd1d85af19892fa0440d6a8d51d903b118d50294a91d12e066c448e3f817f","match_sha256":"fa78c801f54c6df68fc535e555e6992df1c9618dec4dbb523770885956fdab15"}},
+  {"id":"r.rhyper-large-populations.documented.source","observed_on":"2026-12-01","guide_id":"r.rhyper-large-populations","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 4.6.2.","review":{"candidate_key":"r/watch/r.official-releases/r%3A4.6.2/4.6.2/1b82804b5ab2534b3c533e4cdb396122e5eb21c96e2a6a8f21b4bc4ba57f8ec1","candidate_label":"R 4.6.2","event_id":"r.rhyper-large-populations.documented","source_id":"r.rhyper-large-populations.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-8b83b03eb7e2771b","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"2fed6f685db31c92855ac422d1d7292d8beba6d5cb681aa2c3b1830bcd8e787a","match_sha256":"1b82804b5ab2534b3c533e4cdb396122e5eb21c96e2a6a8f21b4bc4ba57f8ec1"}},
+  {"id":"sqlite.runtime-version.upstream-3541.source","observed_on":"2026-12-02","guide_id":"sqlite.runtime-version","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 3.54.1.","review":{"candidate_key":"release/sqlite.3-54-1/runtime-release-comparison/3.54.1/1762e95907a1043584bc086ebbba60c42731bc2525707a54e4c8a7514a91debe","candidate_label":"other problems in 3.54.0 · check-in timeline","event_id":"sqlite.runtime-version.upstream-3541","source_id":"sqlite.runtime-version.upstream-3541.official-source","source_anchor":"","capture_id":"descubrimiento-2026-11-27-notes","captured_on":"2026-11-27","found_on":"2026-11-27","source_sha256":"69bf98f8cb8730c88b01414cdc4436fb3c65443dae405957b40efab9976f1e12","match_sha256":"1762e95907a1043584bc086ebbba60c42731bc2525707a54e4c8a7514a91debe"}},
+  {"id":"acp.boolean-config-types.documented.source","observed_on":"2026-12-07","guide_id":"acp.boolean-config-types","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 1.22.0.","review":{"candidate_key":"documentation/acp.boolean-config-types/1.22.0/72d406ee2dfc56e9dad37813fd32a9405c9f89aef091c1fadd20198c5d18dd42","candidate_label":"Boolean config payloads in the ACP schema","event_id":"acp.boolean-config-types.documented","source_id":"acp.boolean-config-types.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"b519c9b32c7631c0ab293de7d301d3b099ad104637572c7a71bfb23cc90c2c85","match_sha256":"72d406ee2dfc56e9dad37813fd32a9405c9f89aef091c1fadd20198c5d18dd42"}},
+  {"id":"android-build.opengl-es-host-memory.documented.source","observed_on":"2026-12-07","guide_id":"android-build.opengl-es-host-memory","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 37.2.13.","review":{"candidate_key":"documentation/android-build.opengl-es-host-memory/37.2.13/08444c89498f3ebf4e75d131cff6681c42c696d90104c9d9918743c72a9a6afc","candidate_label":"Host graphics memory in Android Emulator","event_id":"android-build.opengl-es-host-memory.documented","source_id":"android.emulator-releases","source_anchor":"37-2-13","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"3623eba95dfbf9d1e1f498db55df84c9f36af1f6186da1182805cee5fdbe012c","match_sha256":"08444c89498f3ebf4e75d131cff6681c42c696d90104c9d9918743c72a9a6afc"}},
+  {"id":"android-jetpack.stable-artifact-set.documented.source","observed_on":"2026-12-07","guide_id":"android-jetpack.stable-artifact-set","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 1.0.0.","review":{"candidate_key":"documentation/android-jetpack.stable-artifact-set/1.0.0/b512f1d1e0008be150721614af57b556eaa06d08c9f392afb5ff1a7a0cdd2386","candidate_label":"Stable AppFunctions artifacts in Jetpack","event_id":"android-jetpack.stable-artifact-set.documented","source_id":"android-jetpack.stable-artifact-set.documented.official-source","source_anchor":"1.0.0","capture_id":"maintenance-2026-12-07-f9ecd322daf15cb3","captured_on":"2026-12-07","found_on":"2026-12-07","source_sha256":"48aeda7741a5c6d7449c440b90edb5b920ad22705e6352aacb79ef7d369c5ee7","match_sha256":"b512f1d1e0008be150721614af57b556eaa06d08c9f392afb5ff1a7a0cdd2386"}},
+  {"id":"android-platform.cross-profile-loopback.documented.source","observed_on":"2026-12-07","guide_id":"android-platform.cross-profile-loopback","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 17.","review":{"candidate_key":"documentation/android-platform.cross-profile-loopback/17/17de72eeea1ba9cecddf9b167c2608c97578f28460592d8a22fdd71d47bcb618","candidate_label":"Loopback across Android profiles","event_id":"android-platform.cross-profile-loopback.documented","source_id":"android.release-notes","source_anchor":"block-cross-profile-loopback","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"3a3b3849fa805e869b1322d9547144c682cf9c11a3b0bb6550d92f93252eaa52","match_sha256":"17de72eeea1ba9cecddf9b167c2608c97578f28460592d8a22fdd71d47bcb618"}},
+  {"id":"build-release.goreleaser-zstd-settings.documented.source","observed_on":"2026-12-07","guide_id":"build-release.goreleaser-zstd-settings","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 2.19.0.","review":{"candidate_key":"documentation/build-release.goreleaser-zstd-settings/2.19.0/b7baaa191a840d6b8bccd2363795988c8ae6b7fb8257eb161bde9dfcad564f90","candidate_label":"GoReleaser zstd archive settings","event_id":"build-release.goreleaser-zstd-settings.documented","source_id":"build-release.goreleaser-zstd-settings.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"1f7eea4c4a098f7071368041044fc95f3072a32419bb1a283f9e95f35ff11d57","match_sha256":"b7baaa191a840d6b8bccd2363795988c8ae6b7fb8257eb161bde9dfcad564f90"}},
+  {"id":"ci.expired-artifact-visibility.documented.source","observed_on":"2026-12-07","guide_id":"ci.expired-artifact-visibility","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 2026-09-24.","review":{"candidate_key":"documentation/ci.expired-artifact-visibility/2026-09-24/977dc70ea3ca515d0d8fa04c69f4c92e00666e4d0be1ce7bfc974cdc4ed50644","candidate_label":"Expired artifacts in GitHub Actions","event_id":"ci.expired-artifact-visibility.documented","source_id":"ci.expired-artifact-visibility.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-07-f9ecd322daf15cb3","captured_on":"2026-12-07","found_on":"2026-12-07","source_sha256":"f5a419aa88e55d55098ebd6565163b64b499ebc609935757144dbd6f02d1d455","match_sha256":"977dc70ea3ca515d0d8fa04c69f4c92e00666e4d0be1ce7bfc974cdc4ed50644"}},
+  {"id":"curl.named-upload-globs.documented.source","observed_on":"2026-12-07","guide_id":"curl.named-upload-globs","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 8.21.0.","review":{"candidate_key":"documentation/curl.named-upload-globs/8.21.0/db13a78fb8e062891429e532d7833aa5cc8a47ca11f405b3eafbddf738b9b5e6","candidate_label":"Named output globs for curl uploads","event_id":"curl.named-upload-globs.documented","source_id":"curl.no-clobber-output-names.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"7114062135a7eb9f3194a9c512d508016a8f1fbbfdaab00f1643de2107a3ba4a","match_sha256":"db13a78fb8e062891429e532d7833aa5cc8a47ca11f405b3eafbddf738b9b5e6"}},
+  {"id":"express.repeated-query-keys.documented.source","observed_on":"2026-12-07","guide_id":"express.repeated-query-keys","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 4.22.2.","review":{"candidate_key":"documentation/express.repeated-query-keys/4.22.2/06d706396854ec45db6e3ef12b28271daef9b77550aec62386a51e21d29f6589","candidate_label":"Repeated query keys in Express 4","event_id":"express.repeated-query-keys.documented","source_id":"express.repeated-query-keys.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"0401ed8f5656b8113228251554a9e9bb278d7104948de5894344a0ab8a81c240","match_sha256":"06d706396854ec45db6e3ef12b28271daef9b77550aec62386a51e21d29f6589"}},
+  {"id":"fastify.find-route-method-normalization.documented.source","observed_on":"2026-12-07","guide_id":"fastify.find-route-method-normalization","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 5.11.0.","review":{"candidate_key":"documentation/fastify.find-route-method-normalization/5.11.0/64bc0aa442cf61eeb33a5ce477424695a9e249b26b1f75420a1d6e96df52006a","candidate_label":"HTTP method normalization in Fastify findRoute","event_id":"fastify.find-route-method-normalization.documented","source_id":"fastify.find-route-method-normalization.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"59ce1b192d9590a92d4c13774515f9fa957fff3b82e98b75188361be74fe72a5","match_sha256":"64bc0aa442cf61eeb33a5ce477424695a9e249b26b1f75420a1d6e96df52006a"}},
+  {"id":"git.windows-81-compatibility.documented.source","observed_on":"2026-12-07","guide_id":"git.windows-81-compatibility","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 2.56.0.windows.1.","review":{"candidate_key":"documentation/git.windows-81-compatibility/2.56.0.windows.1/006f4a490a7bc7d80f9e553852613e6d657f5a464206ead066b6581054484310","candidate_label":"Windows compatibility in Git for Windows","event_id":"git.windows-81-compatibility.documented","source_id":"git.windows-81-compatibility.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"635b02ecfa0d20d32b60331b4f34fc60e0c3a3edeecf5058f8e38d4926262d55","match_sha256":"006f4a490a7bc7d80f9e553852613e6d657f5a464206ead066b6581054484310"}},
+  {"id":"gradle.settings-plugin-type-safe-accessors.documented.source","observed_on":"2026-12-07","guide_id":"gradle.settings-plugin-type-safe-accessors","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 9.5.0.","review":{"candidate_key":"documentation/gradle.settings-plugin-type-safe-accessors/9.5.0/47e5f86bbd4471cb18ba2111f9633f7e0c77cdee87b9a73ee190da03aca8add7","candidate_label":"Type-safe accessors for Gradle settings plugins","event_id":"gradle.settings-plugin-type-safe-accessors.documented","source_id":"gradle.settings-plugin-type-safe-accessors.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-07-f9ecd322daf15cb3","captured_on":"2026-12-07","found_on":"2026-12-07","source_sha256":"fadb287d9a48754a685d422a37125f361744ae85267b59f79d9d5b66483f3333","match_sha256":"47e5f86bbd4471cb18ba2111f9633f7e0c77cdee87b9a73ee190da03aca8add7"}},
+  {"id":"java.http3-http-client.documented.source","observed_on":"2026-12-07","guide_id":"java.http3-http-client","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 26.","review":{"candidate_key":"documentation/java.http3-http-client/26/8d4778aaf142072fe8f3c6cc0a80a3d91aef320b022be879c16680bec736257c","candidate_label":"HTTP/3 in the Java HTTP Client","event_id":"java.http3-http-client.documented","source_id":"java.http3-http-client.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-07-f9ecd322daf15cb3","captured_on":"2026-12-07","found_on":"2026-12-07","source_sha256":"c1596890b5ed95cd2fd52eab97f763f0b548bb1e2d70886e12016c0172f59d3b","match_sha256":"8d4778aaf142072fe8f3c6cc0a80a3d91aef320b022be879c16680bec736257c"}},
+  {"id":"javascript.intl-locales-first-day-data.documented.source","observed_on":"2026-12-07","guide_id":"javascript.intl-locales-first-day-data","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 8.1.11.","review":{"candidate_key":"documentation/javascript.intl-locales-first-day-data/8.1.11/d3d4ef7f5e4c91c4b09a090743dd861051001dd3bc36cdc1829a9793b7136cfb","candidate_label":"Compatibility evidence for Intl.Locale.firstDayOfWeek","event_id":"javascript.intl-locales-first-day-data.documented","source_id":"javascript.intl-locales-first-day-data.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"c2207b66f9f6400a0b488993c5b44a6956f9fe6a3a982fac95f2341e30417202","match_sha256":"d3d4ef7f5e4c91c4b09a090743dd861051001dd3bc36cdc1829a9793b7136cfb"}},
+  {"id":"json-ld.pyld-base-expansion.documented.source","observed_on":"2026-12-07","guide_id":"json-ld.pyld-base-expansion","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 3.1.0.","review":{"candidate_key":"documentation/json-ld.pyld-base-expansion/3.1.0/9346de43d95c0483939ceecdcf5b3e94fe3112d0db21d066e3649d9be239d2f8","candidate_label":"Base IRI expansion in PyLD","event_id":"json-ld.pyld-base-expansion.documented","source_id":"json-ld.pyld-base-expansion.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb","match_sha256":"9346de43d95c0483939ceecdcf5b3e94fe3112d0db21d066e3649d9be239d2f8"}},
+  {"id":"json-schema.ajv-draft-2020-12-compatibility.documented.source","observed_on":"2026-12-07","guide_id":"json-schema.ajv-draft-2020-12-compatibility","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 8.20.0.","review":{"candidate_key":"documentation/json-schema.ajv-draft-2020-12-compatibility/8.20.0/5fb7b2c8107ed8cd6dd8ffc698214fe0fbce25c95219fd1e61750e61cda96e2f","candidate_label":"Ajv results for JSON Schema Draft 2020-12","event_id":"json-schema.ajv-draft-2020-12-compatibility.documented","source_id":"json-schema.ajv-draft-2020-12-compatibility.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"040e56d2d6be79e9ef5007e1b6c7969c847d4678fcd6267dc90bda8424eb68ca","match_sha256":"5fb7b2c8107ed8cd6dd8ffc698214fe0fbce25c95219fd1e61750e61cda96e2f"}},
+  {"id":"jsonpath.container-subclass-traversal.documented.source","observed_on":"2026-12-07","guide_id":"jsonpath.container-subclass-traversal","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 2.0.2.","review":{"candidate_key":"documentation/jsonpath.container-subclass-traversal/2.0.2/0f7e21ec6a0acdfedc8ddd5b2bf27d1946b9d338dbed75e578346c581c35b680","candidate_label":"Python JSONPath traversal of container subclasses","event_id":"jsonpath.container-subclass-traversal.documented","source_id":"jsonpath.container-subclass-traversal.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"e9bc01d8b1dfc46a1d69a7457543dcd2679198a31089b6b89f13ea298c2830ac","match_sha256":"0f7e21ec6a0acdfedc8ddd5b2bf27d1946b9d338dbed75e578346c581c35b680"}},
+  {"id":"kotlin.jvm-stdlib-security-window.documented.source","observed_on":"2026-12-07","guide_id":"kotlin.jvm-stdlib-security-window","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 2.4.0.","review":{"candidate_key":"documentation/kotlin.jvm-stdlib-security-window/2.4.0/e979062a5dcbcc0b531ee77444871f44f0966d6b5a49dadf7d4a3ed7fb82e760","candidate_label":"Support window for Kotlin JVM standard library","event_id":"kotlin.jvm-stdlib-security-window.documented","source_id":"android.kotlin","source_anchor":"standard-library-security-support","capture_id":"maintenance-2026-12-07-f9ecd322daf15cb3","captured_on":"2026-12-07","found_on":"2026-12-07","source_sha256":"a50234bd9174101c66085c8a19ddbaa38e258a5e59f15ec6b60a1d0ed9a4dace","match_sha256":"e979062a5dcbcc0b531ee77444871f44f0966d6b5a49dadf7d4a3ed7fb82e760"}},
+  {"id":"markdown.reference-label-length.documented.source","observed_on":"2026-12-07","guide_id":"markdown.reference-label-length","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 15.0.3.","review":{"candidate_key":"documentation/markdown.reference-label-length/15.0.3/d195dfa156ceb62bf2fb273c184e52c2b5cae245712b09a9dd4ac86b35b2ffe6","candidate_label":"Reference label length in markdown-it","event_id":"markdown.reference-label-length.documented","source_id":"markdown.reference-definition-tokens.documented.official-source","source_anchor":"L14","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"015dd1d85af19892fa0440d6a8d51d903b118d50294a91d12e066c448e3f817f","match_sha256":"d195dfa156ceb62bf2fb273c184e52c2b5cae245712b09a9dd4ac86b35b2ffe6"}},
+  {"id":"mcp.tasks-as-extension.documented.source","observed_on":"2026-12-07","guide_id":"mcp.tasks-as-extension","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 2026-07-28.","review":{"candidate_key":"documentation/mcp.tasks-as-extension/2026-07-28/3ea9df2781b3d4f16d9b1e1d1cfa31e472eb814165d339c08e7f8b4e3ddd5fb2","candidate_label":"Tasks as an MCP extension","event_id":"mcp.tasks-as-extension.documented","source_id":"mcp.negotiate-protocol-era.source-1","source_anchor":"major-changes","capture_id":"maintenance-2026-12-07-f9ecd322daf15cb3","captured_on":"2026-12-07","found_on":"2026-12-07","source_sha256":"c4a68ede63fe4f10ee208047673f58126ce35e90c139044f632bc1200b8668d8","match_sha256":"3ea9df2781b3d4f16d9b1e1d1cfa31e472eb814165d339c08e7f8b4e3ddd5fb2"}},
+  {"id":"node.buffer-string-length.documented.source","observed_on":"2026-12-07","guide_id":"node.buffer-string-length","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 24.23.0.","review":{"candidate_key":"documentation/node.buffer-string-length/24.23.0/a5ee639623477ede3fd647eda15e8b71006de941f7e130c3d9efc5791f2643d0","candidate_label":"Buffer.stringLength in Node.js","event_id":"node.buffer-string-length.documented","source_id":"node.buffer-string-length.documented.official-source","source_anchor":"commits","capture_id":"maintenance-2026-12-07-f9ecd322daf15cb3","captured_on":"2026-12-07","found_on":"2026-12-07","source_sha256":"b60cde542f44f04ad3b992c25d35958215adeafbef03c3123513a99c0bd52c6b","match_sha256":"a5ee639623477ede3fd647eda15e8b71006de941f7e130c3d9efc5791f2643d0"}},
+  {"id":"powershell.sha1-file-catalog-warning.documented.source","observed_on":"2026-12-07","guide_id":"powershell.sha1-file-catalog-warning","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 7.6.10.","review":{"candidate_key":"documentation/powershell.sha1-file-catalog-warning/7.6.10/bd3089f7152a9bb742eaf7450c790ffcc98658beb3afa75493cdc8ba8a8b2841","candidate_label":"SHA-1 file catalog warning in PowerShell","event_id":"powershell.sha1-file-catalog-warning.documented","source_id":"ps.7610","source_anchor":"","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"92d9243a74cb12de0a68b9f645bb599cea65ad401e81b6b875f71e5a63dcf55e","match_sha256":"bd3089f7152a9bb742eaf7450c790ffcc98658beb3afa75493cdc8ba8a8b2841"}},
+  {"id":"python.builtin-frozendict.documented.source","observed_on":"2026-12-07","guide_id":"python.builtin-frozendict","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 3.15.0.","review":{"candidate_key":"documentation/python.builtin-frozendict/3.15.0/2afe8400498c44fd4ad280d7cb0ad053380c821c76fd16888bbaa95be881b8d1","candidate_label":"Built-in frozendict in CPython","event_id":"python.builtin-frozendict.documented","source_id":"python.builtin-frozendict.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-07-f9ecd322daf15cb3","captured_on":"2026-12-07","found_on":"2026-12-07","source_sha256":"1b5ffb8c284b10d1a61512e7f7ae68286916216d48de1b3be8c3b898583cce24","match_sha256":"2afe8400498c44fd4ad280d7cb0ad053380c821c76fd16888bbaa95be881b8d1"}},
+  {"id":"r.rd2txt-paragraphs.documented.source","observed_on":"2026-12-07","guide_id":"r.rd2txt-paragraphs","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 4.6.2.","review":{"candidate_key":"documentation/r.rd2txt-paragraphs/4.6.2/7af2c2c994e882dfa9641d3fd8458012b74c9e2ff0f98f495b1c23c847c6fd47","candidate_label":"Rd2txt paragraphs following Rd comments","event_id":"r.rd2txt-paragraphs.documented","source_id":"r.rhyper-large-populations.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"2fed6f685db31c92855ac422d1d7292d8beba6d5cb681aa2c3b1830bcd8e787a","match_sha256":"7af2c2c994e882dfa9641d3fd8458012b74c9e2ff0f98f495b1c23c847c6fd47"}},
+  {"id":"sqlite.diskused-dot-command.documented.source","observed_on":"2026-12-07","guide_id":"sqlite.diskused-dot-command","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 3.54.0.","review":{"candidate_key":"documentation/sqlite.diskused-dot-command/3.54.0/ace02a48de65fd7ba4447c0ac0bf8ea11c9e47cb40fcaa417940d91d5a533048","candidate_label":"Disk-usage reporting in the SQLite CLI","event_id":"sqlite.diskused-dot-command.documented","source_id":"sqlite.diskused-dot-command.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-07-f9ecd322daf15cb3","captured_on":"2026-12-07","found_on":"2026-12-07","source_sha256":"4d165141db6131282bdca42ed9092008585b09d0e553420e13dbd12b98d3c4ed","match_sha256":"ace02a48de65fd7ba4447c0ac0bf8ea11c9e47cb40fcaa417940d91d5a533048"}},
+  {"id":"web.typed-om-baseline-evidence.documented.source","observed_on":"2026-12-07","guide_id":"web.typed-om-baseline-evidence","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 3.48.0.","review":{"candidate_key":"documentation/web.typed-om-baseline-evidence/3.48.0/f3a7e604fc1e04858d9d476a136ec6393a005e97cf2988fb48f114aa71f8d265","candidate_label":"Baseline evidence for CSS Typed OM","event_id":"web.typed-om-baseline-evidence.documented","source_id":"web.typed-om-baseline-evidence.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"9cfbe2cad04f5016c5f2f089251c976507e7f919a29cfd9e26e19b58f8c55bef","match_sha256":"f3a7e604fc1e04858d9d476a136ec6393a005e97cf2988fb48f114aa71f8d265"}},
+  {"id":"windows.windows-app-sdk-runtime-270.documented.source","observed_on":"2026-12-07","guide_id":"windows.windows-app-sdk-runtime-270","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 2.7.0.","review":{"candidate_key":"documentation/windows.windows-app-sdk-runtime-270/2.7.0/cd0b1f5465e4b006479a13709e3292382f8b43e8576e966841a462c7e4f92535","candidate_label":"Runtime artifacts for Windows App SDK","event_id":"windows.windows-app-sdk-runtime-270.documented","source_id":"windows.app-sdk","source_anchor":"windows-app-sdk-20","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"019e82f1f5b0bde9810f8c314d7b6c8f8601b04b715b0c68a48abd349e57766e","match_sha256":"cd0b1f5465e4b006479a13709e3292382f8b43e8576e966841a462c7e4f92535"}},
+  {"id":"go.cmd-go-module-build-advisory.fix-1.25.6.source","observed_on":"2026-12-07","guide_id":"go.cmd-go-module-build-advisory","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 1.25.6.","review":{"candidate_key":"go-advisory/GO-2026-4338/1.25.6/af2cf0874ec98e757b8dfd304b46acaa687cefc64cb9ca2b49e74c20f5e46909","candidate_label":"Go 1.25.6 release note","event_id":"go.cmd-go-module-build-advisory.fix-1.25.6","source_id":"go.history","source_anchor":"go1.25.6","capture_id":"maintenance-2026-12-07-1ac82720dc3b9660","captured_on":"2026-12-07","found_on":"2026-12-07","source_sha256":"516ce7d271d59f8246610d969ccd67261573a8a3f9cae4ea525f710f984345e5","match_sha256":"af2cf0874ec98e757b8dfd304b46acaa687cefc64cb9ca2b49e74c20f5e46909"}},
+  {"id":"go.os-root-directory-advisory.fix-1.26.1.source","observed_on":"2026-12-07","guide_id":"go.os-root-directory-advisory","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 1.26.1.","review":{"candidate_key":"go-advisory/GO-2026-4602/1.26.1/91b65762e29de3b37fc9d040ed9346757de531c41987c00415e0e9c1c4401e98","candidate_label":"Go 1.26.1 release note","event_id":"go.os-root-directory-advisory.fix-1.26.1","source_id":"go.history","source_anchor":"go1.26.1","capture_id":"maintenance-2026-12-07-1ac82720dc3b9660","captured_on":"2026-12-07","found_on":"2026-12-07","source_sha256":"516ce7d271d59f8246610d969ccd67261573a8a3f9cae4ea525f710f984345e5","match_sha256":"91b65762e29de3b37fc9d040ed9346757de531c41987c00415e0e9c1c4401e98"}}
+]

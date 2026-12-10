@@ -1,0 +1,71 @@
+{
+  "id": "powershell.autosize-default-tables",
+  "technology": "powershell",
+  "task": "Implicit table autosizing in PowerShell",
+  "aliases": [
+    "table column width",
+    "Format-Table AutoSize",
+    "ajustar el ancho de columnas",
+    "Autosize implicit PowerShell tables for interactive use"
+  ],
+  "event_ids": [
+    "powershell.autosize.preview",
+    "powershell.autosize.lts"
+  ],
+  "support_id": "powershell.support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "session-setting",
+      "label": "Session-wide implicit autosizing",
+      "when": {
+        "all": [
+          {
+            "dimension": "powershell.edition",
+            "equals": "Core"
+          },
+          {
+            "dimension": "powershell.output",
+            "equals": "human"
+          },
+          {
+            "dimension": "powershell.view",
+            "equals": "implicit"
+          },
+          {
+            "dimension": "powershell.finite",
+            "equals": true
+          },
+          {
+            "any": [
+              {
+                "dimension": "powershell.runtime",
+                "range": ">=7.6.7 <7.7.0"
+              },
+              {
+                "dimension": "powershell.runtime",
+                "range": ">=7.7.0 <7.8.0"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "explicit-or-streaming",
+      "label": "Explicit views and streaming output",
+      "when": {
+        "dimension": "powershell.output",
+        "equals": "human"
+      }
+    },
+    {
+      "id": "object-output",
+      "label": "Structured object output",
+      "when": {
+        "dimension": "powershell.output",
+        "equals": "machine"
+      }
+    }
+  ]
+}

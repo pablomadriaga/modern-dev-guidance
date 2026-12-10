@@ -4,6 +4,7 @@
   "technology": "powershell",
   "task": "SHA-1 file catalog warning in PowerShell",
   "aliases": [
+    "advertencia algoritmo huella catálogo archivos",
     "SHA-1 file catalog warning in PowerShell",
     "New-FileCatalog"
   ],

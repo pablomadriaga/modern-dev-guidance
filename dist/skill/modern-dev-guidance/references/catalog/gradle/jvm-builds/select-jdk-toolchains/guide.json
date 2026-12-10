@@ -1,0 +1,26 @@
+{
+  "id": "gradle.select-jdk-toolchains",
+  "technology": "gradle",
+  "task": "Java toolchains in Gradle JVM builds",
+  "aliases": [
+    "Java toolchain",
+    "JAVA_HOME",
+    "javaToolchains",
+    "Declare the JDK used to build and test JVM code"
+  ],
+  "event_ids": [
+    "gradle.select-jdk-toolchains.availability"
+  ],
+  "support_id": "gradle.select-jdk-toolchains.compatibility",
+  "status": "documented",
+  "alternatives": [
+    {
+      "id": "documented-path",
+      "label": "Gradle JVM toolchains",
+      "when": {
+        "dimension": "gradle.wrapper",
+        "range": ">=6.7.0"
+      }
+    }
+  ]
+}

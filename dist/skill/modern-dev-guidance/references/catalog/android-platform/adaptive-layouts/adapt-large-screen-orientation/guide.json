@@ -1,0 +1,61 @@
+{
+  "id": "android.adapt-large-screen-orientation",
+  "technology": "android-platform",
+  "task": "Orientation and resize policy on large Android 17 displays",
+  "aliases": [
+    "orientation lock",
+    "targetSdk 37",
+    "large screen resize",
+    "resizeableActivity",
+    "sw600dp",
+    "orientación y redimensionamiento",
+    "Android 17 orientation restrictions on large displays"
+  ],
+  "event_ids": [
+    "android.large-screen-orientation.target-37"
+  ],
+  "support_id": "android.large-screen-orientation-support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "adaptive-layout",
+      "label": "Android 17 large-display opt-out removal",
+      "when": {
+        "all": [
+          {
+            "dimension": "android.device-api",
+            "range": ">=37"
+          },
+          {
+            "dimension": "android.target-sdk",
+            "range": ">=37"
+          },
+          {
+            "dimension": "android.display-smallest-width-dp",
+            "range": ">600"
+          }
+        ]
+      }
+    },
+    {
+      "id": "assess-current-policy",
+      "label": "Outside the observed Android 17 large-display boundary",
+      "when": {
+        "any": [
+          {
+            "dimension": "android.device-api",
+            "range": "<37"
+          },
+          {
+            "dimension": "android.target-sdk",
+            "range": "<37"
+          },
+          {
+            "dimension": "android.display-smallest-width-dp",
+            "range": "<600"
+          }
+        ]
+      }
+    }
+  ]
+}

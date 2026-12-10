@@ -1,0 +1,40 @@
+{
+  "alternatives": [
+    {
+      "id": "dialect-2020",
+      "label": "Draft 2020-12 tuple keywords",
+      "when": {
+        "dimension": "json-schema.dialect",
+        "equals": "2020-12"
+      }
+    },
+    {
+      "id": "dialect-7",
+      "label": "Draft 7 tuple keywords",
+      "when": {
+        "dimension": "json-schema.dialect",
+        "equals": "draft-07"
+      }
+    }
+  ],
+  "id": "json-schema.validate-tuple-by-dialect",
+  "technology": "json-schema",
+  "task": "Validating JSON array tuples by JSON Schema dialect",
+  "aliases": [
+    "prefixItems",
+    "tuple validation",
+    "Draft 7",
+    "Draft 2020-12",
+    "Bowtie"
+  ],
+  "event_ids": [
+    "json-schema.validate-tuple-by-dialect.documented"
+  ],
+  "support_id": "json-schema.validate-tuple-by-dialect.support",
+  "status": "documented",
+  "source_ids": [
+    "json-schema.validate-tuple-by-dialect.documented.official-source",
+    "json-schema.2020-12-release-notes",
+    "json-schema.bowtie-report"
+  ]
+}

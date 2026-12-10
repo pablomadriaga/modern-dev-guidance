@@ -1,0 +1,19 @@
+{
+  "alternatives": [],
+  "id": "python.builtin-frozendict",
+  "technology": "python",
+  "task": "Built-in frozendict in CPython",
+  "aliases": [
+    "diccionario inmutable claves valores Python",
+    "Built-in frozendict in CPython"
+  ],
+  "event_ids": [
+    "python.builtin-frozendict.documented"
+  ],
+  "support_id": "python.builtin-frozendict.support",
+  "status": "documented",
+  "source_ids": [
+    "python.builtin-frozendict.documented.official-source",
+    "python.builtin-frozendict.reference-1"
+  ]
+}

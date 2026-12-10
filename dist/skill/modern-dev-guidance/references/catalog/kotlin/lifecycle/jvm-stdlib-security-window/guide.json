@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "kotlin.jvm-stdlib-security-window",
+  "technology": "kotlin",
+  "task": "Support window for Kotlin JVM standard library",
+  "aliases": [
+    "Support window for Kotlin JVM standard library"
+  ],
+  "event_ids": [
+    "kotlin.jvm-stdlib-security-window.documented"
+  ],
+  "support_id": "kotlin.jvm-stdlib-security-window.support",
+  "status": "documented"
+}

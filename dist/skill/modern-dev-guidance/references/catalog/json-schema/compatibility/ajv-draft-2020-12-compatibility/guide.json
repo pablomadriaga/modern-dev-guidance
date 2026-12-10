@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "json-schema.ajv-draft-2020-12-compatibility",
+  "technology": "json-schema",
+  "task": "Ajv results for JSON Schema Draft 2020-12",
+  "aliases": [
+    "Ajv results for JSON Schema Draft 2020-12"
+  ],
+  "event_ids": [
+    "json-schema.ajv-draft-2020-12-compatibility.documented"
+  ],
+  "support_id": "json-schema.ajv-draft-2020-12-compatibility.support",
+  "status": "documented"
+}

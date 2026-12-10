@@ -1,0 +1,42 @@
+{
+  "id": "android-build.align-agp-sdk-gradle",
+  "technology": "android-build",
+  "task": "Android compile SDK and AGP toolchain compatibility",
+  "aliases": [
+    "compileSdk 36.1",
+    "AGP SDK compatibility",
+    "Android Gradle Plugin",
+    "Android SDK, AGP, Gradle and JDK compatibility"
+  ],
+  "event_ids": [
+    "android-build.align-agp-sdk-gradle.availability"
+  ],
+  "support_id": "android-build.align-agp-sdk-gradle.compatibility",
+  "status": "documented",
+  "alternatives": [
+    {
+      "id": "documented-path",
+      "label": "AGP 8.13.0 build compatibility",
+      "when": {
+        "all": [
+          {
+            "dimension": "android.agp",
+            "range": ">=8.13.0 <8.14.0"
+          },
+          {
+            "dimension": "android.compile-sdk",
+            "equals": "36.1"
+          },
+          {
+            "dimension": "android.jdk",
+            "range": ">=17.0.0 <18.0.0"
+          },
+          {
+            "dimension": "android.gradle",
+            "range": ">=8.13.0 <8.14.0"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "alternatives": [],
+  "id": "node.buffer-string-length",
+  "technology": "node",
+  "task": "Buffer.stringLength in Node.js",
+  "aliases": [
+    "longitud cadena decodificada bytes caracteres",
+    "Buffer.stringLength in Node.js"
+  ],
+  "event_ids": [
+    "node.buffer-string-length.documented"
+  ],
+  "support_id": "node.buffer-string-length.support",
+  "status": "documented"
+}

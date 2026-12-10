@@ -2,11 +2,15 @@
 
 Repositorio previsto [pablomadriaga/modern-dev-guidance](https://github.com/pablomadriaga/modern-dev-guidance)
 
-## Alcance
+## Propósito y alcance
 
-modern-dev-guidance mantiene documentación técnica de plataformas, herramientas y APIs de desarrollo. Cada ficha registra qué cambió, en qué fecha y versión, en qué entornos está disponible y qué comportamiento documenta la fuente oficial. Cuando el catálogo ejecuta un ejemplo, registra lo que ocurrió en esa versión y entorno.
+Publicar guías para modernizar código existente y escribir código nuevo aprovechando las novedades de cada tecnología. Documentar qué cambió, desde qué versión aplica, en qué entornos y con qué evidencia.
 
-GitHub Pages y la skill consultan el mismo catálogo por tecnología, área o tarea. Las comparaciones de versiones muestran la correspondencia con los requisitos documentados. El lector toma las decisiones sobre su propio código.
+Cada ficha cita fuentes oficiales y registra la fecha del cambio. Cuando el catálogo ejecuta un ejemplo, registra lo que ocurrió en esa versión y entorno.
+
+GitHub Pages y la skill consultan el mismo catálogo por tecnología, área o tarea. Las comparaciones de versiones muestran la correspondencia con los requisitos documentados.
+
+El actualizador, sus capturas, el ciclo de investigación y el panel de auditoría son herramientas de mantenimiento local. Sus archivos se guardan en `actualizador/`, excluido de Git.
 
 ## Referencias externas
 

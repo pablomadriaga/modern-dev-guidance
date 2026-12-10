@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "jsonpath.container-subclass-traversal",
+  "technology": "jsonpath",
+  "task": "Python JSONPath traversal of container subclasses",
+  "aliases": [
+    "Python JSONPath traversal of container subclasses"
+  ],
+  "event_ids": [
+    "jsonpath.container-subclass-traversal.documented"
+  ],
+  "support_id": "jsonpath.container-subclass-traversal.support",
+  "status": "documented"
+}

@@ -21,6 +21,7 @@
   "technology": "sqlite",
   "task": "Check the SQLite engine version in Python and Node.js",
   "aliases": [
+    "averiguar versión efectiva motor SQLite cargado ejecución",
     "sqlite_version",
     "sqlite3.sqlite_version",
     "sqlite_source_id",

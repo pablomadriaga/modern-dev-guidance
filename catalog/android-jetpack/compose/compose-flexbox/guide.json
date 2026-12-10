@@ -3,6 +3,7 @@
   "technology": "android-jetpack",
   "task": "Compose FlexBox wrapping and per-line item limits",
   "aliases": [
+    "distribuir tarjetas por fila limitar elementos línea diseño adaptable",
     "FlowRow",
     "FlowColumn",
     "responsive Compose",

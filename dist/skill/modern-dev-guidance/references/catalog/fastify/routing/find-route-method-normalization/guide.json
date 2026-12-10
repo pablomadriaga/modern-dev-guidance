@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "fastify.find-route-method-normalization",
+  "technology": "fastify",
+  "task": "HTTP method normalization in Fastify findRoute",
+  "aliases": [
+    "HTTP method normalization in Fastify findRoute"
+  ],
+  "event_ids": [
+    "fastify.find-route-method-normalization.documented"
+  ],
+  "support_id": "fastify.find-route-method-normalization.support",
+  "status": "documented"
+}

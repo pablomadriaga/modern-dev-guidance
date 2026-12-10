@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "android-jetpack.stable-artifact-set",
+  "technology": "android-jetpack",
+  "task": "Stable AppFunctions artifacts in Jetpack",
+  "aliases": [
+    "Stable AppFunctions artifacts in Jetpack"
+  ],
+  "event_ids": [
+    "android-jetpack.stable-artifact-set.documented"
+  ],
+  "support_id": "android-jetpack.stable-artifact-set.support",
+  "status": "documented"
+}

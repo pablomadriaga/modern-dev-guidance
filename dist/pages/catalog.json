@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "catalog_version": "0.1.0-alpha.20",
+  "catalog_version": "0.1.0-alpha.21",
   "source_as_of": "2026-12-07",
   "as_of": "2026-12-07",
   "window": {
@@ -6657,7 +6657,30 @@
       "area": "schema",
       "area_title": "Schema and capabilities",
       "source_path": "catalog/acp/schema/boolean-config-types",
-      "body": "# Boolean config payloads in the ACP schema\n\nThe v1 schema release notes record the rejection of string values for boolean configuration setters in ACP 1.22.0.\n\n## Version and scope\n\nDocumented version 1.22.0.\n\nThis is a schema validation change for boolean setters in the v1 shape. Runtime behavior depends on the implementation and schema version it uses.\n\n[Official source](https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.22.0)\n"
+      "body": "# Boolean config payloads in the ACP schema\n\nThe v1 schema release notes record the rejection of string values for boolean configuration setters in ACP 1.22.0.\n\n## Version and scope\n\nDocumented version 1.22.0.\n\nThis is a schema validation change for boolean setters in the v1 shape. Runtime behavior depends on the implementation and schema version it uses.\n\n[Official source](https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.22.0)\n",
+      "document": "references/catalog/acp/schema/boolean-config-types/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/acp/schema/boolean-config-types/boolean-config-types-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/acp/schema/boolean-config-types/boolean-config-types-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/acp/schema/boolean-config-types/boolean-config-types-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/acp/schema/boolean-config-types/boolean-config-types-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/acp/schema/README.md"
+        }
+      ]
     },
     {
       "id": "acp.resume-retained-session",
@@ -6696,7 +6719,30 @@
       "area": "sessions",
       "area_title": "Session lifecycle and interoperability",
       "source_path": "catalog/acp/sessions/resume-retained-session",
-      "body": "# ACP session resume and history replay\n\nThe ACP project stabilized `session/resume` in release **0.12.2** on the v1 wire protocol. The `initialize` response carries the negotiated protocol version and capabilities. The capability `sessionCapabilities.resume` identifies support for resuming a saved session without history replay. The peer must recognize the saved session ID, and the local transcript supplies the retained history.\n\nWhen the peer advertises `agentCapabilities.loadSession`, `session/load` loads a saved session and sends history through ordered `session/update` notifications before its response. The optional methods have independent capabilities. ACP v2 preview has a separate lifecycle contract.\n"
+      "body": "# ACP session resume and history replay\n\nThe ACP project stabilized `session/resume` in release **0.12.2** on the v1 wire protocol. The `initialize` response carries the negotiated protocol version and capabilities. The capability `sessionCapabilities.resume` identifies support for resuming a saved session without history replay. The peer must recognize the saved session ID, and the local transcript supplies the retained history.\n\nWhen the peer advertises `agentCapabilities.loadSession`, `session/load` loads a saved session and sends history through ordered `session/update` notifications before its response. The optional methods have independent capabilities. ACP v2 preview has a separate lifecycle contract.\n",
+      "document": "references/catalog/acp/sessions/resume-retained-session/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/acp/sessions/resume-retained-session/resume-retained-session-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/acp/sessions/resume-retained-session/resume-retained-session-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/acp/sessions/resume-retained-session/resume-retained-session-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/acp/sessions/resume-retained-session/resume-retained-session-history.md"
+        },
+        {
+          "label": "Browse related tasks in this area",
+          "document": "references/catalog/acp/sessions/README.md"
+        }
+      ]
     },
     {
       "id": "android-build.align-agp-sdk-gradle",
@@ -6742,7 +6788,30 @@
       "area": "toolchain",
       "area_title": "Android SDK, Gradle and plugin alignment",
       "source_path": "catalog/android-build/toolchain/align-agp-sdk-gradle",
-      "body": "# Android compile SDK and AGP toolchain compatibility\n\nThe Android Gradle Plugin compatibility matrix relates a compile SDK to the AGP, Gradle and daemon JDK versions. AGP **8.13.0** supports API **36.1** and requires at least **Gradle 8.13** and **JDK 17**. In the Kotlin DSL, `compileSdk { version = release(36) { minorApiLevel = 1 } }` declares API 36.1.\n\nThe daemon JDK runs Gradle. The Java toolchain can supply a separate JDK for compilation or tests. `compileSdk` determines which Android APIs are available at build time, `minSdk` sets the installation floor, and `targetSdk` participates in platform behavior changes. Dependencies and plugins can add their own minimums.\n"
+      "body": "# Android compile SDK and AGP toolchain compatibility\n\nThe Android Gradle Plugin compatibility matrix relates a compile SDK to the AGP, Gradle and daemon JDK versions. AGP **8.13.0** supports API **36.1** and requires at least **Gradle 8.13** and **JDK 17**. In the Kotlin DSL, `compileSdk { version = release(36) { minorApiLevel = 1 } }` declares API 36.1.\n\nThe daemon JDK runs Gradle. The Java toolchain can supply a separate JDK for compilation or tests. `compileSdk` determines which Android APIs are available at build time, `minSdk` sets the installation floor, and `targetSdk` participates in platform behavior changes. Dependencies and plugins can add their own minimums.\n",
+      "document": "references/catalog/android-build/toolchain/align-agp-sdk-gradle/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/android-build/toolchain/align-agp-sdk-gradle/align-agp-sdk-gradle-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/android-build/toolchain/align-agp-sdk-gradle/align-agp-sdk-gradle-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/android-build/toolchain/align-agp-sdk-gradle/align-agp-sdk-gradle-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/android-build/toolchain/align-agp-sdk-gradle/align-agp-sdk-gradle-history.md"
+        },
+        {
+          "label": "Browse related tasks in this area",
+          "document": "references/catalog/android-build/toolchain/README.md"
+        }
+      ]
     },
     {
       "id": "android-build.emulator-cold-boot",
@@ -6829,7 +6898,38 @@
       "area": "emulator",
       "area_title": "Android Emulator",
       "source_path": "catalog/android-build/emulator/emulator-cold-boot",
-      "body": "# Android Emulator cold boot and snapshot controls\n\nQuick Boot restores a saved virtual device state. Google recommends it for interactive sessions when restoring that state is useful. Cold boot starts Android again and is appropriate when measuring startup or reproducing a problem from a full boot. Snapshot settings belong to the virtual device (AVD). [Android snapshot documentation](https://developer.android.com/studio/run/emulator-snapshots)\n\n| Task | Documented control | Result |\n| --- | --- | --- |\n| Measure startup and prevent automatic snapshot regeneration | `emulator -avd <name> -no-snapshot` | Performs a full boot and disables automatic loading and saving for that run. |\n| Do one cold boot and keep automatic saving | `-no-snapshot-load` | Ignores the saved startup state and can save the resulting state on exit. |\n| Reuse a snapshot without overwriting it | `-no-snapshot-save` | Loads Quick Boot when available and leaves the saved snapshot as it was. |\n| Keep a manually opened AVD from saving on exit | **Snapshots → Settings → Auto-save current state to Quickboot → No** | Disables automatic saving for that AVD. **Device Manager → Edit → Show Advanced Settings → Cold boot** selects a full boot for future launches. |\n\nCold boot uses the AVD's persistent data partition. Starting a benchmark with a disposable AVD also controls the starting disk state. The snapshot deletion control in Android Studio removes saved state from the selected AVD. [Command-line options](https://developer.android.com/studio/run/emulator-commandline#common) · [Snapshots in Android Studio](https://developer.android.com/studio/run/emulator-snapshots)\n\n## What changed in Android Emulator 37.3.10\n\nThe stable release fixes a slow headless cold boot on Windows with hybrid Intel CPUs. It also fixes a crash when loading a 37.2 Quick Boot snapshot after upgrading to 37.3 and corrupted launcher or wallpaper textures after snapshot restore on Windows with API 37.1. The cold-boot flags already existed in 36.5.10. [Android Emulator 37.3.10 release notes](https://developer.android.com/studio/releases/emulator#37-3-10)\n\n## Recorded Windows benchmark\n\nFour fresh AOSP ATD API 37 runs with WHPX reached `sys.boot_completed=1`. The mean was **36.6 s** on 36.5.10 and **34.8 s** on 37.3.10. The newer version recorded both the fastest and slowest run. The accepted runs left **zero files under the temporary AVD snapshot directories**. This benchmark covers cold boot on one host. Quick Boot restore and the hybrid Intel regression were outside its scope. [Benchmark setup and results](emulator-cold-boot-verification.md)\n"
+      "body": "# Android Emulator cold boot and snapshot controls\n\nQuick Boot restores a saved virtual device state. Google recommends it for interactive sessions when restoring that state is useful. Cold boot starts Android again and is appropriate when measuring startup or reproducing a problem from a full boot. Snapshot settings belong to the virtual device (AVD). [Android snapshot documentation](https://developer.android.com/studio/run/emulator-snapshots)\n\n| Task | Documented control | Result |\n| --- | --- | --- |\n| Measure startup and prevent automatic snapshot regeneration | `emulator -avd <name> -no-snapshot` | Performs a full boot and disables automatic loading and saving for that run. |\n| Do one cold boot and keep automatic saving | `-no-snapshot-load` | Ignores the saved startup state and can save the resulting state on exit. |\n| Reuse a snapshot without overwriting it | `-no-snapshot-save` | Loads Quick Boot when available and leaves the saved snapshot as it was. |\n| Keep a manually opened AVD from saving on exit | **Snapshots → Settings → Auto-save current state to Quickboot → No** | Disables automatic saving for that AVD. **Device Manager → Edit → Show Advanced Settings → Cold boot** selects a full boot for future launches. |\n\nCold boot uses the AVD's persistent data partition. Starting a benchmark with a disposable AVD also controls the starting disk state. The snapshot deletion control in Android Studio removes saved state from the selected AVD. [Command-line options](https://developer.android.com/studio/run/emulator-commandline#common) · [Snapshots in Android Studio](https://developer.android.com/studio/run/emulator-snapshots)\n\n## What changed in Android Emulator 37.3.10\n\nThe stable release fixes a slow headless cold boot on Windows with hybrid Intel CPUs. It also fixes a crash when loading a 37.2 Quick Boot snapshot after upgrading to 37.3 and corrupted launcher or wallpaper textures after snapshot restore on Windows with API 37.1. The cold-boot flags already existed in 36.5.10. [Android Emulator 37.3.10 release notes](https://developer.android.com/studio/releases/emulator#37-3-10)\n\n## Recorded Windows benchmark\n\nFour fresh AOSP ATD API 37 runs with WHPX reached `sys.boot_completed=1`. The mean was **36.6 s** on 36.5.10 and **34.8 s** on 37.3.10. The newer version recorded both the fastest and slowest run. The accepted runs left **zero files under the temporary AVD snapshot directories**. This benchmark covers cold boot on one host. Quick Boot restore and the hybrid Intel regression were outside its scope. [Benchmark setup and results](emulator-cold-boot-verification.md)\n",
+      "document": "references/catalog/android-build/emulator/emulator-cold-boot/guide.md",
+      "links": [
+        {
+          "label": "Benchmark setup and results",
+          "document": "references/catalog/android-build/emulator/emulator-cold-boot/emulator-cold-boot-verification.md"
+        },
+        {
+          "label": "What changed",
+          "document": "references/catalog/android-build/emulator/emulator-cold-boot/emulator-cold-boot-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/android-build/emulator/emulator-cold-boot/emulator-cold-boot-sources.md"
+        },
+        {
+          "label": "Benchmark and pending checks",
+          "document": "references/catalog/android-build/emulator/emulator-cold-boot/emulator-cold-boot-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/android-build/emulator/emulator-cold-boot/emulator-cold-boot-history.md"
+        },
+        {
+          "label": "Browse related Emulator tasks",
+          "document": "references/catalog/android-build/emulator/README.md"
+        },
+        {
+          "label": "Android 17 orientation test on an AVD",
+          "document": "references/catalog/android-platform/adaptive-layouts/adapt-large-screen-orientation/guide.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -6847,7 +6947,30 @@
       "area": "emulator",
       "area_title": "Android Emulator",
       "source_path": "catalog/android-build/emulator/opengl-es-host-memory",
-      "body": "# Host graphics memory in Android Emulator\n\nAndroid Emulator 37.2.13 documents a host memory fix for graphics contexts, surfaces and frame buffers after guest apps or processes exit.\n\n## Version and scope\n\nDocumented version 37.2.13.\n\nThe version is the host Emulator package. The note covers OpenGL ES resource cleanup on guest exit.\n\n[Official source](https://developer.android.com/studio/releases/emulator#37-2-13)\n"
+      "body": "# Host graphics memory in Android Emulator\n\nAndroid Emulator 37.2.13 documents a host memory fix for graphics contexts, surfaces and frame buffers after guest apps or processes exit.\n\n## Version and scope\n\nDocumented version 37.2.13.\n\nThe version is the host Emulator package. The note covers OpenGL ES resource cleanup on guest exit.\n\n[Official source](https://developer.android.com/studio/releases/emulator#37-2-13)\n",
+      "document": "references/catalog/android-build/emulator/opengl-es-host-memory/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/android-build/emulator/opengl-es-host-memory/opengl-es-host-memory-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/android-build/emulator/opengl-es-host-memory/opengl-es-host-memory-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/android-build/emulator/opengl-es-host-memory/opengl-es-host-memory-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/android-build/emulator/opengl-es-host-memory/opengl-es-host-memory-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/android-build/emulator/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -6865,7 +6988,30 @@
       "area": "appfunctions",
       "area_title": "AppFunctions",
       "source_path": "catalog/android-jetpack/appfunctions/stable-artifact-set",
-      "body": "# Stable AppFunctions artifacts in Jetpack\n\nThe Jetpack release notes list AppFunctions runtime, compiler and testing artifacts at stable version 1.0.0.\n\n## Version and scope\n\nDocumented version 1.0.0.\n\nThe version describes the AndroidX artifacts. Platform availability and Android API requirements need to be checked separately.\n\n[Official source](https://developer.android.com/jetpack/androidx/releases/appfunctions?hl=en#1.0.0)\n"
+      "body": "# Stable AppFunctions artifacts in Jetpack\n\nThe Jetpack release notes list AppFunctions runtime, compiler and testing artifacts at stable version 1.0.0.\n\n## Version and scope\n\nDocumented version 1.0.0.\n\nThe version describes the AndroidX artifacts. Platform availability and Android API requirements need to be checked separately.\n\n[Official source](https://developer.android.com/jetpack/androidx/releases/appfunctions?hl=en#1.0.0)\n",
+      "document": "references/catalog/android-jetpack/appfunctions/stable-artifact-set/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/android-jetpack/appfunctions/stable-artifact-set/stable-artifact-set-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/android-jetpack/appfunctions/stable-artifact-set/stable-artifact-set-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/android-jetpack/appfunctions/stable-artifact-set/stable-artifact-set-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/android-jetpack/appfunctions/stable-artifact-set/stable-artifact-set-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/android-jetpack/appfunctions/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -6887,7 +7033,30 @@
       "area": "networking",
       "area_title": "Networking and profiles",
       "source_path": "catalog/android-platform/networking/cross-profile-loopback",
-      "body": "# Loopback across Android profiles\n\nAndroid 17 documents a default restriction on cross-profile loopback traffic. Loopback inside one profile retains its previous behavior.\n\n## Version and scope\n\nDocumented version 17.\n\nThis entry covers the Android operating-system behavior described in the release notes.\n\n[Official source](https://developer.android.com/about/versions/17/release-notes#block-cross-profile-loopback)\n"
+      "body": "# Loopback across Android profiles\n\nAndroid 17 documents a default restriction on cross-profile loopback traffic. Loopback inside one profile retains its previous behavior.\n\n## Version and scope\n\nDocumented version 17.\n\nThis entry covers the Android operating-system behavior described in the release notes.\n\n[Official source](https://developer.android.com/about/versions/17/release-notes#block-cross-profile-loopback)\n",
+      "document": "references/catalog/android-platform/networking/cross-profile-loopback/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/android-platform/networking/cross-profile-loopback/cross-profile-loopback-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/android-platform/networking/cross-profile-loopback/cross-profile-loopback-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/android-platform/networking/cross-profile-loopback/cross-profile-loopback-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/android-platform/networking/cross-profile-loopback/cross-profile-loopback-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/android-platform/networking/README.md"
+        }
+      ]
     },
     {
       "id": "android.adapt-large-screen-orientation",
@@ -6952,13 +7121,49 @@
       "area": "adaptive-layouts",
       "area_title": "Adaptive layouts and window behavior",
       "source_path": "catalog/android-platform/adaptive-layouts/adapt-large-screen-orientation",
-      "body": "# Orientation and resize policy on large Android 17 displays\n\nAndroid 16 defaults to large-screen layout rules for apps targeting API 36 and offers a temporary compatibility opt-out. For apps targeting API 37 on Android 17, the opt-out no longer applies on displays with a smallest width greater than **600 dp**. The policy covers orientation, aspect ratio and resizability, with documented exceptions. The Android 16 and 17 pages describe the threshold differently at exactly 600 dp. [Android 16 behavior changes](https://developer.android.com/about/versions/16/behavior-changes-16) · [Android 17 window policy](https://developer.android.com/about/versions/17/changes/ff-restrictions-ignored)\n\nOn an Android 17 emulator at `sw800dp`, the target 36 APK with a portrait lock and an opt-out stayed at 800 × 1280 dp during rotation. The target 37 APK with the same declarations moved to 1280 × 800 dp. Both locked APKs stayed vertical at `sw320dp`. The adaptive target 37 APK rotated at both widths. These observations cover foreground activity configuration. [Window matrix](adapt-large-screen-orientation-verification.md)\n"
+      "body": "# Orientation and resize policy on large Android 17 displays\n\nAndroid 16 defaults to large-screen layout rules for apps targeting API 36 and offers a temporary compatibility opt-out. For apps targeting API 37 on Android 17, the opt-out no longer applies on displays with a smallest width greater than **600 dp**. The policy covers orientation, aspect ratio and resizability, with documented exceptions. The Android 16 and 17 pages describe the threshold differently at exactly 600 dp. [Android 16 behavior changes](https://developer.android.com/about/versions/16/behavior-changes-16) · [Android 17 window policy](https://developer.android.com/about/versions/17/changes/ff-restrictions-ignored)\n\nOn an Android 17 emulator at `sw800dp`, the target 36 APK with a portrait lock and an opt-out stayed at 800 × 1280 dp during rotation. The target 37 APK with the same declarations moved to 1280 × 800 dp. Both locked APKs stayed vertical at `sw320dp`. The adaptive target 37 APK rotated at both widths. These observations cover foreground activity configuration. [Window matrix](adapt-large-screen-orientation-verification.md)\n",
+      "document": "references/catalog/android-platform/adaptive-layouts/adapt-large-screen-orientation/guide.md",
+      "links": [
+        {
+          "label": "Window matrix",
+          "document": "references/catalog/android-platform/adaptive-layouts/adapt-large-screen-orientation/adapt-large-screen-orientation-verification.md"
+        },
+        {
+          "label": "What changed",
+          "document": "references/catalog/android-platform/adaptive-layouts/adapt-large-screen-orientation/adapt-large-screen-orientation-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/android-platform/adaptive-layouts/adapt-large-screen-orientation/adapt-large-screen-orientation-sources.md"
+        },
+        {
+          "label": "Observed checks and open cases",
+          "document": "references/catalog/android-platform/adaptive-layouts/adapt-large-screen-orientation/adapt-large-screen-orientation-verification.md"
+        },
+        {
+          "label": "Change history",
+          "document": "references/catalog/android-platform/adaptive-layouts/adapt-large-screen-orientation/adapt-large-screen-orientation-history.md"
+        },
+        {
+          "label": "Compose FlexBox wrapping and per-line item limits",
+          "document": "references/catalog/android-jetpack/compose/compose-flexbox/guide.md"
+        },
+        {
+          "label": "Android compile SDK and AGP toolchain compatibility",
+          "document": "references/catalog/android-build/toolchain/align-agp-sdk-gradle/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/android-platform/adaptive-layouts/README.md"
+        }
+      ]
     },
     {
       "id": "android.compose-flexbox",
       "technology": "android-jetpack",
       "task": "Compose FlexBox wrapping and per-line item limits",
       "aliases": [
+        "distribuir tarjetas por fila limitar elementos línea diseño adaptable",
         "FlowRow",
         "FlowColumn",
         "responsive Compose",
@@ -7039,7 +7244,34 @@
       "area": "compose",
       "area_title": "Compose layouts",
       "source_path": "catalog/android-jetpack/compose/compose-flexbox",
-      "body": "# Compose FlexBox wrapping and per-line item limits\n\n`FlexBox` wraps small groups of elements according to the available width. `androidx.compose.foundation:foundation-layout` **1.13.0** stabilizes the API. BOM **2026.11.01** resolved that version in the fixture. The release requires **compileSdk 37.1** and **Kotlin 2.2 or later**. [Android FlexBox reference](https://developer.android.com/develop/adaptive-apps/guides/flexbox) · [Compose November release](https://developer.android.com/blog/posts/jetpack-compose-november-2026-release) · [BOM mapping](https://developer.android.com/develop/ui/compose/bom/bom-mapping)\n\nThe example uses `wrap(FlexWrap.Wrap)` with `maxItemsInEachLine(1)` to cap a line at one item. The cap is a positive integer. With the cap unset, the available width determines the line break. [FlexBox configuration API](https://developer.android.com/reference/kotlin/androidx/compose/foundation/layout/FlexBoxConfigScope)\n\nWith Gradle 9.6.0, JDK 21, SDK 37.1, and Robolectric 4.18.1 simulating API 37, the cards stacked at **200dp** and shared a row at **340dp**, with labels and values visible. The build rejected Foundation Layout 1.13.0 under SDK 37.0. In the cap case both cards stacked at **340dp** and kept their order at **200dp**. The portable test is `CounterCardsTest.lineCapWrapsCountersEvenWhenTheyFit`. Device accessibility and interaction checks remain open.\n"
+      "body": "# Compose FlexBox wrapping and per-line item limits\n\n`FlexBox` wraps small groups of elements according to the available width. `androidx.compose.foundation:foundation-layout` **1.13.0** stabilizes the API. BOM **2026.11.01** resolved that version in the fixture. The release requires **compileSdk 37.1** and **Kotlin 2.2 or later**. [Android FlexBox reference](https://developer.android.com/develop/adaptive-apps/guides/flexbox) · [Compose November release](https://developer.android.com/blog/posts/jetpack-compose-november-2026-release) · [BOM mapping](https://developer.android.com/develop/ui/compose/bom/bom-mapping)\n\nThe example uses `wrap(FlexWrap.Wrap)` with `maxItemsInEachLine(1)` to cap a line at one item. The cap is a positive integer. With the cap unset, the available width determines the line break. [FlexBox configuration API](https://developer.android.com/reference/kotlin/androidx/compose/foundation/layout/FlexBoxConfigScope)\n\nWith Gradle 9.6.0, JDK 21, SDK 37.1, and Robolectric 4.18.1 simulating API 37, the cards stacked at **200dp** and shared a row at **340dp**, with labels and values visible. The build rejected Foundation Layout 1.13.0 under SDK 37.0. In the cap case both cards stacked at **340dp** and kept their order at **200dp**. The portable test is `CounterCardsTest.lineCapWrapsCountersEvenWhenTheyFit`. Device accessibility and interaction checks remain open.\n",
+      "document": "references/catalog/android-jetpack/compose/compose-flexbox/guide.md",
+      "links": [
+        {
+          "label": "What changed in Foundation Layout 1.13.0",
+          "document": "references/catalog/android-jetpack/compose/compose-flexbox/compose-flexbox-changes.md"
+        },
+        {
+          "label": "Official sources and what they establish",
+          "document": "references/catalog/android-jetpack/compose/compose-flexbox/compose-flexbox-sources.md"
+        },
+        {
+          "label": "the Android lab app results and reproduction",
+          "document": "references/catalog/android-jetpack/compose/compose-flexbox/compose-flexbox-verification.md"
+        },
+        {
+          "label": "Release history",
+          "document": "references/catalog/android-jetpack/compose/compose-flexbox/compose-flexbox-history.md"
+        },
+        {
+          "label": "Textarea sizing with CSS field-sizing",
+          "document": "references/catalog/web/css/autosize-textarea/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/android-jetpack/compose/README.md"
+        }
+      ]
     },
     {
       "id": "android.contacts-picker",
@@ -7085,13 +7317,41 @@
       "area": "device-apis",
       "area_title": "Device APIs and data access",
       "source_path": "catalog/android-platform/device-apis/contacts-picker",
-      "body": "# Android contact picker sessions\n\nThe Android contact picker introduced at **API 37** uses `ContactsPickerSessionContract.ACTION_PICK_CONTACTS`. The intent can specify the requested data MIME types. The returned session URI grants temporary access to the data the user selected. Compiling the API requires SDK 37, and executing it requires a device that exposes API 37. A field-specific `ACTION_PICK` is available through the earlier picker contract.\n\nThe catalog fixture compiled the guarded session picker with SDK 37.0 and the field-specific picker with SDK 36.1. The session class was unavailable under SDK 36.1. Device selection and cancellation observations remain open.\n"
+      "body": "# Android contact picker sessions\n\nThe Android contact picker introduced at **API 37** uses `ContactsPickerSessionContract.ACTION_PICK_CONTACTS`. The intent can specify the requested data MIME types. The returned session URI grants temporary access to the data the user selected. Compiling the API requires SDK 37, and executing it requires a device that exposes API 37. A field-specific `ACTION_PICK` is available through the earlier picker contract.\n\nThe catalog fixture compiled the guarded session picker with SDK 37.0 and the field-specific picker with SDK 36.1. The session class was unavailable under SDK 36.1. Device selection and cancellation observations remain open.\n",
+      "document": "references/catalog/android-platform/device-apis/contacts-picker/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/android-platform/device-apis/contacts-picker/contacts-picker-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/android-platform/device-apis/contacts-picker/contacts-picker-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/android-platform/device-apis/contacts-picker/contacts-picker-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/android-platform/device-apis/contacts-picker/contacts-picker-history.md"
+        },
+        {
+          "label": "WorkManager 2.12.0 and Android API 24",
+          "document": "references/catalog/android-jetpack/background-work/workmanager-min-sdk/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/android-platform/device-apis/README.md"
+        }
+      ]
     },
     {
       "id": "android.workmanager-min-sdk",
       "technology": "android-jetpack",
       "task": "WorkManager 2.12.0 and Android API 24",
       "aliases": [
+        "versión mínima Android tareas en segundo plano compatibilidad dispositivos",
         "work-runtime",
         "manifest merger",
         "minSdk 23",
@@ -7151,7 +7411,46 @@
       "area": "background-work",
       "area_title": "Background work",
       "source_path": "catalog/android-jetpack/background-work/workmanager-min-sdk",
-      "body": "# WorkManager 2.12.0 and Android API 24\n\nWorkManager **2.12.0** raises the library minimum to Android **API 24**. The Android manifest merger enforces the minimum as part of the build. A per-library manifest override changes merger behavior and leaves the device's API surface unchanged. [Release change](workmanager-min-sdk-changes.md#workmanager-2120)\n\nOn Windows, the standalone fixture and an existing app copy both accepted **2.11.2 with API 23** and **2.12.0 with API 24**. The merger rejected **2.12.0 with API 23**. The [manifest merger results](workmanager-min-sdk-verification.md) record the observed combinations and the cases still open on a device.\n"
+      "body": "# WorkManager 2.12.0 and Android API 24\n\nWorkManager **2.12.0** raises the library minimum to Android **API 24**. The Android manifest merger enforces the minimum as part of the build. A per-library manifest override changes merger behavior and leaves the device's API surface unchanged. [Release change](workmanager-min-sdk-changes.md#workmanager-2120)\n\nOn Windows, the standalone fixture and an existing app copy both accepted **2.11.2 with API 23** and **2.12.0 with API 24**. The merger rejected **2.12.0 with API 23**. The [manifest merger results](workmanager-min-sdk-verification.md) record the observed combinations and the cases still open on a device.\n",
+      "document": "references/catalog/android-jetpack/background-work/workmanager-min-sdk/guide.md",
+      "links": [
+        {
+          "label": "Release change",
+          "document": "references/catalog/android-jetpack/background-work/workmanager-min-sdk/workmanager-min-sdk-changes.md#workmanager-2120"
+        },
+        {
+          "label": "manifest merger results",
+          "document": "references/catalog/android-jetpack/background-work/workmanager-min-sdk/workmanager-min-sdk-verification.md"
+        },
+        {
+          "label": "What changed",
+          "document": "references/catalog/android-jetpack/background-work/workmanager-min-sdk/workmanager-min-sdk-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/android-jetpack/background-work/workmanager-min-sdk/workmanager-min-sdk-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/android-jetpack/background-work/workmanager-min-sdk/workmanager-min-sdk-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/android-jetpack/background-work/workmanager-min-sdk/workmanager-min-sdk-history.md"
+        },
+        {
+          "label": "Compose FlexBox wrapping and per-line item limits",
+          "document": "references/catalog/android-jetpack/compose/compose-flexbox/guide.md"
+        },
+        {
+          "label": "Android contact picker sessions",
+          "document": "references/catalog/android-platform/device-apis/contacts-picker/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/android-jetpack/background-work/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -7169,7 +7468,30 @@
       "area": "archives",
       "area_title": "Build archives",
       "source_path": "catalog/build-release/archives/goreleaser-zstd-settings",
-      "body": "# GoReleaser zstd archive settings\n\nGoReleaser 2.19.0 includes configuration for zstd compression level and window size in archive generation.\n\n## Version and scope\n\nDocumented version 2.19.0.\n\nThe release note concerns GoReleaser archive settings for zstd. It supplies no compression or throughput benchmark.\n\n[Official source](https://github.com/goreleaser/goreleaser/releases/tag/v2.19.0)\n"
+      "body": "# GoReleaser zstd archive settings\n\nGoReleaser 2.19.0 includes configuration for zstd compression level and window size in archive generation.\n\n## Version and scope\n\nDocumented version 2.19.0.\n\nThe release note concerns GoReleaser archive settings for zstd. It supplies no compression or throughput benchmark.\n\n[Official source](https://github.com/goreleaser/goreleaser/releases/tag/v2.19.0)\n",
+      "document": "references/catalog/build-release/archives/goreleaser-zstd-settings/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/build-release/archives/goreleaser-zstd-settings/goreleaser-zstd-settings-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/build-release/archives/goreleaser-zstd-settings/goreleaser-zstd-settings-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/build-release/archives/goreleaser-zstd-settings/goreleaser-zstd-settings-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/build-release/archives/goreleaser-zstd-settings/goreleaser-zstd-settings-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/build-release/archives/README.md"
+        }
+      ]
     },
     {
       "id": "build-release.shared-build-test-presets",
@@ -7207,7 +7529,30 @@
       "area": "cmake",
       "area_title": "CMake configuration and delivery",
       "source_path": "catalog/build-release/cmake/shared-build-test-presets",
-      "body": "# CMake configure, build, and test presets\n\nCMake reads shared presets from `CMakePresets.json` and user-specific presets from `CMakeUserPresets.json`. Build and test presets can refer to a named configure preset, sharing its generator and configured build directory. For example, a preset named `ci` can supply the names used by `cmake --preset ci`, `cmake --build --preset ci` and `ctest --preset ci`.\n\nConfigure presets arrived with schema 1 in **CMake 3.19**. Schema 2, introduced in **3.20**, added build and test presets. Schema 3 in **3.21** added conditions and `toolchainFile`, and schema 4 in **3.23** added `include`. Package and workflow presets arrived with schema 6 in **3.25**. A preset can name a generator and toolchain that must be installed in the execution environment.\n\nIn the Windows fixture with CMake 4.3.2 and Ninja, explicit commands and the schema 2 presets produced identical file bytes and both passed CTest. The 3.20 boundary comes from the release notes.\n"
+      "body": "# CMake configure, build, and test presets\n\nCMake reads shared presets from `CMakePresets.json` and user-specific presets from `CMakeUserPresets.json`. Build and test presets can refer to a named configure preset, sharing its generator and configured build directory. For example, a preset named `ci` can supply the names used by `cmake --preset ci`, `cmake --build --preset ci` and `ctest --preset ci`.\n\nConfigure presets arrived with schema 1 in **CMake 3.19**. Schema 2, introduced in **3.20**, added build and test presets. Schema 3 in **3.21** added conditions and `toolchainFile`, and schema 4 in **3.23** added `include`. Package and workflow presets arrived with schema 6 in **3.25**. A preset can name a generator and toolchain that must be installed in the execution environment.\n\nIn the Windows fixture with CMake 4.3.2 and Ninja, explicit commands and the schema 2 presets produced identical file bytes and both passed CTest. The 3.20 boundary comes from the release notes.\n",
+      "document": "references/catalog/build-release/cmake/shared-build-test-presets/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/build-release/cmake/shared-build-test-presets/shared-build-test-presets-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/build-release/cmake/shared-build-test-presets/shared-build-test-presets-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/build-release/cmake/shared-build-test-presets/shared-build-test-presets-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/build-release/cmake/shared-build-test-presets/shared-build-test-presets-history.md"
+        },
+        {
+          "label": "Browse related tasks in this area",
+          "document": "references/catalog/build-release/cmake/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -7225,7 +7570,30 @@
       "area": "artifacts",
       "area_title": "GitHub Actions artifacts",
       "source_path": "catalog/ci/artifacts/expired-artifact-visibility",
-      "body": "# Expired artifacts in GitHub Actions\n\nGitHub Actions changed how expired artifacts are listed in its run summary and REST API.\n\n## Version and scope\n\nService publication on 2026-09-24.\n\nThe change concerns visibility of expired artifacts. The announcement leaves retention settings and billing policy as before.\n\n[Official source](https://blog.github.com/changelog/2026-09-24-expired-github-actions-artifacts-no-longer-shown-in-ui-and-api/)\n"
+      "body": "# Expired artifacts in GitHub Actions\n\nGitHub Actions changed how expired artifacts are listed in its run summary and REST API.\n\n## Version and scope\n\nService publication on 2026-09-24.\n\nThe change concerns visibility of expired artifacts. The announcement leaves retention settings and billing policy as before.\n\n[Official source](https://blog.github.com/changelog/2026-09-24-expired-github-actions-artifacts-no-longer-shown-in-ui-and-api/)\n",
+      "document": "references/catalog/ci/artifacts/expired-artifact-visibility/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/ci/artifacts/expired-artifact-visibility/expired-artifact-visibility-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/ci/artifacts/expired-artifact-visibility/expired-artifact-visibility-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/ci/artifacts/expired-artifact-visibility/expired-artifact-visibility-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/ci/artifacts/expired-artifact-visibility/expired-artifact-visibility-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/ci/artifacts/README.md"
+        }
+      ]
     },
     {
       "id": "ci.same-repo-actions",
@@ -7291,7 +7659,34 @@
       "area": "workflows",
       "area_title": "Workflow dependencies",
       "source_path": "catalog/ci/workflows/same-repo-actions",
-      "body": "# Commit-relative action references in GitHub Actions\n\nOn GitHub.com with Actions runner **2.336.0** or later, `uses: $/.github/actions/<name>` resolves an action at the same repository and commit as the workflow containing the reference. The syntax has no `@ref` suffix.\n\nInside a reusable workflow, the reference follows the reusable workflow's repository and revision. This differs from `uses: ./.github/actions/...`, which resolves against the checkout in the runner workspace. Commit-relative resolution loads the action definition. Source files needed by the action or later steps still depend on workspace setup. A hosted validation run for this catalog remains pending.\n"
+      "body": "# Commit-relative action references in GitHub Actions\n\nOn GitHub.com with Actions runner **2.336.0** or later, `uses: $/.github/actions/<name>` resolves an action at the same repository and commit as the workflow containing the reference. The syntax has no `@ref` suffix.\n\nInside a reusable workflow, the reference follows the reusable workflow's repository and revision. This differs from `uses: ./.github/actions/...`, which resolves against the checkout in the runner workspace. Commit-relative resolution loads the action definition. Source files needed by the action or later steps still depend on workspace setup. A hosted validation run for this catalog remains pending.\n",
+      "document": "references/catalog/ci/workflows/same-repo-actions/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/ci/workflows/same-repo-actions/same-repo-actions-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/ci/workflows/same-repo-actions/same-repo-actions-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/ci/workflows/same-repo-actions/same-repo-actions-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/ci/workflows/same-repo-actions/same-repo-actions-history.md"
+        },
+        {
+          "label": "Oldest entries in first-parent Git history",
+          "document": "references/catalog/git/history/first-parent-oldest/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/ci/workflows/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -7309,7 +7704,30 @@
       "area": "files",
       "area_title": "File transfers",
       "source_path": "catalog/curl/files/named-upload-globs",
-      "body": "# Named output globs for curl uploads\n\ncurl 8.21.0 lists named output filename globs for upload glob references.\n\n## Version and scope\n\nDocumented version 8.21.0.\n\nThe release note concerns curl file-transfer globbing. Confirm the configured CLI and its man page before attributing the syntax to another client.\n\n[Official source](https://curl.se/changes.html)\n"
+      "body": "# Named output globs for curl uploads\n\ncurl 8.21.0 lists named output filename globs for upload glob references.\n\n## Version and scope\n\nDocumented version 8.21.0.\n\nThe release note concerns curl file-transfer globbing. Confirm the configured CLI and its man page before attributing the syntax to another client.\n\n[Official source](https://curl.se/changes.html)\n",
+      "document": "references/catalog/curl/files/named-upload-globs/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/curl/files/named-upload-globs/named-upload-globs-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/curl/files/named-upload-globs/named-upload-globs-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/curl/files/named-upload-globs/named-upload-globs-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/curl/files/named-upload-globs/named-upload-globs-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/curl/files/README.md"
+        }
+      ]
     },
     {
       "alternatives": [
@@ -7334,6 +7752,7 @@
       "technology": "curl",
       "task": "Preserving existing downloads with curl --no-clobber",
       "aliases": [
+        "descargar sin sobrescribir archivo existente sufijo nombre",
         "curl output collision",
         "no-clobber",
         "download suffix"
@@ -7351,7 +7770,30 @@
       "area": "downloads",
       "area_title": "Downloads",
       "source_path": "catalog/curl/downloads/no-clobber-output-names",
-      "body": "# Preserving existing downloads with curl --no-clobber\n\nWith `--no-clobber --output report.txt`, an existing `report.txt` keeps its contents, and curl writes to a numbered alternative. curl 8.23.0 uses `report-1.txt` when the name has an extension. The option dates to 7.83.0. In scripts that consume the downloaded file, `%{filename_effective}` reports the final output name. [curl command reference](https://curl.se/docs/manpage.html#--no-clobber)\n\n[Official source](https://curl.se/changes.html)\n"
+      "body": "# Preserving existing downloads with curl --no-clobber\n\nWith `--no-clobber --output report.txt`, an existing `report.txt` keeps its contents, and curl writes to a numbered alternative. curl 8.23.0 uses `report-1.txt` when the name has an extension. The option dates to 7.83.0. In scripts that consume the downloaded file, `%{filename_effective}` reports the final output name. [curl command reference](https://curl.se/docs/manpage.html#--no-clobber)\n\n[Official source](https://curl.se/changes.html)\n",
+      "document": "references/catalog/curl/downloads/no-clobber-output-names/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/curl/downloads/no-clobber-output-names/no-clobber-output-names-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/curl/downloads/no-clobber-output-names/no-clobber-output-names-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/curl/downloads/no-clobber-output-names/no-clobber-output-names-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/curl/downloads/no-clobber-output-names/no-clobber-output-names-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/curl/downloads/README.md"
+        }
+      ]
     },
     {
       "id": "express.named-route-wildcards",
@@ -7404,7 +7846,38 @@
       "area": "routing",
       "area_title": "Routing and migration",
       "source_path": "catalog/express/routing/named-route-wildcards",
-      "body": "# Named route wildcards in Express 5\n\nExpress 5 requires names for path wildcards. `/*splat` matches non-root paths, and `/{*splat}` also matches `/`. Named wildcard captures are part of the Express 5 route matching contract. Express 4 accepted an unnamed `*` route, which can also match the root. [Express 5 migration reference](https://expressjs.com/en/guide/migrating-5/#path-route-matching-syntax)\n\nExpress 5.0.0 first shipped in September 2024 and requires **Node.js 18 or later**. Express 5.1 became the npm default in March 2025. The Express and Node.js support schedules apply independently. [Express 5.1 announcement](https://expressjs.com/en/blog/2025-03-31-v5-1-latest-release/) · [Version support](https://expressjs.com/en/support/)\n\nThe catalog's loopback fixture exercises an explicit route, the root, and a nested path. The Express 5 case also exercises a wildcard without braces. [Fixture](../../../../examples/express/named-route-wildcards/verify.mjs)\n"
+      "body": "# Named route wildcards in Express 5\n\nExpress 5 requires names for path wildcards. `/*splat` matches non-root paths, and `/{*splat}` also matches `/`. Named wildcard captures are part of the Express 5 route matching contract. Express 4 accepted an unnamed `*` route, which can also match the root. [Express 5 migration reference](https://expressjs.com/en/guide/migrating-5/#path-route-matching-syntax)\n\nExpress 5.0.0 first shipped in September 2024 and requires **Node.js 18 or later**. Express 5.1 became the npm default in March 2025. The Express and Node.js support schedules apply independently. [Express 5.1 announcement](https://expressjs.com/en/blog/2025-03-31-v5-1-latest-release/) · [Version support](https://expressjs.com/en/support/)\n\nThe catalog's loopback fixture exercises an explicit route, the root, and a nested path. The Express 5 case also exercises a wildcard without braces. [Fixture](../../../../examples/express/named-route-wildcards/verify.mjs)\n",
+      "document": "references/catalog/express/routing/named-route-wildcards/guide.md",
+      "links": [
+        {
+          "label": "Fixture",
+          "document": "references/examples/express/named-route-wildcards/verify.mjs"
+        },
+        {
+          "label": "What changed",
+          "document": "references/catalog/express/routing/named-route-wildcards/named-route-wildcards-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/express/routing/named-route-wildcards/named-route-wildcards-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/express/routing/named-route-wildcards/named-route-wildcards-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/express/routing/named-route-wildcards/named-route-wildcards-history.md"
+        },
+        {
+          "label": "Full route JSON Schemas in Fastify 5",
+          "document": "references/catalog/fastify/validation/full-route-schemas/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/express/routing/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -7422,7 +7895,30 @@
       "area": "requests",
       "area_title": "Requests and query parsing",
       "source_path": "catalog/express/requests/repeated-query-keys",
-      "body": "# Repeated query keys in Express 4\n\nThe Express 4.22.2 notes document restored array parsing for repeated req.query keys beyond 20 entries.\n\n## Version and scope\n\nDocumented version 4.22.2.\n\nThe note applies to the Express 4 release and the repeated-key parsing case. Query parser configuration forms part of the environment.\n\n[Official source](https://github.com/expressjs/express/releases/tag/v4.22.2)\n"
+      "body": "# Repeated query keys in Express 4\n\nThe Express 4.22.2 notes document restored array parsing for repeated req.query keys beyond 20 entries.\n\n## Version and scope\n\nDocumented version 4.22.2.\n\nThe note applies to the Express 4 release and the repeated-key parsing case. Query parser configuration forms part of the environment.\n\n[Official source](https://github.com/expressjs/express/releases/tag/v4.22.2)\n",
+      "document": "references/catalog/express/requests/repeated-query-keys/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/express/requests/repeated-query-keys/repeated-query-keys-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/express/requests/repeated-query-keys/repeated-query-keys-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/express/requests/repeated-query-keys/repeated-query-keys-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/express/requests/repeated-query-keys/repeated-query-keys-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/express/requests/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -7440,7 +7936,30 @@
       "area": "routing",
       "area_title": "Routing and lifecycle",
       "source_path": "catalog/fastify/routing/find-route-method-normalization",
-      "body": "# HTTP method normalization in Fastify findRoute\n\nFastify 5.11.0 records a fix for HTTP method normalization in findRoute.\n\n## Version and scope\n\nDocumented version 5.11.0.\n\nThe change concerns route lookup through findRoute in the documented release.\n\n[Official source](https://github.com/fastify/fastify/releases/tag/v5.11.0)\n"
+      "body": "# HTTP method normalization in Fastify findRoute\n\nFastify 5.11.0 records a fix for HTTP method normalization in findRoute.\n\n## Version and scope\n\nDocumented version 5.11.0.\n\nThe change concerns route lookup through findRoute in the documented release.\n\n[Official source](https://github.com/fastify/fastify/releases/tag/v5.11.0)\n",
+      "document": "references/catalog/fastify/routing/find-route-method-normalization/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/fastify/routing/find-route-method-normalization/find-route-method-normalization-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/fastify/routing/find-route-method-normalization/find-route-method-normalization-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/fastify/routing/find-route-method-normalization/find-route-method-normalization-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/fastify/routing/find-route-method-normalization/find-route-method-normalization-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/fastify/routing/README.md"
+        }
+      ]
     },
     {
       "id": "fastify.full-route-schemas",
@@ -7550,13 +8069,45 @@
       "area": "validation",
       "area_title": "Request and response validation",
       "source_path": "catalog/fastify/validation/full-route-schemas",
-      "body": "# Full route JSON Schemas in Fastify 5\n\nFastify 5 removed `jsonShortHand`. The default compiler expects full JSON Schemas in `schema.querystring`, `schema.params`, `schema.body` and response schemas. For example, an object schema declares `type: 'object'` and a `properties` map. Custom compilers supplied through `setValidatorCompiler` or `setSerializerCompiler` may use a different contract. Request validation and response serialization can use different compilers. [Fastify 5 migration reference](https://fastify.dev/docs/latest/Guides/Migration-Guide-V5/) · [Validation and serialization](https://fastify.dev/docs/latest/Reference/Validation-and-Serialization/)\n\nFastify **5.0.0** was released on September 17, 2024 and requires **Node.js 20 or later**. The published LTS period for Fastify 4 ended June 30, 2025. [Release announcement](https://openjsf.org/blog/fastifys-growth-and-success) · [Fastify support schedule](https://fastify.dev/docs/latest/Reference/LTS/)\n\nThe catalog fixture uses `inject` with Fastify 4 or 5 to exercise a valid query, a default field value, a rejected empty string and the fields serialized in a response. [Fixture](../../../../examples/fastify/full-route-schemas/verify.mjs)\n"
+      "body": "# Full route JSON Schemas in Fastify 5\n\nFastify 5 removed `jsonShortHand`. The default compiler expects full JSON Schemas in `schema.querystring`, `schema.params`, `schema.body` and response schemas. For example, an object schema declares `type: 'object'` and a `properties` map. Custom compilers supplied through `setValidatorCompiler` or `setSerializerCompiler` may use a different contract. Request validation and response serialization can use different compilers. [Fastify 5 migration reference](https://fastify.dev/docs/latest/Guides/Migration-Guide-V5/) · [Validation and serialization](https://fastify.dev/docs/latest/Reference/Validation-and-Serialization/)\n\nFastify **5.0.0** was released on September 17, 2024 and requires **Node.js 20 or later**. The published LTS period for Fastify 4 ended June 30, 2025. [Release announcement](https://openjsf.org/blog/fastifys-growth-and-success) · [Fastify support schedule](https://fastify.dev/docs/latest/Reference/LTS/)\n\nThe catalog fixture uses `inject` with Fastify 4 or 5 to exercise a valid query, a default field value, a rejected empty string and the fields serialized in a response. [Fixture](../../../../examples/fastify/full-route-schemas/verify.mjs)\n",
+      "document": "references/catalog/fastify/validation/full-route-schemas/guide.md",
+      "links": [
+        {
+          "label": "Fixture",
+          "document": "references/examples/fastify/full-route-schemas/verify.mjs"
+        },
+        {
+          "label": "What changed",
+          "document": "references/catalog/fastify/validation/full-route-schemas/full-route-schemas-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/fastify/validation/full-route-schemas/full-route-schemas-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/fastify/validation/full-route-schemas/full-route-schemas-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/fastify/validation/full-route-schemas/full-route-schemas-history.md"
+        },
+        {
+          "label": "Named route wildcards in Express 5",
+          "document": "references/catalog/express/routing/named-route-wildcards/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/fastify/validation/README.md"
+        }
+      ]
     },
     {
       "id": "git.first-parent-oldest",
       "technology": "git",
       "task": "Oldest entries in first-parent Git history",
       "aliases": [
+        "primeros commits más antiguos rama principal",
         "git rev-list max-count-oldest",
         "first-parent changelog bootstrap",
         "primeros commits de la rama principal",
@@ -7592,7 +8143,34 @@
       "area": "history",
       "area_title": "History and provenance",
       "source_path": "catalog/git/history/first-parent-oldest",
-      "body": "# Oldest entries in first-parent Git history\n\nGit **2.55** adds `git rev-list --first-parent --max-count-oldest=N --reverse <ref>`. The limit selects the oldest end of the chosen traversal before the output is reversed. A regular `-n N` selects the other end, including when paired with `--reverse`. The first-parent path follows one parent at each merge and has different semantics from selecting arbitrary commits by author date.\n\nThe catalog fixture builds a temporary history with a side merge. It compares the native flag with truncating the output of `git rev-list --first-parent --reverse <ref>` and confirms that `-n 3` produces a different selection.\n"
+      "body": "# Oldest entries in first-parent Git history\n\nGit **2.55** adds `git rev-list --first-parent --max-count-oldest=N --reverse <ref>`. The limit selects the oldest end of the chosen traversal before the output is reversed. A regular `-n N` selects the other end, including when paired with `--reverse`. The first-parent path follows one parent at each merge and has different semantics from selecting arbitrary commits by author date.\n\nThe catalog fixture builds a temporary history with a side merge. It compares the native flag with truncating the output of `git rev-list --first-parent --reverse <ref>` and confirms that `-n 3` produces a different selection.\n",
+      "document": "references/catalog/git/history/first-parent-oldest/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/git/history/first-parent-oldest/first-parent-oldest-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/git/history/first-parent-oldest/first-parent-oldest-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/git/history/first-parent-oldest/first-parent-oldest-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/git/history/first-parent-oldest/first-parent-oldest-history.md"
+        },
+        {
+          "label": "Commit-relative action references in GitHub Actions",
+          "document": "references/catalog/ci/workflows/same-repo-actions/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/git/history/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -7610,7 +8188,30 @@
       "area": "distribution",
       "area_title": "Git distributions",
       "source_path": "catalog/git/distribution/windows-81-compatibility",
-      "body": "# Windows compatibility in Git for Windows\n\nGit for Windows 2.56.0.windows.1 documents the end of Windows 8.1 support for that distribution.\n\n## Version and scope\n\nDocumented version 2.56.0.windows.1.\n\nThe version identifies Git for Windows. Compatibility in upstream Git and other distributions is separate.\n\n[Official source](https://github.com/git-for-windows/git/releases/tag/v2.56.0.windows.1)\n"
+      "body": "# Windows compatibility in Git for Windows\n\nGit for Windows 2.56.0.windows.1 documents the end of Windows 8.1 support for that distribution.\n\n## Version and scope\n\nDocumented version 2.56.0.windows.1.\n\nThe version identifies Git for Windows. Compatibility in upstream Git and other distributions is separate.\n\n[Official source](https://github.com/git-for-windows/git/releases/tag/v2.56.0.windows.1)\n",
+      "document": "references/catalog/git/distribution/windows-81-compatibility/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/git/distribution/windows-81-compatibility/windows-81-compatibility-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/git/distribution/windows-81-compatibility/windows-81-compatibility-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/git/distribution/windows-81-compatibility/windows-81-compatibility-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/git/distribution/windows-81-compatibility/windows-81-compatibility-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/git/distribution/README.md"
+        }
+      ]
     },
     {
       "alternatives": [
@@ -7661,7 +8262,30 @@
       "area": "toolchain",
       "area_title": "Toolchain and modules",
       "source_path": "catalog/go/toolchain/cmd-go-module-build-advisory",
-      "body": "# Go module downloads and builds in GO-2026-4338\n\nThis guide documents `GO-2026-4338` (`CVE-2025-68119`). The Go vulnerability database published the advisory on 2026-01-28.\n\n## Advisory scope\n\nThe advisory covers module downloads and builds performed by the Go command. Its version ranges apply to the Go toolchain used for the operation.\n\n## Confirmed patch releases\n\n| Release line | Confirmed patch | Published |\n| --- | --- | --- |\n| 1.24 | [1.24.13](https://go.dev/doc/devel/release#go1.24.13) | 2026-02-04 |\n| 1.25 | [1.25.6](https://go.dev/doc/devel/release#go1.25.6) | 2026-01-15 |\n\n## Published affected ranges\n\n- Earlier versions covered by the advisory up to, excluding, `1.24.13`.\n- From `1.25.0` up to, excluding, `1.25.6`.\n\n## Release announcement discrepancy\n\nThe original announcement listed `1.24.12`. The official Go release log ties the exact backport to `1.24.13`, in agreement with the reviewed OSV and CVE ranges.\n\n[Official source](https://go.dev/doc/devel/release#go1.25.6)\n"
+      "body": "# Go module downloads and builds in GO-2026-4338\n\nThis guide documents `GO-2026-4338` (`CVE-2025-68119`). The Go vulnerability database published the advisory on 2026-01-28.\n\n## Advisory scope\n\nThe advisory covers module downloads and builds performed by the Go command. Its version ranges apply to the Go toolchain used for the operation.\n\n## Confirmed patch releases\n\n| Release line | Confirmed patch | Published |\n| --- | --- | --- |\n| 1.24 | [1.24.13](https://go.dev/doc/devel/release#go1.24.13) | 2026-02-04 |\n| 1.25 | [1.25.6](https://go.dev/doc/devel/release#go1.25.6) | 2026-01-15 |\n\n## Published affected ranges\n\n- Earlier versions covered by the advisory up to, excluding, `1.24.13`.\n- From `1.25.0` up to, excluding, `1.25.6`.\n\n## Release announcement discrepancy\n\nThe original announcement listed `1.24.12`. The official Go release log ties the exact backport to `1.24.13`, in agreement with the reviewed OSV and CVE ranges.\n\n[Official source](https://go.dev/doc/devel/release#go1.25.6)\n",
+      "document": "references/catalog/go/toolchain/cmd-go-module-build-advisory/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/go/toolchain/cmd-go-module-build-advisory/cmd-go-module-build-advisory-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/go/toolchain/cmd-go-module-build-advisory/cmd-go-module-build-advisory-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/go/toolchain/cmd-go-module-build-advisory/cmd-go-module-build-advisory-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/go/toolchain/cmd-go-module-build-advisory/cmd-go-module-build-advisory-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/go/toolchain/README.md"
+        }
+      ]
     },
     {
       "id": "go.http-origin-protection",
@@ -7736,7 +8360,34 @@
       "area": "http",
       "area_title": "HTTP servers and clients",
       "source_path": "catalog/go/http/http-origin-protection",
-      "body": "# CrossOriginProtection in Go HTTP servers\n\nGo **1.25.0** added `http.NewCrossOriginProtection().Handler`. The standard handler evaluates cross-origin protection for browser requests. The default policy permits safe HTTP methods and requests without origin metadata. Trusted origins and bypass patterns have explicit configuration methods. Authentication and authorization are independent of the origin policy. [Go 1.25 release notes](https://go.dev/doc/go1.25#nethttp) · [API reference](https://pkg.go.dev/net/http@go1.25.0#CrossOriginProtection)\n\nOn Windows amd64, the catalog fixture passed on Go **1.26.11** and **1.27.0**. It observed an accepted same-origin POST, a rejected cross-origin POST without a state change, a read-only GET, and an accepted client request without origin metadata.\n"
+      "body": "# CrossOriginProtection in Go HTTP servers\n\nGo **1.25.0** added `http.NewCrossOriginProtection().Handler`. The standard handler evaluates cross-origin protection for browser requests. The default policy permits safe HTTP methods and requests without origin metadata. Trusted origins and bypass patterns have explicit configuration methods. Authentication and authorization are independent of the origin policy. [Go 1.25 release notes](https://go.dev/doc/go1.25#nethttp) · [API reference](https://pkg.go.dev/net/http@go1.25.0#CrossOriginProtection)\n\nOn Windows amd64, the catalog fixture passed on Go **1.26.11** and **1.27.0**. It observed an accepted same-origin POST, a rejected cross-origin POST without a state change, a read-only GET, and an accepted client request without origin metadata.\n",
+      "document": "references/catalog/go/http/http-origin-protection/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/go/http/http-origin-protection/http-origin-protection-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/go/http/http-origin-protection/http-origin-protection-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/go/http/http-origin-protection/http-origin-protection-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/go/http/http-origin-protection/http-origin-protection-history.md"
+        },
+        {
+          "label": "Partial reads and Go HTTP/1 connection reuse",
+          "document": "references/catalog/go/http/http1-short-response-reuse/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/go/http/README.md"
+        }
+      ]
     },
     {
       "id": "go.http1-short-response-reuse",
@@ -7792,7 +8443,34 @@
       "area": "http",
       "area_title": "HTTP servers and clients",
       "source_path": "catalog/go/http/http1-short-response-reuse",
-      "body": "# Partial reads and Go HTTP/1 connection reuse\n\nStarting in Go **1.27.0**, the standard HTTP transport can drain a bounded remainder of a short HTTP/1 response when the caller closes its body. Keep-alive settings and use of a shared transport also affect reuse. The documented change concerns the standard transport and a bounded body. [Go 1.27 release notes](https://go.dev/doc/go1.27#nethttp)\n\nOn Windows amd64, the catalog fixture partially reads a **2 KiB** response before closing it. The next request reused the connection under Go **1.27.0** and opened a new one under **1.26.11**. Explicitly draining the body allowed reuse on both. The fixture checked `httptrace.GotConn` and the next response body.\n"
+      "body": "# Partial reads and Go HTTP/1 connection reuse\n\nStarting in Go **1.27.0**, the standard HTTP transport can drain a bounded remainder of a short HTTP/1 response when the caller closes its body. Keep-alive settings and use of a shared transport also affect reuse. The documented change concerns the standard transport and a bounded body. [Go 1.27 release notes](https://go.dev/doc/go1.27#nethttp)\n\nOn Windows amd64, the catalog fixture partially reads a **2 KiB** response before closing it. The next request reused the connection under Go **1.27.0** and opened a new one under **1.26.11**. Explicitly draining the body allowed reuse on both. The fixture checked `httptrace.GotConn` and the next response body.\n",
+      "document": "references/catalog/go/http/http1-short-response-reuse/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/go/http/http1-short-response-reuse/http1-short-response-reuse-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/go/http/http1-short-response-reuse/http1-short-response-reuse-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/go/http/http1-short-response-reuse/http1-short-response-reuse-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/go/http/http1-short-response-reuse/http1-short-response-reuse-history.md"
+        },
+        {
+          "label": "CrossOriginProtection in Go HTTP servers",
+          "document": "references/catalog/go/http/http-origin-protection/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/go/http/README.md"
+        }
+      ]
     },
     {
       "alternatives": [
@@ -7840,13 +8518,39 @@
       "area": "filesystem",
       "area_title": "Files and directories",
       "source_path": "catalog/go/filesystem/os-root-directory-advisory",
-      "body": "# Directory metadata under os.Root in GO-2026-4602\n\nThis guide documents `GO-2026-4602` (`CVE-2026-27139`). The Go vulnerability database published the advisory on 2026-03-06.\n\n## Advisory scope\n\nThe documented impact concerns file metadata when listing directories under a Root on Unix with File.ReadDir or File.Readdir. The advisory limits the impact to reading metadata. The advisory names `OpenInRoot`, `Root.Open`, `Root.ReadFile` among its affected symbols.\n\n## Confirmed patch releases\n\n| Release line | Confirmed patch | Published |\n| --- | --- | --- |\n| 1.25 | [1.25.8](https://go.dev/doc/devel/release#go1.25.8) | 2026-03-05 |\n| 1.26 | [1.26.1](https://go.dev/doc/devel/release#go1.26.1) | 2026-03-05 |\n\n## Published affected ranges\n\n- Earlier versions covered by the advisory up to, excluding, `1.25.8`.\n- From `1.26.0-0` up to, excluding, `1.26.1`.\n\n[Official source](https://go.dev/doc/devel/release#go1.26.1)\n"
+      "body": "# Directory metadata under os.Root in GO-2026-4602\n\nThis guide documents `GO-2026-4602` (`CVE-2026-27139`). The Go vulnerability database published the advisory on 2026-03-06.\n\n## Advisory scope\n\nThe documented impact concerns file metadata when listing directories under a Root on Unix with File.ReadDir or File.Readdir. The advisory limits the impact to reading metadata. The advisory names `OpenInRoot`, `Root.Open`, `Root.ReadFile` among its affected symbols.\n\n## Confirmed patch releases\n\n| Release line | Confirmed patch | Published |\n| --- | --- | --- |\n| 1.25 | [1.25.8](https://go.dev/doc/devel/release#go1.25.8) | 2026-03-05 |\n| 1.26 | [1.26.1](https://go.dev/doc/devel/release#go1.26.1) | 2026-03-05 |\n\n## Published affected ranges\n\n- Earlier versions covered by the advisory up to, excluding, `1.25.8`.\n- From `1.26.0-0` up to, excluding, `1.26.1`.\n\n[Official source](https://go.dev/doc/devel/release#go1.26.1)\n",
+      "document": "references/catalog/go/filesystem/os-root-directory-advisory/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/go/filesystem/os-root-directory-advisory/os-root-directory-advisory-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/go/filesystem/os-root-directory-advisory/os-root-directory-advisory-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/go/filesystem/os-root-directory-advisory/os-root-directory-advisory-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/go/filesystem/os-root-directory-advisory/os-root-directory-advisory-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/go/filesystem/README.md"
+        }
+      ]
     },
     {
       "id": "go.reverse-slice",
       "technology": "go",
       "task": "Reverse slice traversal with slices.Backward",
       "aliases": [
+        "recorrer una lista al revés",
+        "iterar colección desde el final en orden inverso índices originales",
+        "backwards traversal reverse list",
         "reverse loop",
         "newest event first",
         "recorrer eventos del más reciente al más antiguo",
@@ -7883,7 +8587,34 @@
       "area": "collections",
       "area_title": "Collections and iteration",
       "source_path": "catalog/go/collections/reverse-slice",
-      "body": "# Reverse slice traversal with slices.Backward\n\nGo **1.23** introduced `slices.Backward`. It visits the elements of a slice from last to first and yields each value with its original index. A loop can stop an iterator early. Go **1.27** separately introduced the `slicesbackward` analyzer in `go fix`.\n\nThe catalog fixture compares a reverse index loop with the iterator for ordering, original indices, early exit, and unchanged slice contents. It also records the difference between the language floor of the API and the toolchain release that contains the analyzer.\n"
+      "body": "# Reverse slice traversal with slices.Backward\n\nGo **1.23** introduced `slices.Backward`. It visits the elements of a slice from last to first and yields each value with its original index. A loop can stop an iterator early. Go **1.27** separately introduced the `slicesbackward` analyzer in `go fix`.\n\nThe catalog fixture compares a reverse index loop with the iterator for ordering, original indices, early exit, and unchanged slice contents. It also records the difference between the language floor of the API and the toolchain release that contains the analyzer.\n",
+      "document": "references/catalog/go/collections/reverse-slice/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/go/collections/reverse-slice/reverse-slice-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/go/collections/reverse-slice/reverse-slice-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/go/collections/reverse-slice/reverse-slice-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/go/collections/reverse-slice/reverse-slice-history.md"
+        },
+        {
+          "label": "Typed atomic counters in Go",
+          "document": "references/catalog/go/concurrency/typed-atomics/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/go/collections/README.md"
+        }
+      ]
     },
     {
       "id": "go.typed-atomics",
@@ -7927,7 +8658,34 @@
       "area": "concurrency",
       "area_title": "Concurrency and state",
       "source_path": "catalog/go/concurrency/typed-atomics",
-      "body": "# Typed atomic counters in Go\n\nGo **1.19** added typed atomic wrappers such as `atomic.Uint64`. Its zero value represents zero, and methods such as `Add` and `Load` are defined on the pointer to the wrapper. An atomic value must remain at the same address after its first use. A typed field also has a different declared type from a primitive `uint64`. Other methods can have their own introduction versions.\n\nGo **1.27** added the `atomictypes` analyzer. The catalog fixture compares typed and primitive forms for zero-value reads and concurrent totals, and records the analyzer output on the fixture.\n"
+      "body": "# Typed atomic counters in Go\n\nGo **1.19** added typed atomic wrappers such as `atomic.Uint64`. Its zero value represents zero, and methods such as `Add` and `Load` are defined on the pointer to the wrapper. An atomic value must remain at the same address after its first use. A typed field also has a different declared type from a primitive `uint64`. Other methods can have their own introduction versions.\n\nGo **1.27** added the `atomictypes` analyzer. The catalog fixture compares typed and primitive forms for zero-value reads and concurrent totals, and records the analyzer output on the fixture.\n",
+      "document": "references/catalog/go/concurrency/typed-atomics/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/go/concurrency/typed-atomics/typed-atomics-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/go/concurrency/typed-atomics/typed-atomics-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/go/concurrency/typed-atomics/typed-atomics-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/go/concurrency/typed-atomics/typed-atomics-history.md"
+        },
+        {
+          "label": "Reverse slice traversal with slices.Backward",
+          "document": "references/catalog/go/collections/reverse-slice/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/go/concurrency/README.md"
+        }
+      ]
     },
     {
       "id": "go.waitgroup-go",
@@ -7966,7 +8724,30 @@
       "area": "concurrency",
       "area_title": "Concurrency and state",
       "source_path": "catalog/go/concurrency/waitgroup-go",
-      "body": "# Go's WaitGroup.Go and task accounting\n\nGo **1.25** introduced `WaitGroup.Go`. The method starts a goroutine, adds the task to the group and removes it once the function returns. The function must not panic. For an empty group, `Go` must happen before `Wait`. A group reused for independent tasks can start the next set after the preceding `Wait` calls return. `Add` and `Done` provide explicit task accounting. [Standard API](https://pkg.go.dev/sync#WaitGroup.Go)\n\nGo **1.27** added the `waitgroupgo` analyzer. The verification note describes a fixture with gated workers for comparing task completion observed after `Wait`.\n"
+      "body": "# Go's WaitGroup.Go and task accounting\n\nGo **1.25** introduced `WaitGroup.Go`. The method starts a goroutine, adds the task to the group and removes it once the function returns. The function must not panic. For an empty group, `Go` must happen before `Wait`. A group reused for independent tasks can start the next set after the preceding `Wait` calls return. `Add` and `Done` provide explicit task accounting. [Standard API](https://pkg.go.dev/sync#WaitGroup.Go)\n\nGo **1.27** added the `waitgroupgo` analyzer. The verification note describes a fixture with gated workers for comparing task completion observed after `Wait`.\n",
+      "document": "references/catalog/go/concurrency/waitgroup-go/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/go/concurrency/waitgroup-go/waitgroup-go-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/go/concurrency/waitgroup-go/waitgroup-go-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/go/concurrency/waitgroup-go/waitgroup-go-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/go/concurrency/waitgroup-go/waitgroup-go-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/go/concurrency/README.md"
+        }
+      ]
     },
     {
       "id": "gradle.select-jdk-toolchains",
@@ -7996,7 +8777,30 @@
       "area": "jvm-builds",
       "area_title": "JVM builds and reproducible toolchains",
       "source_path": "catalog/gradle/jvm-builds/select-jdk-toolchains",
-      "body": "# Java toolchains in Gradle JVM builds\n\nGradle **6.7** introduced Java toolchains. A declaration such as `java { toolchain { languageVersion.set(JavaLanguageVersion.of(17)) } }` selects Java 17 for JVM tasks that use the project's toolchain. Task-specific configuration can override it. The wrapper's supported daemon JVM and the compilation and test JVMs are separate. The language version constraint by itself leaves vendor and patch level open.\n\n`options.release` restricts Java language features, available APIs, and bytecode to the specified release when the selected compiler supports it. Offline toolchain selection depends on locally available, discoverable JDKs. `./gradlew --version` shows the Gradle and JVM versions, and `./gradlew -q javaToolchains` lists discovered toolchains.\n"
+      "body": "# Java toolchains in Gradle JVM builds\n\nGradle **6.7** introduced Java toolchains. A declaration such as `java { toolchain { languageVersion.set(JavaLanguageVersion.of(17)) } }` selects Java 17 for JVM tasks that use the project's toolchain. Task-specific configuration can override it. The wrapper's supported daemon JVM and the compilation and test JVMs are separate. The language version constraint by itself leaves vendor and patch level open.\n\n`options.release` restricts Java language features, available APIs, and bytecode to the specified release when the selected compiler supports it. Offline toolchain selection depends on locally available, discoverable JDKs. `./gradlew --version` shows the Gradle and JVM versions, and `./gradlew -q javaToolchains` lists discovered toolchains.\n",
+      "document": "references/catalog/gradle/jvm-builds/select-jdk-toolchains/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/gradle/jvm-builds/select-jdk-toolchains/select-jdk-toolchains-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/gradle/jvm-builds/select-jdk-toolchains/select-jdk-toolchains-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/gradle/jvm-builds/select-jdk-toolchains/select-jdk-toolchains-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/gradle/jvm-builds/select-jdk-toolchains/select-jdk-toolchains-history.md"
+        },
+        {
+          "label": "Browse related tasks in this area",
+          "document": "references/catalog/gradle/jvm-builds/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -8014,7 +8818,30 @@
       "area": "plugins",
       "area_title": "Plugins and DSL",
       "source_path": "catalog/gradle/plugins/settings-plugin-type-safe-accessors",
-      "body": "# Type-safe accessors for Gradle settings plugins\n\nGradle 9.5.0 documents generated type-safe Kotlin accessors for precompiled settings plugins.\n\n## Version and scope\n\nDocumented version 9.5.0.\n\nThe feature is documented for precompiled Kotlin settings convention plugins. Wrapper and daemon choices are independent.\n\n[Official source](https://docs.gradle.org/9.5.0/release-notes.html)\n"
+      "body": "# Type-safe accessors for Gradle settings plugins\n\nGradle 9.5.0 documents generated type-safe Kotlin accessors for precompiled settings plugins.\n\n## Version and scope\n\nDocumented version 9.5.0.\n\nThe feature is documented for precompiled Kotlin settings convention plugins. Wrapper and daemon choices are independent.\n\n[Official source](https://docs.gradle.org/9.5.0/release-notes.html)\n",
+      "document": "references/catalog/gradle/plugins/settings-plugin-type-safe-accessors/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/gradle/plugins/settings-plugin-type-safe-accessors/settings-plugin-type-safe-accessors-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/gradle/plugins/settings-plugin-type-safe-accessors/settings-plugin-type-safe-accessors-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/gradle/plugins/settings-plugin-type-safe-accessors/settings-plugin-type-safe-accessors-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/gradle/plugins/settings-plugin-type-safe-accessors/settings-plugin-type-safe-accessors-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/gradle/plugins/README.md"
+        }
+      ]
     },
     {
       "id": "java.close-owned-resources",
@@ -8052,7 +8879,30 @@
       "area": "resource-management",
       "area_title": "Resource lifetime and ownership",
       "source_path": "catalog/java/resource-management/close-owned-resources",
-      "body": "# Java try-with-resources and close exceptions\n\nJava **7** introduced try-with-resources for `AutoCloseable` resources declared in the try header, such as `try (InputStream input = openInput())`. Java **9** added the form `try (input)` for a previously declared final or effectively final variable. These are source-language requirements.\n\nResources close in the reverse order of acquisition, including when a later acquisition fails. If the body throws and closing also throws, the body exception remains primary and the close failure is available through `getSuppressed()`. A successful body can still be followed by a primary close exception.\n"
+      "body": "# Java try-with-resources and close exceptions\n\nJava **7** introduced try-with-resources for `AutoCloseable` resources declared in the try header, such as `try (InputStream input = openInput())`. Java **9** added the form `try (input)` for a previously declared final or effectively final variable. These are source-language requirements.\n\nResources close in the reverse order of acquisition, including when a later acquisition fails. If the body throws and closing also throws, the body exception remains primary and the close failure is available through `getSuppressed()`. A successful body can still be followed by a primary close exception.\n",
+      "document": "references/catalog/java/resource-management/close-owned-resources/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/java/resource-management/close-owned-resources/close-owned-resources-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/java/resource-management/close-owned-resources/close-owned-resources-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/java/resource-management/close-owned-resources/close-owned-resources-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/java/resource-management/close-owned-resources/close-owned-resources-history.md"
+        },
+        {
+          "label": "Browse related tasks in this area",
+          "document": "references/catalog/java/resource-management/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -8060,6 +8910,7 @@
       "technology": "java",
       "task": "HTTP/3 in the Java HTTP Client",
       "aliases": [
+        "peticiones solicitudes HTTP cliente Java tercera versión protocolo conexiones",
         "HTTP/3 in the Java HTTP Client",
         "java.net.http.HttpClient HTTP/3"
       ],
@@ -8071,7 +8922,30 @@
       "area": "networking",
       "area_title": "Networking",
       "source_path": "catalog/java/networking/http3-http-client",
-      "body": "# HTTP/3 in the Java HTTP Client\n\nJDK 26 includes HTTP/3 support in the standard Java HTTP Client API through JEP 517.\n\n## Version and scope\n\nDocumented version 26.\n\nThis is a Java HTTP Client capability. The protocol negotiated by a request depends on the client settings and endpoint support.\n\n[Official source](https://www.oracle.com/java/technologies/javase/26-relnote-issues.html)\n"
+      "body": "# HTTP/3 in the Java HTTP Client\n\nJDK 26 includes HTTP/3 support in the standard Java HTTP Client API through JEP 517.\n\n## Version and scope\n\nDocumented version 26.\n\nThis is a Java HTTP Client capability. The protocol negotiated by a request depends on the client settings and endpoint support.\n\n[Official source](https://www.oracle.com/java/technologies/javase/26-relnote-issues.html)\n",
+      "document": "references/catalog/java/networking/http3-http-client/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/java/networking/http3-http-client/http3-http-client-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/java/networking/http3-http-client/http3-http-client-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/java/networking/http3-http-client/http3-http-client-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/java/networking/http3-http-client/http3-http-client-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/java/networking/README.md"
+        }
+      ]
     },
     {
       "alternatives": [
@@ -8113,7 +8987,30 @@
       "area": "modules",
       "area_title": "Modules",
       "source_path": "catalog/javascript/modules/deferred-module-evaluation",
-      "body": "# Deferred module evaluation with JavaScript import defer\n\n`import defer * as ns from \"./feature.js\"` links the module before it is used. Synchronous evaluation starts when a property of the namespace is read. Dependencies with top-level `await` can run eagerly. Dynamic `import()` defers loading as well. MDN marks `import defer` experimental and of limited availability. The release dated below updates compatibility data and does not establish a minimum browser version. [MDN declaration reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import/defer)\n\n[Official source](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.1)\n"
+      "body": "# Deferred module evaluation with JavaScript import defer\n\n`import defer * as ns from \"./feature.js\"` links the module before it is used. Synchronous evaluation starts when a property of the namespace is read. Dependencies with top-level `await` can run eagerly. Dynamic `import()` defers loading as well. MDN marks `import defer` experimental and of limited availability. The release dated below updates compatibility data and does not establish a minimum browser version. [MDN declaration reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import/defer)\n\n[Official source](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.1)\n",
+      "document": "references/catalog/javascript/modules/deferred-module-evaluation/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/javascript/modules/deferred-module-evaluation/deferred-module-evaluation-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/javascript/modules/deferred-module-evaluation/deferred-module-evaluation-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/javascript/modules/deferred-module-evaluation/deferred-module-evaluation-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/javascript/modules/deferred-module-evaluation/deferred-module-evaluation-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/javascript/modules/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -8131,7 +9028,30 @@
       "area": "compatibility",
       "area_title": "Browser and runtime compatibility",
       "source_path": "catalog/javascript/compatibility/intl-locales-first-day-data",
-      "body": "# Compatibility evidence for Intl.Locale.firstDayOfWeek\n\nMDN browser-compat-data 8.1.11 includes a change record for Intl.Locale.firstDayOfWeek.\n\n## Version and scope\n\nCompatibility dataset version 8.1.11.\n\nThe version identifies the compatibility dataset. Check the runtime rows before making claims about browser or engine versions.\n\n[Official source](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.11)\n"
+      "body": "# Compatibility evidence for Intl.Locale.firstDayOfWeek\n\nMDN browser-compat-data 8.1.11 includes a change record for Intl.Locale.firstDayOfWeek.\n\n## Version and scope\n\nCompatibility dataset version 8.1.11.\n\nThe version identifies the compatibility dataset. Check the runtime rows before making claims about browser or engine versions.\n\n[Official source](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.11)\n",
+      "document": "references/catalog/javascript/compatibility/intl-locales-first-day-data/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/javascript/compatibility/intl-locales-first-day-data/intl-locales-first-day-data-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/javascript/compatibility/intl-locales-first-day-data/intl-locales-first-day-data-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/javascript/compatibility/intl-locales-first-day-data/intl-locales-first-day-data-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/javascript/compatibility/intl-locales-first-day-data/intl-locales-first-day-data-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/javascript/compatibility/README.md"
+        }
+      ]
     },
     {
       "alternatives": [
@@ -8173,7 +9093,30 @@
       "area": "document-loading",
       "area_title": "Document loading",
       "source_path": "catalog/json-ld/document-loading/local-context-loading",
-      "body": "# Loading local JSON-LD contexts with PyLD\n\nJSON-LD expansion can need an external context. The processor's document loader controls how that reference is resolved. PyLD 3.3.0 includes `FileDocumentLoader` for local `file:` URLs and documents optional confinement to a root directory. This is PyLD behavior. Other JSON-LD 1.1 implementations can expose a different loader interface. [PyLD 3.3.0 changelog](https://github.com/digitalbazaar/pyld/blob/v3.3.0/CHANGELOG.md) · [JSON-LD 1.1 API](https://www.w3.org/TR/json-ld11-api/)\n\n[Official source](https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0)\n"
+      "body": "# Loading local JSON-LD contexts with PyLD\n\nJSON-LD expansion can need an external context. The processor's document loader controls how that reference is resolved. PyLD 3.3.0 includes `FileDocumentLoader` for local `file:` URLs and documents optional confinement to a root directory. This is PyLD behavior. Other JSON-LD 1.1 implementations can expose a different loader interface. [PyLD 3.3.0 changelog](https://github.com/digitalbazaar/pyld/blob/v3.3.0/CHANGELOG.md) · [JSON-LD 1.1 API](https://www.w3.org/TR/json-ld11-api/)\n\n[Official source](https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0)\n",
+      "document": "references/catalog/json-ld/document-loading/local-context-loading/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/json-ld/document-loading/local-context-loading/local-context-loading-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/json-ld/document-loading/local-context-loading/local-context-loading-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/json-ld/document-loading/local-context-loading/local-context-loading-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/json-ld/document-loading/local-context-loading/local-context-loading-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/json-ld/document-loading/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -8195,7 +9138,30 @@
       "area": "processing",
       "area_title": "JSON-LD processing",
       "source_path": "catalog/json-ld/processing/pyld-base-expansion",
-      "body": "# Base IRI expansion in PyLD\n\nPyLD 3.1.0 documents a fix for expansion with @base.\n\n## Version and scope\n\nDocumented version 3.1.0.\n\nThe release concerns the PyLD processor. The processor version and the JSON-LD specification are separate.\n\n[Official source](https://github.com/digitalbazaar/pyld/releases/tag/v3.1.0)\n"
+      "body": "# Base IRI expansion in PyLD\n\nPyLD 3.1.0 documents a fix for expansion with @base.\n\n## Version and scope\n\nDocumented version 3.1.0.\n\nThe release concerns the PyLD processor. The processor version and the JSON-LD specification are separate.\n\n[Official source](https://github.com/digitalbazaar/pyld/releases/tag/v3.1.0)\n",
+      "document": "references/catalog/json-ld/processing/pyld-base-expansion/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/json-ld/processing/pyld-base-expansion/pyld-base-expansion-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/json-ld/processing/pyld-base-expansion/pyld-base-expansion-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/json-ld/processing/pyld-base-expansion/pyld-base-expansion-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/json-ld/processing/pyld-base-expansion/pyld-base-expansion-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/json-ld/processing/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -8213,7 +9179,30 @@
       "area": "compatibility",
       "area_title": "Validator compatibility",
       "source_path": "catalog/json-schema/compatibility/ajv-draft-2020-12-compatibility",
-      "body": "# Ajv results for JSON Schema Draft 2020-12\n\nThe Bowtie snapshot dated 2026-12-01 records Draft 2020-12 test outcomes for Ajv 8.20.0.\n\n## Version and scope\n\nValidator version 8.20.0, measured on 2026-12-01.\n\nThe report covers the test suite and harness in that captured run. Its counts are measured results for that run.\n\nThe archived run reports 1056 passes, 27 failures, 236 errors and 0 skipped results.\n\n[Official source](https://bowtie.report/draft2020-12.json)\n"
+      "body": "# Ajv results for JSON Schema Draft 2020-12\n\nThe Bowtie snapshot dated 2026-12-01 records Draft 2020-12 test outcomes for Ajv 8.20.0.\n\n## Version and scope\n\nValidator version 8.20.0, measured on 2026-12-01.\n\nThe report covers the test suite and harness in that captured run. Its counts are measured results for that run.\n\nThe archived run reports 1056 passes, 27 failures, 236 errors and 0 skipped results.\n\n[Official source](https://bowtie.report/draft2020-12.json)\n",
+      "document": "references/catalog/json-schema/compatibility/ajv-draft-2020-12-compatibility/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/json-schema/compatibility/ajv-draft-2020-12-compatibility/ajv-draft-2020-12-compatibility-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/json-schema/compatibility/ajv-draft-2020-12-compatibility/ajv-draft-2020-12-compatibility-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/json-schema/compatibility/ajv-draft-2020-12-compatibility/ajv-draft-2020-12-compatibility-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/json-schema/compatibility/ajv-draft-2020-12-compatibility/ajv-draft-2020-12-compatibility-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/json-schema/compatibility/README.md"
+        }
+      ]
     },
     {
       "alternatives": [
@@ -8257,7 +9246,30 @@
       "area": "validation",
       "area_title": "Validation",
       "source_path": "catalog/json-schema/validation/validate-tuple-by-dialect",
-      "body": "# Validating JSON array tuples by JSON Schema dialect\n\nDraft 2020-12 uses `prefixItems` for positions in a tuple, and `items` for the rest of the array. Draft 7 uses the array form of `items` and `additionalItems`. Check the `$schema` URI and configured validator before comparing results. The IETF revision is still an Internet-Draft. Bowtie reports compatibility by dialect and implementation version. [2020-12 release notes](https://json-schema.org/draft/2020-12/release-notes) · [Bowtie report](https://bowtie.report/)\n\n[Official source](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04)\n"
+      "body": "# Validating JSON array tuples by JSON Schema dialect\n\nDraft 2020-12 uses `prefixItems` for positions in a tuple, and `items` for the rest of the array. Draft 7 uses the array form of `items` and `additionalItems`. Check the `$schema` URI and configured validator before comparing results. The IETF revision is still an Internet-Draft. Bowtie reports compatibility by dialect and implementation version. [2020-12 release notes](https://json-schema.org/draft/2020-12/release-notes) · [Bowtie report](https://bowtie.report/)\n\n[Official source](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04)\n",
+      "document": "references/catalog/json-schema/validation/validate-tuple-by-dialect/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/json-schema/validation/validate-tuple-by-dialect/validate-tuple-by-dialect-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/json-schema/validation/validate-tuple-by-dialect/validate-tuple-by-dialect-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/json-schema/validation/validate-tuple-by-dialect/validate-tuple-by-dialect-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/json-schema/validation/validate-tuple-by-dialect/validate-tuple-by-dialect-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/json-schema/validation/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -8275,7 +9287,30 @@
       "area": "python",
       "area_title": "Python JSONPath",
       "source_path": "catalog/jsonpath/python/container-subclass-traversal",
-      "body": "# Python JSONPath traversal of container subclasses\n\nThe Python JSONPath release 2.0.2 records restored traversal through subclasses of dict and list.\n\n## Version and scope\n\nDocumented version 2.0.2.\n\nThis is behavior of the Python implementation. The RFC and interpreter requirements have separate version histories.\n\n[Official source](https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.0.2)\n"
+      "body": "# Python JSONPath traversal of container subclasses\n\nThe Python JSONPath release 2.0.2 records restored traversal through subclasses of dict and list.\n\n## Version and scope\n\nDocumented version 2.0.2.\n\nThis is behavior of the Python implementation. The RFC and interpreter requirements have separate version histories.\n\n[Official source](https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.0.2)\n",
+      "document": "references/catalog/jsonpath/python/container-subclass-traversal/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/jsonpath/python/container-subclass-traversal/container-subclass-traversal-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/jsonpath/python/container-subclass-traversal/container-subclass-traversal-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/jsonpath/python/container-subclass-traversal/container-subclass-traversal-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/jsonpath/python/container-subclass-traversal/container-subclass-traversal-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/jsonpath/python/README.md"
+        }
+      ]
     },
     {
       "alternatives": [
@@ -8316,7 +9351,30 @@
       "area": "queries",
       "area_title": "Queries",
       "source_path": "catalog/jsonpath/queries/rfc9535-python-runtimes",
-      "body": "# Running RFC 9535 JSONPath queries on Python runtimes\n\nJSONPath is the query syntax defined by RFC 9535. For example, `$.items[*].name` selects names from array elements. Release 2.1.0 of `jsonpath-rfc9535` adds support for PyPy 3.12. It is an implementation compatibility change. It does not change the standard selector syntax or establish support for other JSONPath packages. [RFC 9535](https://www.rfc-editor.org/rfc/rfc9535.html)\n\n[Official source](https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.1.0)\n"
+      "body": "# Running RFC 9535 JSONPath queries on Python runtimes\n\nJSONPath is the query syntax defined by RFC 9535. For example, `$.items[*].name` selects names from array elements. Release 2.1.0 of `jsonpath-rfc9535` adds support for PyPy 3.12. It is an implementation compatibility change. It does not change the standard selector syntax or establish support for other JSONPath packages. [RFC 9535](https://www.rfc-editor.org/rfc/rfc9535.html)\n\n[Official source](https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.1.0)\n",
+      "document": "references/catalog/jsonpath/queries/rfc9535-python-runtimes/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/jsonpath/queries/rfc9535-python-runtimes/rfc9535-python-runtimes-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/jsonpath/queries/rfc9535-python-runtimes/rfc9535-python-runtimes-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/jsonpath/queries/rfc9535-python-runtimes/rfc9535-python-runtimes-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/jsonpath/queries/rfc9535-python-runtimes/rfc9535-python-runtimes-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/jsonpath/queries/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -8334,7 +9392,30 @@
       "area": "lifecycle",
       "area_title": "Release lifecycle",
       "source_path": "catalog/kotlin/lifecycle/jvm-stdlib-security-window",
-      "body": "# Support window for Kotlin JVM standard library\n\nStarting in Kotlin 2.4.0, JetBrains documents an 18-month security support window per release line for the Kotlin standard library on the JVM.\n\n## Version and scope\n\nDocumented version 2.4.0.\n\nThe policy covers the JVM standard library. Match the release line and platform before applying the window.\n\n[Official source](https://kotlinlang.org/docs/releases.html#standard-library-security-support)\n"
+      "body": "# Support window for Kotlin JVM standard library\n\nStarting in Kotlin 2.4.0, JetBrains documents an 18-month security support window per release line for the Kotlin standard library on the JVM.\n\n## Version and scope\n\nDocumented version 2.4.0.\n\nThe policy covers the JVM standard library. Match the release line and platform before applying the window.\n\n[Official source](https://kotlinlang.org/docs/releases.html#standard-library-security-support)\n",
+      "document": "references/catalog/kotlin/lifecycle/jvm-stdlib-security-window/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/kotlin/lifecycle/jvm-stdlib-security-window/jvm-stdlib-security-window-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/kotlin/lifecycle/jvm-stdlib-security-window/jvm-stdlib-security-window-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/kotlin/lifecycle/jvm-stdlib-security-window/jvm-stdlib-security-window-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/kotlin/lifecycle/jvm-stdlib-security-window/jvm-stdlib-security-window-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/kotlin/lifecycle/README.md"
+        }
+      ]
     },
     {
       "id": "kotlin.make-public-api-explicit",
@@ -8372,7 +9453,30 @@
       "area": "library-api",
       "area_title": "Library API design and compatibility",
       "source_path": "catalog/kotlin/library-api/make-public-api-explicit",
-      "body": "# Kotlin explicit API mode\n\nThe Kotlin compiler and Kotlin Gradle plugin introduced explicit API mode in **1.4**. It checks eligible public declarations for explicit visibility and types. A declaration such as `public fun readValue(): Value` includes both. The mode applies to production sources and excludes some declarations, including overrides and primary constructors.\n\nThe Gradle DSL provides `explicitApiWarning()` and `explicitApi()`. The command-line equivalents are `-Xexplicit-api=warning` and `-Xexplicit-api=strict`. These modes affect diagnostics. Binary compatibility depends on the signatures exposed to consumers.\n"
+      "body": "# Kotlin explicit API mode\n\nThe Kotlin compiler and Kotlin Gradle plugin introduced explicit API mode in **1.4**. It checks eligible public declarations for explicit visibility and types. A declaration such as `public fun readValue(): Value` includes both. The mode applies to production sources and excludes some declarations, including overrides and primary constructors.\n\nThe Gradle DSL provides `explicitApiWarning()` and `explicitApi()`. The command-line equivalents are `-Xexplicit-api=warning` and `-Xexplicit-api=strict`. These modes affect diagnostics. Binary compatibility depends on the signatures exposed to consumers.\n",
+      "document": "references/catalog/kotlin/library-api/make-public-api-explicit/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/kotlin/library-api/make-public-api-explicit/make-public-api-explicit-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/kotlin/library-api/make-public-api-explicit/make-public-api-explicit-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/kotlin/library-api/make-public-api-explicit/make-public-api-explicit-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/kotlin/library-api/make-public-api-explicit/make-public-api-explicit-history.md"
+        },
+        {
+          "label": "Browse related tasks in this area",
+          "document": "references/catalog/kotlin/library-api/README.md"
+        }
+      ]
     },
     {
       "alternatives": [
@@ -8414,7 +9518,30 @@
       "area": "parsing",
       "area_title": "Parsing",
       "source_path": "catalog/markdown/parsing/reference-definition-tokens",
-      "body": "# Inspecting link reference definitions with markdown-it\n\nA definition such as `[manual]: https://example.org/manual` supplies the destination for `[Read the manual][manual]`. From markdown-it 15.0.0, `reference_definition` tokens can represent definitions during parsing. The default strips those tokens to preserve prior output. Inspecting parser metadata and checking the rendered link are separate operations. [Versioned markdown-it changelog](https://github.com/markdown-it/markdown-it/blob/15.0.0/CHANGELOG.md)\n\n[Official source](https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md#L54)\n"
+      "body": "# Inspecting link reference definitions with markdown-it\n\nA definition such as `[manual]: https://example.org/manual` supplies the destination for `[Read the manual][manual]`. From markdown-it 15.0.0, `reference_definition` tokens can represent definitions during parsing. The default strips those tokens to preserve prior output. Inspecting parser metadata and checking the rendered link are separate operations. [Versioned markdown-it changelog](https://github.com/markdown-it/markdown-it/blob/15.0.0/CHANGELOG.md)\n\n[Official source](https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md#L54)\n",
+      "document": "references/catalog/markdown/parsing/reference-definition-tokens/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/markdown/parsing/reference-definition-tokens/reference-definition-tokens-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/markdown/parsing/reference-definition-tokens/reference-definition-tokens-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/markdown/parsing/reference-definition-tokens/reference-definition-tokens-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/markdown/parsing/reference-definition-tokens/reference-definition-tokens-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/markdown/parsing/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -8432,7 +9559,30 @@
       "area": "links",
       "area_title": "Links and references",
       "source_path": "catalog/markdown/links/reference-label-length",
-      "body": "# Reference label length in markdown-it\n\nmarkdown-it 15.0.3 enforces the 999 Unicode code point limit for reference definition labels.\n\n## Version and scope\n\nDocumented version 15.0.3.\n\nThe entry covers reference definitions in this renderer. Renderer options and other Markdown engines may differ.\n\n[Official source](https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md#L14)\n"
+      "body": "# Reference label length in markdown-it\n\nmarkdown-it 15.0.3 enforces the 999 Unicode code point limit for reference definition labels.\n\n## Version and scope\n\nDocumented version 15.0.3.\n\nThe entry covers reference definitions in this renderer. Renderer options and other Markdown engines may differ.\n\n[Official source](https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md#L14)\n",
+      "document": "references/catalog/markdown/links/reference-label-length/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/markdown/links/reference-label-length/reference-label-length-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/markdown/links/reference-label-length/reference-label-length-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/markdown/links/reference-label-length/reference-label-length-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/markdown/links/reference-label-length/reference-label-length-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/markdown/links/README.md"
+        }
+      ]
     },
     {
       "id": "mcp.negotiate-protocol-era",
@@ -8471,7 +9621,30 @@
       "area": "lifecycle",
       "area_title": "Lifecycle, transport and compatibility",
       "source_path": "catalog/mcp/lifecycle/negotiate-protocol-era",
-      "body": "# Request-scoped and handshake-based MCP lifecycles\n\nMCP revision **2026-07-28** carries protocol version, identity, and capability metadata with requests. The official stdio binding uses `server/discover`; the Streamable HTTP binding describes how to recognize a modern protocol-version error from the response body. Version selection depends on a revision both peers support.\n\nThe **2025-11-25** lifecycle uses `initialize` and `notifications/initialized` for connection setup. Protocol revision, SDK package version, and transport coverage are distinct. The linked notes identify the official binding and the catalog's open verification cases.\n"
+      "body": "# Request-scoped and handshake-based MCP lifecycles\n\nMCP revision **2026-07-28** carries protocol version, identity, and capability metadata with requests. The official stdio binding uses `server/discover`; the Streamable HTTP binding describes how to recognize a modern protocol-version error from the response body. Version selection depends on a revision both peers support.\n\nThe **2025-11-25** lifecycle uses `initialize` and `notifications/initialized` for connection setup. Protocol revision, SDK package version, and transport coverage are distinct. The linked notes identify the official binding and the catalog's open verification cases.\n",
+      "document": "references/catalog/mcp/lifecycle/negotiate-protocol-era/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/mcp/lifecycle/negotiate-protocol-era/negotiate-protocol-era-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/mcp/lifecycle/negotiate-protocol-era/negotiate-protocol-era-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/mcp/lifecycle/negotiate-protocol-era/negotiate-protocol-era-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/mcp/lifecycle/negotiate-protocol-era/negotiate-protocol-era-history.md"
+        },
+        {
+          "label": "Browse related tasks in this area",
+          "document": "references/catalog/mcp/lifecycle/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -8489,7 +9662,30 @@
       "area": "extensions",
       "area_title": "Protocol extensions",
       "source_path": "catalog/mcp/extensions/tasks-as-extension",
-      "body": "# Tasks as an MCP extension\n\nThe MCP 2026-07-28 revision moves experimental tasks out of the core protocol and into a named extension.\n\n## Version and scope\n\nProtocol revision 2026-07-28.\n\nThe revision and extension capability are separate checks. Client and server support depend on their implementations.\n\n[Official source](https://modelcontextprotocol.io/specification/2026-07-28/changelog#major-changes)\n"
+      "body": "# Tasks as an MCP extension\n\nThe MCP 2026-07-28 revision moves experimental tasks out of the core protocol and into a named extension.\n\n## Version and scope\n\nProtocol revision 2026-07-28.\n\nThe revision and extension capability are separate checks. Client and server support depend on their implementations.\n\n[Official source](https://modelcontextprotocol.io/specification/2026-07-28/changelog#major-changes)\n",
+      "document": "references/catalog/mcp/extensions/tasks-as-extension/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/mcp/extensions/tasks-as-extension/tasks-as-extension-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/mcp/extensions/tasks-as-extension/tasks-as-extension-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/mcp/extensions/tasks-as-extension/tasks-as-extension-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/mcp/extensions/tasks-as-extension/tasks-as-extension-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/mcp/extensions/README.md"
+        }
+      ]
     },
     {
       "id": "node.blob-stream-as-text",
@@ -8544,7 +9740,34 @@
       "area": "streams",
       "area_title": "Streams and data encoding",
       "source_path": "catalog/node/streams/blob-stream-as-text",
-      "body": "# Blob.textStream() and streaming UTF-8 decoding\n\n`blob.textStream()` streams decoded UTF-8 text. It is available from **24.19.0** in Node.js 24 and **26.5.0** in Node.js 26. The form `blob.stream().pipeThrough(new TextDecoderStream())` streams decoding through an explicit decoder on runtimes with that API. The decoder accepts encoding and error options.\n\nThe catalog fixture splits a multibyte character across chunks and includes invalid bytes. The decoding paths produce UTF-8 text with replacement characters for invalid sequences in their default modes. Chunk counts are observations specific to the run.\n"
+      "body": "# Blob.textStream() and streaming UTF-8 decoding\n\n`blob.textStream()` streams decoded UTF-8 text. It is available from **24.19.0** in Node.js 24 and **26.5.0** in Node.js 26. The form `blob.stream().pipeThrough(new TextDecoderStream())` streams decoding through an explicit decoder on runtimes with that API. The decoder accepts encoding and error options.\n\nThe catalog fixture splits a multibyte character across chunks and includes invalid bytes. The decoding paths produce UTF-8 text with replacement characters for invalid sequences in their default modes. Chunk counts are observations specific to the run.\n",
+      "document": "references/catalog/node/streams/blob-stream-as-text/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/node/streams/blob-stream-as-text/blob-stream-as-text-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/node/streams/blob-stream-as-text/blob-stream-as-text-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/node/streams/blob-stream-as-text/blob-stream-as-text-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/node/streams/blob-stream-as-text/blob-stream-as-text-history.md"
+        },
+        {
+          "label": "Node HTTP request signals and client disconnects",
+          "document": "references/catalog/node/http/http-request-cancellation/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/node/streams/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -8552,6 +9775,7 @@
       "technology": "node",
       "task": "Buffer.stringLength in Node.js",
       "aliases": [
+        "longitud cadena decodificada bytes caracteres",
         "Buffer.stringLength in Node.js"
       ],
       "event_ids": [
@@ -8562,13 +9786,37 @@
       "area": "buffers",
       "area_title": "Buffers and encodings",
       "source_path": "catalog/node/buffers/buffer-string-length",
-      "body": "# Buffer.stringLength in Node.js\n\nThe Node.js 24.23.0 LTS release notes list Buffer.stringLength().\n\n## Version and scope\n\nDocumented version 24.23.0.\n\nThis records the API in the Node 24 line. Check availability and the API contract independently for other release lines.\n\n[Official source](https://nodejs.org/en/blog/release/v24.23.0#commits)\n"
+      "body": "# Buffer.stringLength in Node.js\n\nThe Node.js 24.23.0 LTS release notes list Buffer.stringLength().\n\n## Version and scope\n\nDocumented version 24.23.0.\n\nThis records the API in the Node 24 line. Check availability and the API contract independently for other release lines.\n\n[Official source](https://nodejs.org/en/blog/release/v24.23.0#commits)\n",
+      "document": "references/catalog/node/buffers/buffer-string-length/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/node/buffers/buffer-string-length/buffer-string-length-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/node/buffers/buffer-string-length/buffer-string-length-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/node/buffers/buffer-string-length/buffer-string-length-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/node/buffers/buffer-string-length/buffer-string-length-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/node/buffers/README.md"
+        }
+      ]
     },
     {
       "id": "node.http-request-cancellation",
       "technology": "node",
       "task": "Node HTTP request signals and client disconnects",
       "aliases": [
+        "cancelar solicitud petición HTTP conexión cliente",
         "HTTP request abort",
         "AbortController request close",
         "client disconnected fetch",
@@ -8654,7 +9902,38 @@
       "area": "http",
       "area_title": "HTTP transport and request lifecycle",
       "source_path": "catalog/node/http/http-request-cancellation",
-      "body": "# Node HTTP request signals and client disconnects\n\n`IncomingMessage.signal` first shipped in Node **24.16.0** and **26.1.0**. Corrected behavior, where normal request-body completion leaves the signal active, starts at **24.20.0** and **26.7.0** on those branches. A downstream operation such as `fetch` honors a signal through its own API. Synchronous statements, worker processes, and child protocols have independent cancellation contracts. [Node 24 HTTP API](https://nodejs.org/download/release/v24.20.0/docs/api/http.html#messagesignal) · [Node 26 HTTP API](https://nodejs.org/download/release/v26.13.1/docs/api/http.html#messagesignal) · [Upstream fix](https://github.com/nodejs/node/pull/64392)\n\nIn the Windows x64 loopback fixture on Node **24.20.0**, ordinary body completion yielded an active signal and HTTP 200. A disconnect after the complete body caused the pending promise to reject with `AbortError`. On **24.19.0**, the raw signal aborted after normal completion. The example's response-close controller passed both cases. The native path also passed on **24.22.3**. Node 22, 24.16.0, and the Node 26 boundaries remain open.\n"
+      "body": "# Node HTTP request signals and client disconnects\n\n`IncomingMessage.signal` first shipped in Node **24.16.0** and **26.1.0**. Corrected behavior, where normal request-body completion leaves the signal active, starts at **24.20.0** and **26.7.0** on those branches. A downstream operation such as `fetch` honors a signal through its own API. Synchronous statements, worker processes, and child protocols have independent cancellation contracts. [Node 24 HTTP API](https://nodejs.org/download/release/v24.20.0/docs/api/http.html#messagesignal) · [Node 26 HTTP API](https://nodejs.org/download/release/v26.13.1/docs/api/http.html#messagesignal) · [Upstream fix](https://github.com/nodejs/node/pull/64392)\n\nIn the Windows x64 loopback fixture on Node **24.20.0**, ordinary body completion yielded an active signal and HTTP 200. A disconnect after the complete body caused the pending promise to reject with `AbortError`. On **24.19.0**, the raw signal aborted after normal completion. The example's response-close controller passed both cases. The native path also passed on **24.22.3**. Node 22, 24.16.0, and the Node 26 boundaries remain open.\n",
+      "document": "references/catalog/node/http/http-request-cancellation/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/node/http/http-request-cancellation/http-request-cancellation-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/node/http/http-request-cancellation/http-request-cancellation-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/node/http/http-request-cancellation/http-request-cancellation-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/node/http/http-request-cancellation/http-request-cancellation-history.md"
+        },
+        {
+          "label": "Blob.textStream() and streaming UTF-8 decoding",
+          "document": "references/catalog/node/streams/blob-stream-as-text/guide.md"
+        },
+        {
+          "label": "asyncio.timeout() and deadlines across multiple awaits",
+          "document": "references/catalog/python/concurrency/asyncio-timeout-scope/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/node/http/README.md"
+        }
+      ]
     },
     {
       "id": "node.sqlite-statement-lifetime",
@@ -8742,7 +10021,34 @@
       "area": "sqlite",
       "area_title": "Embedded SQLite",
       "source_path": "catalog/node/sqlite/sqlite-statement-lifetime",
-      "body": "# StatementSync closure and disposal in Node SQLite\n\nNode **24.22.0** and **26.8.0** add `StatementSync.close()` and `StatementSync[Symbol.dispose]()`. Closing a statement finalizes it and leaves the database connection open. A second call to `close()` raises, and disposal tolerates an already finalized statement. Both reject finalization from a callback while that statement is executing. The module remains a release candidate in the cited API documentation. [Node 24 SQLite API](https://github.com/nodejs/node/blob/v24.22.3/doc/api/sqlite.md#statementclose) · [Node 26 SQLite API](https://nodejs.org/download/release/v26.12.0/docs/api/sqlite.html#statementclose) · [Upstream implementation](https://github.com/nodejs/node/pull/64232)\n\nThe in-memory fixture ran on Node **24.19.0** and **24.22.3**. With the close API available, it observed that the finalized statement rejects further use, other queries on the connection still succeed, and disposal after close succeeds. On 24.19.0, cleanup used the connection lifetime. Exact introduction patches and Node 26 are pending locally.\n"
+      "body": "# StatementSync closure and disposal in Node SQLite\n\nNode **24.22.0** and **26.8.0** add `StatementSync.close()` and `StatementSync[Symbol.dispose]()`. Closing a statement finalizes it and leaves the database connection open. A second call to `close()` raises, and disposal tolerates an already finalized statement. Both reject finalization from a callback while that statement is executing. The module remains a release candidate in the cited API documentation. [Node 24 SQLite API](https://github.com/nodejs/node/blob/v24.22.3/doc/api/sqlite.md#statementclose) · [Node 26 SQLite API](https://nodejs.org/download/release/v26.12.0/docs/api/sqlite.html#statementclose) · [Upstream implementation](https://github.com/nodejs/node/pull/64232)\n\nThe in-memory fixture ran on Node **24.19.0** and **24.22.3**. With the close API available, it observed that the finalized statement rejects further use, other queries on the connection still succeed, and disposal after close succeeds. On 24.19.0, cleanup used the connection lifetime. Exact introduction patches and Node 26 are pending locally.\n",
+      "document": "references/catalog/node/sqlite/sqlite-statement-lifetime/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/node/sqlite/sqlite-statement-lifetime/sqlite-statement-lifetime-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/node/sqlite/sqlite-statement-lifetime/sqlite-statement-lifetime-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/node/sqlite/sqlite-statement-lifetime/sqlite-statement-lifetime-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/node/sqlite/sqlite-statement-lifetime/sqlite-statement-lifetime-history.md"
+        },
+        {
+          "label": "ALTER COLUMN SET NOT NULL in SQLite",
+          "document": "references/catalog/sqlite/schema/alter-not-null/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/node/sqlite/README.md"
+        }
+      ]
     },
     {
       "id": "node.temporal-calendar-dates",
@@ -8810,7 +10116,34 @@
       "area": "dates",
       "area_title": "Calendar dates and time",
       "source_path": "catalog/node/dates/temporal-calendar-dates",
-      "body": "# Temporal.PlainDate in Node.js\n\nA `Temporal.PlainDate` represents a calendar date without a time or time zone. For example, `Temporal.PlainDate.from('2026-12-31').add({ days: 1 }).toString()` yields `'2027-01-01'`. Calendar arithmetic can cross leap days and month or year boundaries. A string contract that accepts only four-digit ISO dates has additional input and output constraints. [TC39 PlainDate](https://tc39.es/proposal-temporal/docs/plaindate.html)\n\nNode **26.0.0** enables Temporal by default. In the catalog fixture, Node **24.19.0** and **24.22.3** exercised the UTC-based implementation. The native Node 26 fixture run remains pending. [Node.js 26.0.0 release](https://nodejs.org/en/blog/release/v26.0.0/#temporal-api) · [Upstream implementation](https://github.com/nodejs/node/pull/61806)\n"
+      "body": "# Temporal.PlainDate in Node.js\n\nA `Temporal.PlainDate` represents a calendar date without a time or time zone. For example, `Temporal.PlainDate.from('2026-12-31').add({ days: 1 }).toString()` yields `'2027-01-01'`. Calendar arithmetic can cross leap days and month or year boundaries. A string contract that accepts only four-digit ISO dates has additional input and output constraints. [TC39 PlainDate](https://tc39.es/proposal-temporal/docs/plaindate.html)\n\nNode **26.0.0** enables Temporal by default. In the catalog fixture, Node **24.19.0** and **24.22.3** exercised the UTC-based implementation. The native Node 26 fixture run remains pending. [Node.js 26.0.0 release](https://nodejs.org/en/blog/release/v26.0.0/#temporal-api) · [Upstream implementation](https://github.com/nodejs/node/pull/61806)\n",
+      "document": "references/catalog/node/dates/temporal-calendar-dates/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/node/dates/temporal-calendar-dates/temporal-calendar-dates-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/node/dates/temporal-calendar-dates/temporal-calendar-dates-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/node/dates/temporal-calendar-dates/temporal-calendar-dates-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/node/dates/temporal-calendar-dates/temporal-calendar-dates-history.md"
+        },
+        {
+          "label": "ConvertFrom-Json date parsing in PowerShell",
+          "document": "references/catalog/powershell/serialization/preserve-json-timestamps/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/node/dates/README.md"
+        }
+      ]
     },
     {
       "id": "powershell.autosize-default-tables",
@@ -8885,13 +10218,41 @@
       "area": "formatting",
       "area_title": "Formatting and the object pipeline",
       "source_path": "catalog/powershell/formatting/autosize-default-tables",
-      "body": "# Implicit table autosizing in PowerShell\n\n`$PSStyle.AutoSizeDefaultFormatting = $true` enables autosizing for PowerShell's implicit table and wide formatting in the session. The setting is available from **7.6.7** in the LTS line. Autosizing buffers rows to compute widths, which affects when output appears. Explicit formatting and the object pipeline are separate from the implicit view.\n\nOn Windows x64 in PowerShell **7.7.0**, the fixture observed the implicit process table header match `Format-Table -AutoSize` after enabling the setting. Explicit columns and the raw process object stayed intact. The fixture also passed on **7.6.9** and **7.6.10**. The 7.6.6 and 7.6.7 boundaries and first-row latency on long streams remain pending. [PowerShell 7.7.0 release](https://github.com/PowerShell/PowerShell/releases/tag/v7.7.0)\n"
+      "body": "# Implicit table autosizing in PowerShell\n\n`$PSStyle.AutoSizeDefaultFormatting = $true` enables autosizing for PowerShell's implicit table and wide formatting in the session. The setting is available from **7.6.7** in the LTS line. Autosizing buffers rows to compute widths, which affects when output appears. Explicit formatting and the object pipeline are separate from the implicit view.\n\nOn Windows x64 in PowerShell **7.7.0**, the fixture observed the implicit process table header match `Format-Table -AutoSize` after enabling the setting. Explicit columns and the raw process object stayed intact. The fixture also passed on **7.6.9** and **7.6.10**. The 7.6.6 and 7.6.7 boundaries and first-row latency on long streams remain pending. [PowerShell 7.7.0 release](https://github.com/PowerShell/PowerShell/releases/tag/v7.7.0)\n",
+      "document": "references/catalog/powershell/formatting/autosize-default-tables/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/powershell/formatting/autosize-default-tables/autosize-default-tables-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/powershell/formatting/autosize-default-tables/autosize-default-tables-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/powershell/formatting/autosize-default-tables/autosize-default-tables-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/powershell/formatting/autosize-default-tables/autosize-default-tables-history.md"
+        },
+        {
+          "label": "ConvertFrom-Json date parsing in PowerShell",
+          "document": "references/catalog/powershell/serialization/preserve-json-timestamps/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/powershell/formatting/README.md"
+        }
+      ]
     },
     {
       "id": "powershell.preserve-json-timestamps",
       "technology": "powershell",
       "task": "ConvertFrom-Json date parsing in PowerShell",
       "aliases": [
+        "mantener fechas como texto al leer JSON marcas de tiempo zona horaria",
         "ConvertFrom-Json DateKind String",
         "retain ISO timestamps offsets",
         "preservar cadena de fecha JSON",
@@ -8952,7 +10313,38 @@
       "area": "serialization",
       "area_title": "Serialization and data contracts",
       "source_path": "catalog/powershell/serialization/preserve-json-timestamps",
-      "body": "# ConvertFrom-Json date parsing in PowerShell\n\nPowerShell **7.5** introduced `ConvertFrom-Json -DateKind`. The `String` mode preserves timestamp values as strings, including their written offset and fractional digits when serialized as string values. Default parsing can normalize offset timestamps before reserialization. [Microsoft PowerShell command reference](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/convertfrom-json?view=powershell-7.5#-datekind)\n\nThe example compares parsed strings after a JSON round trip with an explicit-offset timestamp, a date, and ordinary text. The linked verification note records the behavior in PowerShell 7.6.9.\n"
+      "body": "# ConvertFrom-Json date parsing in PowerShell\n\nPowerShell **7.5** introduced `ConvertFrom-Json -DateKind`. The `String` mode preserves timestamp values as strings, including their written offset and fractional digits when serialized as string values. Default parsing can normalize offset timestamps before reserialization. [Microsoft PowerShell command reference](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/convertfrom-json?view=powershell-7.5#-datekind)\n\nThe example compares parsed strings after a JSON round trip with an explicit-offset timestamp, a date, and ordinary text. The linked verification note records the behavior in PowerShell 7.6.9.\n",
+      "document": "references/catalog/powershell/serialization/preserve-json-timestamps/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/powershell/serialization/preserve-json-timestamps/preserve-json-timestamps-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/powershell/serialization/preserve-json-timestamps/preserve-json-timestamps-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/powershell/serialization/preserve-json-timestamps/preserve-json-timestamps-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/powershell/serialization/preserve-json-timestamps/preserve-json-timestamps-history.md"
+        },
+        {
+          "label": "Temporal.PlainDate in Node.js",
+          "document": "references/catalog/node/dates/temporal-calendar-dates/guide.md"
+        },
+        {
+          "label": "Implicit table autosizing in PowerShell",
+          "document": "references/catalog/powershell/formatting/autosize-default-tables/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/powershell/serialization/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -8960,6 +10352,7 @@
       "technology": "powershell",
       "task": "SHA-1 file catalog warning in PowerShell",
       "aliases": [
+        "advertencia algoritmo huella catálogo archivos",
         "SHA-1 file catalog warning in PowerShell",
         "New-FileCatalog"
       ],
@@ -8971,13 +10364,37 @@
       "area": "file-integrity",
       "area_title": "File catalog integrity",
       "source_path": "catalog/powershell/file-integrity/sha1-file-catalog-warning",
-      "body": "# SHA-1 file catalog warning in PowerShell\n\nPowerShell 7.6.10 documents a warning for SHA-1 file catalogs.\n\n## Version and scope\n\nDocumented version 7.6.10.\n\nThe release note records a warning in the file catalog workflow. It supplies no claim about enforcement or changes to catalog contents.\n\n[Official source](https://github.com/PowerShell/PowerShell/releases/tag/v7.6.10)\n"
+      "body": "# SHA-1 file catalog warning in PowerShell\n\nPowerShell 7.6.10 documents a warning for SHA-1 file catalogs.\n\n## Version and scope\n\nDocumented version 7.6.10.\n\nThe release note records a warning in the file catalog workflow. It supplies no claim about enforcement or changes to catalog contents.\n\n[Official source](https://github.com/PowerShell/PowerShell/releases/tag/v7.6.10)\n",
+      "document": "references/catalog/powershell/file-integrity/sha1-file-catalog-warning/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/powershell/file-integrity/sha1-file-catalog-warning/sha1-file-catalog-warning-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/powershell/file-integrity/sha1-file-catalog-warning/sha1-file-catalog-warning-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/powershell/file-integrity/sha1-file-catalog-warning/sha1-file-catalog-warning-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/powershell/file-integrity/sha1-file-catalog-warning/sha1-file-catalog-warning-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/powershell/file-integrity/README.md"
+        }
+      ]
     },
     {
       "id": "python.asyncio-timeout-scope",
       "technology": "python",
       "task": "asyncio.timeout() and deadlines across multiple awaits",
       "aliases": [
+        "límite de tiempo tareas asíncronas anidadas cancelación",
         "asyncio timeout scope",
         "nested wait_for timeouts",
         "asyncio cancellation",
@@ -9030,7 +10447,34 @@
       "area": "concurrency",
       "area_title": "Async work and deadlines",
       "source_path": "catalog/python/concurrency/asyncio-timeout-scope",
-      "body": "# asyncio.timeout() and deadlines across multiple awaits\n\nPython **3.11** introduced `asyncio.timeout()`. An `async with asyncio.timeout(total)` scope can apply one deadline to multiple awaits. When the scope's own timer expires, its context manager translates cancellation into `TimeoutError` at exit. External cancellation has separate semantics. [CPython asyncio documentation](https://docs.python.org/3.12/library/asyncio-task.html#timeouts)\n\n`asyncio.wait_for()` applies a timeout to one awaitable, which can be a coroutine containing several operations. From Python 3.11 it raises the built-in `TimeoutError`, also available as `asyncio.TimeoutError`. Earlier versions use the older asyncio exception.\n"
+      "body": "# asyncio.timeout() and deadlines across multiple awaits\n\nPython **3.11** introduced `asyncio.timeout()`. An `async with asyncio.timeout(total)` scope can apply one deadline to multiple awaits. When the scope's own timer expires, its context manager translates cancellation into `TimeoutError` at exit. External cancellation has separate semantics. [CPython asyncio documentation](https://docs.python.org/3.12/library/asyncio-task.html#timeouts)\n\n`asyncio.wait_for()` applies a timeout to one awaitable, which can be a coroutine containing several operations. From Python 3.11 it raises the built-in `TimeoutError`, also available as `asyncio.TimeoutError`. Earlier versions use the older asyncio exception.\n",
+      "document": "references/catalog/python/concurrency/asyncio-timeout-scope/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/python/concurrency/asyncio-timeout-scope/asyncio-timeout-scope-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/python/concurrency/asyncio-timeout-scope/asyncio-timeout-scope-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/python/concurrency/asyncio-timeout-scope/asyncio-timeout-scope-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/python/concurrency/asyncio-timeout-scope/asyncio-timeout-scope-history.md"
+        },
+        {
+          "label": "Node HTTP request signals and client disconnects",
+          "document": "references/catalog/node/http/http-request-cancellation/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/python/concurrency/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -9038,6 +10482,7 @@
       "technology": "python",
       "task": "Built-in frozendict in CPython",
       "aliases": [
+        "diccionario inmutable claves valores Python",
         "Built-in frozendict in CPython"
       ],
       "event_ids": [
@@ -9052,7 +10497,30 @@
       "area": "collections",
       "area_title": "Collections and data types",
       "source_path": "catalog/python/collections/builtin-frozendict",
-      "body": "# Built-in frozendict in CPython\n\nCPython 3.15.0 lists the built-in frozendict type in its stable release highlights.\n\n## Version and scope\n\nDocumented version 3.15.0.\n\nThe confirmed version refers to the CPython release. Availability from other Python implementations is a separate question.\n\n[Official source](https://www.python.org/downloads/release/python-3150/)\n"
+      "body": "# Built-in frozendict in CPython\n\nCPython 3.15.0 lists the built-in frozendict type in its stable release highlights.\n\n## Version and scope\n\nDocumented version 3.15.0.\n\nThe confirmed version refers to the CPython release. Availability from other Python implementations is a separate question.\n\n[Official source](https://www.python.org/downloads/release/python-3150/)\n",
+      "document": "references/catalog/python/collections/builtin-frozendict/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/python/collections/builtin-frozendict/builtin-frozendict-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/python/collections/builtin-frozendict/builtin-frozendict-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/python/collections/builtin-frozendict/builtin-frozendict-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/python/collections/builtin-frozendict/builtin-frozendict-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/python/collections/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -9070,7 +10538,30 @@
       "area": "help",
       "area_title": "Help and documentation",
       "source_path": "catalog/r/help/rd2txt-paragraphs",
-      "body": "# Rd2txt paragraphs following Rd comments\n\nThe R 4.6.2 NEWS records restored recognition of paragraphs in plain-text help after an unindented Rd comment.\n\n## Version and scope\n\nDocumented version 4.6.2.\n\nThe fix concerns plain-text help conversion by Rd2txt.\n\n[Official source](https://developer.r-project.org/)\n"
+      "body": "# Rd2txt paragraphs following Rd comments\n\nThe R 4.6.2 NEWS records restored recognition of paragraphs in plain-text help after an unindented Rd comment.\n\n## Version and scope\n\nDocumented version 4.6.2.\n\nThe fix concerns plain-text help conversion by Rd2txt.\n\n[Official source](https://developer.r-project.org/)\n",
+      "document": "references/catalog/r/help/rd2txt-paragraphs/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/r/help/rd2txt-paragraphs/rd2txt-paragraphs-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/r/help/rd2txt-paragraphs/rd2txt-paragraphs-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/r/help/rd2txt-paragraphs/rd2txt-paragraphs-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/r/help/rd2txt-paragraphs/rd2txt-paragraphs-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/r/help/README.md"
+        }
+      ]
     },
     {
       "alternatives": [
@@ -9112,7 +10603,30 @@
       "area": "statistics",
       "area_title": "Statistics",
       "source_path": "catalog/r/statistics/rhyper-large-populations",
-      "body": "# Sampling large populations with R rhyper\n\n`stats::rhyper(nn, m, n, k)` samples the number of successes in draws without replacement. R 4.6.2 corrected the case where the sum of the two population counts exceeds `.Machine$integer.max`. The release note establishes that boundary. It does not specify identical sequences across runtimes. [R 4.6.2 NEWS](https://cran.r-project.org/bin/windows/base/NEWS.R-4.6.2.html)\n\n[Official source](https://developer.r-project.org/)\n"
+      "body": "# Sampling large populations with R rhyper\n\n`stats::rhyper(nn, m, n, k)` samples the number of successes in draws without replacement. R 4.6.2 corrected the case where the sum of the two population counts exceeds `.Machine$integer.max`. The release note establishes that boundary. It does not specify identical sequences across runtimes. [R 4.6.2 NEWS](https://cran.r-project.org/bin/windows/base/NEWS.R-4.6.2.html)\n\n[Official source](https://developer.r-project.org/)\n",
+      "document": "references/catalog/r/statistics/rhyper-large-populations/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/r/statistics/rhyper-large-populations/rhyper-large-populations-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/r/statistics/rhyper-large-populations/rhyper-large-populations-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/r/statistics/rhyper-large-populations/rhyper-large-populations-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/r/statistics/rhyper-large-populations/rhyper-large-populations-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/r/statistics/README.md"
+        }
+      ]
     },
     {
       "id": "sqlite.alter-not-null",
@@ -9155,7 +10669,38 @@
       "area": "schema",
       "area_title": "Schema and migrations",
       "source_path": "catalog/sqlite/schema/alter-not-null",
-      "body": "# ALTER COLUMN SET NOT NULL in SQLite\n\nSQLite **3.53.0** added `ALTER TABLE … ALTER COLUMN … SET NOT NULL` on April 9, 2026. Existing NULL values conflict with the new constraint. Earlier releases can express equivalent schema changes through the documented transactional table rebuild. [Release 3.53.0](https://www.sqlite.org/releaselog/3_53_0.html) · [Table rebuild procedure](https://www.sqlite.org/lang_altertable.html#making_other_kinds_of_table_schema_changes)\n\n`SELECT sqlite_version()` reports the engine version on the connection executing the statement. Node.js, CPython, and the system CLI can embed or load different versions. The verification note records the native and earlier-engine fixtures.\n"
+      "body": "# ALTER COLUMN SET NOT NULL in SQLite\n\nSQLite **3.53.0** added `ALTER TABLE … ALTER COLUMN … SET NOT NULL` on April 9, 2026. Existing NULL values conflict with the new constraint. Earlier releases can express equivalent schema changes through the documented transactional table rebuild. [Release 3.53.0](https://www.sqlite.org/releaselog/3_53_0.html) · [Table rebuild procedure](https://www.sqlite.org/lang_altertable.html#making_other_kinds_of_table_schema_changes)\n\n`SELECT sqlite_version()` reports the engine version on the connection executing the statement. Node.js, CPython, and the system CLI can embed or load different versions. The verification note records the native and earlier-engine fixtures.\n",
+      "document": "references/catalog/sqlite/schema/alter-not-null/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/sqlite/schema/alter-not-null/alter-not-null-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/sqlite/schema/alter-not-null/alter-not-null-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/sqlite/schema/alter-not-null/alter-not-null-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/sqlite/schema/alter-not-null/alter-not-null-history.md"
+        },
+        {
+          "label": "StatementSync closure and disposal in Node SQLite",
+          "document": "references/catalog/node/sqlite/sqlite-statement-lifetime/guide.md"
+        },
+        {
+          "label": "Foreign-key enforcement across SQLite connections",
+          "document": "references/catalog/sqlite/integrity/enforce-foreign-keys/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/sqlite/schema/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -9173,13 +10718,37 @@
       "area": "cli",
       "area_title": "Command-line interface",
       "source_path": "catalog/sqlite/cli/diskused-dot-command",
-      "body": "# Disk-usage reporting in the SQLite CLI\n\nSQLite 3.54.0 documents the .diskused CLI command and deprecates the separate sqlite3_analyzer utility.\n\n## Version and scope\n\nDocumented version 3.54.0.\n\nThe dot-command belongs to the sqlite3 shell. The optional SQL extension and embedded engine builds have separate availability.\n\n[Official source](https://sqlite.org/releaselog/3_54_0.html)\n"
+      "body": "# Disk-usage reporting in the SQLite CLI\n\nSQLite 3.54.0 documents the .diskused CLI command and deprecates the separate sqlite3_analyzer utility.\n\n## Version and scope\n\nDocumented version 3.54.0.\n\nThe dot-command belongs to the sqlite3 shell. The optional SQL extension and embedded engine builds have separate availability.\n\n[Official source](https://sqlite.org/releaselog/3_54_0.html)\n",
+      "document": "references/catalog/sqlite/cli/diskused-dot-command/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/sqlite/cli/diskused-dot-command/diskused-dot-command-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/sqlite/cli/diskused-dot-command/diskused-dot-command-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/sqlite/cli/diskused-dot-command/diskused-dot-command-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/sqlite/cli/diskused-dot-command/diskused-dot-command-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/sqlite/cli/README.md"
+        }
+      ]
     },
     {
       "id": "sqlite.enforce-foreign-keys",
       "technology": "sqlite",
       "task": "Foreign-key enforcement across SQLite connections",
       "aliases": [
+        "activar claves foráneas integridad referencial registros huérfanos",
         "pragma foreign_keys",
         "orphan rows",
         "SQLite relationship integrity",
@@ -9232,7 +10801,34 @@
       "area": "integrity",
       "area_title": "Connection integrity",
       "source_path": "catalog/sqlite/integrity/enforce-foreign-keys",
-      "body": "# Foreign-key enforcement across SQLite connections\n\nSQLite has supported foreign-key enforcement since **3.6.19**. The engine's compile options and the driver's defaults affect whether it is available and enabled. `PRAGMA foreign_keys = ON` changes the setting on the connection outside a transaction. Reading the pragma returns `0` for disabled and `1` for enabled. A query returning no row indicates that the build or engine lacks enforcement support. [SQLite foreign key guide](https://sqlite.org/foreignkeys.html#fk_enable)\n\nWith enforcement enabled, an orphan insert violates the foreign-key constraint. `PRAGMA foreign_key_check` reports existing violations. The catalog note records examples across the embedded SQLite engines it exercised.\n"
+      "body": "# Foreign-key enforcement across SQLite connections\n\nSQLite has supported foreign-key enforcement since **3.6.19**. The engine's compile options and the driver's defaults affect whether it is available and enabled. `PRAGMA foreign_keys = ON` changes the setting on the connection outside a transaction. Reading the pragma returns `0` for disabled and `1` for enabled. A query returning no row indicates that the build or engine lacks enforcement support. [SQLite foreign key guide](https://sqlite.org/foreignkeys.html#fk_enable)\n\nWith enforcement enabled, an orphan insert violates the foreign-key constraint. `PRAGMA foreign_key_check` reports existing violations. The catalog note records examples across the embedded SQLite engines it exercised.\n",
+      "document": "references/catalog/sqlite/integrity/enforce-foreign-keys/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/sqlite/integrity/enforce-foreign-keys/enforce-foreign-keys-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/sqlite/integrity/enforce-foreign-keys/enforce-foreign-keys-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/sqlite/integrity/enforce-foreign-keys/enforce-foreign-keys-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/sqlite/integrity/enforce-foreign-keys/enforce-foreign-keys-history.md"
+        },
+        {
+          "label": "ALTER COLUMN SET NOT NULL in SQLite",
+          "document": "references/catalog/sqlite/schema/alter-not-null/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/sqlite/integrity/README.md"
+        }
+      ]
     },
     {
       "alternatives": [
@@ -9257,6 +10853,7 @@
       "technology": "sqlite",
       "task": "Check the SQLite engine version in Python and Node.js",
       "aliases": [
+        "averiguar versión efectiva motor SQLite cargado ejecución",
         "sqlite_version",
         "sqlite3.sqlite_version",
         "sqlite_source_id",
@@ -9281,13 +10878,45 @@
       "area": "compatibility",
       "area_title": "Runtime compatibility",
       "source_path": "catalog/sqlite/compatibility/runtime-version",
-      "body": "# Check the SQLite engine version in Python and Node.js\n\nSQLite is embedded in the process that opens the database. The SQLite release, the version of Python or Node.js, and the version printed by the standalone `sqlite3` program are separate identifiers. Run `SELECT sqlite_version()` on the connection that the application actually uses. `sqlite_source_id()` adds the source check-in identifier when two builds report the same version. [SQLite runtime functions](https://sqlite.org/lang_corefunc.html#sqlite_version)\n\n## CPython and the standard-library `sqlite3` module\n\nRun this with the same `python` executable or virtual environment used by the application. The in-memory connection does not create a database file.\n\n```python\nimport platform\nimport sqlite3\nfrom contextlib import closing\nwith closing(sqlite3.connect(':memory:')) as db:\n    engine, source = db.execute('SELECT sqlite_version(), sqlite_source_id()').fetchone()\n    assert engine == sqlite3.sqlite_version\n    print(platform.python_version(), engine, source)\n```\n\nOn Windows, the official CPython build includes its own SQLite library. A Python build that includes a newer SQLite updates the standard-library module's engine. Check the SQLite version in the intended distribution before switching, then rerun the command with the new interpreter. A separate driver can package another SQLite engine for a specific application. The application then uses that driver's connection. Installing a standalone `sqlite3.exe` only changes the CLI you run. [Python standard-library reference](https://docs.python.org/3.14/library/sqlite3.html#sqlite3.sqlite_version) · [CPython 3.14.10 Windows build](https://github.com/python/cpython/blob/v3.14.10/PCbuild/readme.txt)\n\n## Node.js and the built-in `node:sqlite` module\n\nSave the example as `check-sqlite.mjs` and run it with the application's `node` executable.\n\n```js\nimport { DatabaseSync } from 'node:sqlite';\nconst db = new DatabaseSync(':memory:');\ntry {\n  const row = db.prepare('SELECT sqlite_version() AS engine, sqlite_source_id() AS source').get();\n  console.log(process.version, row.engine, row.source);\n} finally {\n  db.close();\n}\n```\n\nThe official Node.js binary supplies the engine for `node:sqlite`. A different Node.js build can bundle a different SQLite patch. For example, the Node.js 22.23.5 release notes record an update to SQLite 3.54.1. When an application uses a separate npm SQLite driver, inspect its package and build options, then run the same SQL on its connection. Updating that driver and updating the built-in module are distinct operations. [Versioned Node.js API](https://nodejs.org/download/release/v24.23.0/docs/api/sqlite.html) · [Node.js 22.23.5 release notes](https://nodejs.org/en/blog/release/v22.23.5)\n\nCompare the reported engine with the minimum for the feature and rerun the relevant behavior checks after an update. For example, dedicated `ALTER COLUMN … SET NOT NULL` syntax requires SQLite 3.53.0 or later. [Column nullability guide](../../schema/alter-not-null/guide.md) · [Foreign-key guide](../../integrity/enforce-foreign-keys/guide.md)\n\n[Official source](https://sqlite.org/releaselog/3_54_1.html)\n"
+      "body": "# Check the SQLite engine version in Python and Node.js\n\nSQLite is embedded in the process that opens the database. The SQLite release, the version of Python or Node.js, and the version printed by the standalone `sqlite3` program are separate identifiers. Run `SELECT sqlite_version()` on the connection that the application actually uses. `sqlite_source_id()` adds the source check-in identifier when two builds report the same version. [SQLite runtime functions](https://sqlite.org/lang_corefunc.html#sqlite_version)\n\n## CPython and the standard-library `sqlite3` module\n\nRun this with the same `python` executable or virtual environment used by the application. The in-memory connection does not create a database file.\n\n```python\nimport platform\nimport sqlite3\nfrom contextlib import closing\nwith closing(sqlite3.connect(':memory:')) as db:\n    engine, source = db.execute('SELECT sqlite_version(), sqlite_source_id()').fetchone()\n    assert engine == sqlite3.sqlite_version\n    print(platform.python_version(), engine, source)\n```\n\nOn Windows, the official CPython build includes its own SQLite library. A Python build that includes a newer SQLite updates the standard-library module's engine. Check the SQLite version in the intended distribution before switching, then rerun the command with the new interpreter. A separate driver can package another SQLite engine for a specific application. The application then uses that driver's connection. Installing a standalone `sqlite3.exe` only changes the CLI you run. [Python standard-library reference](https://docs.python.org/3.14/library/sqlite3.html#sqlite3.sqlite_version) · [CPython 3.14.10 Windows build](https://github.com/python/cpython/blob/v3.14.10/PCbuild/readme.txt)\n\n## Node.js and the built-in `node:sqlite` module\n\nSave the example as `check-sqlite.mjs` and run it with the application's `node` executable.\n\n```js\nimport { DatabaseSync } from 'node:sqlite';\nconst db = new DatabaseSync(':memory:');\ntry {\n  const row = db.prepare('SELECT sqlite_version() AS engine, sqlite_source_id() AS source').get();\n  console.log(process.version, row.engine, row.source);\n} finally {\n  db.close();\n}\n```\n\nThe official Node.js binary supplies the engine for `node:sqlite`. A different Node.js build can bundle a different SQLite patch. For example, the Node.js 22.23.5 release notes record an update to SQLite 3.54.1. When an application uses a separate npm SQLite driver, inspect its package and build options, then run the same SQL on its connection. Updating that driver and updating the built-in module are distinct operations. [Versioned Node.js API](https://nodejs.org/download/release/v24.23.0/docs/api/sqlite.html) · [Node.js 22.23.5 release notes](https://nodejs.org/en/blog/release/v22.23.5)\n\nCompare the reported engine with the minimum for the feature and rerun the relevant behavior checks after an update. For example, dedicated `ALTER COLUMN … SET NOT NULL` syntax requires SQLite 3.53.0 or later. [Column nullability guide](../../schema/alter-not-null/guide.md) · [Foreign-key guide](../../integrity/enforce-foreign-keys/guide.md)\n\n[Official source](https://sqlite.org/releaselog/3_54_1.html)\n",
+      "document": "references/catalog/sqlite/compatibility/runtime-version/guide.md",
+      "links": [
+        {
+          "label": "Column nullability guide",
+          "document": "references/catalog/sqlite/schema/alter-not-null/guide.md"
+        },
+        {
+          "label": "Foreign-key guide",
+          "document": "references/catalog/sqlite/integrity/enforce-foreign-keys/guide.md"
+        },
+        {
+          "label": "Changes",
+          "document": "references/catalog/sqlite/compatibility/runtime-version/runtime-version-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/sqlite/compatibility/runtime-version/runtime-version-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/sqlite/compatibility/runtime-version/runtime-version-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/sqlite/compatibility/runtime-version/runtime-version-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/sqlite/compatibility/README.md"
+        }
+      ]
     },
     {
       "id": "web.autosize-textarea",
       "technology": "web",
       "task": "Textarea sizing with CSS field-sizing",
       "aliases": [
+        "ajustar altura área de texto al escribir formulario",
         "autosize textarea",
         "scrollHeight handler",
         "autoajustar un área de texto",
@@ -9355,13 +10984,45 @@
       "area": "css",
       "area_title": "CSS layout and styling",
       "source_path": "catalog/web/css/autosize-textarea",
-      "body": "# Textarea sizing with CSS field-sizing\n\n`field-sizing: content` allows a textarea's content to affect its size. With a fixed width and minimum and maximum heights, it can grow vertically up to the specified cap and scroll beyond it. Firefox **152** made the feature Baseline Newly available. Browser and WebView versions can have different feature coverage.\n\nThe catalog references the Chrome team's form-sizing example and runs a fixture that measures growth, shrink, scroll, and submitted form data. Firefox 151 and 152 fixture runs remain pending.\n"
+      "body": "# Textarea sizing with CSS field-sizing\n\n`field-sizing: content` allows a textarea's content to affect its size. With a fixed width and minimum and maximum heights, it can grow vertically up to the specified cap and scroll beyond it. Firefox **152** made the feature Baseline Newly available. Browser and WebView versions can have different feature coverage.\n\nThe catalog references the Chrome team's form-sizing example and runs a fixture that measures growth, shrink, scroll, and submitted form data. Firefox 151 and 152 fixture runs remain pending.\n",
+      "document": "references/catalog/web/css/autosize-textarea/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/web/css/autosize-textarea/autosize-textarea-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/web/css/autosize-textarea/autosize-textarea-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/web/css/autosize-textarea/autosize-textarea-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/web/css/autosize-textarea/autosize-textarea-history.md"
+        },
+        {
+          "label": "Native modal dialog light dismissal",
+          "document": "references/catalog/web/html/dialog-light-dismiss/guide.md"
+        },
+        {
+          "label": "Compose FlexBox wrapping and per-line item limits",
+          "document": "references/catalog/android-jetpack/compose/compose-flexbox/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/web/css/README.md"
+        }
+      ]
     },
     {
       "id": "web.dialog-light-dismiss",
       "technology": "web",
       "task": "Native modal dialog light dismissal",
       "aliases": [
+        "cerrar ventana modal pulsar exterior",
         "UI",
         "cerrar diálogo al hacer clic afuera",
         "backdrop click",
@@ -9427,7 +11088,34 @@
       "area": "html",
       "area_title": "HTML interaction and dialogs",
       "source_path": "catalog/web/html/dialog-light-dismiss",
-      "body": "# Native modal dialog light dismissal\n\nA native `<dialog>` opened with `showModal()` can use `closedby=\"any\"` to permit outside-click dismissal. Chrome **134** and Firefox **141** added the attribute. Chrome **154** changed the light-dismiss handling of secondary clicks and touch scrolling. [Chrome dialog guide](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-components/dialog) · [Chrome 134](https://developer.chrome.com/blog/new-in-chrome-134/) · [Firefox 141](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/141) · [Chrome 154](https://developer.chrome.com/release-notes/154)\n\nThe Windows x64 fixture on Chrome **158** observed native and fallback behavior. Inside and secondary backdrop clicks kept the dialog open. A primary backdrop click or Escape closed it and returned focus to the opener. Touch-device and other browser cases remain open.\n"
+      "body": "# Native modal dialog light dismissal\n\nA native `<dialog>` opened with `showModal()` can use `closedby=\"any\"` to permit outside-click dismissal. Chrome **134** and Firefox **141** added the attribute. Chrome **154** changed the light-dismiss handling of secondary clicks and touch scrolling. [Chrome dialog guide](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-components/dialog) · [Chrome 134](https://developer.chrome.com/blog/new-in-chrome-134/) · [Firefox 141](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/141) · [Chrome 154](https://developer.chrome.com/release-notes/154)\n\nThe Windows x64 fixture on Chrome **158** observed native and fallback behavior. Inside and secondary backdrop clicks kept the dialog open. A primary backdrop click or Escape closed it and returned focus to the opener. Touch-device and other browser cases remain open.\n",
+      "document": "references/catalog/web/html/dialog-light-dismiss/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/web/html/dialog-light-dismiss/dialog-light-dismiss-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/web/html/dialog-light-dismiss/dialog-light-dismiss-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/web/html/dialog-light-dismiss/dialog-light-dismiss-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/web/html/dialog-light-dismiss/dialog-light-dismiss-history.md"
+        },
+        {
+          "label": "Textarea sizing with CSS field-sizing",
+          "document": "references/catalog/web/css/autosize-textarea/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/web/html/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -9445,7 +11133,30 @@
       "area": "css",
       "area_title": "CSS layout and styling",
       "source_path": "catalog/web/css/typed-om-baseline-evidence",
-      "body": "# Baseline evidence for CSS Typed OM\n\nThe Web Features 3.48.0 snapshot records CSS Typed OM as newly available in its Baseline data.\n\n## Version and scope\n\nCompatibility dataset version 3.48.0.\n\nThe version identifies the compatibility dataset. Check browser and WebView versions against the feature data.\n\n[Official source](https://github.com/web-platform-dx/web-features/releases/tag/v3.48.0)\n"
+      "body": "# Baseline evidence for CSS Typed OM\n\nThe Web Features 3.48.0 snapshot records CSS Typed OM as newly available in its Baseline data.\n\n## Version and scope\n\nCompatibility dataset version 3.48.0.\n\nThe version identifies the compatibility dataset. Check browser and WebView versions against the feature data.\n\n[Official source](https://github.com/web-platform-dx/web-features/releases/tag/v3.48.0)\n",
+      "document": "references/catalog/web/css/typed-om-baseline-evidence/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/web/css/typed-om-baseline-evidence/typed-om-baseline-evidence-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/web/css/typed-om-baseline-evidence/typed-om-baseline-evidence-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/web/css/typed-om-baseline-evidence/typed-om-baseline-evidence-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/web/css/typed-om-baseline-evidence/typed-om-baseline-evidence-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/web/css/README.md"
+        }
+      ]
     },
     {
       "id": "windows.per-monitor-dpi",
@@ -9475,7 +11186,30 @@
       "area": "desktop-ui",
       "area_title": "Win32 desktop UI",
       "source_path": "catalog/windows/desktop-ui/per-monitor-dpi",
-      "body": "# Win32 Per-Monitor V2 DPI awareness\n\nPer-Monitor V2 starts in Windows **10 version 1703** (build 15063). The manifest `dpiAwareness` element and `GetDpiForWindow` start in **1607**. `WM_DPICHANGED` is documented from Windows **8.1** for per-monitor scenarios. These are different boundaries from the editions' servicing policy.\n\nAn ordered manifest value such as `PerMonitorV2, system` models the modes supported by systems parsing `dpiAwareness`. `WM_DPICHANGED` supplies the new DPI and suggested window rectangle. PMv2 provides scaling for certain system and common-control elements. Application-owned layout and drawing use the window DPI. For example, `MulDiv(basePixels, dpi, 96)` converts a distance defined at 96 DPI.\n"
+      "body": "# Win32 Per-Monitor V2 DPI awareness\n\nPer-Monitor V2 starts in Windows **10 version 1703** (build 15063). The manifest `dpiAwareness` element and `GetDpiForWindow` start in **1607**. `WM_DPICHANGED` is documented from Windows **8.1** for per-monitor scenarios. These are different boundaries from the editions' servicing policy.\n\nAn ordered manifest value such as `PerMonitorV2, system` models the modes supported by systems parsing `dpiAwareness`. `WM_DPICHANGED` supplies the new DPI and suggested window rectangle. PMv2 provides scaling for certain system and common-control elements. Application-owned layout and drawing use the window DPI. For example, `MulDiv(basePixels, dpi, 96)` converts a distance defined at 96 DPI.\n",
+      "document": "references/catalog/windows/desktop-ui/per-monitor-dpi/guide.md",
+      "links": [
+        {
+          "label": "What changed",
+          "document": "references/catalog/windows/desktop-ui/per-monitor-dpi/per-monitor-dpi-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/windows/desktop-ui/per-monitor-dpi/per-monitor-dpi-sources.md"
+        },
+        {
+          "label": "Tests and pending checks",
+          "document": "references/catalog/windows/desktop-ui/per-monitor-dpi/per-monitor-dpi-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/windows/desktop-ui/per-monitor-dpi/per-monitor-dpi-history.md"
+        },
+        {
+          "label": "Browse related tasks in this area",
+          "document": "references/catalog/windows/desktop-ui/README.md"
+        }
+      ]
     },
     {
       "alternatives": [],
@@ -9493,7 +11227,30 @@
       "area": "distribution",
       "area_title": "Windows App SDK distribution",
       "source_path": "catalog/windows/distribution/windows-app-sdk-runtime-270",
-      "body": "# Runtime artifacts for Windows App SDK\n\nMicrosoft lists Windows App SDK 2.7.0 runtime installers for x64, x86 and Arm64 and a redistributable package.\n\n## Version and scope\n\nDocumented version 2.7.0.\n\nThe version identifies Windows App SDK, independently of the Windows OS build and the app deployment model.\n\n[Official source](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads#windows-app-sdk-20)\n"
+      "body": "# Runtime artifacts for Windows App SDK\n\nMicrosoft lists Windows App SDK 2.7.0 runtime installers for x64, x86 and Arm64 and a redistributable package.\n\n## Version and scope\n\nDocumented version 2.7.0.\n\nThe version identifies Windows App SDK, independently of the Windows OS build and the app deployment model.\n\n[Official source](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads#windows-app-sdk-20)\n",
+      "document": "references/catalog/windows/distribution/windows-app-sdk-runtime-270/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/windows/distribution/windows-app-sdk-runtime-270/windows-app-sdk-runtime-270-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/windows/distribution/windows-app-sdk-runtime-270/windows-app-sdk-runtime-270-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/windows/distribution/windows-app-sdk-runtime-270/windows-app-sdk-runtime-270-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/windows/distribution/windows-app-sdk-runtime-270/windows-app-sdk-runtime-270-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/windows/distribution/README.md"
+        }
+      ]
     }
   ],
   "views": {

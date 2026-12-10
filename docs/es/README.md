@@ -1,8 +1,18 @@
 # modern-dev-guidance
 
-Este catálogo y skill de código abierto ayudan a personas y agentes de programación como Codex y Claude Code a modernizar código existente y escribir código nuevo con APIs actuales. Cada guía enlaza fuentes oficiales y registra qué cambió, en qué versiones y entornos aplica y cómo verificarlo.
+Modern Dev Guidance es un catálogo y una skill de código abierto para personas y agentes de programación como Codex y Claude Code.
 
-[Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill para Codex o Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.20/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
+[Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill para Codex o Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.21/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
+
+## Misión
+
+Publicar guías para modernizar código existente y escribir código nuevo aprovechando las novedades de cada tecnología. Documentar qué cambió, desde qué versión aplica, en qué entornos y con qué evidencia. Citar fuentes oficiales e incluir comprobaciones reproducibles cuando estén disponibles.
+
+El catálogo público y la skill permiten consultar la misma documentación. La recolección de fuentes, las capturas de trabajo, el ciclo de investigación y el panel de auditoría se mantienen en local.
+
+## Navegación local
+
+El paquete incluye la [biblioteca enlazada](../../dist/skill/modern-dev-guidance/references/catalog/README.md), evidencias y ejemplos públicos. El buscador devuelve rutas directas. Si falta una coincidencia completa puede sugerir hasta cinco guías relacionadas. Verificá la operación y la versión antes de usar una sugerencia. Podés navegar por enlaces sin Node o consultar desde la carpeta de la skill.
 
 ## Sobre el autor
 
@@ -12,13 +22,11 @@ Creado y mantenido por **Juan Pablo Madriaga**.
 
 ## Origen del proyecto
 
-Modern Dev Guidance se inspiró en las guías por tarea de Modern Web Guidance, de Google Chrome, y en la forma en que Context7, de Upstash, pone documentación actualizada al alcance de los agentes mientras programan. [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) · [Context7](https://github.com/upstash/context7)
-
-El objetivo es ayudar a personas y agentes de programación a modernizar código existente y a crear software con APIs y prácticas actuales. El catálogo les da una fuente más para consultar qué cambió, desde qué versión aplica y cómo se comprobó el comportamiento cuando hay un ejemplo reproducible. [Referencias y atribución](../../THIRD_PARTY_NOTICES.md)
+Modern Dev Guidance se inspiró en las guías por tarea de Modern Web Guidance, de Google Chrome, y en la forma en que Context7, de Upstash, pone documentación actualizada al alcance de los agentes mientras programan. [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) · [Context7](https://github.com/upstash/context7) · [Referencias y atribución](../../THIRD_PARTY_NOTICES.md)
 
 ## Instalar y usar en Codex
 
-1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.20).
+1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.21).
 2. Extraé la carpeta completa en `.agents/skills/` en la raíz de tu proyecto. El archivo de entrada queda en `.agents/skills/modern-dev-guidance/SKILL.md`. Para usarla en todos tus proyectos locales, extraela en `~/.agents/skills/`.
 3. Abrí el proyecto en Codex y mencioná `$modern-dev-guidance` en la consulta. En la CLI o la extensión del IDE también podés seleccionarla con `/skills` o desde el selector `$`. Si no aparece, reiniciá Codex. [Documentación oficial de OpenAI](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 

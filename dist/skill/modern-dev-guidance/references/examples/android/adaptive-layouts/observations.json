@@ -1,0 +1,134 @@
+{
+  "observedOn": "2026-11-30",
+  "deviceApi": 37,
+  "variants": {
+    "target36-locked": {
+      "targetSdk": 36,
+      "orientation": "portrait",
+      "resizeable": false,
+      "optOut": true
+    },
+    "target37-locked": {
+      "targetSdk": 37,
+      "orientation": "portrait",
+      "resizeable": false,
+      "optOut": true
+    },
+    "target37-adaptive": {
+      "targetSdk": 37,
+      "orientation": "unspecified",
+      "resizeable": true,
+      "optOut": false
+    }
+  },
+  "snapshots": [
+    {
+      "screen": "phone",
+      "variant": "target36-locked",
+      "phase": "portrait",
+      "smallestWidth": 320,
+      "width": 320,
+      "height": 690,
+      "displayRotation": 0
+    },
+    {
+      "screen": "phone",
+      "variant": "target36-locked",
+      "phase": "rotate",
+      "smallestWidth": 320,
+      "width": 320,
+      "height": 690,
+      "displayRotation": 0
+    },
+    {
+      "screen": "large",
+      "variant": "target36-locked",
+      "phase": "portrait",
+      "smallestWidth": 800,
+      "width": 800,
+      "height": 1280,
+      "displayRotation": 0
+    },
+    {
+      "screen": "large",
+      "variant": "target36-locked",
+      "phase": "rotate",
+      "smallestWidth": 800,
+      "width": 800,
+      "height": 1280,
+      "displayRotation": 90
+    },
+    {
+      "screen": "phone",
+      "variant": "target37-locked",
+      "phase": "portrait",
+      "smallestWidth": 320,
+      "width": 320,
+      "height": 690,
+      "displayRotation": 0
+    },
+    {
+      "screen": "phone",
+      "variant": "target37-locked",
+      "phase": "rotate",
+      "smallestWidth": 320,
+      "width": 320,
+      "height": 690,
+      "displayRotation": 0
+    },
+    {
+      "screen": "large",
+      "variant": "target37-locked",
+      "phase": "portrait",
+      "smallestWidth": 800,
+      "width": 800,
+      "height": 1280,
+      "displayRotation": 0
+    },
+    {
+      "screen": "large",
+      "variant": "target37-locked",
+      "phase": "rotate",
+      "smallestWidth": 800,
+      "width": 1280,
+      "height": 800,
+      "displayRotation": 90
+    },
+    {
+      "screen": "phone",
+      "variant": "target37-adaptive",
+      "phase": "portrait",
+      "smallestWidth": 320,
+      "width": 320,
+      "height": 690,
+      "displayRotation": 0
+    },
+    {
+      "screen": "phone",
+      "variant": "target37-adaptive",
+      "phase": "rotate",
+      "smallestWidth": 320,
+      "width": 690,
+      "height": 320,
+      "displayRotation": 90
+    },
+    {
+      "screen": "large",
+      "variant": "target37-adaptive",
+      "phase": "portrait",
+      "smallestWidth": 800,
+      "width": 800,
+      "height": 1280,
+      "displayRotation": 0
+    },
+    {
+      "screen": "large",
+      "variant": "target37-adaptive",
+      "phase": "rotate",
+      "smallestWidth": 800,
+      "width": 1280,
+      "height": 800,
+      "displayRotation": 90
+    }
+  ]
+}

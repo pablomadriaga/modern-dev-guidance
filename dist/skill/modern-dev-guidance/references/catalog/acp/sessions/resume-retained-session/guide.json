@@ -1,0 +1,35 @@
+{
+  "id": "acp.resume-retained-session",
+  "technology": "acp",
+  "task": "ACP session resume and history replay",
+  "aliases": [
+    "session/resume",
+    "ACP reconnect",
+    "retained transcript",
+    "session/load",
+    "Reconnect an ACP session without duplicating retained history"
+  ],
+  "event_ids": [
+    "acp.resume-retained-session.availability"
+  ],
+  "support_id": "acp.resume-retained-session.compatibility",
+  "status": "documented",
+  "alternatives": [
+    {
+      "id": "documented-path",
+      "label": "ACP v1 retained-history resume",
+      "when": {
+        "dimension": "acp.resume-with-retained-history",
+        "equals": true
+      }
+    },
+    {
+      "id": "keep-compatible-path",
+      "label": "Session lifecycle outside the retained-history conditions",
+      "when": {
+        "dimension": "acp.resume-with-retained-history",
+        "equals": false
+      }
+    }
+  ]
+}

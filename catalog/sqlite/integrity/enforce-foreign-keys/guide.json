@@ -3,6 +3,7 @@
   "technology": "sqlite",
   "task": "Foreign-key enforcement across SQLite connections",
   "aliases": [
+    "activar claves foráneas integridad referencial registros huérfanos",
     "pragma foreign_keys",
     "orphan rows",
     "SQLite relationship integrity",

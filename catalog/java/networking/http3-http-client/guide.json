@@ -4,6 +4,7 @@
   "technology": "java",
   "task": "HTTP/3 in the Java HTTP Client",
   "aliases": [
+    "peticiones solicitudes HTTP cliente Java tercera versión protocolo conexiones",
     "HTTP/3 in the Java HTTP Client",
     "java.net.http.HttpClient HTTP/3"
   ],

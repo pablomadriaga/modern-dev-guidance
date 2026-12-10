@@ -1,0 +1,40 @@
+{
+  "id": "go.typed-atomics",
+  "technology": "go",
+  "task": "Typed atomic counters in Go",
+  "aliases": [
+    "sync atomic AddUint64 LoadUint64",
+    "typed atomic field",
+    "contador atómico concurrente"
+  ],
+  "event_ids": [
+    "go.typed-atomics.introduced",
+    "go.typed-atomics.detector"
+  ],
+  "support_id": "go.support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "typed-counter",
+      "label": "Typed atomic wrappers",
+      "when": {
+        "dimension": "go.language",
+        "range": ">=1.19.0"
+      }
+    },
+    {
+      "id": "raw-counter",
+      "label": "Earlier language floor",
+      "when": {
+        "dimension": "go.language",
+        "range": "<1.19.0"
+      }
+    }
+  ],
+  "source_ids": [
+    "go.atomic-api",
+    "go.release-119",
+    "go.release-127",
+    "go.modernize"
+  ]
+}

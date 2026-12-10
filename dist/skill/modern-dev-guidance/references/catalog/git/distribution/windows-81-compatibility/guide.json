@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "git.windows-81-compatibility",
+  "technology": "git",
+  "task": "Windows compatibility in Git for Windows",
+  "aliases": [
+    "Windows compatibility in Git for Windows"
+  ],
+  "event_ids": [
+    "git.windows-81-compatibility.documented"
+  ],
+  "support_id": "git.windows-81-compatibility.support",
+  "status": "documented"
+}

@@ -616,7 +616,7 @@ async function start() {
       return li;
     });
     byId('guide-list').replaceChildren(...links);
-    byId('result-count').textContent = `${guides.length} ${guides.length === 1 ? 'match' : 'matches'}`;
+    byId('result-count').textContent = guides[0]?.match === 'partial' ? 'Related guides · partial matches' : `${guides.length} ${guides.length === 1 ? 'match' : 'matches'}`;
     history.replaceState(null, '', route());
     const context = byId('guide-context');
     if (!guide) {

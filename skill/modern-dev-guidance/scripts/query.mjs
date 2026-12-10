@@ -67,8 +67,8 @@ async function main([command, ...args]) {
     return;
   }
 
-  const matches = searchCatalog(catalog, values).map(({ id, task, technology, area, area_title, source_path, status }) => ({
-    id, task, technology, area, area_title, source_path, status,
+  const matches = searchCatalog(catalog, values).map(({ id, task, technology, area, area_title, source_path, status, document, match, matched_terms }) => ({
+    id, task, technology, area, area_title, source_path, status, document, match, matched_terms,
   }));
   console.log(JSON.stringify({
     catalog_version: catalog.catalog_version,

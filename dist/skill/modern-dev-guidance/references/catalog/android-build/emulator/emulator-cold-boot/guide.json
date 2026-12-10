@@ -1,0 +1,83 @@
+{
+  "id": "android-build.emulator-cold-boot",
+  "technology": "android-build",
+  "task": "Android Emulator cold boot and snapshot controls",
+  "aliases": [
+    "Android Emulator Quick Boot",
+    "disable emulator snapshots",
+    "prevent default_boot regeneration",
+    "emulator 37.3.10",
+    "ADB boot completed",
+    "restart Android virtual device without snapshots",
+    "arranque en frío del emulador Android",
+    "evitar que se guarden snapshots"
+  ],
+  "event_ids": [
+    "android.emulator-37-3-10.boot-snapshot-fixes"
+  ],
+  "support_id": "android.emulator-cold-boot.versions",
+  "status": "verified_for_observed_targets",
+  "source_ids": [
+    "android.emulator-releases",
+    "android.emulator-snapshots",
+    "android.emulator-commandline"
+  ],
+  "alternatives": [
+    {
+      "id": "observed-cold-boot",
+      "label": "Recorded no-snapshot cold boot on Windows with API 37",
+      "when": {
+        "all": [
+          {
+            "dimension": "os",
+            "equals": "windows"
+          },
+          {
+            "dimension": "android.emulator-mode",
+            "equals": "headless"
+          },
+          {
+            "dimension": "android.device-api",
+            "equals": 37
+          },
+          {
+            "any": [
+              {
+                "dimension": "android.emulator",
+                "equals": "36.5.10"
+              },
+              {
+                "dimension": "android.emulator",
+                "equals": "37.3.10"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "windows-hybrid-intel-fix",
+      "label": "Documented 37.3.10 fix for headless cold boot on Windows with hybrid Intel CPUs",
+      "when": {
+        "all": [
+          {
+            "dimension": "os",
+            "equals": "windows"
+          },
+          {
+            "dimension": "android.emulator-mode",
+            "equals": "headless"
+          },
+          {
+            "dimension": "android.emulator-cpu-layout",
+            "equals": "intel-hybrid"
+          },
+          {
+            "dimension": "android.emulator",
+            "equals": "37.3.10"
+          }
+        ]
+      }
+    }
+  ]
+}

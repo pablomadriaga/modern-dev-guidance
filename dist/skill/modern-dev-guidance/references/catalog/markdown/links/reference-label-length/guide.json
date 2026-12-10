@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "markdown.reference-label-length",
+  "technology": "markdown",
+  "task": "Reference label length in markdown-it",
+  "aliases": [
+    "Reference label length in markdown-it"
+  ],
+  "event_ids": [
+    "markdown.reference-label-length.documented"
+  ],
+  "support_id": "markdown.reference-label-length.support",
+  "status": "documented"
+}

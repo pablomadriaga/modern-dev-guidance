@@ -3,6 +3,7 @@
   "technology": "python",
   "task": "asyncio.timeout() and deadlines across multiple awaits",
   "aliases": [
+    "límite de tiempo tareas asíncronas anidadas cancelación",
     "asyncio timeout scope",
     "nested wait_for timeouts",
     "asyncio cancellation",

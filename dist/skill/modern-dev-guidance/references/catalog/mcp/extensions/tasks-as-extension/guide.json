@@ -1,0 +1,14 @@
+{
+  "alternatives": [],
+  "id": "mcp.tasks-as-extension",
+  "technology": "mcp",
+  "task": "Tasks as an MCP extension",
+  "aliases": [
+    "Tasks as an MCP extension"
+  ],
+  "event_ids": [
+    "mcp.tasks-as-extension.documented"
+  ],
+  "support_id": "mcp.tasks-as-extension.support",
+  "status": "documented"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "express.named-route-wildcards",
+  "technology": "express",
+  "task": "Named route wildcards in Express 5",
+  "aliases": [
+    "Express v4 to v5",
+    "path-to-regexp wildcard",
+    "missing parameter name",
+    "SPA fallback route",
+    "migrar rutas comodín de Express",
+    "Named route wildcards in Express"
+  ],
+  "event_ids": [
+    "express.named-wildcards.5-0"
+  ],
+  "support_id": "express.support",
+  "status": "documented",
+  "alternatives": [
+    {
+      "id": "named-wildcard",
+      "label": "Express 5 wildcard syntax",
+      "when": {
+        "all": [
+          {
+            "dimension": "express.version",
+            "range": ">=5.0.0 <6.0.0"
+          },
+          {
+            "dimension": "node.runtime",
+            "range": ">=18.0.0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "keep-v4-route",
+      "label": "Express 4 wildcard syntax",
+      "when": {
+        "dimension": "express.version",
+        "range": ">=4.0.0 <5.0.0"
+      }
+    }
+  ],
+  "source_ids": [
+    "express.migrate-5",
+    "express.v5-default",
+    "express.community"
+  ]
+}

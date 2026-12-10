@@ -1,0 +1,84 @@
+{
+  "id": "android.compose-flexbox",
+  "technology": "android-jetpack",
+  "task": "Compose FlexBox wrapping and per-line item limits",
+  "aliases": [
+    "distribuir tarjetas por fila limitar elementos línea diseño adaptable",
+    "FlowRow",
+    "FlowColumn",
+    "responsive Compose",
+    "wrap cards",
+    "Jetpack FlexBox",
+    "tarjetas adaptables",
+    "maxItemsInEachLine",
+    "limit items per line",
+    "Compose FlexBox wrapping and maxItemsInEachLine"
+  ],
+  "subjects": [
+    "androidx.compose.foundation.layout.FlexBox"
+  ],
+  "event_ids": [
+    "android.compose.flexbox-stable",
+    "android.compose.flexbox-line-item-cap"
+  ],
+  "support_id": "android.compose-flexbox-support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "stable-flexbox",
+      "label": "Stable FlexBox and maxItemsInEachLine",
+      "when": {
+        "all": [
+          {
+            "dimension": "jetpack.artifact",
+            "equals": "androidx.compose.foundation:foundation-layout"
+          },
+          {
+            "dimension": "jetpack.channel",
+            "equals": "stable"
+          },
+          {
+            "dimension": "compose.resolved",
+            "range": ">=1.13.0"
+          },
+          {
+            "dimension": "android.compile-sdk",
+            "range": ">=37.1"
+          },
+          {
+            "dimension": "android.kotlin",
+            "range": ">=2.2.0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "keep-compatible-layout",
+      "label": "Toolchain outside the stable FlexBox requirements",
+      "when": {
+        "all": [
+          {
+            "dimension": "jetpack.artifact",
+            "equals": "androidx.compose.foundation:foundation-layout"
+          },
+          {
+            "any": [
+              {
+                "dimension": "compose.resolved",
+                "range": "<1.13.0"
+              },
+              {
+                "dimension": "android.compile-sdk",
+                "range": "<37.1"
+              },
+              {
+                "dimension": "android.kotlin",
+                "range": "<2.2.0"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

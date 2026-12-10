@@ -1,0 +1,16 @@
+{
+  "alternatives": [],
+  "id": "powershell.sha1-file-catalog-warning",
+  "technology": "powershell",
+  "task": "SHA-1 file catalog warning in PowerShell",
+  "aliases": [
+    "advertencia algoritmo huella catálogo archivos",
+    "SHA-1 file catalog warning in PowerShell",
+    "New-FileCatalog"
+  ],
+  "event_ids": [
+    "powershell.sha1-file-catalog-warning.documented"
+  ],
+  "support_id": "powershell.sha1-file-catalog-warning.support",
+  "status": "documented"
+}

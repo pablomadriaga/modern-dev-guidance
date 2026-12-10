@@ -1,0 +1,39 @@
+{
+  "id": "git.first-parent-oldest",
+  "technology": "git",
+  "task": "Oldest entries in first-parent Git history",
+  "aliases": [
+    "primeros commits más antiguos rama principal",
+    "git rev-list max-count-oldest",
+    "first-parent changelog bootstrap",
+    "primeros commits de la rama principal",
+    "Select the earliest commits from a first-parent Git history"
+  ],
+  "event_ids": [
+    "git.rev-list-oldest.introduced"
+  ],
+  "support_id": "git.support",
+  "status": "verified_for_observed_targets",
+  "alternatives": [
+    {
+      "id": "git-limit",
+      "label": "Native rev-list limit",
+      "when": {
+        "dimension": "git.client",
+        "range": ">=2.55.0"
+      }
+    },
+    {
+      "id": "caller-limit",
+      "label": "Clients without the native limit",
+      "when": {
+        "dimension": "git.client",
+        "range": "<2.55.0"
+      }
+    }
+  ],
+  "source_ids": [
+    "git.release-255",
+    "git.rev-list-255"
+  ]
+}

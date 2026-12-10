@@ -1,0 +1,575 @@
+[
+  {
+    "id": "web.dialog-light-dismiss-support",
+    "technology": "web",
+    "as_of": "2026-11-27",
+    "source_ids": [
+      "web.chrome-134-dialog",
+      "web.firefox-141-dialog",
+      "web.chrome-154-dialog"
+    ],
+    "versions": [
+      {
+        "line": "Chrome 154+",
+        "state": "feature_available"
+      },
+      {
+        "line": "Firefox 141+, Chrome 134–153, other browsers and WebViews",
+        "state": "check_target",
+        "notes": "Pointer and keyboard behavior varies by engine and release."
+      }
+    ]
+  },
+  {
+    "id": "go.support",
+    "technology": "go",
+    "as_of": "2026-11-27",
+    "source_ids": [
+      "go.history",
+      "go.vulndb"
+    ],
+    "versions": [
+      {
+        "line": "1.27",
+        "state": "supported",
+        "observed_patch": "1.27.4"
+      },
+      {
+        "line": "1.26",
+        "state": "supported",
+        "observed_patch": "1.26.11"
+      }
+    ]
+  },
+  {
+    "id": "node.support",
+    "technology": "node",
+    "as_of": "2026-11-27",
+    "source_ids": [
+      "node.schedule",
+      "node.releases",
+      "node.security-nov-2026"
+    ],
+    "versions": [
+      {
+        "line": "26",
+        "state": "active_lts",
+        "observed_patch": "26.13.1"
+      },
+      {
+        "line": "24",
+        "state": "maintenance_lts",
+        "observed_patch": "24.22.3"
+      },
+      {
+        "line": "22",
+        "state": "maintenance_lts",
+        "observed_patch": "22.23.5"
+      }
+    ]
+  },
+  {
+    "id": "powershell.support",
+    "technology": "powershell",
+    "as_of": "2026-11-27",
+    "source_ids": [
+      "ps.lifecycle",
+      "ps.77-ga",
+      "ps.7610",
+      "ps.msrc-guide",
+      "ps.msrc-nov-2026"
+    ],
+    "versions": [
+      {
+        "line": "7.6",
+        "state": "lts",
+        "observed_patch": "7.6.10",
+        "notes": "MSRC lists 7.6.10 as the fixed build for the advisories reviewed at this cutoff."
+      },
+      {
+        "line": "7.7",
+        "state": "sts",
+        "observed_patch": "7.7.0",
+        "notes": "MSRC lists 7.7.0 as the fixed build on this branch."
+      },
+      {
+        "line": "7.4",
+        "state": "eol"
+      },
+      {
+        "line": "7.5",
+        "state": "eol"
+      },
+      {
+        "line": "5.1",
+        "state": "follows_windows_lifecycle",
+        "notes": "MSRC lists Windows PowerShell patches by operating system build."
+      }
+    ]
+  },
+  {
+    "id": "sqlite.engine-support",
+    "technology": "sqlite",
+    "as_of": "2026-11-27",
+    "source_ids": [
+      "sqlite.chronology",
+      "sqlite.changes",
+      "sqlite.cves"
+    ],
+    "versions": [
+      {
+        "line": "3.54",
+        "state": "upstream_release_observed",
+        "observed_patch": "3.54.1",
+        "notes": "The October upstream fix group starts at 3.54.0."
+      },
+      {
+        "line": "Embedded SQLite",
+        "state": "driver_dependent",
+        "notes": "SELECT sqlite_version() returns the runtime engine version. Bundled fixes depend on the driver or distributor."
+      }
+    ]
+  },
+  {
+    "id": "python.cpython-support",
+    "technology": "python",
+    "as_of": "2026-11-27",
+    "source_ids": [
+      "python.version-status"
+    ],
+    "versions": [
+      {
+        "line": "3.15",
+        "state": "bugfix"
+      },
+      {
+        "line": "3.14",
+        "state": "bugfix"
+      },
+      {
+        "line": "3.13, 3.12, 3.11",
+        "state": "security"
+      }
+    ]
+  },
+  {
+    "id": "android.workmanager-min-sdk-support",
+    "technology": "android-jetpack",
+    "as_of": "2026-11-27",
+    "source_ids": [
+      "android.work-manager-releases"
+    ],
+    "versions": [
+      {
+        "line": "WorkManager 2.12.0",
+        "state": "stable",
+        "notes": "The artifact declares minimum API 24."
+      },
+      {
+        "line": "WorkManager 2.11.2",
+        "state": "compatibility_control",
+        "notes": "The manifest merger accepted this artifact at API 23."
+      }
+    ]
+  },
+  {
+    "id": "android.compose-flexbox-support",
+    "technology": "android-jetpack",
+    "as_of": "2026-11-27",
+    "source_ids": [
+      "android.compose-november-2026",
+      "android.compose-bom",
+      "android.flexbox"
+    ],
+    "versions": [
+      {
+        "line": "Compose Foundation Layout 1.13.0, BOM 2026.11.01",
+        "state": "stable",
+        "notes": "The documented build floors are compileSdk 37.1 and Kotlin 2.2."
+      },
+      {
+        "line": "Earlier Compose releases or toolchains",
+        "state": "check_target"
+      }
+    ]
+  },
+  {
+    "id": "android.picker-support",
+    "technology": "android-platform",
+    "as_of": "2026-11-27",
+    "source_ids": [
+      "android.ga17",
+      "android.picker-api",
+      "android.agp-matrix",
+      "android.agp92"
+    ],
+    "versions": [
+      {
+        "line": "Android 17 / API 37",
+        "state": "stable",
+        "notes": "The reference build used compileSdk 37, AGP 9.2.0, Gradle 9.4.1 and JDK 17."
+      },
+      {
+        "line": "API 36 and below",
+        "state": "device_dependent"
+      }
+    ]
+  },
+  {
+    "id": "web.field-sizing-support",
+    "technology": "web",
+    "as_of": "2026-11-27",
+    "source_ids": [
+      "web.firefox-152",
+      "web.baseline-june",
+      "web.features"
+    ],
+    "versions": [
+      {
+        "line": "Firefox 152+, Chrome 123+, Edge 123+, Safari 26.2+",
+        "state": "feature_available"
+      },
+      {
+        "line": "Older supported product targets",
+        "state": "check_target"
+      }
+    ]
+  },
+  {
+    "id": "git.support",
+    "technology": "git",
+    "as_of": "2026-11-27",
+    "source_ids": [
+      "git.release-255",
+      "git.rev-list-255",
+      "git.version-index"
+    ],
+    "versions": [
+      {
+        "line": "2.55 and later",
+        "state": "feature_available"
+      },
+      {
+        "line": "Below 2.55",
+        "state": "fallback_required"
+      }
+    ]
+  },
+  {
+    "id": "ci.github-actions-support",
+    "technology": "ci",
+    "as_of": "2026-11-27",
+    "source_ids": [
+      "ci.github-same-repo-announcement",
+      "ci.github-same-repo-syntax"
+    ],
+    "versions": [
+      {
+        "line": "GitHub.com with Actions runner 2.336.0 or later",
+        "state": "feature_available",
+        "notes": "The reference resolves from the containing workflow or action at its running commit."
+      },
+      {
+        "line": "Older Actions runner or GitHub Enterprise Server",
+        "state": "fallback_required"
+      }
+    ]
+  },
+  {
+    "id": "express.support",
+    "technology": "express",
+    "as_of": "2026-11-27",
+    "source_ids": [
+      "express.version-support",
+      "express.v5-default"
+    ],
+    "versions": [
+      {
+        "line": "5.x",
+        "state": "supported",
+        "notes": "Node.js 18 is the installation minimum."
+      },
+      {
+        "line": "4.x",
+        "state": "supported"
+      }
+    ]
+  },
+  {
+    "id": "fastify.support",
+    "technology": "fastify",
+    "as_of": "2026-11-27",
+    "source_ids": [
+      "fastify.version-support",
+      "fastify.v5-release"
+    ],
+    "versions": [
+      {
+        "line": "5.x",
+        "state": "lts",
+        "notes": "Node.js 20 is the installation minimum."
+      },
+      {
+        "line": "4.x",
+        "state": "eol",
+        "notes": "The published LTS period ended on 2025-06-30."
+      }
+    ]
+  },
+  {
+    "id": "java.close-owned-resources.compatibility",
+    "technology": "java",
+    "as_of": "2026-11-29",
+    "source_ids": [
+      "java.close-owned-resources.source-1",
+      "java.close-owned-resources.source-2",
+      "java.close-owned-resources.source-3",
+      "java.close-owned-resources.source-4"
+    ],
+    "versions": [
+      {
+        "line": "7",
+        "state": "documented_compatibility",
+        "notes": "Java 7 is the syntax floor for declaring a resource in the header. Deployment support follows vendor policy."
+      }
+    ]
+  },
+  {
+    "id": "kotlin.make-public-api-explicit.compatibility",
+    "technology": "kotlin",
+    "as_of": "2026-11-29",
+    "source_ids": [
+      "kotlin.make-public-api-explicit.source-1",
+      "kotlin.make-public-api-explicit.source-2",
+      "kotlin.make-public-api-explicit.source-3",
+      "kotlin.make-public-api-explicit.source-4"
+    ],
+    "versions": [
+      {
+        "line": "1.4.0",
+        "state": "documented_compatibility",
+        "notes": "Explicit API mode applies to production sources and excludes some declarations, including overrides and primary constructors."
+      }
+    ]
+  },
+  {
+    "id": "gradle.select-jdk-toolchains.compatibility",
+    "technology": "gradle",
+    "as_of": "2026-11-29",
+    "source_ids": [
+      "gradle.select-jdk-toolchains.source-1",
+      "gradle.select-jdk-toolchains.source-2",
+      "gradle.select-jdk-toolchains.source-3",
+      "gradle.select-jdk-toolchains.source-4",
+      "gradle.select-jdk-toolchains.source-5"
+    ],
+    "versions": [
+      {
+        "line": "6.7",
+        "state": "documented_compatibility",
+        "notes": "The daemon JVM, compiler and test JVM can differ. The language version by itself leaves vendor and patch level unspecified. An offline build needs the selected JDK installed and discoverable."
+      }
+    ]
+  },
+  {
+    "id": "android-build.align-agp-sdk-gradle.compatibility",
+    "technology": "android-build",
+    "as_of": "2026-11-29",
+    "source_ids": [
+      "android-build.align-agp-sdk-gradle.source-1",
+      "android-build.align-agp-sdk-gradle.source-2",
+      "android-build.align-agp-sdk-gradle.source-3",
+      "android-build.align-agp-sdk-gradle.source-4",
+      "android-build.align-agp-sdk-gradle.source-5",
+      "android-build.align-agp-sdk-gradle.source-6"
+    ],
+    "versions": [
+      {
+        "line": "36.1",
+        "state": "documented_compatibility",
+        "notes": "AGP 8.13.0 is the documented compatibility boundary for SDK 36.1. Dependencies can impose a higher floor."
+      }
+    ]
+  },
+  {
+    "id": "acp.resume-retained-session.compatibility",
+    "technology": "acp",
+    "as_of": "2026-11-29",
+    "source_ids": [
+      "acp.resume-retained-session.source-1",
+      "acp.resume-retained-session.source-2",
+      "acp.resume-retained-session.source-3",
+      "acp.resume-retained-session.source-4",
+      "acp.resume-retained-session.source-5"
+    ],
+    "versions": [
+      {
+        "line": "0.12.2",
+        "state": "documented_compatibility",
+        "notes": "ACP 0.12.2 stabilized session/resume on the v1 wire protocol. Retained-history resume depends on the advertised capability, a complete local transcript and a saved session ID recognized by the peer. ACP v2 preview has a separate lifecycle."
+      }
+    ]
+  },
+  {
+    "id": "mcp.negotiate-protocol-era.compatibility",
+    "technology": "mcp",
+    "as_of": "2026-11-29",
+    "source_ids": [
+      "mcp.negotiate-protocol-era.source-1",
+      "mcp.negotiate-protocol-era.source-2",
+      "mcp.negotiate-protocol-era.source-3",
+      "mcp.negotiate-protocol-era.source-4",
+      "mcp.negotiate-protocol-era.source-5",
+      "mcp.negotiate-protocol-era.source-6"
+    ],
+    "versions": [
+      {
+        "line": "2026-07-28",
+        "state": "documented_compatibility",
+        "notes": "The 2026-07-28 wire revision and the SDK package version are separate."
+      }
+    ]
+  },
+  {
+    "id": "windows.per-monitor-dpi.compatibility",
+    "technology": "windows",
+    "as_of": "2026-11-29",
+    "source_ids": [
+      "windows.per-monitor-dpi.source-1",
+      "windows.per-monitor-dpi.source-2",
+      "windows.per-monitor-dpi.source-3",
+      "windows.per-monitor-dpi.source-4",
+      "windows.per-monitor-dpi.source-5",
+      "windows.per-monitor-dpi.source-6",
+      "windows.per-monitor-dpi.source-7"
+    ],
+    "versions": [
+      {
+        "line": "Windows 10 1703 (15063)",
+        "state": "documented_compatibility",
+        "notes": "Per-Monitor V2 starts at Windows 10 1703. The newer manifest element and GetDpiForWindow start at 1607. WM_DPICHANGED is documented from Windows 8.1 for per-monitor scenarios."
+      }
+    ]
+  },
+  {
+    "id": "build-release.shared-build-test-presets.compatibility",
+    "technology": "build-release",
+    "as_of": "2026-11-29",
+    "source_ids": [
+      "build-release.shared-build-test-presets.source-1",
+      "build-release.shared-build-test-presets.source-2",
+      "build-release.shared-build-test-presets.source-3",
+      "build-release.shared-build-test-presets.source-4",
+      "build-release.shared-build-test-presets.source-5"
+    ],
+    "versions": [
+      {
+        "line": "3.20.0",
+        "state": "documented_compatibility",
+        "notes": "Configure presets begin in CMake 3.19 with schema 1. Schema 2 adds build and test presets in 3.20, schema 3 adds conditions and toolchainFile in 3.21, and schema 4 adds include in 3.23. Package and workflow presets start at schema 6 with CMake 3.25."
+      }
+    ]
+  },
+  {
+    "id": "android.large-screen-orientation-support",
+    "technology": "android-platform",
+    "as_of": "2026-11-30",
+    "source_ids": [
+      "android.target-37",
+      "android.large-screen-37",
+      "android.ga17"
+    ],
+    "versions": [
+      {
+        "line": "Android 17, target SDK 37 or higher, display smallest width greater than 600 dp",
+        "state": "adaptive behavior required"
+      },
+      {
+        "line": "Earlier OS or target, or display below 600 dp",
+        "state": "compare the current platform behavior"
+      },
+      {
+        "line": "Display smallest width exactly 600 dp",
+        "state": "official wording differs and the exact boundary is unverified"
+      }
+    ]
+  },
+  {
+    "id": "go.waitgroup-go.compatibility",
+    "technology": "go",
+    "as_of": "2026-11-30",
+    "source_ids": [
+      "go.release-127"
+    ],
+    "versions": [
+      {
+        "line": "Go 1.25 and later",
+        "state": "WaitGroup.Go is available"
+      },
+      {
+        "line": "Go 1.27 toolchain",
+        "state": "waitgroupgo reporting analyzer is available"
+      },
+      {
+        "line": "Go before 1.25",
+        "state": "keep Add and Done with the existing Wait"
+      }
+    ]
+  },
+  {
+    "id": "android.emulator-cold-boot.versions",
+    "technology": "android-build",
+    "as_of": "2026-12-01",
+    "source_ids": [
+      "android.emulator-releases",
+      "android.emulator-snapshots",
+      "android.emulator-commandline"
+    ],
+    "versions": [
+      {
+        "line": "37.3.10",
+        "state": "stable_release",
+        "notes": "Google labels this release stable. It includes fixes for Windows hybrid Intel headless cold boot, selected Quick Boot restore failures and named snapshot saving."
+      },
+      {
+        "line": "36.5.10",
+        "state": "observed_comparator",
+        "notes": "The older stable release is a comparator for the recorded cold-boot measurements. It already supports -no-snapshot."
+      }
+    ]
+  },
+  {"id":"curl.no-clobber-output-names.support","technology":"curl","as_of":"2026-12-01","source_ids":["curl.no-clobber-output-names.documented.official-source"],"versions":[{"line":"curl 7.83.0","state":"option_added","notes":"First upstream release with --no-clobber."},{"line":"curl 8.23.0","state":"behavior_changed","notes":"Changes the extension-aware name used for collision handling."}]},
+  {"id":"javascript.deferred-module-evaluation.support","technology":"javascript","as_of":"2026-12-01","source_ids":["javascript.deferred-module-evaluation.documented.official-source"],"versions":[{"line":"MDN Browser Compat Data 8.1.1","state":"compatibility_data","notes":"Use actual engine compatibility; 8.1.1 is the dataset version."}]},
+  {"id":"json-ld.local-context-loading.support","technology":"json-ld","as_of":"2026-12-01","source_ids":["json-ld.local-context-loading.documented.official-source"],"versions":[{"line":"PyLD 3.3.0","state":"released","notes":"The loader is part of PyLD. The document loading algorithm comes from JSON-LD 1.1."}]},
+  {"id":"json-schema.validate-tuple-by-dialect.support","technology":"json-schema","as_of":"2026-12-01","source_ids":["json-schema.validate-tuple-by-dialect.documented.official-source"],"versions":[{"line":"Draft 2020-12","state":"published_dialect","notes":"Use prefixItems for position-specific schemas, with items governing the remaining entries."},{"line":"Draft 7","state":"published_dialect","notes":"Tuple validation uses the array form of items, with additionalItems for remaining entries."},{"line":"IETF revision -04","state":"internet_draft","notes":"A working draft with separate implementation evidence."}]},
+  {"id":"jsonpath.rfc9535-python-runtimes.support","technology":"jsonpath","as_of":"2026-12-01","source_ids":["jsonpath.rfc9535-python-runtimes.documented.official-source"],"versions":[{"line":"RFC 9535","state":"published_standard","notes":"Defines syntax independent of the Python runtime."},{"line":"jsonpath-rfc9535 2.1.0","state":"released","notes":"Documents PyPy 3.12 support."}]},
+  {"id":"markdown.reference-definition-tokens.support","technology":"markdown","as_of":"2026-12-01","source_ids":["markdown.reference-definition-tokens.documented.official-source"],"versions":[{"line":"markdown-it 15.0.0","state":"released","notes":"Version refers to markdown-it rather than the CommonMark specification."}]},
+  {"id":"r.rhyper-large-populations.support","technology":"r","as_of":"2026-12-01","source_ids":["r.rhyper-large-populations.documented.official-source"],"versions":[{"line":"R 4.6.2","state":"released","notes":"The R Project NEWS associates the correction with this release."}]},
+  {"id":"sqlite.runtime-version-support","technology":"sqlite","as_of":"2026-12-02","source_ids":["sqlite.runtime-version.upstream-3541.official-source"],"versions":[{"line":"CPython on Windows","state":"distribution_dependent","notes":"Read sqlite3.sqlite_version or query the application's connection."},{"line":"Node.js with node:sqlite","state":"runtime_dependent","notes":"Query sqlite_version() on the connection, using the Node executable deployed by the app."}]},
+  {"id":"acp.boolean-config-types.support","technology":"acp","as_of":"2026-12-07","source_ids":["acp.boolean-config-types.documented.official-source"],"versions":[{"line":"1.22.0","state":"documented","notes":"Documented version 1.22.0"}]},
+  {"id":"android-build.opengl-es-host-memory.support","technology":"android-build","as_of":"2026-12-07","source_ids":["android.emulator-releases"],"versions":[{"line":"37.2.13","state":"documented","notes":"Documented version 37.2.13"}]},
+  {"id":"android-jetpack.stable-artifact-set.support","technology":"android-jetpack","as_of":"2026-12-07","source_ids":["android-jetpack.stable-artifact-set.documented.official-source"],"versions":[{"line":"1.0.0","state":"documented","notes":"Documented version 1.0.0"}]},
+  {"id":"android-platform.cross-profile-loopback.support","technology":"android-platform","as_of":"2026-12-07","source_ids":["android.release-notes"],"versions":[{"line":"17","state":"documented","notes":"Documented version 17"}]},
+  {"id":"build-release.goreleaser-zstd-settings.support","technology":"build-release","as_of":"2026-12-07","source_ids":["build-release.goreleaser-zstd-settings.documented.official-source"],"versions":[{"line":"2.19.0","state":"documented","notes":"Documented version 2.19.0"}]},
+  {"id":"ci.expired-artifact-visibility.support","technology":"ci","as_of":"2026-12-07","source_ids":["ci.expired-artifact-visibility.documented.official-source"],"versions":[{"line":"2026-09-24","state":"documented","notes":"Service publication on 2026-09-24"}]},
+  {"id":"curl.named-upload-globs.support","technology":"curl","as_of":"2026-12-07","source_ids":["curl.no-clobber-output-names.documented.official-source"],"versions":[{"line":"8.21.0","state":"documented","notes":"Documented version 8.21.0"}]},
+  {"id":"express.repeated-query-keys.support","technology":"express","as_of":"2026-12-07","source_ids":["express.repeated-query-keys.documented.official-source"],"versions":[{"line":"4.22.2","state":"documented","notes":"Documented version 4.22.2"}]},
+  {"id":"fastify.find-route-method-normalization.support","technology":"fastify","as_of":"2026-12-07","source_ids":["fastify.find-route-method-normalization.documented.official-source"],"versions":[{"line":"5.11.0","state":"documented","notes":"Documented version 5.11.0"}]},
+  {"id":"git.windows-81-compatibility.support","technology":"git","as_of":"2026-12-07","source_ids":["git.windows-81-compatibility.documented.official-source"],"versions":[{"line":"2.56.0.windows.1","state":"documented","notes":"Documented version 2.56.0.windows.1"}]},
+  {"id":"gradle.settings-plugin-type-safe-accessors.support","technology":"gradle","as_of":"2026-12-07","source_ids":["gradle.settings-plugin-type-safe-accessors.documented.official-source"],"versions":[{"line":"9.5.0","state":"documented","notes":"Documented version 9.5.0"}]},
+  {"id":"java.http3-http-client.support","technology":"java","as_of":"2026-12-07","source_ids":["java.http3-http-client.documented.official-source"],"versions":[{"line":"26","state":"documented","notes":"Documented version 26"}]},
+  {"id":"javascript.intl-locales-first-day-data.support","technology":"javascript","as_of":"2026-12-07","source_ids":["javascript.intl-locales-first-day-data.documented.official-source"],"versions":[{"line":"8.1.11","state":"documented","notes":"Compatibility dataset version 8.1.11"}]},
+  {"id":"json-ld.pyld-base-expansion.support","technology":"json-ld","as_of":"2026-12-07","source_ids":["json-ld.pyld-base-expansion.documented.official-source"],"versions":[{"line":"3.1.0","state":"documented","notes":"Documented version 3.1.0"}]},
+  {"id":"json-schema.ajv-draft-2020-12-compatibility.support","technology":"json-schema","as_of":"2026-12-07","source_ids":["json-schema.ajv-draft-2020-12-compatibility.documented.official-source"],"versions":[{"line":"8.20.0","state":"documented","notes":"Validator version 8.20.0, measured on 2026-12-01"}]},
+  {"id":"jsonpath.container-subclass-traversal.support","technology":"jsonpath","as_of":"2026-12-07","source_ids":["jsonpath.container-subclass-traversal.documented.official-source"],"versions":[{"line":"2.0.2","state":"documented","notes":"Documented version 2.0.2"}]},
+  {"id":"kotlin.jvm-stdlib-security-window.support","technology":"kotlin","as_of":"2026-12-07","source_ids":["android.kotlin"],"versions":[{"line":"2.4.0","state":"documented","notes":"Documented version 2.4.0"}]},
+  {"id":"markdown.reference-label-length.support","technology":"markdown","as_of":"2026-12-07","source_ids":["markdown.reference-definition-tokens.documented.official-source"],"versions":[{"line":"15.0.3","state":"documented","notes":"Documented version 15.0.3"}]},
+  {"id":"mcp.tasks-as-extension.support","technology":"mcp","as_of":"2026-12-07","source_ids":["mcp.negotiate-protocol-era.source-1"],"versions":[{"line":"2026-07-28","state":"documented","notes":"Protocol revision 2026-07-28"}]},
+  {"id":"node.buffer-string-length.support","technology":"node","as_of":"2026-12-07","source_ids":["node.buffer-string-length.documented.official-source"],"versions":[{"line":"24.23.0","state":"documented","notes":"Documented version 24.23.0"}]},
+  {"id":"powershell.sha1-file-catalog-warning.support","technology":"powershell","as_of":"2026-12-07","source_ids":["ps.7610"],"versions":[{"line":"7.6.10","state":"documented","notes":"Documented version 7.6.10"}]},
+  {"id":"python.builtin-frozendict.support","technology":"python","as_of":"2026-12-07","source_ids":["python.builtin-frozendict.documented.official-source"],"versions":[{"line":"3.15.0","state":"documented","notes":"Documented version 3.15.0"}]},
+  {"id":"r.rd2txt-paragraphs.support","technology":"r","as_of":"2026-12-07","source_ids":["r.rhyper-large-populations.documented.official-source"],"versions":[{"line":"4.6.2","state":"documented","notes":"Documented version 4.6.2"}]},
+  {"id":"sqlite.diskused-dot-command.support","technology":"sqlite","as_of":"2026-12-07","source_ids":["sqlite.diskused-dot-command.documented.official-source"],"versions":[{"line":"3.54.0","state":"documented","notes":"Documented version 3.54.0"}]},
+  {"id":"web.typed-om-baseline-evidence.support","technology":"web","as_of":"2026-12-07","source_ids":["web.typed-om-baseline-evidence.documented.official-source"],"versions":[{"line":"3.48.0","state":"documented","notes":"Compatibility dataset version 3.48.0"}]},
+  {"id":"windows.windows-app-sdk-runtime-270.support","technology":"windows","as_of":"2026-12-07","source_ids":["windows.app-sdk"],"versions":[{"line":"2.7.0","state":"documented","notes":"Documented version 2.7.0"}]}
+]

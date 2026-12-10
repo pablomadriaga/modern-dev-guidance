@@ -1,0 +1,34 @@
+{
+  "id": "kotlin.make-public-api-explicit",
+  "technology": "kotlin",
+  "task": "Kotlin explicit API mode",
+  "aliases": [
+    "explicitApi",
+    "explicitApiWarning",
+    "public library return type",
+    "Make the published Kotlin API explicit"
+  ],
+  "event_ids": [
+    "kotlin.make-public-api-explicit.availability"
+  ],
+  "support_id": "kotlin.make-public-api-explicit.compatibility",
+  "status": "documented",
+  "alternatives": [
+    {
+      "id": "documented-path",
+      "label": "Kotlin explicit API mode",
+      "when": {
+        "all": [
+          {
+            "dimension": "kotlin.compiler",
+            "range": ">=1.4.0"
+          },
+          {
+            "dimension": "kotlin.gradle-plugin",
+            "range": ">=1.4.0"
+          }
+        ]
+      }
+    }
+  ]
+}

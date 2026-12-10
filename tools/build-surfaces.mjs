@@ -3,6 +3,7 @@ import { copyFileSync, cpSync, lstatSync, mkdirSync, mkdtempSync, readFileSync, 
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
+import { packageLibrary } from './portable-library.mjs';
 import { buildKnowledgeGraph } from '../lib/knowledge-graph.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -33,6 +34,7 @@ function stagePackages(stage) {
   const catalog = JSON.parse(readFileSync(join(index, 'catalog.json'), 'utf8'));
   writeFileSync(join(pages, 'catalog-graph.jsonld'), `${JSON.stringify(buildKnowledgeGraph(catalog), null, 2)}\n`);
   cpSync(join(root, 'skill', skillName), skill, { recursive: true });
+  packageLibrary(root, skill, catalog);
   copyFileSync(join(root, 'LICENSE'), join(skill, 'LICENSE'));
   for (const target of [pages, skill]) {
     for (const file of indexFiles) copyFileSync(join(index, file), join(target, file));

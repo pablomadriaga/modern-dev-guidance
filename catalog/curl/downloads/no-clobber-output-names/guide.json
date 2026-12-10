@@ -21,6 +21,7 @@
   "technology": "curl",
   "task": "Preserving existing downloads with curl --no-clobber",
   "aliases": [
+    "descargar sin sobrescribir archivo existente sufijo nombre",
     "curl output collision",
     "no-clobber",
     "download suffix"

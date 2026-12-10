@@ -283,6 +283,17 @@ try {
   });
 
   const workAddress = new URL(base);
+  const question = '¿Qué versión mínima de Android necesita WorkManager?';
+  const discovery = new URL(base);
+  discovery.searchParams.set('q', question);
+  await withPage(debugPort, discovery.href, async evaluate => {
+    const first = await waitFor(() => evaluate('document.querySelector("#guide-list a")?.dataset.guide'), 'No suggestion');
+    assert.equal(first, 'android.workmanager-min-sdk');
+    assert.match(await evaluate('document.querySelector("#result-count").textContent'), /partial matches/);
+    const cli = spawnSync(process.execPath, [queryScript, 'search', '--query', question], { encoding: 'utf8' });
+    assert.equal(cli.status, 0, cli.stderr);
+    assert.equal(JSON.parse(cli.stdout).matches[0].id, first);
+  });
   const areaAddress = new URL(base);
   areaAddress.search = new URLSearchParams({ technology: 'web', area: 'css' });
   await withPage(debugPort, areaAddress.href, async (evaluate) => {
@@ -551,12 +562,17 @@ try {
       field.dispatchEvent(new Event('change', { bubbles: true }));
       return document.getElementById('graph-reviews').hidden;
     })()`);
-    assert(await selectTechnology('sqlite'));
+    // SQLite now has reviews. Compare the entire filtered set with the snapshot.
+    const sqliteGuides = new Set(shippedCatalog.guides.filter(g => g.technology === 'sqlite').map(g => g.id));
+    const expectedReviews = shippedCatalog.evidence.filter(e => e.review && sqliteGuides.has(e.guide_id)).map(e => e.id);
+    assert.equal(await selectTechnology('sqlite'), expectedReviews.length === 0);
+    const visibleReviews = await evaluate('[...document.querySelectorAll("#graph-reviews [data-review]")].map(n => n.dataset.review)');
+    assert.deepEqual(visibleReviews.sort(), expectedReviews.sort());
     assert(!await selectTechnology('go'));
     assert(await evaluate('Boolean(document.querySelector(\'[data-review="go.waitgroup-go.behavior"]\'))'));
     assert(!await evaluate('Boolean(document.querySelector(\'[data-review="android.compose-flexbox.line-item-cap"]\'))'));
     assert(!await selectTechnology('android-jetpack'));
-    await evaluate('document.querySelector("#graph-reviews [data-graph-guide]").click()');
+    await evaluate('document.querySelector(\'[data-review="android.compose-flexbox.line-item-cap"] [data-graph-guide]\').click()');
     const view = await waitFor(() => evaluate(readView), 'The review link could not open the FlexBox guide.');
     assert.deepEqual(view.decision, skillDecision(flexProfile.id, flexGuide));
     console.log('Verified Android review shows the official source, observed behavior, reproduction and guide.');

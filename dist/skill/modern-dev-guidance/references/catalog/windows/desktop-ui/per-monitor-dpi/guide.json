@@ -1,0 +1,26 @@
+{
+  "id": "windows.per-monitor-dpi",
+  "technology": "windows",
+  "task": "Win32 Per-Monitor V2 DPI awareness",
+  "aliases": [
+    "WM_DPICHANGED",
+    "PerMonitorV2",
+    "DPI awareness",
+    "Keep Win32 windows sharp across displays with different scaling"
+  ],
+  "event_ids": [
+    "windows.per-monitor-dpi.availability"
+  ],
+  "support_id": "windows.per-monitor-dpi.compatibility",
+  "status": "documented",
+  "alternatives": [
+    {
+      "id": "documented-path",
+      "label": "Per-Monitor V2 DPI awareness",
+      "when": {
+        "dimension": "windows.build",
+        "range": ">=15063"
+      }
+    }
+  ]
+}

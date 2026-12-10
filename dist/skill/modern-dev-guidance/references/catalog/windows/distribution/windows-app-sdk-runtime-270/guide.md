@@ -1,0 +1,17 @@
+# Runtime artifacts for Windows App SDK
+
+Microsoft lists Windows App SDK 2.7.0 runtime installers for x64, x86 and Arm64 and a redistributable package.
+
+## Version and scope
+
+Documented version 2.7.0.
+
+The version identifies Windows App SDK, independently of the Windows OS build and the app deployment model.
+
+[Official source](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads#windows-app-sdk-20)
+
+## Explore this guide
+
+[Changes](windows-app-sdk-runtime-270-changes.md) · [Official sources](windows-app-sdk-runtime-270-sources.md) · [Verification](windows-app-sdk-runtime-270-verification.md) · [History](windows-app-sdk-runtime-270-history.md)
+
+[Browse this area](../README.md)

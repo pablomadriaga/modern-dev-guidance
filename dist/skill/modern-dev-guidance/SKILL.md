@@ -7,9 +7,9 @@ description: Find official technical documentation for modernizing existing or n
 
 ## What this repository is
 
-`modern-dev-guidance` is an open-source documentation catalog for modernizing existing code and writing new code with current APIs. It helps people and coding agents answer a concrete question: what changed, in which version or environment, and what do the official sources say it does?
+`modern-dev-guidance` is an open-source documentation catalog for modernizing existing code and writing new code with recent developments in each technology. It helps people and coding agents answer a concrete question: what changed, in which version or environment, and what do the official sources say it does?
 
-The guides live under `catalog/<technology>/<area>/<topic>/` in the repository. Each guide connects a technical topic to dated changes, official sources, version and support notes, related guides, and any recorded examples. GitHub Pages and this standalone skill read the same catalog snapshot. In the packaged skill, `catalog.json` contains the guide text and references needed for local lookup.
+Start with the [technology and task index](references/catalog/README.md) or the query tool below. In a standalone installation, open paths from the skill root. The guides live under `catalog/<technology>/<area>/<topic>/` in the repository. Each guide connects a technical topic to dated changes, official sources, version and support notes, related guides, and any recorded examples. GitHub Pages and this standalone skill read the same catalog snapshot.
 
 The recent view covers the eight months leading up to the snapshot's cutoff. It uses the date the change occurred, such as when an API was introduced, stabilized, or fixed. Discovery dates are recorded separately. Older changes remain available in the history. Use the source coverage records to see which publications were reviewed.
 
@@ -45,6 +45,10 @@ Attribute an official recommendation to the document and section that make it. I
 > The format specification recommends that editors preserve unknown fields when saving a file.
 
 ## Consult the local catalog
+
+Use search for discovery and show for one promising ID. Open the returned document or a link to a specific change, test, source, history or related guide. Paths in the Markdown body are relative to that document. The full catalog is machine input and can stay out of the conversation.
+
+Partial matches are leads. Check that the operation and environment actually match. If necessary try a shorter task, a symbol, or a translation. When Node is unavailable follow the local Markdown links. Report the catalog cutoff and any official checks that remain pending when working offline. Historical examples document observations within their own scope.
 
 Run these examples from the packaged skill directory with Node.js 22 or later.
 

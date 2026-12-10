@@ -1,6 +1,6 @@
 import { createHash, randomUUID } from 'node:crypto';
 import { copyFileSync, lstatSync, mkdirSync, readFileSync, realpathSync, renameSync, rmdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
-import { isAbsolute, join, relative, resolve, sep } from 'node:path';
+import { isAbsolute, join, posix, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { catalogGuidePaths } from '../lib/catalog-layout.mjs';
@@ -107,7 +107,13 @@ function readGuides() {
     const markdown = readFileSync(join(folder, 'guide.md'), 'utf8').replace(/\r\n/g, '\n');
     const body = markdown.replace(/\n+## Explore this guide\n[\s\S]*$/, '\n');
     check(body.startsWith('# '), `${guide.id}: guide.md needs a title`);
-    return { ...guide, area, area_title: areaTitle, source_path: path, body };
+    const document = 'references/' + path + '/guide.md';
+    const links = [...markdown.matchAll(/\[([^\]]+)\]\(([^):\s]+)\)/g)].map(([,label,target]) => {
+      const resource = posix.join(posix.dirname(document), target);
+      check(resource.startsWith('references/'), 'Guide link escapes package ' + resource);
+      return { label, document: resource };
+    });
+    return { ...guide, area, area_title: areaTitle, source_path: path, body, document, links };
   });
 }
 

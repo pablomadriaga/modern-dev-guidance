@@ -1,0 +1,38 @@
+{
+  "alternatives": [
+    {
+      "id": "supported",
+      "label": "Target accepts the deferred import declaration",
+      "when": {
+        "dimension": "javascript.import-defer",
+        "equals": true
+      }
+    },
+    {
+      "id": "unsupported",
+      "label": "Target lacks the deferred import declaration",
+      "when": {
+        "dimension": "javascript.import-defer",
+        "equals": false
+      }
+    }
+  ],
+  "id": "javascript.deferred-module-evaluation",
+  "technology": "javascript",
+  "task": "Deferred module evaluation with JavaScript import defer",
+  "aliases": [
+    "deferred imports",
+    "import defer",
+    "module side effects"
+  ],
+  "event_ids": [
+    "javascript.deferred-module-evaluation.documented"
+  ],
+  "support_id": "javascript.deferred-module-evaluation.support",
+  "status": "documented",
+  "source_ids": [
+    "javascript.deferred-module-evaluation.documented.official-source",
+    "javascript.mdn-import-defer",
+    "javascript.ecma-262"
+  ]
+}

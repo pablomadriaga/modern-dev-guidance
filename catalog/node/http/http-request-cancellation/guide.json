@@ -3,6 +3,7 @@
   "technology": "node",
   "task": "Node HTTP request signals and client disconnects",
   "aliases": [
+    "cancelar solicitud petición HTTP conexión cliente",
     "HTTP request abort",
     "AbortController request close",
     "client disconnected fetch",
