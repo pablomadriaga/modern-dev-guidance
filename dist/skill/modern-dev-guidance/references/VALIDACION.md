@@ -1,6 +1,6 @@
 # Validación del diseño de modern-dev-guidance
 
-27 de noviembre de 2026 · Ventana del 27 de marzo al 27 de noviembre de 2026 · [Diseño](https://github.com/pablomadriaga/modern-dev-guidance/tree/v0.1.0-alpha.21/DISENO.md)
+27 de noviembre de 2026 · Ventana del 27 de marzo al 27 de noviembre de 2026 · [Diseño](https://github.com/pablomadriaga/modern-dev-guidance/tree/v0.1.0-alpha.22/DISENO.md)
 
 ## Resultados
 

@@ -2,13 +2,19 @@
 
 Modern Dev Guidance es un catálogo y una skill de código abierto para personas y agentes de programación como Codex y Claude Code.
 
-[Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill para Codex o Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.21/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
+[Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill para Codex o Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.22/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
 
 ## Misión
 
 Publicar guías para modernizar código existente y escribir código nuevo aprovechando las novedades de cada tecnología. Documentar qué cambió, desde qué versión aplica, en qué entornos y con qué evidencia. Citar fuentes oficiales e incluir comprobaciones reproducibles cuando estén disponibles.
 
 El catálogo público y la skill permiten consultar la misma documentación. La recolección de fuentes, las capturas de trabajo, el ciclo de investigación y el panel de auditoría se mantienen en local.
+
+## De una guía a una decisión de proyecto
+
+La [skill de esta copia del repositorio](../../skill/modern-dev-guidance/SKILL.md) responde directamente las consultas puntuales. Al diseñar o implementar una solución, le pide al agente que revise sus supuestos, investigue experiencias de uso y dificultades publicadas en los últimos 30 días y explore nuevas combinaciones de técnicas conocidas. El agente compara las alternativas prometedoras con una solución de referencia y mide lo que importa en el proyecto. El catálogo aporta evidencia. La elección depende de las condiciones del proyecto y de los resultados.
+
+Por ejemplo, la [guía de Blob](../../catalog/node/streams/blob-stream-as-text/guide.md) documenta desde cuándo existe una forma más breve de decodificar texto. Para evaluar un cambio, el agente puede comparar ambas implementaciones con los mismos archivos, verificar cómo manejan caracteres divididos entre bloques y bytes inválidos y luego medir el tiempo de procesamiento. Sin conexión, puede realizar pruebas locales e indicar qué evidencia reciente quedó sin consultar.
 
 ## Navegación local
 
@@ -26,7 +32,7 @@ Modern Dev Guidance se inspiró en las guías por tarea de Modern Web Guidance, 
 
 ## Instalar y usar en Codex
 
-1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.21).
+1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.22).
 2. Extraé la carpeta completa en `.agents/skills/` en la raíz de tu proyecto. El archivo de entrada queda en `.agents/skills/modern-dev-guidance/SKILL.md`. Para usarla en todos tus proyectos locales, extraela en `~/.agents/skills/`.
 3. Abrí el proyecto en Codex y mencioná `$modern-dev-guidance` en la consulta. En la CLI o la extensión del IDE también podés seleccionarla con `/skills` o desde el selector `$`. Si no aparece, reiniciá Codex. [Documentación oficial de OpenAI](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
