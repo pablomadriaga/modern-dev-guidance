@@ -1,0 +1,72 @@
+{
+  "technology": "mcp",
+  "as_of": "2026-12-12",
+  "from": "2026-04-12",
+  "available": 7,
+  "total": 7,
+  "sources": [
+    {
+      "url": "https://modelcontextprotocol.io/specification/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "dd5ded26d8fc7cd640f434170be420017c9263e24e7f47e377f7839b99fcef60",
+        "records": 16
+      }
+    },
+    {
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "cf417c6ba255cb2ad7511d4dd488b4798602b8a4145f1c38c8e66efc84c29ae6",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "e71d3ca10648afde4c149643855d7d3f1e6eb6dc2eaaaac115d339e9e6f78d64",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "4a7551e14d9230c6edfc0d7fe955d255fcd72c236e0a038e69a2ca36f8521a60",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "ff6636dbda9bd4df6a6adf8b9d592c63af8ff1a6b53b2b0b16374491e9ab49ae",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "08845ddd120990da7fca59a41a1c05b8881664e8205da951388bc608be3fbe75",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/discover",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "7a991bf06cace06df4da0067c654549b55266542b4d9ab7f39fcd115199741a4",
+        "records": 1
+      }
+    }
+  ]
+}

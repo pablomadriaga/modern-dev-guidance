@@ -2,6 +2,14 @@
 
 Open the [local graph](http://127.0.0.1:4173/#graph) after running `node tools/build-surfaces.mjs` and `node tools/serve-pages.mjs`. Pick a relationship and a technology. The table groups resources and counts their guides. Selecting a row opens the connected guides and their links. Each guide also lists its peers with the resources that connect them.
 
+## Direct technology relationships
+
+Select **Technology relationships** in the graph and filter by either endpoint, for example [JDK](http://127.0.0.1:4173/?graph-relation=relationship&graph-tech=jdk&graph-visibility=all#graph). The packaged skill exposes the same records with `node scripts/query.mjs relationships --technology jdk`.
+
+Each [record](../catalog/relationships.json) describes one role and scope. A guide points to the record through `referencesRelationship`. Its endpoints are `fromTechnology` and `toTechnology`. The components distinguish a plugin, the build JVM and the compiler even when they belong to the same technology. Each declaration identifies a source, a locator, a value and the date of consultation. A guide link identifies material to review.
+
+The publisher records in this snapshot are declarations. Conflicting values for the same scope remain in conflict and missing evidence leaves the scope unknown. A local example belongs to its documented environment. No relationship is transitive. A series of links cannot establish support for a particular project.
+
 ## Browse the Markdown notes
 
 Open a guide in the repository to reach its changes, official sources, tests, history and related guides through relative links. The [FlexBox guide](../catalog/android-jetpack/compose/compose-flexbox/guide.md) shows the path from a release through the the Android lab app checks. Use the full project folder in Obsidian to include notes and fixtures. Related links point to documentation about the connected capabilities.

@@ -5,6 +5,20 @@ import { buildKnowledgeGraph, indexKnowledgeGraph } from '../lib/knowledge-graph
 
 const catalog = JSON.parse(readFileSync(new URL('../dist/catalog.json', import.meta.url), 'utf8'));
 
+test('technology links are direct scoped declarations, independent of fixture observations', () => {
+  const graph = buildKnowledgeGraph(catalog);
+  const rows = indexKnowledgeGraph(graph).resources('relationship', 'jdk', false);
+  const byId = key => rows.find(row => row.resource.key === key);
+  assert.equal(byId('gradle.toolchain-21').declarations[0].declaredValue, '8.4');
+  assert.equal(byId('gradle.daemon-21').declarations[0].declaredValue, '8.5');
+  assert.equal(byId('agp.jdk-92').declarations[0].source.key, 'android.agp92');
+  assert.equal(byId('agp.gradle-92'), undefined);
+  assert.equal(byId('compose.kotlin'), undefined);
+  assert.ok(byId('jdk.compiler-target').guides.some(g => g.key === 'jdk.target-java-release'));
+  assert.deepEqual(byId('jdk.compiler-target').evidence, []);
+  assert.ok(rows.every(row => row.resource.status === 'declared' && row.declarations.every(c => c.source.url.startsWith('https://'))));
+});
+
 test('shared graph resources come from guide references and keep evidence records separate', () => {
   const graph = buildKnowledgeGraph(catalog);
   assert.deepEqual(graph, buildKnowledgeGraph(catalog));

@@ -1,0 +1,12 @@
+{
+  "kind": "statement",
+  "publication": "https://github.com/actions/runner-images/releases/tag/ubuntu-slim/20261208.78",
+  "reference": "https://github.com/actions/runner-images/issues/14748",
+  "fingerprint": "9fa9195b987f6f5fad8d73dbb903e9aad44c4721ea75066212e36882c5f1b62d",
+  "reviewed_on": "2026-12-12",
+  "guides": [],
+  "topics": [
+    "ci"
+  ],
+  "reason": "Check jobs that rely on the moving Ubuntu label for system libraries, build tools or the base image."
+}

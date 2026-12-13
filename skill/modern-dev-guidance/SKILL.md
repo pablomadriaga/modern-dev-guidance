@@ -46,6 +46,8 @@ Use standalone examples to illustrate behavior. Choose values for an example onl
 
 ### State version requirements
 
+Use `node scripts/query.mjs relationships --technology jdk` to look up direct relationships and the linked guides. Report the role, version scope, source and check date. Distinguish vendor declarations from observations in the named environment. Keep conflicts and gaps open. A path through the graph cannot certify a combination. Each project needs to validate its own environment.
+
 Name the feature, state its documented minimum, and compare it with any version the user supplied. Keep references to the user's code, manifests, dependencies, and toolchain descriptive. Leave changes to those items to the project owner.
 
 For a version question, describe the requirement, the stated environment, and the supporting evidence. Discuss alternatives for earlier versions only when the question asks for them.

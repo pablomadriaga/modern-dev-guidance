@@ -11,6 +11,15 @@ const read = p => readFileSync(join(root, p), 'utf8');
 const catalog = JSON.parse(read('catalog.json'));
 const query = (...args) => JSON.parse(execFileSync(process.execPath, [join(root, 'scripts/query.mjs'), ...args], {encoding:'utf8'}));
 
+test('the packaged skill separates JDK releases and direct declarations from Java language tasks', () => {
+  assert.equal(query('search','--technology','jdk','--query','javac').matches[0].id,'jdk.target-java-release');
+  const report = query('relationships','--technology','jdk');
+  assert(report.relationships.every(r => r.from === 'jdk' || r.to === 'jdk'));
+  assert(report.sources.some(s => s.id === 'gradle.compatibility'));
+  assert.deepEqual(report.evidence, []);
+  assert(query('show','jdk.target-java-release').relationships.some(r => r.id === 'jdk.compiler-target'));
+});
+
 test('Spanish questions, paraphrases, English questions and explicit symbols share the same lookup', () => {
   for (const [question, id] of [
     ['¿Qué versión mínima de Android necesita WorkManager?', 'android.workmanager-min-sdk'],

@@ -1,0 +1,81 @@
+{
+  "technology": "ci",
+  "as_of": "2026-12-12",
+  "from": "2026-04-12",
+  "available": 8,
+  "total": 8,
+  "sources": [
+    {
+      "url": "https://api.github.com/repos/actions/runner-images/releases?per_page=30",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "adc41f5d1cb659cb0ea57811edcbbd32fdd06a684e7ee7fd6d78f4535419925b",
+        "records": 404
+      }
+    },
+    {
+      "url": "https://api.github.com/zen",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "a6567804b19d46bcaa88c9d21dd20b939813f015eed613f6a35fe44ed223da82",
+        "records": 0
+      }
+    },
+    {
+      "url": "https://blog.github.com/changelog/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "79bf6c03c652ddb227f255a4b55117559ac8dd1ceb4df0ba3858d74fa1e09ab5",
+        "records": 47
+      }
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-07-30-reference-same-repository-actions-with-self-repository-syntax/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "c3accce837d6f23f5f063b8e08f03877ac30b519a0c0db57860109b780e9f433",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-09-24-expired-github-actions-artifacts-no-longer-shown-in-ui-and-api/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "b71f038274f3547c3e789eb41f3a7a7ecb089acefaa663e133601f8e24778209",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "09d867b1106825b76a5d62b9ab1e847d7dc8e6a3b593812f7082f684ecc32790",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/blob/main/CHANGELOG.md",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "98a499884be0784315a2d7f56fc746bc617f6a8944ad3b7add74cb39bfba2ccd",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/releases.atom",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "6a4bbe342ad47698c5ba741a35a91bf3599fbe8487a391addb8c4fd920b97986",
+        "records": 42
+      }
+    }
+  ]
+}

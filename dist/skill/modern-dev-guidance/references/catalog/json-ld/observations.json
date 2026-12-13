@@ -1,0 +1,80 @@
+{
+  "technology": "json-ld",
+  "as_of": "2026-12-12",
+  "from": "2026-04-12",
+  "available": 5,
+  "total": 5,
+  "sources": [
+    {
+      "url": "https://api.github.com/repos/digitalbazaar/pyld/releases?per_page=30",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
+        "records": 4,
+        "releases": [
+          {
+            "version": "3.3.0",
+            "published_on": "2026-09-02",
+            "sha256": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
+            "channel": "stable"
+          },
+          {
+            "version": "3.2.0",
+            "published_on": "2026-08-17",
+            "sha256": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
+            "channel": "stable"
+          },
+          {
+            "version": "3.0.0",
+            "published_on": "2026-06-19",
+            "sha256": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
+            "channel": "stable"
+          },
+          {
+            "version": "3.1.0",
+            "published_on": "2026-06-19",
+            "sha256": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
+            "channel": "stable"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/digitalbazaar/pyld/blob/v3.3.0/CHANGELOG.md",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "3e8a36898e4aeb05bb9b5d34f572495230822d127d046a61ad890b8c45a66902",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://github.com/digitalbazaar/pyld/releases/tag/v3.1.0",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "7b84dfdfcd1c3f8ca9649feb1b76a36453ef62710d63eb651a1d367c0556e55c",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "fdf3e6264a7e7d1b3bb14e512dcb069b679b9b9cbba1ca431ddfe8c32a92be13",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://www.w3.org/TR/json-ld11-api/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "380ddb64232c701a8ff969e22646451e20fe66d264e34a5bc4c5b018e8c77f55",
+        "records": 1
+      }
+    }
+  ]
+}

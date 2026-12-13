@@ -1,0 +1,324 @@
+{
+  "technology": "sqlite",
+  "as_of": "2026-12-12",
+  "from": "2026-04-12",
+  "available": 19,
+  "total": 19,
+  "sources": [
+    {
+      "url": "https://docs.python.org/3.14/library/sqlite3.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "fd753685e689256d5de45a3772b374b467a8b264c8977942f0069fbdd1d53c60",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://github.com/python/cpython/blob/v3.14.10/PCbuild/readme.txt",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "8d9f57d9cc9c6963a72da186f614337e9a50e7a283e15ba8af8fd60a68119b6c",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://nodejs.org/download/release/v24.23.0/docs/api/sqlite.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "78bae364299330bf5f9da6dbe610c38ccbac4e8ee51cab71d189881de0e6e47a",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://nodejs.org/en/blog/release/v22.23.5",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "84d56eb4586c9c0794ea0343c8c1dfc2493f8d9ebe8f3c4c3ad13ba22702b6eb",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://sqlite.org/changes.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "ecce366ef119cac778438a4d7b99b9acf75497ad5a49d2d62d97d5a7db280514",
+        "records": 7,
+        "releases": [
+          {
+            "version": "3.55.0",
+            "published_on": "2026-12-07",
+            "sha256": "ecce366ef119cac778438a4d7b99b9acf75497ad5a49d2d62d97d5a7db280514",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.54.1",
+            "published_on": "2026-10-16",
+            "sha256": "ecce366ef119cac778438a4d7b99b9acf75497ad5a49d2d62d97d5a7db280514",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.54.0",
+            "published_on": "2026-10-09",
+            "sha256": "ecce366ef119cac778438a4d7b99b9acf75497ad5a49d2d62d97d5a7db280514",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.53.4",
+            "published_on": "2026-07-24",
+            "sha256": "ecce366ef119cac778438a4d7b99b9acf75497ad5a49d2d62d97d5a7db280514",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.53.3",
+            "published_on": "2026-06-26",
+            "sha256": "ecce366ef119cac778438a4d7b99b9acf75497ad5a49d2d62d97d5a7db280514",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.53.2",
+            "published_on": "2026-06-03",
+            "sha256": "ecce366ef119cac778438a4d7b99b9acf75497ad5a49d2d62d97d5a7db280514",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.53.1",
+            "published_on": "2026-05-05",
+            "sha256": "ecce366ef119cac778438a4d7b99b9acf75497ad5a49d2d62d97d5a7db280514",
+            "channel": "unspecified"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://sqlite.org/chronology.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "149bf3c28f0849b2671b8a2fee12a921d210032808d6b3df2d836434febcef4e",
+        "records": 11,
+        "releases": [
+          {
+            "version": "3.55.0",
+            "published_on": "2026-12-07",
+            "sha256": "149bf3c28f0849b2671b8a2fee12a921d210032808d6b3df2d836434febcef4e",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.53.7",
+            "published_on": "2026-12-04",
+            "sha256": "149bf3c28f0849b2671b8a2fee12a921d210032808d6b3df2d836434febcef4e",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.44.7",
+            "published_on": "2026-11-13",
+            "sha256": "149bf3c28f0849b2671b8a2fee12a921d210032808d6b3df2d836434febcef4e",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.50.8",
+            "published_on": "2026-11-13",
+            "sha256": "149bf3c28f0849b2671b8a2fee12a921d210032808d6b3df2d836434febcef4e",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.53.6",
+            "published_on": "2026-11-13",
+            "sha256": "149bf3c28f0849b2671b8a2fee12a921d210032808d6b3df2d836434febcef4e",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.54.1",
+            "published_on": "2026-10-16",
+            "sha256": "149bf3c28f0849b2671b8a2fee12a921d210032808d6b3df2d836434febcef4e",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.54.0",
+            "published_on": "2026-10-09",
+            "sha256": "149bf3c28f0849b2671b8a2fee12a921d210032808d6b3df2d836434febcef4e",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.53.4",
+            "published_on": "2026-07-24",
+            "sha256": "149bf3c28f0849b2671b8a2fee12a921d210032808d6b3df2d836434febcef4e",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.53.3",
+            "published_on": "2026-06-26",
+            "sha256": "149bf3c28f0849b2671b8a2fee12a921d210032808d6b3df2d836434febcef4e",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.53.2",
+            "published_on": "2026-06-03",
+            "sha256": "149bf3c28f0849b2671b8a2fee12a921d210032808d6b3df2d836434febcef4e",
+            "channel": "unspecified"
+          },
+          {
+            "version": "3.53.1",
+            "published_on": "2026-05-05",
+            "sha256": "149bf3c28f0849b2671b8a2fee12a921d210032808d6b3df2d836434febcef4e",
+            "channel": "unspecified"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://sqlite.org/cves.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "984b20d0b60d8816610e505712e5d1dd4621154c331ccde1dc08012ae63a6621",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://sqlite.org/foreignkeys.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "acdedf4aef253922babccacf3d636174c978842b685f98805499995ba91d3e3f",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://sqlite.org/lang_corefunc.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "e82b925f1e950b734c7ad00f425da5c529ef92a19fd0677fd2d539a857156509",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://sqlite.org/releaselog/3_53_0.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "fd0be97599200172c17f98cf651de8003dedb3ef30f995700ac2c2b9a0a08255",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://sqlite.org/releaselog/3_54_0.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "4d165141db6131282bdca42ed9092008585b09d0e553420e13dbd12b98d3c4ed",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://sqlite.org/releaselog/3_54_1.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "69bf98f8cb8730c88b01414cdc4436fb3c65443dae405957b40efab9976f1e12",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://sqlite.org/releaselog/3_6_19.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "6f75d932206e2233ff8cfabc884e9919177f73374e0f01fa666d9c092e111858",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://sqlite.org/src/info/0c8459e0d7",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "6b91a3d2ffacb311edae68988fcb1f29d667dbb89dea337083e815982b307763",
+        "records": 1,
+        "releases": [
+          {
+            "version": "3.53.7",
+            "published_on": "2026-12-04",
+            "sha256": "6b91a3d2ffacb311edae68988fcb1f29d667dbb89dea337083e815982b307763",
+            "channel": "unspecified"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://sqlite.org/src/info/224b014b54",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "c91116b15c241a81c56fb74ec4d57d3a84718ffbfeebbe7150017b8005f48fdf",
+        "records": 1,
+        "releases": [
+          {
+            "version": "3.50.8",
+            "published_on": "2026-11-13",
+            "sha256": "c91116b15c241a81c56fb74ec4d57d3a84718ffbfeebbe7150017b8005f48fdf",
+            "channel": "unspecified"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://sqlite.org/src/info/5443d8229b",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "a64192d6f79860a948d1bc8bac37ec8ef714f167f44f97a92b20cb56e35c5b7c",
+        "records": 1,
+        "releases": [
+          {
+            "version": "3.44.7",
+            "published_on": "2026-11-13",
+            "sha256": "a64192d6f79860a948d1bc8bac37ec8ef714f167f44f97a92b20cb56e35c5b7c",
+            "channel": "unspecified"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://sqlite.org/src/info/66f2557bd5",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "f2abc405cbcdc8b9f070694651959300ca112cebf2296b117dd654f4f5131ef0",
+        "records": 1,
+        "releases": [
+          {
+            "version": "3.53.6",
+            "published_on": "2026-11-13",
+            "sha256": "f2abc405cbcdc8b9f070694651959300ca112cebf2296b117dd654f4f5131ef0",
+            "channel": "unspecified"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://sqlite.org/src/timeline?t=release",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "c0a47800675b351cb627ff468f69b7fd5119782e3dead975080c7051a8661d5a",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://www.sqlite.org/lang_altertable.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "deb6861b7727d2d2a0bb149788579a8b7eb442bcc58d075bc92422ee2d77f370",
+        "records": 1
+      }
+    }
+  ]
+}

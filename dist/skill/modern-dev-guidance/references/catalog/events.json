@@ -1,4 +1,5 @@
 [
+  {"id":"jdk.javac-release","technology":"jdk","kind":"introduced","date":"2017-09-21","found_on":"2026-12-12","version":"9","summary":"javac gained --release for targeting an earlier platform API.","source_ids":["jdk.jep247","jdk.9","jdk.javac","gradle.select-jdk-toolchains.source-3"]},
   {"id":"web.dialog-closedby.chrome-134","technology":"web","kind":"introduced","date":"2025-03-04","found_on":"2026-11-27","version":"Chrome 134","summary":"Chrome exposed a native outside-dismiss policy on modal dialogs.","source_ids":["web.chrome-134-dialog"]},
   {"id":"web.dialog-closedby.firefox-141","technology":"web","kind":"available_on_target","date":"2025-07-22","found_on":"2026-11-27","version":"Firefox 141","summary":"Firefox added the dialog closedby attribute.","source_ids":["web.firefox-141-dialog","web.firefox-141-date"]},
   {"id":"web.dialog-light-dismiss.chrome-154","technology":"web","kind":"fix_changes_decision","date":"2026-09-22","found_on":"2026-11-27","version":"Chrome 154","summary":"Chrome changed dialog light dismiss so secondary clicks and touchscreen scrolling gestures do not close it.","source_ids":["web.chrome-154-dialog"]},

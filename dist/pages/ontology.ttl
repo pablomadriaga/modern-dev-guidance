@@ -9,6 +9,21 @@
 
 mdg:Snapshot a owl:Class .
 mdg:Guide a owl:Class .
+mdg:TechnologyRelationship a owl:Class ;
+    rdfs:comment "A direct, scoped assertion. Paths between assertions do not establish compatibility."@en .
+mdg:Declaration a owl:Class .
+mdg:referencesRelationship a owl:ObjectProperty ; rdfs:domain mdg:Guide ; rdfs:range mdg:TechnologyRelationship .
+mdg:fromTechnology a owl:ObjectProperty ; rdfs:domain mdg:TechnologyRelationship ; rdfs:range skos:Concept .
+mdg:toTechnology a owl:ObjectProperty ; rdfs:domain mdg:TechnologyRelationship ; rdfs:range skos:Concept .
+mdg:hasDeclaration a owl:ObjectProperty ; rdfs:domain mdg:TechnologyRelationship ; rdfs:range mdg:Declaration .
+mdg:subjectComponent a owl:DatatypeProperty .
+mdg:targetComponent a owl:DatatypeProperty .
+mdg:relationshipType a owl:DatatypeProperty .
+mdg:checkedOn a owl:DatatypeProperty .
+mdg:locator a owl:DatatypeProperty .
+mdg:declaredValue a owl:DatatypeProperty .
+mdg:declaredBy a owl:ObjectProperty ; rdfs:domain mdg:Declaration ; rdfs:range mdg:Source .
+mdg:testedBy a owl:ObjectProperty ; rdfs:domain mdg:TechnologyRelationship ; rdfs:range mdg:Evidence .
 mdg:Change a owl:Class .
 mdg:Source a owl:Class .
 mdg:Evidence a owl:Class ;

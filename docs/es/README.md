@@ -2,7 +2,7 @@
 
 Modern Dev Guidance es un catálogo y una skill de código abierto para personas y agentes de programación como Codex y Claude Code.
 
-[Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill para Codex o Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.22/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
+[Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill para Codex o Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.23/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
 
 ## Misión
 
@@ -32,7 +32,7 @@ Modern Dev Guidance se inspiró en las guías por tarea de Modern Web Guidance, 
 
 ## Instalar y usar en Codex
 
-1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.22).
+1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.23).
 2. Extraé la carpeta completa en `.agents/skills/` en la raíz de tu proyecto. El archivo de entrada queda en `.agents/skills/modern-dev-guidance/SKILL.md`. Para usarla en todos tus proyectos locales, extraela en `~/.agents/skills/`.
 3. Abrí el proyecto en Codex y mencioná `$modern-dev-guidance` en la consulta. En la CLI o la extensión del IDE también podés seleccionarla con `/skills` o desde el selector `$`. Si no aparece, reiniciá Codex. [Documentación oficial de OpenAI](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
@@ -83,6 +83,15 @@ La segunda consulta muestra la ficha de `slices.Backward`, su piso de versión y
 Cada ficha tiene un grafo que vincula fuentes, cambios y comprobaciones registradas. La ficha de FlexBox documenta el requisito de `compileSdk`. La de WorkManager registra los resultados del manifest merger en los niveles de API 23 y 24. [FlexBox](https://pablomadriaga.github.io/modern-dev-guidance/?guide=android.compose-flexbox#guides) · [WorkManager](https://pablomadriaga.github.io/modern-dev-guidance/?guide=android.workmanager-min-sdk#guides)
 
 Abrí el [grafo general](https://pablomadriaga.github.io/modern-dev-guidance/#graph) para buscar guías que comparten fuentes, cambios o archivos de prueba y saltar entre ellas. La vista permite descargar los datos RDF, el vocabulario OWL y la consulta SPARQL. [Modelo y consultas](../catalog-graph.md)
+
+<!-- catalog-navigation:start -->
+## Temas del catálogo
+
+[Árbol completo](../../catalog/TREE.md) · 28 temas · 66 áreas · 70 guías
+
+[Agent Client Protocol](../../catalog/acp/README.md) · [Android build](../../catalog/android-build/README.md) · [Android Jetpack and Compose](../../catalog/android-jetpack/README.md) · [Android platform](../../catalog/android-platform/README.md) · [Build and release tooling](../../catalog/build-release/README.md) · [Continuous integration](../../catalog/ci/README.md) · [curl and libcurl](../../catalog/curl/README.md) · [Express](../../catalog/express/README.md) · [Fastify](../../catalog/fastify/README.md) · [Git](../../catalog/git/README.md) · [Go](../../catalog/go/README.md) · [Gradle](../../catalog/gradle/README.md) · [Java](../../catalog/java/README.md) · [JavaScript and ECMAScript](../../catalog/javascript/README.md) · [Java Development Kit (JDK)](../../catalog/jdk/README.md) · [JSON-LD](../../catalog/json-ld/README.md) · [JSON Schema](../../catalog/json-schema/README.md) · [JSONPath](../../catalog/jsonpath/README.md) · [Kotlin](../../catalog/kotlin/README.md) · [Markdown](../../catalog/markdown/README.md) · [Model Context Protocol](../../catalog/mcp/README.md) · [Node.js](../../catalog/node/README.md) · [PowerShell](../../catalog/powershell/README.md) · [Python (CPython)](../../catalog/python/README.md) · [R](../../catalog/r/README.md) · [SQLite](../../catalog/sqlite/README.md) · [Web platform](../../catalog/web/README.md) · [Windows](../../catalog/windows/README.md)
+
+<!-- catalog-navigation:end -->
 
 ## Estado del catálogo
 

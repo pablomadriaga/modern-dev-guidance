@@ -1,0 +1,37 @@
+{
+  "id": "jdk.target-java-release",
+  "technology": "jdk",
+  "task": "Compile against an earlier Java SE release with javac --release",
+  "aliases": [
+    "javac",
+    "--release",
+    "Java compiler target",
+    "compilar con un JDK nuevo para una versión anterior de Java",
+    "versión objetivo",
+    "release target",
+    "List.of"
+  ],
+  "event_ids": [
+    "jdk.javac-release"
+  ],
+  "support_id": "jdk.javac-release.scope",
+  "status": "documented",
+  "alternatives": [
+    {
+      "id": "release-option",
+      "label": "Compiler provides --release and lists the requested release",
+      "when": {
+        "all": [
+          {
+            "dimension": "jdk.compiler",
+            "range": ">=9"
+          },
+          {
+            "dimension": "jdk.target-listed",
+            "equals": true
+          }
+        ]
+      }
+    }
+  ]
+}

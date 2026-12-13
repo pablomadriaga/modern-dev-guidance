@@ -1,0 +1,12 @@
+{
+  "kind": "statement",
+  "publication": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.25.0",
+  "reference": "https://github.com/agentclientprotocol/agent-client-protocol/pull/3112",
+  "fingerprint": "02dd07616fd8a617d34e06698a0af27751495026f36bdf6ca3b9a4abd97f5dc9",
+  "reviewed_on": "2026-12-12",
+  "guides": [
+    "acp.resume-retained-session"
+  ],
+  "topics": [],
+  "reason": "Check the distinction between a retained session and rollback. A repeated schema entry does not establish support in a peer."
+}

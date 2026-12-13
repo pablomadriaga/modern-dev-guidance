@@ -1,0 +1,143 @@
+{
+  "technology": "android-build",
+  "as_of": "2026-12-12",
+  "from": "2026-04-12",
+  "available": 13,
+  "total": 13,
+  "sources": [
+    {
+      "url": "https://android-developers.googleblog.com/2025/12/android-16-qpr2-is-released.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "edf74988dfa4d2d09de143e4b7678cdf26f6773f5001cb141f4988807f4a756e",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://developer.android.com/about/versions/16/qpr2/setup-sdk?hl=en",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "86f7c64d6a7230d04d9e164f7a0322910d5bc12e22558bac39bd2418925812f4",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://developer.android.com/build/jdks?hl=en",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "39f984840eb899af00d79bf0933964a6f5c34af050e2476e5f2450950834d642",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://developer.android.com/build/releases/about-agp?hl=en",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "048d310202b3b629577d69ee1bdfcdc07a352353f464e1c76669749cdbd0a1dc",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://developer.android.com/build/releases/agp-8-13-0-release-notes?hl=en",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "ebd94377d56309775798d1ce81451d4a3798ac29b7f9c33fac96184ba17adb9e",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://developer.android.com/build/releases/agp-9-2-0-release-notes?hl=en",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "cbb05ac79bd96e4156fcb29aa50beb3d0eab4381cc02694475228ab74292fda8",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://developer.android.com/guide/topics/manifest/uses-sdk-element?hl=en",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "3db73497d3ea9fee041ebf0f1fdd8eb0da78f671c0459162361a57b567857589",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://developer.android.com/studio/releases/emulator?hl=en",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "f764cda3fc2a743fec0f1dc7e296a6a80bac6c829aee43f3c8314c5e976537c1",
+        "records": 123
+      }
+    },
+    {
+      "url": "https://developer.android.com/studio/run/emulator-commandline?hl=en",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "e419eb46b79abd8cb0ecf47da6e90e735a58aaba56a29976ade3e8dd962dfc8c",
+        "records": 20
+      }
+    },
+    {
+      "url": "https://developer.android.com/studio/run/emulator-snapshots?hl=en",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "c277200bbc6107edd6d32a44f4d7f4ec6d296a9bfb1777c04fc5ab6d916ecbe1",
+        "records": 9
+      }
+    },
+    {
+      "url": "https://gradle.org/releases/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "47aa9ba925541cedfd8a297e5ce5ed8e7bb470d0a5609eb5d7dc1621257bfb68",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://kotlinlang.org/docs/gradle-configure-project.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "8ef18ac095408365fb001dabaa5ccad34c4aa78f62f4fbf14b42028f3cec66da",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://kotlinlang.org/docs/releases.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "289bd2cdaf20967fa063a55794880d86d2ff0d5bf11da3c98867ebe6741ec07a",
+        "records": 9
+      }
+    }
+  ],
+  "guidance": [
+    {
+      "id": "java-toolchain-and-daemon",
+      "guide": "android-build.align-agp-sdk-gradle",
+      "paragraph": "Check the wrapper before changing `JAVA_HOME`. Gradle 8.4 can select a Java 21 toolchain while the daemon stays on a compatible earlier JVM. Running Gradle itself on Java 21 requires Gradle 8.5 or later. For Java 27, both roles require Gradle 9.8.0 or later. Check the compiler selected for the task separately from the daemon JVM. [Gradle project](https://docs.gradle.org/current/userguide/compatibility.html)"
+    },
+    {
+      "id": "android-plugin-floors",
+      "guide": "android-build.align-agp-sdk-gradle",
+      "paragraph": "For Android Gradle Plugin 9.2, check three constraints together. The wrapper must use Gradle 9.4.1 or later, the build JVM needs JDK 17 or later, and the maximum supported Android API level is 37.0. If a dependency requires `compileSdk` 37.1, select an AGP line that supports that API level before updating the dependency. [AGP 9.2 release notes](https://developer.android.com/build/releases/agp-9-2-0-release-notes) · [Gradle minimums by plugin version](https://developer.android.com/build/releases/about-agp)"
+    },
+    {
+      "id": "kotlin-plugin-window",
+      "guide": "android-build.align-agp-sdk-gradle",
+      "paragraph": "When moving to Kotlin Gradle plugin 2.5.0, compare the wrapper and Android plugin separately. Kotlin lists Gradle 8.14–9.8.1 and Android Gradle Plugin 8.8.2–9.4.1 as fully supported ranges. Check the Android plugin’s own Gradle minimum before choosing a pair within those ranges. [JetBrains](https://kotlinlang.org/docs/gradle-configure-project.html)"
+    }
+  ]
+}

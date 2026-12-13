@@ -136,15 +136,18 @@ export function describeGuide(catalog, guideId, profile) {
     .sort((a, b) => b.date.localeCompare(a.date))
     .map((event) => ({ ...event, recent: catalog.views.recent_event_ids.includes(event.id) }));
   const sourceIds = guideSourceIds(guide, events, support);
+  const observations = catalog.technologies?.find(t => t.id === guide.technology)?.observations;
   return {
     catalog_version: catalog.catalog_version,
     as_of: catalog.as_of,
     guide_id: guide.id,
     task: guide.task,
     technology: guide.technology,
+    ...(observations ? { observations } : {}),
     profile_kind: profile.kind,
     targets,
     evidence: catalog.evidence.filter(({ guide_id }) => guide_id === guide.id),
+      relationships: (catalog.relationships ?? []).filter(r => r.guide_ids.includes(guide.id)),
     sources: catalog.sources.filter(({ id }) => sourceIds.has(id)),
     events,
     support,

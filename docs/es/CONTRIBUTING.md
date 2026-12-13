@@ -9,6 +9,7 @@ Abrí un [issue](https://github.com/pablomadriaga/modern-dev-guidance/issues/new
 | Aporte | Qué incluir |
 | --- | --- |
 | Reportar una novedad | Una fuente primaria, la fecha del lanzamiento o cambio y la capacidad o el comportamiento afectado. Agregá la primera versión o entorno que conozcas. |
+| Relacionar una publicación con una guía | Enlazá el pasaje o el anuncio original, indicá la guía o el tema y explicá qué decisión revisar. Un ejemplo alcanza. [Cómo se reutiliza el aporte](../../profiles/relevance/README.md#español) |
 | Verificar un resultado | El ID de la guía o del evento, herramientas y versiones exactas, pasos o un fixture pequeño y el resultado esperado y observado. Una prueba que falla o un límite de compatibilidad también sirven. |
 | Escribir o revisar una guía | La capacidad, las versiones, el comportamiento y las fuentes oficiales. Si hay un ejemplo o un resultado reproducible, incluilo. |
 

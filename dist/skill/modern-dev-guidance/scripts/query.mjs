@@ -3,11 +3,13 @@ import { parseArgs } from 'node:util';
 
 const help = [
   'Usage',
+  '  node scripts/query.mjs relationships --technology <id>',
   '  node scripts/query.mjs search [--query <task>] [--technology <id>] [--area <id>]',
   '  node scripts/query.mjs show <guide-id> [--profile <id> | --context <path>]',
 ].join('\n');
 
 const commands = {
+  relationships: { technology: { type: 'string' } },
   search: { query: { type: 'string' }, technology: { type: 'string' }, area: { type: 'string' } },
   show: { profile: { type: 'string' }, context: { type: 'string' } },
 };
@@ -59,6 +61,14 @@ async function main([command, ...args]) {
   }
 
   const catalog = await readJson(new URL('../catalog.json', import.meta.url));
+  if (command === 'relationships') {
+    if (!catalog.technologies.some(t => t.id === values.technology)) throw new Error('Supply a known --technology.');
+    const rows = (catalog.relationships ?? []).filter(r => [r.from, r.to].includes(values.technology));
+    console.log(JSON.stringify({ as_of: catalog.as_of, technology: values.technology, relationships: rows,
+      sources: catalog.sources.filter(s => rows.some(r => r.claims.some(c => c.source_id === s.id))),
+      evidence: catalog.evidence.filter(e => rows.some(r => r.evidence_ids?.includes(e.id))) }, null, 2));
+    return;
+  }
   const { describeGuide, searchCatalog } = await import(new URL('../decisions.mjs', import.meta.url));
 
   if (command === 'show') {

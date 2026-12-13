@@ -282,7 +282,8 @@ function renderDetail(decision, graph) {
     for (const version of versions) {
       const item = element('li');
       item.append(element('strong', version.line), ` · ${version.state.replaceAll('_', ' ')}`);
-      if (version.observed_patch) item.append(` · ${version.observed_patch}`);
+      if (version.patch_observation) item.append(' · '+version.observed_patch+' observed '+version.patch_observation.observed_on);
+      else if (version.observed_patch) item.append(` · ${version.observed_patch}`);
       if (version.notes) item.append(element('p', version.notes));
       list.append(item);
     }
@@ -398,6 +399,26 @@ function renderCoverage(catalog, container, names, sources) {
       element('p', `${record.from} to ${record.through}`),
       element('p', `${listed} recorded · ${expected}`),
       element('p', record.remaining));
+    const observations = catalog.technologies.find(t => t.id === record.technology)?.observations;
+    if (observations) {
+      const details = element('details');
+      details.append(element('summary', 'Automated checks · '+observations.as_of+' · '+
+        observations.available+' of '+observations.total+' sources read'));
+      details.append(element('p','These checks track publications and documents. Editorial coverage is listed separately.'));
+      const list = element('ul',undefined,'condition-list');
+      for (const {url,available,last} of observations.sources) {
+        const row = element('li');
+        const link = element('a',new URL(url).hostname);
+        link.href = url;
+        row.append(link,' · '+(available ? 'read' : 'unavailable')+
+          (last ? ' · last read '+last.observed_on : ''));
+        if (last?.releases?.length) row.append(element('p',last.releases.map(r=>
+          r.version+' ('+r.published_on+(r.channel==='preview' ? ', preview' : '')+')').join(' · ')));
+        list.append(row);
+      }
+      details.append(list);
+      item.append(details);
+    }
     const details = element('details');
     details.append(element('summary', 'Publications and sources'));
     const list = element('ul', undefined, 'condition-list');

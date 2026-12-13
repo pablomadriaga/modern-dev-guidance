@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { packageLibrary } from './portable-library.mjs';
+import { stageNavigation } from './catalog-navigation.mjs';
 import { buildKnowledgeGraph } from '../lib/knowledge-graph.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -32,9 +33,11 @@ function stagePackages(stage) {
     copyFileSync(join(root, 'catalog', file), join(pages, file));
   }
   const catalog = JSON.parse(readFileSync(join(index, 'catalog.json'), 'utf8'));
+  const navigation = stageNavigation(root, stage, catalog);
   writeFileSync(join(pages, 'catalog-graph.jsonld'), `${JSON.stringify(buildKnowledgeGraph(catalog), null, 2)}\n`);
   cpSync(join(root, 'skill', skillName), skill, { recursive: true });
   packageLibrary(root, skill, catalog);
+  writeFileSync(join(skill, 'references/catalog/TREE.md'), navigation.tree);
   copyFileSync(join(root, 'LICENSE'), join(skill, 'LICENSE'));
   for (const target of [pages, skill]) {
     for (const file of indexFiles) copyFileSync(join(index, file), join(target, file));
@@ -44,6 +47,7 @@ function stagePackages(stage) {
     }
   }
   return [
+    ...navigation.moves,
     [pages, join(dist, 'pages'), 'directory'],
     [skill, join(dist, 'skill', skillName), 'directory'],
     ...indexFiles.map((file) => [join(index, file), join(dist, file), 'file']),

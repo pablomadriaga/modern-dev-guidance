@@ -2,7 +2,7 @@
 
 Modern Dev Guidance is an open-source catalog and skill for people and AI coding agents, including Codex and Claude Code.
 
-[Browse the catalog](https://pablomadriaga.github.io/modern-dev-guidance/) · [Download the skill for Codex or Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.22/modern-dev-guidance.zip) · [Releases](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [First release announcement (EN / ES)](https://github.com/pablomadriaga/modern-dev-guidance/discussions/1) · [Español](docs/es/README.md) · [Contribute](CONTRIBUTING.md)
+[Browse the catalog](https://pablomadriaga.github.io/modern-dev-guidance/) · [Download the skill for Codex or Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.23/modern-dev-guidance.zip) · [Releases](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [First release announcement (EN / ES)](https://github.com/pablomadriaga/modern-dev-guidance/discussions/1) · [Español](docs/es/README.md) · [Contribute](CONTRIBUTING.md)
 
 ## Mission
 
@@ -15,6 +15,15 @@ The public catalog and skill provide access to the same documentation. Source co
 The [skill in this checkout](skill/modern-dev-guidance/SKILL.md) answers factual questions directly. For design and implementation work, it asks the agent to revisit assumptions, look for real uses and setbacks reported in the last 30 days, and explore new combinations of familiar techniques. The agent compares promising alternatives with a baseline and measures what matters to the project. The catalog supplies evidence. The choice depends on the project's constraints and results.
 
 For example, the [Blob guide](catalog/node/streams/blob-stream-as-text/guide.md) documents when a shorter decoding API became available. To evaluate a change, the agent can compare both implementations on the same files, check split characters and invalid bytes, then measure processing time. Offline, the agent can still run local checks and identify which recent evidence it could not review.
+
+<!-- catalog-navigation:start -->
+## Catalog topics
+
+[Full tree](catalog/TREE.md) · 28 topics · 66 areas · 70 guides
+
+[Agent Client Protocol](catalog/acp/README.md) · [Android build](catalog/android-build/README.md) · [Android Jetpack and Compose](catalog/android-jetpack/README.md) · [Android platform](catalog/android-platform/README.md) · [Build and release tooling](catalog/build-release/README.md) · [Continuous integration](catalog/ci/README.md) · [curl and libcurl](catalog/curl/README.md) · [Express](catalog/express/README.md) · [Fastify](catalog/fastify/README.md) · [Git](catalog/git/README.md) · [Go](catalog/go/README.md) · [Gradle](catalog/gradle/README.md) · [Java](catalog/java/README.md) · [JavaScript and ECMAScript](catalog/javascript/README.md) · [Java Development Kit (JDK)](catalog/jdk/README.md) · [JSON-LD](catalog/json-ld/README.md) · [JSON Schema](catalog/json-schema/README.md) · [JSONPath](catalog/jsonpath/README.md) · [Kotlin](catalog/kotlin/README.md) · [Markdown](catalog/markdown/README.md) · [Model Context Protocol](catalog/mcp/README.md) · [Node.js](catalog/node/README.md) · [PowerShell](catalog/powershell/README.md) · [Python (CPython)](catalog/python/README.md) · [R](catalog/r/README.md) · [SQLite](catalog/sqlite/README.md) · [Web platform](catalog/web/README.md) · [Windows](catalog/windows/README.md)
+
+<!-- catalog-navigation:end -->
 
 ## Offline navigation
 
@@ -32,7 +41,7 @@ Modern Dev Guidance draws inspiration from Google Chrome's Modern Web Guidance f
 
 ## Install and use in Codex
 
-1. Download `modern-dev-guidance.zip` from the [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.22).
+1. Download `modern-dev-guidance.zip` from the [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.23).
 2. Extract the entire `modern-dev-guidance` folder into `.agents/skills/` in the root of the project you open in Codex. The entrypoint should be at `.agents/skills/modern-dev-guidance/SKILL.md`. To make it available in all your local projects, use `~/.agents/skills/` instead.
 3. Open the project in Codex and mention `$modern-dev-guidance` in a prompt. In Codex CLI or the IDE extension you can select it from `/skills` or the `$` picker. Restart Codex if the skill does not appear. [OpenAI documentation on local skills](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 

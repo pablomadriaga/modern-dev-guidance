@@ -1,0 +1,14 @@
+{
+  "kind": "field",
+  "publication": "https://bowtie.report/draft7.json",
+  "reference": "https://bowtie.report/draft7.json",
+  "field": "dialect",
+  "value": "http://json-schema.org/draft-07/schema#",
+  "fingerprint": "ddb527bf302fd24747e47ae7d3ee58dc2f9536b9695d26c455eeed1c968aa500",
+  "reviewed_on": "2026-12-12",
+  "guides": [
+    "json-schema.validate-tuple-by-dialect"
+  ],
+  "topics": [],
+  "reason": "Review tuple validation in the recorded dialect. Aggregate outcomes for a validator do not establish the result of a particular tuple test."
+}

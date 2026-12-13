@@ -24,6 +24,17 @@ guide_count = len(set(graph.subjects(RDF.type, MDG.Guide)))
 concepts = set(graph.subjects(SKOS.inScheme, URIRef(RESOURCE_BASE + "scheme/technologies")))
 assert guide_count == len(catalog["guides"]) and len(concepts) == len(catalog["technologies"])
 assert all((technology, RDF.type, SKOS.Concept) in graph for technology in concepts)
+direct = set(graph.subjects(RDF.type, MDG.TechnologyRelationship))
+assert direct and len(direct) == len(catalog["relationships"])
+for link in direct:
+    assert graph.value(link, MDG.fromTechnology) in concepts
+    assert graph.value(link, MDG.toTechnology) in concepts
+    assert graph.value(link, MDG.checkedOn)
+    assert set(graph.subjects(MDG.referencesRelationship, link))
+    for claim in graph.objects(link, MDG.hasDeclaration):
+        assert (graph.value(claim, MDG.declaredBy), RDF.type, MDG.Source) in graph
+        assert graph.value(claim, MDG.locator) and graph.value(claim, MDG.declaredValue)
+print(f"PASS: {len(direct)} scoped technology relationships with direct provenance")
 
 javascript = """
 import { readFileSync } from 'node:fs';
@@ -73,9 +84,9 @@ reviews = list(graph.query("""
       ?candidate a mdg:Candidate ; mdg:reportedBy ?source ; mdg:hasReview ?review .
       ?review a mdg:CandidateReview ; mdg:status "verified" ; mdg:verifiedBy ?evidence ;
           mdg:reviewedGuide ?guide ; mdg:adoptedChange ?change .
-      ?guide a mdg:Guide ; mdg:hasEvidence ?evidence ; mdg:hasChange ?change .
-      ?evidence a mdg:Evidence ; mdg:status "passed" ; mdg:evidenceFixture ?fixture .
-      ?change a mdg:Change ; mdg:documentedBy ?source .
+      FILTER EXISTS { ?guide a mdg:Guide ; mdg:hasEvidence ?evidence ; mdg:hasChange ?change . }
+      FILTER EXISTS { ?evidence a mdg:Evidence ; mdg:status "passed" ; mdg:evidenceFixture ?fixture . }
+      FILTER EXISTS { ?change a mdg:Change ; mdg:documentedBy ?source . }
     }
 """, initNs={"mdg": MDG}))
 assert any(str(row.change).endswith("/android.compose.flexbox-line-item-cap") for row in reviews)

@@ -493,6 +493,21 @@ try {
 
   const graphAddress = new URL(base);
   graphAddress.hash = 'graph';
+  const jdkGraph = new URL(graphAddress);
+  jdkGraph.searchParams.set('graph-tech', 'jdk');
+  jdkGraph.searchParams.set('graph-relation', 'relationship');
+  jdkGraph.searchParams.set('graph-resource', 'gradle.toolchain-21');
+  jdkGraph.searchParams.set('graph-visibility', 'all');
+  await withPage(debugPort, jdkGraph.href, async (evaluate, call) => {
+    const details = await waitFor(() => evaluate('document.querySelector("#graph-neighbors")?.innerText'),
+      'Technology relationships did not load.');
+    assert.match(details, /Official declaration/);
+    assert.match(details, /8\.4/);
+    assert.equal(await evaluate('document.querySelector("#graph-neighbors a").hostname'), 'docs.gradle.org');
+    assert(await evaluate('!!document.querySelector("#graph-neighbors [data-graph-guide=\\"jdk.target-java-release\\"]")'));
+    await call('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
+    assert(await evaluate('document.documentElement.scrollWidth <= innerWidth'), 'JDK relationship overflows at 390px');
+  });
   await withPage(debugPort, graphAddress.href, async (evaluate, call) => {
     await waitFor(() => evaluate('document.querySelector("#graph-view:not([hidden]) #graph-results")?.innerText'),
       'The catalog graph did not load.');

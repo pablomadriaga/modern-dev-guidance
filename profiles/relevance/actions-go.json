@@ -1,0 +1,13 @@
+{
+  "kind": "statement",
+  "publication": "https://github.com/actions/runner-images/releases/tag/ubuntu-slim/20261208.78",
+  "reference": "https://github.com/actions/runner-images/issues/15253",
+  "fingerprint": "1dcbf39de90bc3c52ebbcb6be79a85d3103dcb9c56151b7fca9850f4dbf693c2",
+  "reviewed_on": "2026-12-12",
+  "guides": [],
+  "topics": [
+    "ci",
+    "go"
+  ],
+  "reason": "Check workflows that inherit Go from hosted images. The default compiler and the preinstalled tool cache are separate decisions."
+}

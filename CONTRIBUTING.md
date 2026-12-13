@@ -9,6 +9,7 @@ An [issue](https://github.com/pablomadriaga/modern-dev-guidance/issues/new?templ
 | Contribution | What to share |
 | --- | --- |
 | Report a change | A primary source, the release or event date, and the behavior or capability affected. Add the first known version or environment if you have it. |
+| Connect a publication to a guide | Link the passage or upstream announcement, name the guide or topic, and explain which decision to revisit. One example is enough. [How this review is reused](profiles/relevance/README.md) |
 | Verify a result | A guide or event ID, the exact toolchain and target, steps or a small fixture, and expected and observed results. A failed check or a compatibility limit is evidence too. |
 | Write or review a guide | The capability, applicable versions, behavior, and official sources. Add an example or a reproducible observation when available. |
 

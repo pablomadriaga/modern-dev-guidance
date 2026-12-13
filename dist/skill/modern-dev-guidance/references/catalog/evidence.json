@@ -1,5 +1,23 @@
 [
   {
+    "id": "jdk.javac-release.boundary",
+    "kind": "compile",
+    "guide_id": "jdk.target-java-release",
+    "status": "passed",
+    "observed_on": "2026-12-12",
+    "environment": {
+      "os": "Windows",
+      "compiler": "OpenJDK 21.0.10+-14961533-b1163.108 (Android Studio)",
+      "targets": [
+        8,
+        9
+      ]
+    },
+    "fixture": "examples/jdk/release/TargetApi.java",
+    "command": "javac --release 8 -d out examples/jdk/release/TargetApi.java (expect exit 1), then javac --release 9 -d out examples/jdk/release/TargetApi.java (expect exit 0)",
+    "result": "List.of(String) was unresolved with --release 8. The same source compiled with --release 9. No runtime check."
+  },
+  {
     "id": "web.dialog-light-dismiss.chromium",
     "guide_id": "web.dialog-light-dismiss",
     "kind": "behavior",

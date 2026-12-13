@@ -10,6 +10,7 @@ body:
       label: Contribution
       options:
         - Report a change
+        - Connect a publication to a guide or topic
         - Share a verification result
         - Suggest a correction
     validations:
@@ -25,7 +26,7 @@ body:
     id: details
     attributes:
       label: What did you find?
-      description: Include the exact version or environment and the behavior you observed. For a release or API change, include the date and an official source link.
+      description: Include the version, date, and public source when available. To connect a publication, point to the exact passage or linked announcement, name the guide or topic, and explain what deserves review. A link to another occurrence helps.
       placeholder: Release or environment, behavior, and source or steps to reproduce.
     validations:
       required: true

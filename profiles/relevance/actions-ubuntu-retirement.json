@@ -1,0 +1,12 @@
+{
+  "kind": "statement",
+  "publication": "https://github.com/actions/runner-images/releases/tag/ubuntu-slim/20261208.78",
+  "reference": "https://github.com/actions/runner-images/issues/14254",
+  "fingerprint": "67b62de553e7bb13fed7447fb84fa5e04c8a34dee12c2fe45eb55c6ebf5acb30",
+  "reviewed_on": "2026-12-12",
+  "guides": [],
+  "topics": [
+    "ci"
+  ],
+  "reason": "Find jobs pinned to the retiring Ubuntu image and examine their migration path separately from jobs using a moving label."
+}

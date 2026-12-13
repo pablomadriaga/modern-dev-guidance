@@ -2,6 +2,10 @@
 
 Browse by technology, area, or task. Each guide records the documented behavior, version requirements, dated changes, and official sources. The linked verification notes identify the environments and cases exercised by the catalog.
 
+Technology relationships record dated vendor statements or checks in the named environment. A chain of links cannot certify a combination. Verify compatibility in the target project.
+
+[Full tree of topics, areas and guides](TREE.md)
+
 ## Technologies
 
 - [Agent Client Protocol](acp/README.md). Negotiated protocol versions and capabilities.
@@ -15,7 +19,8 @@ Browse by technology, area, or task. Each guide records the documented behavior,
 - [Git](git/README.md). History traversal and upstream and distribution versions.
 - [Go](go/README.md). Versioned standard library and toolchain behavior.
 - [Gradle](gradle/README.md). Wrapper, daemon JVM, toolchain and plugin compatibility.
-- [Java and OpenJDK](java/README.md). Source levels, JDK versions and distribution support.
+- [Java](java/README.md). Language features and platform APIs.
+- [Java Development Kit (JDK)](jdk/README.md). Compiler versions, platform targets and distribution updates.
 - [Kotlin](kotlin/README.md). Compiler, language and API levels, JVM targets and plugin versions.
 - [Model Context Protocol](mcp/README.md). Protocol revisions, SDKs and transport requirements.
 - [Node.js](node/README.md). Runtime branches, API introduction and behavior changes.

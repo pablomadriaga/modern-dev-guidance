@@ -1,4 +1,5 @@
 examples/android/LegacyPickerProbe.java
+examples/jdk/release/TargetApi.java
 examples/android/PickerProbe.java
 examples/android/adaptive-layouts/README.md
 examples/android/adaptive-layouts/observations.json

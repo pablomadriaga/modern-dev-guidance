@@ -1,9 +1,10 @@
 import { createHash, randomUUID } from 'node:crypto';
-import { copyFileSync, lstatSync, mkdirSync, readFileSync, realpathSync, renameSync, rmdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, lstatSync, mkdirSync, readFileSync, realpathSync, renameSync, rmdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { isAbsolute, join, posix, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { catalogGuidePaths } from '../lib/catalog-layout.mjs';
+import { relationshipStatus } from '../lib/knowledge-graph.mjs';
 
 const root = realpathSync(fileURLToPath(new URL('../', import.meta.url)));
 const catalog = join(root, 'catalog');
@@ -117,7 +118,35 @@ function readGuides() {
   });
 }
 
-const recordFiles = ['technologies', 'sources', 'events', 'support', 'coverage', 'evidence'];
+const recordFiles = ['technologies', 'sources', 'events', 'support', 'coverage', 'evidence', 'relationships'];
+
+function readObservations(id, cutoff) {
+  const path = join(catalog,id,'observations.json');
+  if (!existsSync(path)) return;
+  check(lstatSync(path).isFile(), 'Invalid observations file for '+id);
+  const data = readJson(path);
+  const hash = value => /^[a-f0-9]{64}$/.test(value);
+  const count = n => Number.isSafeInteger(n) && n>=0;
+  day(data.as_of);
+  day(data.from);
+  check(data.technology===id && data.as_of<=cutoff && data.from<=data.as_of &&
+    data.total===data.sources.length && data.available===data.sources.filter(s=>s.available).length,
+    'Inconsistent monitoring totals for '+id);
+  for (const {url,available,last} of data.sources) {
+    const source = new URL(url);
+    check(source.protocol==='https:' && !source.username && !source.password && typeof available==='boolean' &&
+      (!available || last), 'Invalid observation source for '+id);
+    if (!last) continue;
+    day(last.observed_on);
+    check(last.observed_on<=data.as_of && hash(last.sha256) && count(last.records),'Invalid observation for '+id);
+    for (const r of last.releases ?? []) {
+      day(r.published_on);
+      check(r.published_on<=last.observed_on && hash(r.sha256) && /^[a-zA-Z0-9][a-zA-Z0-9._+-]{0,63}$/.test(r.version) &&
+        ['preview','stable','unspecified'].includes(r.channel),'Invalid version observation for '+id);
+    }
+  }
+  return data;
+}
 
 function loadCatalog(asOfOption) {
   const snapshot = readJson(join(catalog, 'snapshot.json'));
@@ -145,7 +174,14 @@ function loadCatalog(asOfOption) {
     check(isText(source.owner) && isText(source.scope), `${source.id}: expected owner and scope`);
   }
   for (const technology of records.technologies) {
+    const observations = readObservations(technology.id,snapshot.as_of);
+    if (observations) technology.observations = observations;
     links(maps.sources, technology.source_ids, technology.id);
+    check(['technology', 'methodology'].includes(technology.kind ?? 'technology'), technology.id + ': invalid topic kind');
+    if (technology.monitor_ids !== undefined) {
+      links(maps.sources, technology.monitor_ids, technology.id);
+      check(technology.monitor_ids.every(id => technology.source_ids.includes(id)), technology.id + ': monitor outside sources');
+    }
     check(isText(technology.name) && isText(technology.support_policy) &&
       isTextList(technology.dimensions) && technology.dimensions.length > 0,
       `${technology.id}: expected environment dimensions`);
@@ -163,6 +199,13 @@ function loadCatalog(asOfOption) {
     link(maps.technologies, record.technology, record.id);
     links(maps.sources, record.source_ids, record.id);
     day(record.as_of);
+    for (const v of record.versions) if (v.patch_observation) {
+      const evidence=v.patch_observation;
+      day(evidence.observed_on);
+      check(evidence.version===v.observed_patch && evidence.version.startsWith(v.line+'.') &&
+        evidence.observed_on<=snapshot.as_of && record.source_ids.includes(evidence.source_id) &&
+        /^[a-f0-9]{64}$/.test(evidence.sha256),record.id+': inconsistent patch observation');
+    }
     check(record.as_of <= snapshot.as_of && Array.isArray(record.versions) && record.versions.length > 0 &&
       record.versions.every((version) => isRecord(version) && isText(version.line) && isText(version.state)),
       `${record.id}: expected dated support observations`);
@@ -255,6 +298,23 @@ function loadCatalog(asOfOption) {
     }
     if (guide.source_ids) links(maps.sources, guide.source_ids, guide.id);
   }
+  for (const relation of records.relationships) {
+    const { id, from, to, subject, predicate, object, scope, checked_on, claims, guide_ids, evidence_ids = [] } = relation;
+    for (const key of [from, to]) link(maps.technologies, key, id);
+    links(maps.guides, guide_ids, id);
+    day(checked_on);
+    check(checked_on <= snapshot.as_of && [subject, predicate, object, scope].every(isText) &&
+      Array.isArray(claims) && Array.isArray(evidence_ids), id + ': invalid relationship scope');
+    if (claims.length) links(maps.sources, claims.map(c => c.source_id), id);
+    for (const claim of claims) check(isText(claim.value) && isText(claim.locator), id + ': missing source detail');
+    if (evidence_ids.length) {
+      const evidence = links(maps.evidence, evidence_ids, id);
+      check(!claims.length && evidence.every(e => e.status === 'passed' && ['compile','behavior'].includes(e.kind) &&
+        e.observed_on <= checked_on && guide_ids.includes(e.guide_id) && Object.keys(e.environment).length),
+      id + ': expected scoped local evidence separate from declarations');
+    }
+    check(relation.status === relationshipStatus(claims, evidence_ids), id + ': relationship status disagrees with evidence');
+  }
   check(guides.length > 0, 'Catalog must include a guide');
 
   const compareIds = (a, b) => a.id < b.id ? -1 : Number(a.id > b.id);
@@ -331,11 +391,17 @@ function writeIndex(index, output) {
 
 try {
   const { values } = parseArgs({ options: {
-    'as-of': { type: 'string' }, out: { type: 'string', default: 'dist' },
+    'as-of': { type: 'string' }, out: { type: 'string', default: 'dist' }, check: { type: 'boolean' },
   } });
   const index = loadCatalog(values['as-of']);
   const output = resolve(root, values.out);
-  writeIndex(index, output);
+  if (values.check) {
+    const bytes = readFileSync(join(output, 'catalog.json'));
+    check(bytes.toString('utf8') === JSON.stringify(index, null, 2) + '\n' &&
+      readFileSync(join(output, 'catalog.sha256'), 'utf8').trim() ===
+        createHash('sha256').update(bytes).digest('hex') + '  catalog.json',
+    'Catalog changed. Run node tools/build-surfaces.mjs before using this working copy.');
+  } else writeIndex(index, output);
   console.log(`${index.guides.length} guides, ${index.events.length} events → ${join(output, 'catalog.json')}`);
 } catch (error) {
   console.error(`Cannot build catalog: ${error.message}`);

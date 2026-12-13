@@ -1,0 +1,122 @@
+{
+  "technology": "javascript",
+  "as_of": "2026-12-12",
+  "from": "2026-04-12",
+  "available": 5,
+  "total": 5,
+  "sources": [
+    {
+      "url": "https://api.github.com/repos/mdn/browser-compat-data/releases?per_page=30",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "38ec9fa1328d5d191db4f5a8d9c23a00c5339851c0d2c4a9ee8fa465162d958c",
+        "records": 11,
+        "releases": [
+          {
+            "version": "8.1.12",
+            "published_on": "2026-12-03",
+            "sha256": "38ec9fa1328d5d191db4f5a8d9c23a00c5339851c0d2c4a9ee8fa465162d958c",
+            "channel": "stable"
+          },
+          {
+            "version": "8.1.11",
+            "published_on": "2026-11-26",
+            "sha256": "38ec9fa1328d5d191db4f5a8d9c23a00c5339851c0d2c4a9ee8fa465162d958c",
+            "channel": "stable"
+          },
+          {
+            "version": "8.1.5",
+            "published_on": "2026-10-08",
+            "sha256": "38ec9fa1328d5d191db4f5a8d9c23a00c5339851c0d2c4a9ee8fa465162d958c",
+            "channel": "stable"
+          },
+          {
+            "version": "8.1.2",
+            "published_on": "2026-09-17",
+            "sha256": "38ec9fa1328d5d191db4f5a8d9c23a00c5339851c0d2c4a9ee8fa465162d958c",
+            "channel": "stable"
+          },
+          {
+            "version": "8.1.1",
+            "published_on": "2026-09-10",
+            "sha256": "38ec9fa1328d5d191db4f5a8d9c23a00c5339851c0d2c4a9ee8fa465162d958c",
+            "channel": "stable"
+          },
+          {
+            "version": "8.0.13",
+            "published_on": "2026-08-27",
+            "sha256": "38ec9fa1328d5d191db4f5a8d9c23a00c5339851c0d2c4a9ee8fa465162d958c",
+            "channel": "stable"
+          },
+          {
+            "version": "8.0.12",
+            "published_on": "2026-08-20",
+            "sha256": "38ec9fa1328d5d191db4f5a8d9c23a00c5339851c0d2c4a9ee8fa465162d958c",
+            "channel": "stable"
+          },
+          {
+            "version": "8.0.7",
+            "published_on": "2026-07-17",
+            "sha256": "38ec9fa1328d5d191db4f5a8d9c23a00c5339851c0d2c4a9ee8fa465162d958c",
+            "channel": "stable"
+          },
+          {
+            "version": "8.0.6",
+            "published_on": "2026-07-10",
+            "sha256": "38ec9fa1328d5d191db4f5a8d9c23a00c5339851c0d2c4a9ee8fa465162d958c",
+            "channel": "stable"
+          },
+          {
+            "version": "8.0.2",
+            "published_on": "2026-06-05",
+            "sha256": "38ec9fa1328d5d191db4f5a8d9c23a00c5339851c0d2c4a9ee8fa465162d958c",
+            "channel": "stable"
+          },
+          {
+            "version": "7.3.15",
+            "published_on": "2026-05-08",
+            "sha256": "b15ec5cd674e3559e0c5582ffb2a50c0c4e7e2e2dd1f3d43e7c70d5c5a32abb8",
+            "channel": "stable"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import/defer",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "ccd90762dc0330b650e4161e1937c5547ff2d556415e7ef3d182af3c93bf9d73",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://ecma-international.org/publications-and-standards/standards/ecma-262/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "294a3c3e5f357f8825e101b0d37e83adbef717d20a45183fec49a510f9ae0f35",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://github.com/mdn/browser-compat-data/releases/tag/v8.1.1",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "53eda83b5a42dd455db8146b50e60b8eeab15f7a965b9dcd221d1869871b2c21",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://github.com/mdn/browser-compat-data/releases/tag/v8.1.11",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "61abeefad785a2d2da2ec885640570f0195d9dc25d4f47f2d30724300ff1776a",
+        "records": 1
+      }
+    }
+  ]
+}

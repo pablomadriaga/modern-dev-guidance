@@ -1,0 +1,54 @@
+{
+  "technology": "python",
+  "as_of": "2026-12-12",
+  "from": "2026-04-12",
+  "available": 5,
+  "total": 5,
+  "sources": [
+    {
+      "url": "https://devguide.python.org/versions/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "b0ab1338b6b4ac31f423887f3f9ffe272417c65ac7e27bfe129db99573e70d1d",
+        "records": 5
+      }
+    },
+    {
+      "url": "https://docs.python.org/3.12/library/asyncio-task.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "5a2fe860f76c5a60fe673b06d4d7b101c8b1bfea2dd6f48bd99090ada0475943",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://peps.python.org/pep-0814/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "3870bbec9e43b030c72a5255ef94d9c33b8d657ed503a127d084b81b2ce23cca",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://www.python.org/downloads/release/python-3110/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "90eaefc68b7b6ba939fa8aa40d9f4342503e789dc000dfad98015e210727d0d2",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://www.python.org/downloads/release/python-3150/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "333ac832f467d33cd4e7ad52e7c339cd7679193eae9f99100745a1ace6727d8f",
+        "records": 1
+      }
+    }
+  ]
+}

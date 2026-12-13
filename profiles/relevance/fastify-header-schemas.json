@@ -1,0 +1,12 @@
+{
+  "kind": "statement",
+  "publication": "https://github.com/fastify/fastify/releases/tag/v6.0.0-alpha.7",
+  "reference": "https://github.com/fastify/fastify/security/advisories/GHSA-5qj4-j8jg-phhx",
+  "fingerprint": "8f2e531d0d1cfc388c245dff5589ba9281af7a56d4ea1a84253f7bfd0f2cb246",
+  "reviewed_on": "2026-12-12",
+  "guides": [
+    "fastify.full-route-schemas"
+  ],
+  "topics": [],
+  "reason": "Review the guidance on request header schemas and registered schema identifiers. Keep the affected versions and release channels separate."
+}

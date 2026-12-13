@@ -4,6 +4,7 @@ const labels = {
   source: { name: 'Source', plural: 'sources', edge: 'Cited by' },
   change: { name: 'Recorded change', plural: 'changes', edge: 'Recorded by' },
   fixture: { name: 'Test file', plural: 'test files', edge: 'Referenced by' },
+  relationship: { name: 'Technology relationship', plural: 'technology relationships', edge: 'Guides to review' },
 };
 
 function element(tag, text, className) {
@@ -57,6 +58,19 @@ export function installGraphView(knowledge, technologies, onOpenGuide, loadImpac
     const hub = element('div', undefined, 'graph-hub');
     hub.append(element('small', labels[row.relation].name), element('h3', resource.label));
     if (resource.description) hub.append(element('p', resource.description));
+    if (row.relation === 'relationship') {
+      const status = { declared: 'Official declaration', observed: 'Local observation', conflict: 'Conflicting sources', unknown: 'Unknown' };
+      hub.append(element('p', status[resource.status] + ' · ' + resource.checkedOn));
+      for (const { source, locator, declaredValue } of row.declarations) {
+        const link = element('a', source.owner + ' · ' + locator + ' ↗');
+        link.href = source.url;
+        const statement = element('p');
+        statement.append(element('strong', declaredValue + ' · '), link);
+        hub.append(statement);
+      }
+      for (const record of row.evidence) hub.append(element('p', record.description), element('code', record.command));
+      hub.append(element('p', 'Each statement covers its stated scope. Verify the combination in your own project.'));
+    }
     const metadata = [resource.owner, resource.date].filter(Boolean).join(' · ');
     if (metadata) hub.append(element('p', metadata));
     if (resource.url?.startsWith('https://')) {
@@ -233,7 +247,8 @@ export function installGraphView(knowledge, technologies, onOpenGuide, loadImpac
   }
 
   technology.addEventListener('change', () => update({ 'graph-tech': technology.value, 'graph-resource': '' }));
-  relation.addEventListener('change', () => update({ 'graph-relation': relation.value, 'graph-resource': '' }));
+  relation.addEventListener('change', () => update({ 'graph-relation': relation.value, 'graph-resource': '',
+    ...(relation.value === 'relationship' ? { 'graph-visibility': 'all' } : {}) }));
   shared.addEventListener('change', () => update({ 'graph-visibility': shared.checked ? '' : 'all', 'graph-resource': '' }));
   document.getElementById('graph-filters').addEventListener('submit', (event) => event.preventDefault());
 

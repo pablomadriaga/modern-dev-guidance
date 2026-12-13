@@ -68,7 +68,10 @@ test('generates all source guides and reproducible bytes without Git metadata or
   assert(index.views.historical_event_ids.includes('go.slices-backward.introduced'));
   assert(index.views.recent_event_ids.includes('go.slices-backward.detector'));
   assert(index.views.historical_event_ids.includes('express.named-wildcards.5-0'));
-  assert(index.views.recent_event_ids.includes('sqlite.alter-column-nullability'));
+  const sqliteChange = index.events.find(e => e.id === 'sqlite.alter-column-nullability');
+  assert.equal(sqliteChange.date, '2026-04-09');
+  assert.equal(index.views.recent_event_ids.includes(sqliteChange.id), sqliteChange.date >= index.window.from);
+  assert.equal(index.views.historical_event_ids.includes(sqliteChange.id), sqliteChange.date < index.window.from);
   assert(index.views.historical_event_ids.includes('android.workmanager.min-sdk-23'));
   assert(index.views.recent_event_ids.includes('android.workmanager.min-sdk-24'));
   assert.equal(index.guides.find(({ id }) => id === 'android.contacts-picker').status, 'documented');

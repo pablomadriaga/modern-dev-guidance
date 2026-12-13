@@ -1,0 +1,63 @@
+{
+  "technology": "json-schema",
+  "as_of": "2026-12-12",
+  "from": "2026-04-12",
+  "available": 6,
+  "total": 6,
+  "sources": [
+    {
+      "url": "https://bowtie.report/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "7a26425b340a0552d0167aa385036b56feb43bf2536c61899ac6f74b288091d4",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://bowtie.report/draft2020-12.json",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "854a2c2bf25d98d7066ee1e0d898a5804dfe4c9015308d1a57fc1288d38a1756",
+        "records": 2
+      }
+    },
+    {
+      "url": "https://bowtie.report/draft7.json",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "27ce21197fe6251efc1d61a16ea600cf3917b469087acea4089de5e968c5e1f2",
+        "records": 2
+      }
+    },
+    {
+      "url": "https://datatracker.ietf.org/api/v1/doc/docevent/?doc__name=draft-ietf-jsonschema-json-schema&type=new_revision&limit=50&format=json",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "4e4e7f26d8a7221824c0170bd8b8cb5edeffd5606fbe1e26b3046cc6fa29a1c4",
+        "records": 5
+      }
+    },
+    {
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "f1734d59fc26de29ca506f831eb0118b5f4017e11dfd93a8525d7d129011eb21",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://json-schema.org/draft/2020-12/release-notes",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-12",
+        "sha256": "042f836f7270b588415380257147f74ed3fd85e0be0e285a7b2c8a373e4c5293",
+        "records": 1
+      }
+    }
+  ]
+}

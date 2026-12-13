@@ -1,0 +1,312 @@
+[
+  {
+    "id": "gradle.jvm",
+    "from": "gradle",
+    "subject": "Gradle",
+    "predicate": "runs on",
+    "to": "jdk",
+    "object": "JVM",
+    "scope": "Gradle build process. A JVM can be supplied by a JDK or a JRE.",
+    "checked_on": "2026-12-12",
+    "status": "declared",
+    "guide_ids": [
+      "gradle.select-jdk-toolchains",
+      "android-build.align-agp-sdk-gradle"
+    ],
+    "claims": [
+      {
+        "source_id": "gradle.compatibility",
+        "locator": "Java Runtime",
+        "value": "JVM"
+      }
+    ]
+  },
+  {
+    "id": "gradle.daemon-21",
+    "from": "gradle",
+    "subject": "Gradle",
+    "predicate": "runs on",
+    "to": "jdk",
+    "object": "JVM 21",
+    "scope": "Minimum Gradle version for the build JVM on Java 21.",
+    "checked_on": "2026-12-12",
+    "status": "declared",
+    "guide_ids": [
+      "gradle.select-jdk-toolchains",
+      "android-build.align-agp-sdk-gradle"
+    ],
+    "claims": [
+      {
+        "source_id": "gradle.compatibility",
+        "locator": "Java Compatibility / 21 / Support for running Gradle",
+        "value": "8.5"
+      }
+    ]
+  },
+  {
+    "id": "gradle.toolchain-21",
+    "from": "gradle",
+    "subject": "Gradle",
+    "predicate": "selects",
+    "to": "jdk",
+    "object": "JDK 21",
+    "scope": "First Gradle version with toolchain support for Java 21.",
+    "checked_on": "2026-12-12",
+    "status": "declared",
+    "guide_ids": [
+      "gradle.select-jdk-toolchains",
+      "jdk.target-java-release"
+    ],
+    "claims": [
+      {
+        "source_id": "gradle.compatibility",
+        "locator": "Java Compatibility / 21 / Support for toolchains",
+        "value": "8.4"
+      }
+    ]
+  },
+  {
+    "id": "gradle.daemon-27",
+    "from": "gradle",
+    "subject": "Gradle",
+    "predicate": "runs on",
+    "to": "jdk",
+    "object": "JVM 27",
+    "scope": "Minimum Gradle version for the build JVM on Java 27.",
+    "checked_on": "2026-12-12",
+    "status": "declared",
+    "guide_ids": [
+      "gradle.select-jdk-toolchains",
+      "android-build.align-agp-sdk-gradle"
+    ],
+    "claims": [
+      {
+        "source_id": "gradle.compatibility",
+        "locator": "Java Compatibility / 27 / Support for running Gradle",
+        "value": "9.8.0"
+      }
+    ]
+  },
+  {
+    "id": "gradle.toolchain-27",
+    "from": "gradle",
+    "subject": "Gradle",
+    "predicate": "selects",
+    "to": "jdk",
+    "object": "JDK 27",
+    "scope": "First Gradle version with toolchain support for Java 27.",
+    "checked_on": "2026-12-12",
+    "status": "declared",
+    "guide_ids": [
+      "gradle.select-jdk-toolchains",
+      "jdk.target-java-release"
+    ],
+    "claims": [
+      {
+        "source_id": "gradle.compatibility",
+        "locator": "Java Compatibility / 27 / Support for toolchains",
+        "value": "9.8.0"
+      }
+    ]
+  },
+  {
+    "id": "gradle.wrapper",
+    "from": "gradle",
+    "subject": "Gradle Wrapper",
+    "predicate": "selects",
+    "to": "gradle",
+    "object": "Gradle distribution",
+    "scope": "The project declares the Gradle version used by the Wrapper.",
+    "checked_on": "2026-12-12",
+    "status": "declared",
+    "guide_ids": [
+      "gradle.select-jdk-toolchains",
+      "android-build.align-agp-sdk-gradle"
+    ],
+    "claims": [
+      {
+        "source_id": "gradle.select-jdk-toolchains.source-5",
+        "locator": "Gradle Wrapper",
+        "value": "declared version"
+      }
+    ]
+  },
+  {
+    "id": "agp.plugin",
+    "from": "android-build",
+    "subject": "Android Gradle Plugin",
+    "predicate": "extends",
+    "to": "gradle",
+    "object": "Gradle",
+    "scope": "Android-specific build features.",
+    "checked_on": "2026-12-12",
+    "status": "declared",
+    "guide_ids": [
+      "android-build.align-agp-sdk-gradle"
+    ],
+    "claims": [
+      {
+        "source_id": "android.agp-matrix",
+        "locator": "About Android Gradle plugin",
+        "value": "Android builds"
+      }
+    ]
+  },
+  {
+    "id": "agp.gradle-92",
+    "from": "android-build",
+    "subject": "AGP 9.2",
+    "predicate": "requires",
+    "to": "gradle",
+    "object": "Gradle",
+    "scope": "Minimum Gradle version for the AGP 9.2 release line.",
+    "checked_on": "2026-12-12",
+    "status": "declared",
+    "guide_ids": [
+      "android-build.align-agp-sdk-gradle"
+    ],
+    "claims": [
+      {
+        "source_id": "android.agp-matrix",
+        "locator": "Plugin version / 9.2 / Minimum required Gradle version",
+        "value": "9.4.1"
+      },
+      {
+        "source_id": "android.agp92",
+        "locator": "Compatibility / Gradle / Minimum version",
+        "value": "9.4.1"
+      }
+    ]
+  },
+  {
+    "id": "agp.jdk-92",
+    "from": "android-build",
+    "subject": "AGP 9.2",
+    "predicate": "requires",
+    "to": "jdk",
+    "object": "JDK",
+    "scope": "Minimum JDK version for running AGP 9.2.",
+    "checked_on": "2026-12-12",
+    "status": "declared",
+    "guide_ids": [
+      "android-build.align-agp-sdk-gradle",
+      "gradle.select-jdk-toolchains"
+    ],
+    "claims": [
+      {
+        "source_id": "android.agp92",
+        "locator": "Compatibility / JDK / Minimum version",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "id": "agp.sdk-92",
+    "from": "android-build",
+    "subject": "AGP 9.2",
+    "predicate": "supports",
+    "to": "android-platform",
+    "object": "Android SDK",
+    "scope": "Maximum supported API level for AGP 9.2.",
+    "checked_on": "2026-12-12",
+    "status": "declared",
+    "guide_ids": [
+      "android-build.align-agp-sdk-gradle"
+    ],
+    "claims": [
+      {
+        "source_id": "android.agp92",
+        "locator": "Compatibility / maximum API level",
+        "value": "37.0"
+      }
+    ]
+  },
+  {
+    "id": "kgp.gradle-250",
+    "from": "kotlin",
+    "subject": "Kotlin Gradle Plugin 2.5.0",
+    "predicate": "supports",
+    "to": "gradle",
+    "object": "Gradle",
+    "scope": "Fully supported Gradle versions for KGP 2.5.0.",
+    "checked_on": "2026-12-12",
+    "status": "declared",
+    "guide_ids": [
+      "kotlin.make-public-api-explicit",
+      "android-build.align-agp-sdk-gradle"
+    ],
+    "claims": [
+      {
+        "source_id": "kotlin.gradle-compatibility",
+        "locator": "KGP version / 2.5.0 / Gradle min and max versions",
+        "value": "8.14–9.8.1"
+      }
+    ]
+  },
+  {
+    "id": "kgp.agp-250",
+    "from": "kotlin",
+    "subject": "Kotlin Gradle Plugin 2.5.0",
+    "predicate": "supports",
+    "to": "android-build",
+    "object": "AGP",
+    "scope": "Fully supported Android Gradle plugin versions for KGP 2.5.0.",
+    "checked_on": "2026-12-12",
+    "status": "declared",
+    "guide_ids": [
+      "kotlin.make-public-api-explicit",
+      "android-build.align-agp-sdk-gradle"
+    ],
+    "claims": [
+      {
+        "source_id": "kotlin.gradle-compatibility",
+        "locator": "KGP version / 2.5.0 / AGP min and max versions",
+        "value": "8.8.2–9.4.1"
+      }
+    ]
+  },
+  {
+    "id": "compose.kotlin",
+    "from": "android-jetpack",
+    "subject": "Compose Compiler Gradle plugin",
+    "predicate": "requires",
+    "to": "kotlin",
+    "object": "Kotlin",
+    "scope": "Minimum Kotlin release for this plugin. Earlier Compose setups use a different configuration.",
+    "checked_on": "2026-12-12",
+    "status": "declared",
+    "guide_ids": [
+      "android.compose-flexbox",
+      "android-build.align-agp-sdk-gradle"
+    ],
+    "claims": [
+      {
+        "source_id": "android.compose-compiler",
+        "locator": "Set up the Compose Compiler Gradle plugin / Kotlin 2.0+",
+        "value": "2.0"
+      }
+    ]
+  },
+  {
+    "id": "jdk.compiler-target",
+    "from": "jdk",
+    "subject": "javac",
+    "predicate": "targets",
+    "to": "java",
+    "object": "Java SE",
+    "scope": "Compiler option for a supported earlier platform release. Available targets depend on the compiler.",
+    "checked_on": "2026-12-12",
+    "status": "declared",
+    "guide_ids": [
+      "jdk.target-java-release",
+      "gradle.select-jdk-toolchains"
+    ],
+    "claims": [
+      {
+        "source_id": "jdk.javac",
+        "locator": "Standard Options / --release",
+        "value": "--release"
+      }
+    ]
+  }
+]

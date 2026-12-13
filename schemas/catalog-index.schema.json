@@ -15,6 +15,22 @@
       "properties": {"from":{"$ref":"#/$defs/date"},"through":{"$ref":"#/$defs/date"}}
     },
     "technologies": {"type":"array","items":{"$ref":"#/$defs/record"}},
+    "relationships": {
+      "type":"array",
+      "items":{
+        "$ref":"#/$defs/record",
+        "required":["from","to","subject","predicate","object","scope","checked_on","status","guide_ids","claims"],
+        "properties":{
+          "from":{"$ref":"#/$defs/id"}, "to":{"$ref":"#/$defs/id"},
+          "subject":{"type":"string"}, "predicate":{"type":"string"}, "object":{"type":"string"},
+          "scope":{"type":"string"}, "checked_on":{"$ref":"#/$defs/date"},
+          "status":{"enum":["declared","observed","conflict","unknown"]},
+          "guide_ids":{"$ref":"#/$defs/ids"}, "evidence_ids":{"$ref":"#/$defs/ids"},
+          "claims":{"type":"array","items":{"type":"object","required":["source_id","locator","value"],
+            "properties":{"source_id":{"$ref":"#/$defs/id"},"locator":{"type":"string"},"value":{"type":"string"}}}}
+        }
+      }
+    },
     "sources": {"type":"array","items":{"$ref":"#/$defs/record"}},
     "events": {
       "type":"array",
