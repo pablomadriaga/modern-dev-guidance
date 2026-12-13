@@ -8,4 +8,4 @@ The guides link to releases, sources, evidence, history and related tasks. The o
 
 ## Build the catalog
 
-This package contains the documentation and public example files for 0.1.0-alpha.24 at the 2026-12-13 cutoff. Individual examples may require their original toolchains. The [source repository](https://github.com/pablomadriaga/modern-dev-guidance/tree/v0.1.0-alpha.24) contains the build tools and [third-party credits](https://github.com/pablomadriaga/modern-dev-guidance/tree/v0.1.0-alpha.24/THIRD_PARTY_NOTICES.md).
+This package contains the documentation and public example files for 0.1.0-alpha.25 at the 2026-12-13 cutoff. Individual examples may require their original toolchains. The [source repository](https://github.com/pablomadriaga/modern-dev-guidance/tree/v0.1.0-alpha.25) contains the build tools and [third-party credits](https://github.com/pablomadriaga/modern-dev-guidance/tree/v0.1.0-alpha.25/THIRD_PARTY_NOTICES.md).
