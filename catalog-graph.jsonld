@@ -30,6 +30,42 @@
     "command": "mdg:command",
     "guidePath": "mdg:guidePath",
     "area": "mdg:area",
+    "fromTechnology": {
+      "@id": "mdg:fromTechnology",
+      "@type": "@id"
+    },
+    "toTechnology": {
+      "@id": "mdg:toTechnology",
+      "@type": "@id"
+    },
+    "subjectComponent": "mdg:subjectComponent",
+    "targetComponent": "mdg:targetComponent",
+    "relationshipType": "mdg:relationshipType",
+    "checkedOn": {
+      "@id": "mdg:checkedOn",
+      "@type": "xsd:date"
+    },
+    "locator": "mdg:locator",
+    "declaredValue": "mdg:declaredValue",
+    "declaredBy": {
+      "@id": "mdg:declaredBy",
+      "@type": "@id"
+    },
+    "testedBy": {
+      "@id": "mdg:testedBy",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "hasDeclaration": {
+      "@id": "mdg:hasDeclaration",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "referencesRelationship": {
+      "@id": "mdg:referencesRelationship",
+      "@type": "@id",
+      "@container": "@set"
+    },
     "technology": {
       "@id": "mdg:technology",
       "@type": "@id"
@@ -112,8 +148,8 @@
       "@type": "mdg:Snapshot",
       "key": "catalog",
       "label": "Modern Dev Guidance",
-      "version": "0.1.0-alpha.22",
-      "date": "2026-12-07"
+      "version": "0.1.0-alpha.23",
+      "date": "2026-12-12"
     },
     {
       "@id": "mdgr:scheme/technologies",
@@ -297,13 +333,13 @@
       "@id": "mdgr:technology/java",
       "@type": "skos:Concept",
       "key": "java",
-      "label": "Java and OpenJDK",
+      "label": "Java",
       "skos:notation": "java",
       "skos:inScheme": {
         "@id": "mdgr:scheme/technologies"
       },
       "skos:prefLabel": {
-        "@value": "Java and OpenJDK",
+        "@value": "Java",
         "@language": "en"
       }
     },
@@ -318,6 +354,20 @@
       },
       "skos:prefLabel": {
         "@value": "JavaScript and ECMAScript",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/jdk",
+      "@type": "skos:Concept",
+      "key": "jdk",
+      "label": "Java Development Kit (JDK)",
+      "skos:notation": "jdk",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Java Development Kit (JDK)",
         "@language": "en"
       }
     },
@@ -675,6 +725,14 @@
       "label": "Compose BOM artifact mapping",
       "owner": "Android team",
       "url": "https://developer.android.com/develop/ui/compose/bom/bom-mapping"
+    },
+    {
+      "@id": "mdgr:source/android.compose-compiler",
+      "@type": "mdg:Source",
+      "key": "android.compose-compiler",
+      "label": "Compose compiler Gradle plugin and Kotlin version",
+      "owner": "Google",
+      "url": "https://developer.android.com/develop/ui/compose/setup-compose-dependencies-and-compiler"
     },
     {
       "@id": "mdgr:source/android.compose-november-2026",
@@ -1467,6 +1525,102 @@
       "label": "Declaration semantics and browser compatibility",
       "owner": "Mozilla",
       "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import/defer"
+    },
+    {
+      "@id": "mdgr:source/jdk.9",
+      "@type": "mdg:Source",
+      "key": "jdk.9",
+      "label": "JDK 9 general availability",
+      "owner": "OpenJDK",
+      "url": "https://openjdk.org/projects/jdk9/"
+    },
+    {
+      "@id": "mdgr:source/jdk.javac",
+      "@type": "mdg:Source",
+      "key": "jdk.javac",
+      "label": "JDK 27 javac options and earlier platform releases",
+      "owner": "Oracle",
+      "url": "https://docs.oracle.com/en/java/javase/27/docs/specs/man/javac.html"
+    },
+    {
+      "@id": "mdgr:source/jdk.jep247",
+      "@type": "mdg:Source",
+      "key": "jdk.jep247",
+      "label": "JEP 247 and the compiler release option",
+      "owner": "OpenJDK",
+      "url": "https://openjdk.org/jeps/247"
+    },
+    {
+      "@id": "mdgr:source/jdk.notes-11",
+      "@type": "mdg:Source",
+      "key": "jdk.notes-11",
+      "label": "Consolidated release notes for Oracle JDK 11",
+      "owner": "Oracle",
+      "url": "https://www.oracle.com/java/technologies/javase/11all-relnotes.html"
+    },
+    {
+      "@id": "mdgr:source/jdk.notes-17",
+      "@type": "mdg:Source",
+      "key": "jdk.notes-17",
+      "label": "Consolidated release notes for Oracle JDK 17",
+      "owner": "Oracle",
+      "url": "https://www.oracle.com/java/technologies/javase/17all-relnotes.html"
+    },
+    {
+      "@id": "mdgr:source/jdk.notes-21",
+      "@type": "mdg:Source",
+      "key": "jdk.notes-21",
+      "label": "Consolidated release notes for Oracle JDK 21",
+      "owner": "Oracle",
+      "url": "https://www.oracle.com/java/technologies/javase/21all-relnotes.html"
+    },
+    {
+      "@id": "mdgr:source/jdk.notes-25",
+      "@type": "mdg:Source",
+      "key": "jdk.notes-25",
+      "label": "Consolidated release notes for Oracle JDK 25",
+      "owner": "Oracle",
+      "url": "https://www.oracle.com/java/technologies/javase/25all-relnotes.html"
+    },
+    {
+      "@id": "mdgr:source/jdk.notes-26",
+      "@type": "mdg:Source",
+      "key": "jdk.notes-26",
+      "label": "Consolidated release notes for Oracle JDK 26",
+      "owner": "Oracle",
+      "url": "https://www.oracle.com/java/technologies/javase/26all-relnotes.html"
+    },
+    {
+      "@id": "mdgr:source/jdk.notes-27",
+      "@type": "mdg:Source",
+      "key": "jdk.notes-27",
+      "label": "Consolidated release notes for Oracle JDK 27",
+      "owner": "Oracle",
+      "url": "https://www.oracle.com/java/technologies/javase/27all-relnotes.html"
+    },
+    {
+      "@id": "mdgr:source/jdk.notes-8",
+      "@type": "mdg:Source",
+      "key": "jdk.notes-8",
+      "label": "Consolidated release notes for Oracle JDK 8",
+      "owner": "Oracle",
+      "url": "https://www.oracle.com/java/technologies/javase/8all-relnotes.html"
+    },
+    {
+      "@id": "mdgr:source/jdk.openjdk",
+      "@type": "mdg:Source",
+      "key": "jdk.openjdk",
+      "label": "Feature releases, GA dates and development lines",
+      "owner": "OpenJDK",
+      "url": "https://openjdk.org/projects/jdk/"
+    },
+    {
+      "@id": "mdgr:source/jdk.release-notes",
+      "@type": "mdg:Source",
+      "key": "jdk.release-notes",
+      "label": "JDK release lines for Oracle distributions",
+      "owner": "Oracle",
+      "url": "https://www.oracle.com/java/technologies/javase/jdk-relnotes-index.html"
     },
     {
       "@id": "mdgr:source/json-ld.local-context-loading.documented.official-source",
@@ -2882,6 +3036,21 @@
       ]
     },
     {
+      "@id": "mdgr:change/jdk.javac-release",
+      "@type": "mdg:Change",
+      "key": "jdk.javac-release",
+      "label": "9",
+      "version": "9",
+      "date": "2017-09-21",
+      "description": "javac gained --release for targeting an earlier platform API.",
+      "documentedBy": [
+        "mdgr:source/jdk.jep247",
+        "mdgr:source/jdk.9",
+        "mdgr:source/jdk.javac",
+        "mdgr:source/gradle.select-jdk-toolchains.source-3"
+      ]
+    },
+    {
       "@id": "mdgr:change/json-ld.local-context-loading.documented",
       "@type": "mdg:Change",
       "key": "json-ld.local-context-loading.documented",
@@ -3486,6 +3655,12 @@
       "label": "examples/go/waitgroup-go/waitgroup_test.go"
     },
     {
+      "@id": "mdgr:fixture/examples%2Fjdk%2Frelease%2FTargetApi.java",
+      "@type": "mdg:Fixture",
+      "key": "examples/jdk/release/TargetApi.java",
+      "label": "examples/jdk/release/TargetApi.java"
+    },
+    {
       "@id": "mdgr:fixture/examples%2Fnode%2Fblob-text-stream.test.mjs",
       "@type": "mdg:Fixture",
       "key": "examples/node/blob-text-stream.test.mjs",
@@ -4019,6 +4194,17 @@
       "status": "passed",
       "date": "2026-12-07",
       "description": "Archived official publication for 8.1.11."
+    },
+    {
+      "@id": "mdgr:evidence/jdk.javac-release.boundary",
+      "@type": "mdg:Evidence",
+      "key": "jdk.javac-release.boundary",
+      "label": "compile",
+      "status": "passed",
+      "date": "2026-12-12",
+      "description": "List.of(String) was unresolved with --release 8. The same source compiled with --release 9. No runtime check.",
+      "command": "javac --release 8 -d out examples/jdk/release/TargetApi.java (expect exit 1), then javac --release 9 -d out examples/jdk/release/TargetApi.java (expect exit 0)",
+      "evidenceFixture": "mdgr:fixture/examples%2Fjdk%2Frelease%2FTargetApi.java"
     },
     {
       "@id": "mdgr:evidence/json-ld.local-context-loading.documented.source",
@@ -5637,11 +5823,415 @@
       "adoptedChange": "mdgr:change/windows.windows-app-sdk-runtime-270.documented"
     },
     {
+      "@id": "mdgr:technologyrelationship/agp.gradle-92",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "agp.gradle-92",
+      "label": "AGP 9.2 requires Gradle",
+      "fromTechnology": "mdgr:technology/android-build",
+      "toTechnology": "mdgr:technology/gradle",
+      "subjectComponent": "AGP 9.2",
+      "targetComponent": "Gradle",
+      "relationshipType": "requires",
+      "description": "Minimum Gradle version for the AGP 9.2 release line.",
+      "status": "declared",
+      "checkedOn": "2026-12-12",
+      "hasDeclaration": [
+        "mdgr:declaration/agp.gradle-92%2Fandroid.agp-matrix",
+        "mdgr:declaration/agp.gradle-92%2Fandroid.agp92"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/agp.gradle-92%2Fandroid.agp-matrix",
+      "@type": "mdg:Declaration",
+      "key": "agp.gradle-92/android.agp-matrix",
+      "label": "9.4.1",
+      "declaredValue": "9.4.1",
+      "locator": "Plugin version / 9.2 / Minimum required Gradle version",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/android.agp-matrix"
+    },
+    {
+      "@id": "mdgr:declaration/agp.gradle-92%2Fandroid.agp92",
+      "@type": "mdg:Declaration",
+      "key": "agp.gradle-92/android.agp92",
+      "label": "9.4.1",
+      "declaredValue": "9.4.1",
+      "locator": "Compatibility / Gradle / Minimum version",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/android.agp92"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/agp.jdk-92",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "agp.jdk-92",
+      "label": "AGP 9.2 requires JDK",
+      "fromTechnology": "mdgr:technology/android-build",
+      "toTechnology": "mdgr:technology/jdk",
+      "subjectComponent": "AGP 9.2",
+      "targetComponent": "JDK",
+      "relationshipType": "requires",
+      "description": "Minimum JDK version for running AGP 9.2.",
+      "status": "declared",
+      "checkedOn": "2026-12-12",
+      "hasDeclaration": [
+        "mdgr:declaration/agp.jdk-92%2Fandroid.agp92"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/agp.jdk-92%2Fandroid.agp92",
+      "@type": "mdg:Declaration",
+      "key": "agp.jdk-92/android.agp92",
+      "label": "17",
+      "declaredValue": "17",
+      "locator": "Compatibility / JDK / Minimum version",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/android.agp92"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/agp.plugin",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "agp.plugin",
+      "label": "Android Gradle Plugin extends Gradle",
+      "fromTechnology": "mdgr:technology/android-build",
+      "toTechnology": "mdgr:technology/gradle",
+      "subjectComponent": "Android Gradle Plugin",
+      "targetComponent": "Gradle",
+      "relationshipType": "extends",
+      "description": "Android-specific build features.",
+      "status": "declared",
+      "checkedOn": "2026-12-12",
+      "hasDeclaration": [
+        "mdgr:declaration/agp.plugin%2Fandroid.agp-matrix"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/agp.plugin%2Fandroid.agp-matrix",
+      "@type": "mdg:Declaration",
+      "key": "agp.plugin/android.agp-matrix",
+      "label": "Android builds",
+      "declaredValue": "Android builds",
+      "locator": "About Android Gradle plugin",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/android.agp-matrix"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/agp.sdk-92",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "agp.sdk-92",
+      "label": "AGP 9.2 supports Android SDK",
+      "fromTechnology": "mdgr:technology/android-build",
+      "toTechnology": "mdgr:technology/android-platform",
+      "subjectComponent": "AGP 9.2",
+      "targetComponent": "Android SDK",
+      "relationshipType": "supports",
+      "description": "Maximum supported API level for AGP 9.2.",
+      "status": "declared",
+      "checkedOn": "2026-12-12",
+      "hasDeclaration": [
+        "mdgr:declaration/agp.sdk-92%2Fandroid.agp92"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/agp.sdk-92%2Fandroid.agp92",
+      "@type": "mdg:Declaration",
+      "key": "agp.sdk-92/android.agp92",
+      "label": "37.0",
+      "declaredValue": "37.0",
+      "locator": "Compatibility / maximum API level",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/android.agp92"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/compose.kotlin",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "compose.kotlin",
+      "label": "Compose Compiler Gradle plugin requires Kotlin",
+      "fromTechnology": "mdgr:technology/android-jetpack",
+      "toTechnology": "mdgr:technology/kotlin",
+      "subjectComponent": "Compose Compiler Gradle plugin",
+      "targetComponent": "Kotlin",
+      "relationshipType": "requires",
+      "description": "Minimum Kotlin release for this plugin. Earlier Compose setups use a different configuration.",
+      "status": "declared",
+      "checkedOn": "2026-12-12",
+      "hasDeclaration": [
+        "mdgr:declaration/compose.kotlin%2Fandroid.compose-compiler"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/compose.kotlin%2Fandroid.compose-compiler",
+      "@type": "mdg:Declaration",
+      "key": "compose.kotlin/android.compose-compiler",
+      "label": "2.0",
+      "declaredValue": "2.0",
+      "locator": "Set up the Compose Compiler Gradle plugin / Kotlin 2.0+",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/android.compose-compiler"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/gradle.daemon-21",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "gradle.daemon-21",
+      "label": "Gradle runs on JVM 21",
+      "fromTechnology": "mdgr:technology/gradle",
+      "toTechnology": "mdgr:technology/jdk",
+      "subjectComponent": "Gradle",
+      "targetComponent": "JVM 21",
+      "relationshipType": "runs on",
+      "description": "Minimum Gradle version for the build JVM on Java 21.",
+      "status": "declared",
+      "checkedOn": "2026-12-12",
+      "hasDeclaration": [
+        "mdgr:declaration/gradle.daemon-21%2Fgradle.compatibility"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/gradle.daemon-21%2Fgradle.compatibility",
+      "@type": "mdg:Declaration",
+      "key": "gradle.daemon-21/gradle.compatibility",
+      "label": "8.5",
+      "declaredValue": "8.5",
+      "locator": "Java Compatibility / 21 / Support for running Gradle",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/gradle.compatibility"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/gradle.daemon-27",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "gradle.daemon-27",
+      "label": "Gradle runs on JVM 27",
+      "fromTechnology": "mdgr:technology/gradle",
+      "toTechnology": "mdgr:technology/jdk",
+      "subjectComponent": "Gradle",
+      "targetComponent": "JVM 27",
+      "relationshipType": "runs on",
+      "description": "Minimum Gradle version for the build JVM on Java 27.",
+      "status": "declared",
+      "checkedOn": "2026-12-12",
+      "hasDeclaration": [
+        "mdgr:declaration/gradle.daemon-27%2Fgradle.compatibility"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/gradle.daemon-27%2Fgradle.compatibility",
+      "@type": "mdg:Declaration",
+      "key": "gradle.daemon-27/gradle.compatibility",
+      "label": "9.8.0",
+      "declaredValue": "9.8.0",
+      "locator": "Java Compatibility / 27 / Support for running Gradle",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/gradle.compatibility"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/gradle.jvm",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "gradle.jvm",
+      "label": "Gradle runs on JVM",
+      "fromTechnology": "mdgr:technology/gradle",
+      "toTechnology": "mdgr:technology/jdk",
+      "subjectComponent": "Gradle",
+      "targetComponent": "JVM",
+      "relationshipType": "runs on",
+      "description": "Gradle build process. A JVM can be supplied by a JDK or a JRE.",
+      "status": "declared",
+      "checkedOn": "2026-12-12",
+      "hasDeclaration": [
+        "mdgr:declaration/gradle.jvm%2Fgradle.compatibility"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/gradle.jvm%2Fgradle.compatibility",
+      "@type": "mdg:Declaration",
+      "key": "gradle.jvm/gradle.compatibility",
+      "label": "JVM",
+      "declaredValue": "JVM",
+      "locator": "Java Runtime",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/gradle.compatibility"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/gradle.toolchain-21",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "gradle.toolchain-21",
+      "label": "Gradle selects JDK 21",
+      "fromTechnology": "mdgr:technology/gradle",
+      "toTechnology": "mdgr:technology/jdk",
+      "subjectComponent": "Gradle",
+      "targetComponent": "JDK 21",
+      "relationshipType": "selects",
+      "description": "First Gradle version with toolchain support for Java 21.",
+      "status": "declared",
+      "checkedOn": "2026-12-12",
+      "hasDeclaration": [
+        "mdgr:declaration/gradle.toolchain-21%2Fgradle.compatibility"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/gradle.toolchain-21%2Fgradle.compatibility",
+      "@type": "mdg:Declaration",
+      "key": "gradle.toolchain-21/gradle.compatibility",
+      "label": "8.4",
+      "declaredValue": "8.4",
+      "locator": "Java Compatibility / 21 / Support for toolchains",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/gradle.compatibility"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/gradle.toolchain-27",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "gradle.toolchain-27",
+      "label": "Gradle selects JDK 27",
+      "fromTechnology": "mdgr:technology/gradle",
+      "toTechnology": "mdgr:technology/jdk",
+      "subjectComponent": "Gradle",
+      "targetComponent": "JDK 27",
+      "relationshipType": "selects",
+      "description": "First Gradle version with toolchain support for Java 27.",
+      "status": "declared",
+      "checkedOn": "2026-12-12",
+      "hasDeclaration": [
+        "mdgr:declaration/gradle.toolchain-27%2Fgradle.compatibility"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/gradle.toolchain-27%2Fgradle.compatibility",
+      "@type": "mdg:Declaration",
+      "key": "gradle.toolchain-27/gradle.compatibility",
+      "label": "9.8.0",
+      "declaredValue": "9.8.0",
+      "locator": "Java Compatibility / 27 / Support for toolchains",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/gradle.compatibility"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/gradle.wrapper",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "gradle.wrapper",
+      "label": "Gradle Wrapper selects Gradle distribution",
+      "fromTechnology": "mdgr:technology/gradle",
+      "toTechnology": "mdgr:technology/gradle",
+      "subjectComponent": "Gradle Wrapper",
+      "targetComponent": "Gradle distribution",
+      "relationshipType": "selects",
+      "description": "The project declares the Gradle version used by the Wrapper.",
+      "status": "declared",
+      "checkedOn": "2026-12-12",
+      "hasDeclaration": [
+        "mdgr:declaration/gradle.wrapper%2Fgradle.select-jdk-toolchains.source-5"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/gradle.wrapper%2Fgradle.select-jdk-toolchains.source-5",
+      "@type": "mdg:Declaration",
+      "key": "gradle.wrapper/gradle.select-jdk-toolchains.source-5",
+      "label": "declared version",
+      "declaredValue": "declared version",
+      "locator": "Gradle Wrapper",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/gradle.select-jdk-toolchains.source-5"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/jdk.compiler-target",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "jdk.compiler-target",
+      "label": "javac targets Java SE",
+      "fromTechnology": "mdgr:technology/jdk",
+      "toTechnology": "mdgr:technology/java",
+      "subjectComponent": "javac",
+      "targetComponent": "Java SE",
+      "relationshipType": "targets",
+      "description": "Compiler option for a supported earlier platform release. Available targets depend on the compiler.",
+      "status": "declared",
+      "checkedOn": "2026-12-12",
+      "hasDeclaration": [
+        "mdgr:declaration/jdk.compiler-target%2Fjdk.javac"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/jdk.compiler-target%2Fjdk.javac",
+      "@type": "mdg:Declaration",
+      "key": "jdk.compiler-target/jdk.javac",
+      "label": "--release",
+      "declaredValue": "--release",
+      "locator": "Standard Options / --release",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/jdk.javac"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/kgp.agp-250",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "kgp.agp-250",
+      "label": "Kotlin Gradle Plugin 2.5.0 supports AGP",
+      "fromTechnology": "mdgr:technology/kotlin",
+      "toTechnology": "mdgr:technology/android-build",
+      "subjectComponent": "Kotlin Gradle Plugin 2.5.0",
+      "targetComponent": "AGP",
+      "relationshipType": "supports",
+      "description": "Fully supported Android Gradle plugin versions for KGP 2.5.0.",
+      "status": "declared",
+      "checkedOn": "2026-12-12",
+      "hasDeclaration": [
+        "mdgr:declaration/kgp.agp-250%2Fkotlin.gradle-compatibility"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/kgp.agp-250%2Fkotlin.gradle-compatibility",
+      "@type": "mdg:Declaration",
+      "key": "kgp.agp-250/kotlin.gradle-compatibility",
+      "label": "8.8.2–9.4.1",
+      "declaredValue": "8.8.2–9.4.1",
+      "locator": "KGP version / 2.5.0 / AGP min and max versions",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/kotlin.gradle-compatibility"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/kgp.gradle-250",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "kgp.gradle-250",
+      "label": "Kotlin Gradle Plugin 2.5.0 supports Gradle",
+      "fromTechnology": "mdgr:technology/kotlin",
+      "toTechnology": "mdgr:technology/gradle",
+      "subjectComponent": "Kotlin Gradle Plugin 2.5.0",
+      "targetComponent": "Gradle",
+      "relationshipType": "supports",
+      "description": "Fully supported Gradle versions for KGP 2.5.0.",
+      "status": "declared",
+      "checkedOn": "2026-12-12",
+      "hasDeclaration": [
+        "mdgr:declaration/kgp.gradle-250%2Fkotlin.gradle-compatibility"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/kgp.gradle-250%2Fkotlin.gradle-compatibility",
+      "@type": "mdg:Declaration",
+      "key": "kgp.gradle-250/kotlin.gradle-compatibility",
+      "label": "8.14–9.8.1",
+      "declaredValue": "8.14–9.8.1",
+      "locator": "KGP version / 2.5.0 / Gradle min and max versions",
+      "checkedOn": "2026-12-12",
+      "declaredBy": "mdgr:source/kotlin.gradle-compatibility"
+    },
+    {
       "@id": "mdgr:guide/acp.boolean-config-types",
       "@type": "mdg:Guide",
       "key": "acp.boolean-config-types",
       "label": "Boolean config payloads in the ACP schema",
       "technology": "mdgr:technology/acp",
+      "referencesRelationship": [],
       "guidePath": "catalog/acp/schema/boolean-config-types",
       "area": "schema",
       "status": "documented",
@@ -5664,6 +6254,7 @@
       "key": "acp.resume-retained-session",
       "label": "ACP session resume and history replay",
       "technology": "mdgr:technology/acp",
+      "referencesRelationship": [],
       "guidePath": "catalog/acp/sessions/resume-retained-session",
       "area": "sessions",
       "status": "documented",
@@ -5690,6 +6281,19 @@
       "key": "android-build.align-agp-sdk-gradle",
       "label": "Android compile SDK and AGP toolchain compatibility",
       "technology": "mdgr:technology/android-build",
+      "referencesRelationship": [
+        "mdgr:technologyrelationship/agp.gradle-92",
+        "mdgr:technologyrelationship/agp.jdk-92",
+        "mdgr:technologyrelationship/agp.plugin",
+        "mdgr:technologyrelationship/agp.sdk-92",
+        "mdgr:technologyrelationship/compose.kotlin",
+        "mdgr:technologyrelationship/gradle.daemon-21",
+        "mdgr:technologyrelationship/gradle.daemon-27",
+        "mdgr:technologyrelationship/gradle.jvm",
+        "mdgr:technologyrelationship/gradle.wrapper",
+        "mdgr:technologyrelationship/kgp.agp-250",
+        "mdgr:technologyrelationship/kgp.gradle-250"
+      ],
       "guidePath": "catalog/android-build/toolchain/align-agp-sdk-gradle",
       "area": "toolchain",
       "status": "documented",
@@ -5717,6 +6321,7 @@
       "key": "android-build.emulator-cold-boot",
       "label": "Android Emulator cold boot and snapshot controls",
       "technology": "mdgr:technology/android-build",
+      "referencesRelationship": [],
       "guidePath": "catalog/android-build/emulator/emulator-cold-boot",
       "area": "emulator",
       "status": "verified_for_observed_targets",
@@ -5745,6 +6350,7 @@
       "key": "android-build.opengl-es-host-memory",
       "label": "Host graphics memory in Android Emulator",
       "technology": "mdgr:technology/android-build",
+      "referencesRelationship": [],
       "guidePath": "catalog/android-build/emulator/opengl-es-host-memory",
       "area": "emulator",
       "status": "documented",
@@ -5767,6 +6373,7 @@
       "key": "android-jetpack.stable-artifact-set",
       "label": "Stable AppFunctions artifacts in Jetpack",
       "technology": "mdgr:technology/android-jetpack",
+      "referencesRelationship": [],
       "guidePath": "catalog/android-jetpack/appfunctions/stable-artifact-set",
       "area": "appfunctions",
       "status": "documented",
@@ -5789,6 +6396,7 @@
       "key": "android-platform.cross-profile-loopback",
       "label": "Loopback across Android profiles",
       "technology": "mdgr:technology/android-platform",
+      "referencesRelationship": [],
       "guidePath": "catalog/android-platform/networking/cross-profile-loopback",
       "area": "networking",
       "status": "documented",
@@ -5812,6 +6420,7 @@
       "key": "android.adapt-large-screen-orientation",
       "label": "Orientation and resize policy on large Android 17 displays",
       "technology": "mdgr:technology/android-platform",
+      "referencesRelationship": [],
       "guidePath": "catalog/android-platform/adaptive-layouts/adapt-large-screen-orientation",
       "area": "adaptive-layouts",
       "status": "verified_for_observed_targets",
@@ -5839,6 +6448,9 @@
       "key": "android.compose-flexbox",
       "label": "Compose FlexBox wrapping and per-line item limits",
       "technology": "mdgr:technology/android-jetpack",
+      "referencesRelationship": [
+        "mdgr:technologyrelationship/compose.kotlin"
+      ],
       "guidePath": "catalog/android-jetpack/compose/compose-flexbox",
       "area": "compose",
       "status": "verified_for_observed_targets",
@@ -5874,6 +6486,7 @@
       "key": "android.contacts-picker",
       "label": "Android contact picker sessions",
       "technology": "mdgr:technology/android-platform",
+      "referencesRelationship": [],
       "guidePath": "catalog/android-platform/device-apis/contacts-picker",
       "area": "device-apis",
       "status": "documented",
@@ -5903,6 +6516,7 @@
       "key": "android.workmanager-min-sdk",
       "label": "WorkManager 2.12.0 and Android API 24",
       "technology": "mdgr:technology/android-jetpack",
+      "referencesRelationship": [],
       "guidePath": "catalog/android-jetpack/background-work/workmanager-min-sdk",
       "area": "background-work",
       "status": "verified_for_observed_targets",
@@ -5932,6 +6546,7 @@
       "key": "build-release.goreleaser-zstd-settings",
       "label": "GoReleaser zstd archive settings",
       "technology": "mdgr:technology/build-release",
+      "referencesRelationship": [],
       "guidePath": "catalog/build-release/archives/goreleaser-zstd-settings",
       "area": "archives",
       "status": "documented",
@@ -5954,6 +6569,7 @@
       "key": "build-release.shared-build-test-presets",
       "label": "CMake configure, build, and test presets",
       "technology": "mdgr:technology/build-release",
+      "referencesRelationship": [],
       "guidePath": "catalog/build-release/cmake/shared-build-test-presets",
       "area": "cmake",
       "status": "verified_for_observed_targets",
@@ -5982,6 +6598,7 @@
       "key": "ci.expired-artifact-visibility",
       "label": "Expired artifacts in GitHub Actions",
       "technology": "mdgr:technology/ci",
+      "referencesRelationship": [],
       "guidePath": "catalog/ci/artifacts/expired-artifact-visibility",
       "area": "artifacts",
       "status": "documented",
@@ -6004,6 +6621,7 @@
       "key": "ci.same-repo-actions",
       "label": "Commit-relative action references in GitHub Actions",
       "technology": "mdgr:technology/ci",
+      "referencesRelationship": [],
       "guidePath": "catalog/ci/workflows/same-repo-actions",
       "area": "workflows",
       "status": "documented",
@@ -6027,6 +6645,7 @@
       "key": "curl.named-upload-globs",
       "label": "Named output globs for curl uploads",
       "technology": "mdgr:technology/curl",
+      "referencesRelationship": [],
       "guidePath": "catalog/curl/files/named-upload-globs",
       "area": "files",
       "status": "documented",
@@ -6049,6 +6668,7 @@
       "key": "curl.no-clobber-output-names",
       "label": "Preserving existing downloads with curl --no-clobber",
       "technology": "mdgr:technology/curl",
+      "referencesRelationship": [],
       "guidePath": "catalog/curl/downloads/no-clobber-output-names",
       "area": "downloads",
       "status": "documented",
@@ -6073,6 +6693,7 @@
       "key": "express.named-route-wildcards",
       "label": "Named route wildcards in Express 5",
       "technology": "mdgr:technology/express",
+      "referencesRelationship": [],
       "guidePath": "catalog/express/routing/named-route-wildcards",
       "area": "routing",
       "status": "documented",
@@ -6099,6 +6720,7 @@
       "key": "express.repeated-query-keys",
       "label": "Repeated query keys in Express 4",
       "technology": "mdgr:technology/express",
+      "referencesRelationship": [],
       "guidePath": "catalog/express/requests/repeated-query-keys",
       "area": "requests",
       "status": "documented",
@@ -6121,6 +6743,7 @@
       "key": "fastify.find-route-method-normalization",
       "label": "HTTP method normalization in Fastify findRoute",
       "technology": "mdgr:technology/fastify",
+      "referencesRelationship": [],
       "guidePath": "catalog/fastify/routing/find-route-method-normalization",
       "area": "routing",
       "status": "documented",
@@ -6143,6 +6766,7 @@
       "key": "fastify.full-route-schemas",
       "label": "Full route JSON Schemas in Fastify 5",
       "technology": "mdgr:technology/fastify",
+      "referencesRelationship": [],
       "guidePath": "catalog/fastify/validation/full-route-schemas",
       "area": "validation",
       "status": "documented",
@@ -6169,6 +6793,7 @@
       "key": "git.first-parent-oldest",
       "label": "Oldest entries in first-parent Git history",
       "technology": "mdgr:technology/git",
+      "referencesRelationship": [],
       "guidePath": "catalog/git/history/first-parent-oldest",
       "area": "history",
       "status": "verified_for_observed_targets",
@@ -6196,6 +6821,7 @@
       "key": "git.windows-81-compatibility",
       "label": "Windows compatibility in Git for Windows",
       "technology": "mdgr:technology/git",
+      "referencesRelationship": [],
       "guidePath": "catalog/git/distribution/windows-81-compatibility",
       "area": "distribution",
       "status": "documented",
@@ -6218,6 +6844,7 @@
       "key": "go.cmd-go-module-build-advisory",
       "label": "Go module downloads and builds in GO-2026-4338",
       "technology": "mdgr:technology/go",
+      "referencesRelationship": [],
       "guidePath": "catalog/go/toolchain/cmd-go-module-build-advisory",
       "area": "toolchain",
       "status": "documented",
@@ -6252,6 +6879,7 @@
       "key": "go.http-origin-protection",
       "label": "CrossOriginProtection in Go HTTP servers",
       "technology": "mdgr:technology/go",
+      "referencesRelationship": [],
       "guidePath": "catalog/go/http/http-origin-protection",
       "area": "http",
       "status": "verified_for_observed_targets",
@@ -6280,6 +6908,7 @@
       "key": "go.http1-short-response-reuse",
       "label": "Partial reads and Go HTTP/1 connection reuse",
       "technology": "mdgr:technology/go",
+      "referencesRelationship": [],
       "guidePath": "catalog/go/http/http1-short-response-reuse",
       "area": "http",
       "status": "verified_for_observed_targets",
@@ -6306,6 +6935,7 @@
       "key": "go.os-root-directory-advisory",
       "label": "Directory metadata under os.Root in GO-2026-4602",
       "technology": "mdgr:technology/go",
+      "referencesRelationship": [],
       "guidePath": "catalog/go/filesystem/os-root-directory-advisory",
       "area": "filesystem",
       "status": "documented",
@@ -6337,6 +6967,7 @@
       "key": "go.reverse-slice",
       "label": "Reverse slice traversal with slices.Backward",
       "technology": "mdgr:technology/go",
+      "referencesRelationship": [],
       "guidePath": "catalog/go/collections/reverse-slice",
       "area": "collections",
       "status": "verified_for_observed_targets",
@@ -6369,6 +7000,7 @@
       "key": "go.typed-atomics",
       "label": "Typed atomic counters in Go",
       "technology": "mdgr:technology/go",
+      "referencesRelationship": [],
       "guidePath": "catalog/go/concurrency/typed-atomics",
       "area": "concurrency",
       "status": "verified_for_observed_targets",
@@ -6402,6 +7034,7 @@
       "key": "go.waitgroup-go",
       "label": "Go's WaitGroup.Go and task accounting",
       "technology": "mdgr:technology/go",
+      "referencesRelationship": [],
       "guidePath": "catalog/go/concurrency/waitgroup-go",
       "area": "concurrency",
       "status": "verified_for_observed_targets",
@@ -6426,6 +7059,16 @@
       "key": "gradle.select-jdk-toolchains",
       "label": "Java toolchains in Gradle JVM builds",
       "technology": "mdgr:technology/gradle",
+      "referencesRelationship": [
+        "mdgr:technologyrelationship/agp.jdk-92",
+        "mdgr:technologyrelationship/gradle.daemon-21",
+        "mdgr:technologyrelationship/gradle.daemon-27",
+        "mdgr:technologyrelationship/gradle.jvm",
+        "mdgr:technologyrelationship/gradle.toolchain-21",
+        "mdgr:technologyrelationship/gradle.toolchain-27",
+        "mdgr:technologyrelationship/gradle.wrapper",
+        "mdgr:technologyrelationship/jdk.compiler-target"
+      ],
       "guidePath": "catalog/gradle/jvm-builds/select-jdk-toolchains",
       "area": "jvm-builds",
       "status": "documented",
@@ -6452,6 +7095,7 @@
       "key": "gradle.settings-plugin-type-safe-accessors",
       "label": "Type-safe accessors for Gradle settings plugins",
       "technology": "mdgr:technology/gradle",
+      "referencesRelationship": [],
       "guidePath": "catalog/gradle/plugins/settings-plugin-type-safe-accessors",
       "area": "plugins",
       "status": "documented",
@@ -6474,6 +7118,7 @@
       "key": "java.close-owned-resources",
       "label": "Java try-with-resources and close exceptions",
       "technology": "mdgr:technology/java",
+      "referencesRelationship": [],
       "guidePath": "catalog/java/resource-management/close-owned-resources",
       "area": "resource-management",
       "status": "documented",
@@ -6499,6 +7144,7 @@
       "key": "java.http3-http-client",
       "label": "HTTP/3 in the Java HTTP Client",
       "technology": "mdgr:technology/java",
+      "referencesRelationship": [],
       "guidePath": "catalog/java/networking/http3-http-client",
       "area": "networking",
       "status": "documented",
@@ -6521,6 +7167,7 @@
       "key": "javascript.deferred-module-evaluation",
       "label": "Deferred module evaluation with JavaScript import defer",
       "technology": "mdgr:technology/javascript",
+      "referencesRelationship": [],
       "guidePath": "catalog/javascript/modules/deferred-module-evaluation",
       "area": "modules",
       "status": "documented",
@@ -6545,6 +7192,7 @@
       "key": "javascript.intl-locales-first-day-data",
       "label": "Compatibility evidence for Intl.Locale.firstDayOfWeek",
       "technology": "mdgr:technology/javascript",
+      "referencesRelationship": [],
       "guidePath": "catalog/javascript/compatibility/intl-locales-first-day-data",
       "area": "compatibility",
       "status": "documented",
@@ -6562,11 +7210,44 @@
       "usesFixture": []
     },
     {
+      "@id": "mdgr:guide/jdk.target-java-release",
+      "@type": "mdg:Guide",
+      "key": "jdk.target-java-release",
+      "label": "Compile against an earlier Java SE release with javac --release",
+      "technology": "mdgr:technology/jdk",
+      "referencesRelationship": [
+        "mdgr:technologyrelationship/gradle.toolchain-21",
+        "mdgr:technologyrelationship/gradle.toolchain-27",
+        "mdgr:technologyrelationship/jdk.compiler-target"
+      ],
+      "guidePath": "catalog/jdk/compilation/target-java-release",
+      "area": "compilation",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/jdk.javac-release"
+      ],
+      "citesSource": [
+        "mdgr:source/jdk.jep247",
+        "mdgr:source/jdk.9",
+        "mdgr:source/jdk.javac",
+        "mdgr:source/gradle.select-jdk-toolchains.source-3"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/jdk.javac-release.boundary"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": [
+        "mdgr:fixture/examples%2Fjdk%2Frelease%2FTargetApi.java"
+      ]
+    },
+    {
       "@id": "mdgr:guide/json-ld.local-context-loading",
       "@type": "mdg:Guide",
       "key": "json-ld.local-context-loading",
       "label": "Loading local JSON-LD contexts with PyLD",
       "technology": "mdgr:technology/json-ld",
+      "referencesRelationship": [],
       "guidePath": "catalog/json-ld/document-loading/local-context-loading",
       "area": "document-loading",
       "status": "documented",
@@ -6591,6 +7272,7 @@
       "key": "json-ld.pyld-base-expansion",
       "label": "Base IRI expansion in PyLD",
       "technology": "mdgr:technology/json-ld",
+      "referencesRelationship": [],
       "guidePath": "catalog/json-ld/processing/pyld-base-expansion",
       "area": "processing",
       "status": "documented",
@@ -6614,6 +7296,7 @@
       "key": "json-schema.ajv-draft-2020-12-compatibility",
       "label": "Ajv results for JSON Schema Draft 2020-12",
       "technology": "mdgr:technology/json-schema",
+      "referencesRelationship": [],
       "guidePath": "catalog/json-schema/compatibility/ajv-draft-2020-12-compatibility",
       "area": "compatibility",
       "status": "documented",
@@ -6636,6 +7319,7 @@
       "key": "json-schema.validate-tuple-by-dialect",
       "label": "Validating JSON array tuples by JSON Schema dialect",
       "technology": "mdgr:technology/json-schema",
+      "referencesRelationship": [],
       "guidePath": "catalog/json-schema/validation/validate-tuple-by-dialect",
       "area": "validation",
       "status": "documented",
@@ -6660,6 +7344,7 @@
       "key": "jsonpath.container-subclass-traversal",
       "label": "Python JSONPath traversal of container subclasses",
       "technology": "mdgr:technology/jsonpath",
+      "referencesRelationship": [],
       "guidePath": "catalog/jsonpath/python/container-subclass-traversal",
       "area": "python",
       "status": "documented",
@@ -6682,6 +7367,7 @@
       "key": "jsonpath.rfc9535-python-runtimes",
       "label": "Running RFC 9535 JSONPath queries on Python runtimes",
       "technology": "mdgr:technology/jsonpath",
+      "referencesRelationship": [],
       "guidePath": "catalog/jsonpath/queries/rfc9535-python-runtimes",
       "area": "queries",
       "status": "documented",
@@ -6705,6 +7391,7 @@
       "key": "kotlin.jvm-stdlib-security-window",
       "label": "Support window for Kotlin JVM standard library",
       "technology": "mdgr:technology/kotlin",
+      "referencesRelationship": [],
       "guidePath": "catalog/kotlin/lifecycle/jvm-stdlib-security-window",
       "area": "lifecycle",
       "status": "documented",
@@ -6727,6 +7414,10 @@
       "key": "kotlin.make-public-api-explicit",
       "label": "Kotlin explicit API mode",
       "technology": "mdgr:technology/kotlin",
+      "referencesRelationship": [
+        "mdgr:technologyrelationship/kgp.agp-250",
+        "mdgr:technologyrelationship/kgp.gradle-250"
+      ],
       "guidePath": "catalog/kotlin/library-api/make-public-api-explicit",
       "area": "library-api",
       "status": "documented",
@@ -6752,6 +7443,7 @@
       "key": "markdown.reference-definition-tokens",
       "label": "Inspecting link reference definitions with markdown-it",
       "technology": "mdgr:technology/markdown",
+      "referencesRelationship": [],
       "guidePath": "catalog/markdown/parsing/reference-definition-tokens",
       "area": "parsing",
       "status": "documented",
@@ -6776,6 +7468,7 @@
       "key": "markdown.reference-label-length",
       "label": "Reference label length in markdown-it",
       "technology": "mdgr:technology/markdown",
+      "referencesRelationship": [],
       "guidePath": "catalog/markdown/links/reference-label-length",
       "area": "links",
       "status": "documented",
@@ -6798,6 +7491,7 @@
       "key": "mcp.negotiate-protocol-era",
       "label": "Request-scoped and handshake-based MCP lifecycles",
       "technology": "mdgr:technology/mcp",
+      "referencesRelationship": [],
       "guidePath": "catalog/mcp/lifecycle/negotiate-protocol-era",
       "area": "lifecycle",
       "status": "documented",
@@ -6825,6 +7519,7 @@
       "key": "mcp.tasks-as-extension",
       "label": "Tasks as an MCP extension",
       "technology": "mdgr:technology/mcp",
+      "referencesRelationship": [],
       "guidePath": "catalog/mcp/extensions/tasks-as-extension",
       "area": "extensions",
       "status": "documented",
@@ -6847,6 +7542,7 @@
       "key": "node.blob-stream-as-text",
       "label": "Blob.textStream() and streaming UTF-8 decoding",
       "technology": "mdgr:technology/node",
+      "referencesRelationship": [],
       "guidePath": "catalog/node/streams/blob-stream-as-text",
       "area": "streams",
       "status": "verified_for_observed_targets",
@@ -6878,6 +7574,7 @@
       "key": "node.buffer-string-length",
       "label": "Buffer.stringLength in Node.js",
       "technology": "mdgr:technology/node",
+      "referencesRelationship": [],
       "guidePath": "catalog/node/buffers/buffer-string-length",
       "area": "buffers",
       "status": "documented",
@@ -6900,6 +7597,7 @@
       "key": "node.http-request-cancellation",
       "label": "Node HTTP request signals and client disconnects",
       "technology": "mdgr:technology/node",
+      "referencesRelationship": [],
       "guidePath": "catalog/node/http/http-request-cancellation",
       "area": "http",
       "status": "verified_for_observed_targets",
@@ -6939,6 +7637,7 @@
       "key": "node.sqlite-statement-lifetime",
       "label": "StatementSync closure and disposal in Node SQLite",
       "technology": "mdgr:technology/node",
+      "referencesRelationship": [],
       "guidePath": "catalog/node/sqlite/sqlite-statement-lifetime",
       "area": "sqlite",
       "status": "verified_for_observed_targets",
@@ -6972,6 +7671,7 @@
       "key": "node.temporal-calendar-dates",
       "label": "Temporal.PlainDate in Node.js",
       "technology": "mdgr:technology/node",
+      "referencesRelationship": [],
       "guidePath": "catalog/node/dates/temporal-calendar-dates",
       "area": "dates",
       "status": "documented",
@@ -7002,6 +7702,7 @@
       "key": "powershell.autosize-default-tables",
       "label": "Implicit table autosizing in PowerShell",
       "technology": "mdgr:technology/powershell",
+      "referencesRelationship": [],
       "guidePath": "catalog/powershell/formatting/autosize-default-tables",
       "area": "formatting",
       "status": "verified_for_observed_targets",
@@ -7017,7 +7718,8 @@
         "mdgr:source/ps.77-ga",
         "mdgr:source/ps.7610",
         "mdgr:source/ps.msrc-guide",
-        "mdgr:source/ps.msrc-nov-2026"
+        "mdgr:source/ps.msrc-nov-2026",
+        "mdgr:source/ps.releases"
       ],
       "hasEvidence": [
         "mdgr:evidence/powershell.autosize.behavior",
@@ -7037,6 +7739,7 @@
       "key": "powershell.preserve-json-timestamps",
       "label": "ConvertFrom-Json date parsing in PowerShell",
       "technology": "mdgr:technology/powershell",
+      "referencesRelationship": [],
       "guidePath": "catalog/powershell/serialization/preserve-json-timestamps",
       "area": "serialization",
       "status": "verified_for_observed_targets",
@@ -7050,7 +7753,8 @@
         "mdgr:source/ps.77-ga",
         "mdgr:source/ps.7610",
         "mdgr:source/ps.msrc-guide",
-        "mdgr:source/ps.msrc-nov-2026"
+        "mdgr:source/ps.msrc-nov-2026",
+        "mdgr:source/ps.releases"
       ],
       "hasEvidence": [
         "mdgr:evidence/powershell.json-timestamps.round-trip"
@@ -7067,6 +7771,7 @@
       "key": "powershell.sha1-file-catalog-warning",
       "label": "SHA-1 file catalog warning in PowerShell",
       "technology": "mdgr:technology/powershell",
+      "referencesRelationship": [],
       "guidePath": "catalog/powershell/file-integrity/sha1-file-catalog-warning",
       "area": "file-integrity",
       "status": "documented",
@@ -7089,6 +7794,7 @@
       "key": "python.asyncio-timeout-scope",
       "label": "asyncio.timeout() and deadlines across multiple awaits",
       "technology": "mdgr:technology/python",
+      "referencesRelationship": [],
       "guidePath": "catalog/python/concurrency/asyncio-timeout-scope",
       "area": "concurrency",
       "status": "verified_for_observed_targets",
@@ -7115,6 +7821,7 @@
       "key": "python.builtin-frozendict",
       "label": "Built-in frozendict in CPython",
       "technology": "mdgr:technology/python",
+      "referencesRelationship": [],
       "guidePath": "catalog/python/collections/builtin-frozendict",
       "area": "collections",
       "status": "documented",
@@ -7138,6 +7845,7 @@
       "key": "r.rd2txt-paragraphs",
       "label": "Rd2txt paragraphs following Rd comments",
       "technology": "mdgr:technology/r",
+      "referencesRelationship": [],
       "guidePath": "catalog/r/help/rd2txt-paragraphs",
       "area": "help",
       "status": "documented",
@@ -7160,6 +7868,7 @@
       "key": "r.rhyper-large-populations",
       "label": "Sampling large populations with R rhyper",
       "technology": "mdgr:technology/r",
+      "referencesRelationship": [],
       "guidePath": "catalog/r/statistics/rhyper-large-populations",
       "area": "statistics",
       "status": "documented",
@@ -7184,6 +7893,7 @@
       "key": "sqlite.alter-not-null",
       "label": "ALTER COLUMN SET NOT NULL in SQLite",
       "technology": "mdgr:technology/sqlite",
+      "referencesRelationship": [],
       "guidePath": "catalog/sqlite/schema/alter-not-null",
       "area": "schema",
       "status": "verified_for_observed_targets",
@@ -7213,6 +7923,7 @@
       "key": "sqlite.diskused-dot-command",
       "label": "Disk-usage reporting in the SQLite CLI",
       "technology": "mdgr:technology/sqlite",
+      "referencesRelationship": [],
       "guidePath": "catalog/sqlite/cli/diskused-dot-command",
       "area": "cli",
       "status": "documented",
@@ -7235,6 +7946,7 @@
       "key": "sqlite.enforce-foreign-keys",
       "label": "Foreign-key enforcement across SQLite connections",
       "technology": "mdgr:technology/sqlite",
+      "referencesRelationship": [],
       "guidePath": "catalog/sqlite/integrity/enforce-foreign-keys",
       "area": "integrity",
       "status": "verified_for_observed_targets",
@@ -7263,6 +7975,7 @@
       "key": "sqlite.runtime-version",
       "label": "Check the SQLite engine version in Python and Node.js",
       "technology": "mdgr:technology/sqlite",
+      "referencesRelationship": [],
       "guidePath": "catalog/sqlite/compatibility/runtime-version",
       "area": "compatibility",
       "status": "documented",
@@ -7290,6 +8003,7 @@
       "key": "web.autosize-textarea",
       "label": "Textarea sizing with CSS field-sizing",
       "technology": "mdgr:technology/web",
+      "referencesRelationship": [],
       "guidePath": "catalog/web/css/autosize-textarea",
       "area": "css",
       "status": "verified_for_observed_targets",
@@ -7320,6 +8034,7 @@
       "key": "web.dialog-light-dismiss",
       "label": "Native modal dialog light dismissal",
       "technology": "mdgr:technology/web",
+      "referencesRelationship": [],
       "guidePath": "catalog/web/html/dialog-light-dismiss",
       "area": "html",
       "status": "verified_for_observed_targets",
@@ -7351,6 +8066,7 @@
       "key": "web.typed-om-baseline-evidence",
       "label": "Baseline evidence for CSS Typed OM",
       "technology": "mdgr:technology/web",
+      "referencesRelationship": [],
       "guidePath": "catalog/web/css/typed-om-baseline-evidence",
       "area": "css",
       "status": "documented",
@@ -7373,6 +8089,7 @@
       "key": "windows.per-monitor-dpi",
       "label": "Win32 Per-Monitor V2 DPI awareness",
       "technology": "mdgr:technology/windows",
+      "referencesRelationship": [],
       "guidePath": "catalog/windows/desktop-ui/per-monitor-dpi",
       "area": "desktop-ui",
       "status": "documented",
@@ -7401,6 +8118,7 @@
       "key": "windows.windows-app-sdk-runtime-270",
       "label": "Runtime artifacts for Windows App SDK",
       "technology": "mdgr:technology/windows",
+      "referencesRelationship": [],
       "guidePath": "catalog/windows/distribution/windows-app-sdk-runtime-270",
       "area": "distribution",
       "status": "documented",
