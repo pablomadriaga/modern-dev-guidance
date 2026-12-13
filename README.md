@@ -2,7 +2,7 @@
 
 Modern Dev Guidance is an open-source catalog and skill for people and AI coding agents, including Codex and Claude Code.
 
-[Browse the catalog](https://pablomadriaga.github.io/modern-dev-guidance/) · [Download the skill for Codex or Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.23/modern-dev-guidance.zip) · [Releases](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [First release announcement (EN / ES)](https://github.com/pablomadriaga/modern-dev-guidance/discussions/1) · [Español](docs/es/README.md) · [Contribute](CONTRIBUTING.md)
+[Browse the catalog](https://pablomadriaga.github.io/modern-dev-guidance/) · [Download the skill for Codex or Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.24/modern-dev-guidance.zip) · [Releases](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [First release announcement (EN / ES)](https://github.com/pablomadriaga/modern-dev-guidance/discussions/1) · [Español](docs/es/README.md) · [Contribute](CONTRIBUTING.md)
 
 ## Mission
 
@@ -41,7 +41,7 @@ Modern Dev Guidance draws inspiration from Google Chrome's Modern Web Guidance f
 
 ## Install and use in Codex
 
-1. Download `modern-dev-guidance.zip` from the [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.23).
+1. Download `modern-dev-guidance.zip` from the [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.24).
 2. Extract the entire `modern-dev-guidance` folder into `.agents/skills/` in the root of the project you open in Codex. The entrypoint should be at `.agents/skills/modern-dev-guidance/SKILL.md`. To make it available in all your local projects, use `~/.agents/skills/` instead.
 3. Open the project in Codex and mention `$modern-dev-guidance` in a prompt. In Codex CLI or the IDE extension you can select it from `/skills` or the `$` picker. Restart Codex if the skill does not appear. [OpenAI documentation on local skills](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 

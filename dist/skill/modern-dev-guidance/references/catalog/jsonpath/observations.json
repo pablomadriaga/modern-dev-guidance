@@ -1,7 +1,7 @@
 {
   "technology": "jsonpath",
-  "as_of": "2026-12-12",
-  "from": "2026-04-12",
+  "as_of": "2026-12-13",
+  "from": "2026-04-13",
   "available": 4,
   "total": 4,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://api.github.com/repos/jg-rp/python-jsonpath-rfc9535/releases?per_page=30",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
+        "observed_on": "2026-12-13",
         "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
         "records": 6,
         "releases": [
@@ -56,8 +56,8 @@
       "url": "https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.0.2",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "c6adb40987014f8aaa043fa70d73522d38c7a0b1720bbb157e56339b873c068c",
+        "observed_on": "2026-12-13",
+        "sha256": "362f3401ce10ad95e2e1a264fc8839292d03e75234d84d38b20905ed939e5ab2",
         "records": 1
       }
     },
@@ -65,8 +65,8 @@
       "url": "https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.1.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "c5bd3048008db28cd7dc377839cdd618d71a3ab8789b1848c439e55d88d1794c",
+        "observed_on": "2026-12-13",
+        "sha256": "b3739004baa7c7f2a5e35a88f740d88750cc521d4bde0a9f6ac8c3fdf91b8f93",
         "records": 1
       }
     },
@@ -74,7 +74,7 @@
       "url": "https://www.rfc-editor.org/rfc/rfc9535.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
+        "observed_on": "2026-12-13",
         "sha256": "e310fe626bb5c7db08a4ccf608bd2cb4d4c71bb758f5cf92443d305c2742691c",
         "records": 1
       }

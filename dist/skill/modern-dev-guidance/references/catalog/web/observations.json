@@ -1,7 +1,7 @@
 {
   "technology": "web",
-  "as_of": "2026-12-12",
-  "from": "2026-04-12",
+  "as_of": "2026-12-13",
+  "from": "2026-04-13",
   "available": 13,
   "total": 13,
   "sources": [
@@ -9,176 +9,176 @@
       "url": "https://api.github.com/repos/web-platform-dx/web-features/releases?per_page=30",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+        "observed_on": "2026-12-13",
+        "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
         "records": 35,
         "releases": [
           {
             "version": "3.50.0",
             "published_on": "2026-12-10",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.49.0",
             "published_on": "2026-12-03",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.48.0",
             "published_on": "2026-11-26",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.47.0",
             "published_on": "2026-11-19",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.46.0",
             "published_on": "2026-11-12",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.45.0",
             "published_on": "2026-11-02",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.44.0",
             "published_on": "2026-10-22",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.43.0",
             "published_on": "2026-10-15",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.42.0",
             "published_on": "2026-10-09",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.41.0",
             "published_on": "2026-10-08",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.40.1",
             "published_on": "2026-10-01",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.40.0",
             "published_on": "2026-09-24",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.39.0",
             "published_on": "2026-09-17",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.38.0",
             "published_on": "2026-09-10",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.37.0",
             "published_on": "2026-09-03",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.36.0",
             "published_on": "2026-08-27",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.35.1",
             "published_on": "2026-08-21",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.35.0",
             "published_on": "2026-08-17",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.34.3",
             "published_on": "2026-08-03",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.34.2",
             "published_on": "2026-07-24",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.34.1",
             "published_on": "2026-07-20",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.34.0",
             "published_on": "2026-07-15",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.33.0",
             "published_on": "2026-07-06",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.32.0",
             "published_on": "2026-06-25",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.31.0",
             "published_on": "2026-06-19",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.30.0",
             "published_on": "2026-06-05",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.29.0",
             "published_on": "2026-05-22",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
             "version": "3.28.0",
             "published_on": "2026-05-18",
-            "sha256": "13ff624caea1392af3bc00e8e8c072f2b33e7a599a2899b852dbdd807a09f728",
+            "sha256": "b30e6307aba237de9961f4ea5aa2adce89e8e3d77c11f3a200d04bd231246d2f",
             "channel": "stable"
           },
           {
@@ -218,8 +218,8 @@
       "url": "https://developer.chrome.com/blog/new-in-chrome-134/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "d1c876d588cfcbc39cadbd6aba9415542540a1d54986001f491a4aac2edf1912",
+        "observed_on": "2026-12-13",
+        "sha256": "352db2fa55cf3de0ee945eeb13f3b8284563510f1e8c5369e0c044cff4e2e934",
         "records": 1
       }
     },
@@ -227,8 +227,8 @@
       "url": "https://developer.chrome.com/docs/modern-web-guidance/guides/ui-components/dialog",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "2ad90ed7cbd9b4f4f15b444d97527f0eb64a50104225ed4a864228b9db1220d8",
+        "observed_on": "2026-12-13",
+        "sha256": "58ec6642143bed8569faab17360680f7504044eafb105ba7e149f8106d3fb11d",
         "records": 1
       }
     },
@@ -236,8 +236,8 @@
       "url": "https://developer.chrome.com/docs/modern-web-guidance/modernization-workflow",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "45bb6a7690f2d2edb2c529f374a178240362291938853dfe3cf7a583d13da89b",
+        "observed_on": "2026-12-13",
+        "sha256": "f421c8d42156024db0f41e538429ebb0af48c40b0ae286dfcffa322a9ffa358b",
         "records": 1
       }
     },
@@ -245,8 +245,8 @@
       "url": "https://developer.chrome.com/release-notes/154",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "4471816da8aab6338355d975f5303c0b9bb199dddbbd5d5da497764b6554a3bd",
+        "observed_on": "2026-12-13",
+        "sha256": "55ee822679aee23107fe3f3dddf5723d412af5672d55cd56092f915d19fbbcbc",
         "records": 1
       }
     },
@@ -254,7 +254,7 @@
       "url": "https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/141",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
+        "observed_on": "2026-12-13",
         "sha256": "ed6ae153cc77ed3d86c30fb2dc44d7311458ea48b50742cae546898e78da981a",
         "records": 1
       }
@@ -263,8 +263,8 @@
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/guides/forms/form-fields-automatically-fit-contents/grader.ts",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "b6cac8807b3814eb7e1fbc696f6065ae2d663b904320dff4e8c4a5bd3cc365a3",
+        "observed_on": "2026-12-13",
+        "sha256": "3940a04ced814feb28003d005d451f1831a561918ef5ca4719fa35e6d956601f",
         "records": 1
       }
     },
@@ -272,8 +272,8 @@
       "url": "https://github.com/GoogleChrome/modern-web-guidance/blob/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/skills/modern-web-guidance/guides/forms/form-fields-automatically-fit-contents.md",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "24785ea25c7c2a21e8761d405605b050bfb434b034f667e4d1cbbf2408de90ba",
+        "observed_on": "2026-12-13",
+        "sha256": "b9a20f9111e102d6d4684cf5158916c493ab3087bf8cc69c1441e2468916a328",
         "records": 1
       }
     },
@@ -281,8 +281,8 @@
       "url": "https://github.com/web-platform-dx/web-features/releases/tag/v3.48.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "0c64774286b7c6ffc107c607d19b7ba04a6cb4149d32bac49e17a5551fe818f2",
+        "observed_on": "2026-12-13",
+        "sha256": "f7b0a8fabe8c7470ee3abf958e4fbf2a6d08d5dadb34887c5033447900f35d4f",
         "records": 1
       }
     },
@@ -290,8 +290,8 @@
       "url": "https://web.dev/blog/web-platform-06-2026",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "dc1d49fbf06126e9c2e0da925c157e99ab675835aaaf4da88a3546c45be35ea0",
+        "observed_on": "2026-12-13",
+        "sha256": "086b80c6971ad877bee13c24037c1aad67851b6d52f5ec893a33ed83b449c2d1",
         "records": 1
       }
     },
@@ -299,8 +299,8 @@
       "url": "https://wiki.mozilla.org/Support:Releases",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "493f19cfac02870ed0c3e47a2af7fd823505e45266dadd177b6bfe00520683d6",
+        "observed_on": "2026-12-13",
+        "sha256": "e246108209842f14a51b132c3ea45ab42fe830c1697ab31bddc5b66f12212ef2",
         "records": 6
       }
     },
@@ -308,7 +308,7 @@
       "url": "https://www.firefox.com/en-US/firefox/141.0/releasenotes/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
+        "observed_on": "2026-12-13",
         "sha256": "5e5f9c963bd50f44a478c332741550ca9fd9dcf5e15c260501a7a07599359e42",
         "records": 1
       }
@@ -317,7 +317,7 @@
       "url": "https://www.firefox.com/en-US/firefox/152.0/releasenotes/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
+        "observed_on": "2026-12-13",
         "sha256": "9f7aa167d192f6ac367e385bec2528f7b8ab2120bc7e88fd8677f76c1af7d8dd",
         "records": 1
       }

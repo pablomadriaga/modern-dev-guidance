@@ -148,8 +148,8 @@
       "@type": "mdg:Snapshot",
       "key": "catalog",
       "label": "Modern Dev Guidance",
-      "version": "0.1.0-alpha.23",
-      "date": "2026-12-12"
+      "version": "0.1.0-alpha.24",
+      "date": "2026-12-13"
     },
     {
       "@id": "mdgr:scheme/technologies",

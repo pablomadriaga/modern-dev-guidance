@@ -1,7 +1,7 @@
 {
   "technology": "android-build",
-  "as_of": "2026-12-12",
-  "from": "2026-04-12",
+  "as_of": "2026-12-13",
+  "from": "2026-04-13",
   "available": 13,
   "total": 13,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://android-developers.googleblog.com/2025/12/android-16-qpr2-is-released.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
+        "observed_on": "2026-12-13",
         "sha256": "edf74988dfa4d2d09de143e4b7678cdf26f6773f5001cb141f4988807f4a756e",
         "records": 1
       }
@@ -18,8 +18,8 @@
       "url": "https://developer.android.com/about/versions/16/qpr2/setup-sdk?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "86f7c64d6a7230d04d9e164f7a0322910d5bc12e22558bac39bd2418925812f4",
+        "observed_on": "2026-12-13",
+        "sha256": "34853f2194a7061e1a9b152e358f2139bd5e774f247c32d17d390ecf23b51128",
         "records": 1
       }
     },
@@ -27,8 +27,8 @@
       "url": "https://developer.android.com/build/jdks?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "39f984840eb899af00d79bf0933964a6f5c34af050e2476e5f2450950834d642",
+        "observed_on": "2026-12-13",
+        "sha256": "b9a8c5b1c195c3fe46e7f13e0b6c6fd0f0002009af4d4e3fbe2e1b18b42a4c0b",
         "records": 1
       }
     },
@@ -36,8 +36,8 @@
       "url": "https://developer.android.com/build/releases/about-agp?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "048d310202b3b629577d69ee1bdfcdc07a352353f464e1c76669749cdbd0a1dc",
+        "observed_on": "2026-12-13",
+        "sha256": "780d964e095b993614a482b34631a9e4fa243e956a3d0dd513108f9efd58faef",
         "records": 1
       }
     },
@@ -45,8 +45,8 @@
       "url": "https://developer.android.com/build/releases/agp-8-13-0-release-notes?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "ebd94377d56309775798d1ce81451d4a3798ac29b7f9c33fac96184ba17adb9e",
+        "observed_on": "2026-12-13",
+        "sha256": "dc04ed260a5ac513899690f4f6bef7867ce2ad1d4833bb6a12b117479c808424",
         "records": 1
       }
     },
@@ -54,8 +54,8 @@
       "url": "https://developer.android.com/build/releases/agp-9-2-0-release-notes?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "cbb05ac79bd96e4156fcb29aa50beb3d0eab4381cc02694475228ab74292fda8",
+        "observed_on": "2026-12-13",
+        "sha256": "d6b882cdbe964ffa7b659210ed6aa426080cee1ec692f5f68320dab7ba328ed0",
         "records": 1
       }
     },
@@ -63,8 +63,8 @@
       "url": "https://developer.android.com/guide/topics/manifest/uses-sdk-element?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "3db73497d3ea9fee041ebf0f1fdd8eb0da78f671c0459162361a57b567857589",
+        "observed_on": "2026-12-13",
+        "sha256": "1ea7c6af6a6eb2641d835bc4d1880096ed5ed97ce4c2c6a8162af7dfb795e75a",
         "records": 1
       }
     },
@@ -72,8 +72,8 @@
       "url": "https://developer.android.com/studio/releases/emulator?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "f764cda3fc2a743fec0f1dc7e296a6a80bac6c829aee43f3c8314c5e976537c1",
+        "observed_on": "2026-12-13",
+        "sha256": "609b6707452b9df29b407315af6d0cada2c0ef0670095bcca810715b5c4af4ce",
         "records": 123
       }
     },
@@ -81,8 +81,8 @@
       "url": "https://developer.android.com/studio/run/emulator-commandline?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "e419eb46b79abd8cb0ecf47da6e90e735a58aaba56a29976ade3e8dd962dfc8c",
+        "observed_on": "2026-12-13",
+        "sha256": "21dc075465d3f92d3d0eac6b8273b24008d8bb634049714516c49ecbad3600d3",
         "records": 20
       }
     },
@@ -90,8 +90,8 @@
       "url": "https://developer.android.com/studio/run/emulator-snapshots?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
-        "sha256": "c277200bbc6107edd6d32a44f4d7f4ec6d296a9bfb1777c04fc5ab6d916ecbe1",
+        "observed_on": "2026-12-13",
+        "sha256": "439c8d693ff69b1dd1d7b28c78231a7a1c10e24fea7f7997d3eb521f2abb73e3",
         "records": 9
       }
     },
@@ -99,7 +99,7 @@
       "url": "https://gradle.org/releases/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
+        "observed_on": "2026-12-13",
         "sha256": "47aa9ba925541cedfd8a297e5ce5ed8e7bb470d0a5609eb5d7dc1621257bfb68",
         "records": 1
       }
@@ -108,7 +108,7 @@
       "url": "https://kotlinlang.org/docs/gradle-configure-project.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
+        "observed_on": "2026-12-13",
         "sha256": "8ef18ac095408365fb001dabaa5ccad34c4aa78f62f4fbf14b42028f3cec66da",
         "records": 1
       }
@@ -117,7 +117,7 @@
       "url": "https://kotlinlang.org/docs/releases.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-12",
+        "observed_on": "2026-12-13",
         "sha256": "289bd2cdaf20967fa063a55794880d86d2ff0d5bf11da3c98867ebe6741ec07a",
         "records": 9
       }
