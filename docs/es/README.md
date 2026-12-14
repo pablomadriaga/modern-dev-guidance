@@ -2,7 +2,7 @@
 
 Modern Dev Guidance es un catálogo y una skill de código abierto para personas y agentes de programación como Codex y Claude Code.
 
-[Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill para Codex o Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/skill-v1.0.0/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
+[Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill para Codex o Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/skill-v1.0.1/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
 
 ## Misión
 
@@ -18,7 +18,7 @@ Por ejemplo, la [guía de Blob](../../catalog/node/streams/blob-stream-as-text/g
 
 ## Qué incluye la descarga
 
-La skill contiene las instrucciones, nueve documentos de método y la licencia. El agente consulta el [árbol del catálogo en línea](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/TREE.md), verifica las fuentes pertinentes e investiga también fuera del catálogo. Sin red trabaja con la evidencia del proyecto e identifica qué queda pendiente de verificación. Una copia del repositorio también permite leer las [guías](../../catalog/README.md) sin conexión.
+La skill contiene las instrucciones, nueve documentos de método y la licencia. El agente consulta el [árbol del catálogo en línea](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/TREE.md), verifica las fuentes pertinentes e investiga también fuera del catálogo. Si solo encuentra un enlace o recibe un error, el agente cambia de vía para leer el archivo. Ante una consulta sobre una prueba, verifica el registro enlazado. Sin red trabaja con la evidencia del proyecto e identifica qué queda pendiente de verificación. Una copia del repositorio también permite leer las [guías](../../catalog/README.md) sin conexión.
 
 ## Sobre el autor
 
@@ -32,7 +32,7 @@ Modern Dev Guidance se inspiró en las guías por tarea de Modern Web Guidance, 
 
 ## Instalar y usar en Codex
 
-1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/skill-v1.0.0).
+1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/skill-v1.0.1).
 2. Extraé la carpeta completa en `.agents/skills/` en la raíz de tu proyecto. El archivo de entrada queda en `.agents/skills/modern-dev-guidance/SKILL.md`. Para usarla en todos tus proyectos locales, extraela en `~/.agents/skills/`.
 3. Abrí el proyecto en Codex y mencioná `$modern-dev-guidance` en la consulta. En la CLI o la extensión del IDE también podés seleccionarla con `/skills` o desde el selector `$`. Si no aparece, reiniciá Codex. [Documentación oficial de OpenAI](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
