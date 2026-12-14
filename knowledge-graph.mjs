@@ -52,6 +52,7 @@ export const graphContext = {
   usesArtifact: { '@id': 'mdg:usesArtifact', '@type': '@id', '@container': '@set' },
   reportedBy: { '@id': 'mdg:reportedBy', '@type': '@id' },
   hasReview: { '@id': 'mdg:hasReview', '@type': '@id', '@container': '@set' },
+  statedIn: { '@id': 'mdg:statedIn', '@type': '@id' },
   reviewedGuide: { '@id': 'mdg:reviewedGuide', '@type': '@id' },
   verifiedBy: { '@id': 'mdg:verifiedBy', '@type': '@id' },
   adoptedChange: { '@id': 'mdg:adoptedChange', '@type': '@id' },
@@ -74,6 +75,41 @@ export function graphNode(type, key, label, properties = {}, rdfType = `mdg:${ty
 
 const iri = graphIri;
 const node = graphNode;
+
+// The public graph locates statements in the reader's snapshot. A source
+// attached to a guide or change does not endorse every statement inside it.
+export function statementBlocks(markdown) {
+  const blocks=[];
+  let fence,part=[];
+  function end() {if(part.length) blocks.push(part.join('\n')); part=[];}
+  for (const line of markdown.replace(/\r\n?/g,'\n').trimEnd().split('\n')) {
+    const marker=/^ {0,3}(\x60{3,}|~{3,})/.exec(line)?.[1];
+    if (!fence && marker) {end(); fence=marker;}
+    else if (fence && marker && marker[0]===fence[0] && marker.length>=fence.length) {
+      part.push(line); end(); fence=undefined; continue;
+    }
+    if (!fence && !line.trim()) end(); else part.push(line);
+  }
+  end();
+  return blocks;
+}
+
+export function statementTexts(block) {
+  return /^(\x60{3}|~~~|[|#]| {4})/m.test(block)?[block]:
+    block.split(/(?<=[.!?]) +(?=(?:[A-ZÁÉÍÓÚ¿¡]|\x60|\*\*))/u);
+}
+
+export function isStatement(text) {
+  return Boolean(text.trim()) && !/^\s*(?:#{1,6} |\x60{3}|~~~|\|)/.test(text) &&
+    !/^(?:\[[^\]]+\]\([^)]+\)(?:\s*·\s*)?)+$/.test(text);
+}
+
+export const statementKey=(unit,block,index)=>unit+'/'+block+'/'+index;
+function statementsOf(type,id,blocks) {
+  const unit=(type==='change'?'event':type)+'/'+id;
+  return blocks.flatMap((block,i)=>statementTexts(block).flatMap((text,j)=>isStatement(text)?
+    [node('Statement',statementKey(unit,i+1,j+1),text,{statedIn:iri(type,id)})]:[]));
+}
 
 function guideArtifacts(guide) {
   const result = new Set();
@@ -138,6 +174,8 @@ export function buildKnowledgeGraph(catalog) {
       ...catalog.events.map(({ id, version, date, summary, source_ids }) => node('Change', id, version, {
         version, date, description: summary, documentedBy: source_ids.map((id) => iri('source', id)),
       })),
+      ...catalog.events.flatMap(e=>statementsOf('change',e.id,[e.summary])),
+      ...catalog.guides.flatMap(g=>statementsOf('guide',g.id,statementBlocks(g.body??''))),
       ...fixtures.map((path) => node('Fixture', path, path)),
       ...catalog.evidence.map(({ id, kind, status, observed_on, result, fixture, command }) => node('Evidence', id, kind, {
         status, date: observed_on, description: result, command,
