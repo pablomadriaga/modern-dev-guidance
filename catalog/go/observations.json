@@ -2,8 +2,8 @@
   "technology": "go",
   "as_of": "2026-12-13",
   "from": "2026-04-13",
-  "available": 25,
-  "total": 25,
+  "available": 26,
+  "total": 26,
   "sources": [
     {
       "url": "https://cveawg.mitre.org/api/cve/CVE-2025-68119",
@@ -28,7 +28,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "8767eac8c4c766b4623604fab36df4905aa7df8a8dd901daddfd9c794090df44",
+        "sha256": "ad5a8db5c7b52cd8bcbadbaa3da0676c752a4a84fc5777d4a313bd847cba3182",
         "records": 1
       }
     },
@@ -246,7 +246,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "45ca27cf0c148a3552fcf00ec9a329527f9ee88fc89f4e4a0e4cdb5d369250fd",
+        "sha256": "63f5b6f9349e3de0ac48c5e91595e47de5d7263d27b697f9d658691abe4e702c",
         "records": 1
       }
     },
@@ -255,7 +255,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "e1139d9ffe5092d656e21e71b14c8e853d89c26f53075cd6c967864f73798a97",
+        "sha256": "ec79fcb9e0fae0dde3d0fda7760d6652a936e5902cd9b2eee4853244b3f98aec",
         "records": 1
       }
     },
@@ -283,6 +283,15 @@
       "last": {
         "observed_on": "2026-12-13",
         "sha256": "c265b87edc6165e90b03e35873d34875b1fec00dcbba2b14f7928b0a3381bcfb",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://pkg.go.dev/sync",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-13",
+        "sha256": "c64047a3767d21c238935237354d16d107caf2471bcccd75d7a75cf9c2d3c18e",
         "records": 1
       }
     },

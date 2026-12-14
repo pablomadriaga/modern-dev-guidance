@@ -2,15 +2,24 @@
   "technology": "android-platform",
   "as_of": "2026-12-13",
   "from": "2026-04-13",
-  "available": 10,
-  "total": 10,
+  "available": 11,
+  "total": 11,
   "sources": [
+    {
+      "url": "https://developer.android.com/about/versions/16/behavior-changes-16?hl=en",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-13",
+        "sha256": "a440a6f1a1c09a42c3cdd2281e24b37d637a9a6b1285487c17570583dcf1e772",
+        "records": 1
+      }
+    },
     {
       "url": "https://developer.android.com/about/versions/17/behavior-changes-17?hl=en",
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "90a5e2e33cbc894628b90fbfe8fa66b2b2df402e92ee471b7fdb4a6e650fb18f",
+        "sha256": "f295475d533c612e277d2948b6fb748fab56fb1882ca638a573f71e559c56a71",
         "records": 33
       }
     },
@@ -19,7 +28,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "1f5d7672f2b83d22608663992abad1890f8a4a7cf1fb8d3be0e9f8da6df87590",
+        "sha256": "8f600de9b2ed7ff6804416f1ae0d445835e0c7713b33c812869629e681df9709",
         "records": 1
       }
     },
@@ -28,7 +37,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "7bb62afffe4da592a232a2fc967a46da9a74fd60cacc6522db93017ab176b981",
+        "sha256": "570230d0fd49fd3981873cd4db7d47a13c74948276540aa3a21a7d72f0955967",
         "records": 1
       }
     },
@@ -37,7 +46,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "c06b2b5411806d35e991234f737d89cdf0974d71005bdfe9d47cb3d513906f52",
+        "sha256": "884cc3071f72beb4607af8b8e2c916dcb02da725769a968bd2b7ae6dd2f809d4",
         "records": 36
       }
     },
@@ -46,7 +55,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "8ad59633963a3bb95e8464de50b64cfe6238bbc09c54e47e85f3937224d099b7",
+        "sha256": "6e8e639a84efd0fc51c93eeb0e8a64fd9da2c29948d3b1bd638247ed694ed6c0",
         "records": 1
       }
     },
@@ -55,7 +64,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "8cdb6172b4239c6ef70e16d089a46b07609ee05f7c119653e2d142321a7a1bdf",
+        "sha256": "1320ecffb8a4e96968217ce087c19077a9f53b998c6fb984792df808784a3bb5",
         "records": 1
       }
     },
@@ -64,7 +73,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "1f26b71102c019d758e0947bb283f6ef08d04bce9f5b62af6a4cc9c02b946e05",
+        "sha256": "3f8836a23169a1565230b2e17e11fffc2a2609dbce88a2a3ce00a96fa5c2d296",
         "records": 1
       }
     },
@@ -73,7 +82,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "d02559cf1a5525453b5ab402e7850107bfcc43b6771808336f9d6f34f36a0b67",
+        "sha256": "9919037242ffaf9f5ae1544f66bef5601d386f292fde1dca9b1ab39b12e2ec0a",
         "records": 1
       }
     },
@@ -82,7 +91,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "1093246a57982a67893138c250c77fe4f0866947586fe1857ad3fd37ffb4b831",
+        "sha256": "93d2858a2ffe65c1b56d920c50e6abbd3b17bc625a144d9ad7d96d06596c3145",
         "records": 1
       }
     },
@@ -91,7 +100,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "d856adbf1b573af648a74a4a35b77d1866dfb51bb07f545e37f97d80dcc30e76",
+        "sha256": "f17198056c5b62743e482b6ce6efd46bd10f9f83dbd14e9db7b841517c7772ea",
         "records": 1
       }
     }

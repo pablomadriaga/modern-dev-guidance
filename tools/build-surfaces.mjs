@@ -1,15 +1,13 @@
 import { execFileSync } from 'node:child_process';
-import { copyFileSync, cpSync, lstatSync, mkdirSync, mkdtempSync, readFileSync, renameSync, rmdirSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, lstatSync, mkdirSync, mkdtempSync, readFileSync, renameSync, rmdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
-import { packageLibrary } from './portable-library.mjs';
 import { stageNavigation } from './catalog-navigation.mjs';
 import { buildKnowledgeGraph } from '../lib/knowledge-graph.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dist = join(root, 'dist');
-const skillName = 'modern-dev-guidance';
 const { values } = parseArgs({ options: { 'as-of': { type: 'string' } } });
 const indexFiles = ['catalog.json', 'catalog.sha256'];
 
@@ -23,7 +21,6 @@ function stagePackages(stage) {
   execFileSync(process.execPath, [join(root, 'tools', 'build-catalog.mjs'), '--out', index,
     ...(values['as-of'] === undefined ? [] : ['--as-of', values['as-of']])], { stdio: 'inherit' });
   const pages = join(stage, 'pages');
-  const skill = join(stage, skillName);
   mkdirSync(pages);
   for (const file of ['index.html', 'styles.css', 'app.mjs', 'graph-view.mjs']) {
     copyFileSync(join(root, 'site', file), join(pages, file));
@@ -35,21 +32,14 @@ function stagePackages(stage) {
   const catalog = JSON.parse(readFileSync(join(index, 'catalog.json'), 'utf8'));
   const navigation = stageNavigation(root, stage, catalog);
   writeFileSync(join(pages, 'catalog-graph.jsonld'), `${JSON.stringify(buildKnowledgeGraph(catalog), null, 2)}\n`);
-  cpSync(join(root, 'skill', skillName), skill, { recursive: true });
-  packageLibrary(root, skill, catalog);
-  writeFileSync(join(skill, 'references/catalog/TREE.md'), navigation.tree);
-  copyFileSync(join(root, 'LICENSE'), join(skill, 'LICENSE'));
-  for (const target of [pages, skill]) {
-    for (const file of indexFiles) copyFileSync(join(index, file), join(target, file));
-    copyFileSync(join(root, 'profiles', 'examples.json'), join(target, 'profiles.json'));
-    for (const file of ['decisions.mjs', 'versions.mjs']) {
-      copyFileSync(join(root, 'lib', file), join(target, file));
-    }
+  for (const file of indexFiles) copyFileSync(join(index, file), join(pages, file));
+  copyFileSync(join(root, 'profiles', 'examples.json'), join(pages, 'profiles.json'));
+  for (const file of ['decisions.mjs', 'versions.mjs']) {
+    copyFileSync(join(root, 'lib', file), join(pages, file));
   }
   return [
     ...navigation.moves,
     [pages, join(dist, 'pages'), 'directory'],
-    [skill, join(dist, 'skill', skillName), 'directory'],
     ...indexFiles.map((file) => [join(index, file), join(dist, file), 'file']),
   ];
 }
@@ -94,7 +84,6 @@ try {
     if (lstatSync(join(root, '.mdg-catalog-update.lock'), { throwIfNoEntry: false })) {
       throw new Error('An approved catalog revision is being applied.');
     }
-    ensureDirectory(join(dist, 'skill'));
     const stage = mkdtempSync(join(dist, '.surfaces-'));
     let keepStage = false;
     try {
@@ -108,7 +97,7 @@ try {
   } finally {
     rmdirSync(lock);
   }
-  console.log('Built dist/pages and dist/skill/modern-dev-guidance.');
+  console.log('Built the catalog and dist/pages.');
 } catch (error) {
   if (!error.status) console.error(`Cannot build local surfaces: ${error.message}`);
   process.exitCode = 1;

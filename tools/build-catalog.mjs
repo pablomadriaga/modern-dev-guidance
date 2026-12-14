@@ -218,7 +218,8 @@ function loadCatalog(asOfOption) {
     day(record.through);
     check(record.from <= record.through && record.through <= snapshot.as_of &&
       ['sampled', 'enumerated', 'pending'].includes(record.status) &&
-      isTextList(record.publications) && isText(record.remaining) &&
+      isTextList(record.publications) && new Set(record.publications).size===record.publications.length &&
+      (isText(record.remaining) || (record.status==='enumerated' && record.remaining==='')) &&
       (record.expected_count === null || (Number.isInteger(record.expected_count) &&
         record.expected_count >= record.publications.length)) &&
       (record.status !== 'enumerated' ||

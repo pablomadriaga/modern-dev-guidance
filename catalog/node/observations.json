@@ -2,15 +2,15 @@
   "technology": "node",
   "as_of": "2026-12-13",
   "from": "2026-04-13",
-  "available": 25,
-  "total": 25,
+  "available": 26,
+  "total": 26,
   "sources": [
     {
       "url": "https://github.com/nodejs/node",
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "a26eeae3095b7989f29108c8e03edc880c147054a419c25996b7f39b6356bce3",
+        "sha256": "436282117caa474baac1175136eb549244c2ce662d1d190f69e3ec1fede4252c",
         "records": 1
       }
     },
@@ -19,7 +19,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "108fee11fd369a75f17c9f2efdc1b44f8ba1d6c2bec3e3303aad91ae8c722393",
+        "sha256": "39235a68a8890d88cb10730847ef78f96c01ac8c8361323096443ee189742fb9",
         "records": 1
       }
     },
@@ -28,7 +28,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "e21b2424dc4410ddd7d7b8a9d66c302a3b92049ee26f47695c949a0dd0ed7278",
+        "sha256": "868d27eb756ae981ec1e8975c3bc0d7a3c78b535e0f80b7f6025733fb227c993",
         "records": 1
       }
     },
@@ -37,7 +37,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "74b2de1eb6c129f597b3cb52e81580cd5e0be4c36070c2682d42d0808e0684df",
+        "sha256": "a22fb1342658cf8c2ce307aca528517193c7d0fac71148ef094e653dbe4a03e0",
         "records": 1
       }
     },
@@ -46,7 +46,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "f7a2216cfcc68e26124078bc29a6689fb0369f36fef0709d1cdb5f7a3c60b8b0",
+        "sha256": "8f622bbbbf6630a26889379f8181d5de247096f85e5be6c6163f4552639627a4",
         "records": 1
       }
     },
@@ -55,7 +55,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "3195be53d2b1480ee34a7325225f0e8b873511a94554f8ba15b4d709d38465d9",
+        "sha256": "af0188dd19d6fb5c78cb93679f5646cad7c5448fd88319d12a282a49bb5c6344",
         "records": 1
       }
     },
@@ -64,7 +64,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "9615bd8f9399d3c3506a52c594c1e327d23caa05e865b47cf4543a8a4a0eb763",
+        "sha256": "1dedf6dedb856b37b3b3cdd9417bf820c0ff5f686a1b4ccd3b54a944578a2b8c",
         "records": 1
       }
     },
@@ -407,6 +407,15 @@
       }
     },
     {
+      "url": "https://nodejs.org/download/release/v26.13.1/docs/api/http.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-13",
+        "sha256": "014bcd1817bd31cae31b12f42791d8094d222f1bc562da3ad448382bee90eaee",
+        "records": 1
+      }
+    },
+    {
       "url": "https://nodejs.org/download/release/v26.7.0/docs/api/all.html",
       "available": true,
       "last": {
@@ -420,7 +429,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "46856af510b768f8dd5209b60ac9c0a0c265df00915ea4feeb24fa78eb6a8d98",
+        "sha256": "10b5392149439440b6395aeb0e09dcfa9a6fd2feba09e9e3018d08ff1e46db1b",
         "records": 1
       }
     },
@@ -519,7 +528,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "d5ccda64e995430ea24dc52fa7f4e698170aa52cab7aaa3cf7a25b9aaaa6d1a1",
+        "sha256": "a40b6cbdebc04002ddd004fc7328cdc90e247f252a2404b3ca4626f7d6edf18e",
         "records": 1
       }
     },

@@ -8,7 +8,7 @@ Modern Dev Guidance is an open-source catalog and skill for people and AI coding
 
 Publish guides to modernize existing code and write new code using recent developments in each technology. Document what changed, the earliest applicable version, the environments it applies to, and the supporting evidence. Cite official sources and include reproducible checks when available.
 
-The public catalog and skill provide access to the same documentation. Source collection, working captures, the research cycle, and the audit panel are maintained locally.
+The online catalog and the downloadable package can have different versions. Check Pages for the latest guides. Source collection, working captures, the research cycle, and the audit panel are maintained locally.
 
 ## From a guide to a project decision
 
@@ -115,9 +115,9 @@ node tools/build-surfaces.mjs
 node tools/serve-pages.mjs
 ```
 
-Open [the local Pages view](http://127.0.0.1:4173/) while the server is running. The build places the static page in `dist/pages/` and the standalone skill in `dist/skill/modern-dev-guidance/`. Both packages use the same catalog snapshot. The view includes task search, technology filters, compatibility facts, sources, and recent and historical changes.
+Open [the local Pages view](http://127.0.0.1:4173/) while the server is running. The build updates the catalog and `dist/pages/` and leaves the standalone package untouched. The view includes task search, technology filters, compatibility facts, sources, and recent and historical changes.
 
-The [generated skill](dist/skill/modern-dev-guidance/SKILL.md) is also available in the workspace after a local build.
+The [standalone package](dist/skill/modern-dev-guidance/SKILL.md) included in the checkout uses its own snapshot.
 
 ```sh
 node dist/skill/modern-dev-guidance/scripts/query.mjs search --query "leer Blob por partes" --technology node

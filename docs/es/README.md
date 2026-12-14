@@ -8,7 +8,7 @@ Modern Dev Guidance es un catálogo y una skill de código abierto para personas
 
 Publicar guías para modernizar código existente y escribir código nuevo aprovechando las novedades de cada tecnología. Documentar qué cambió, desde qué versión aplica, en qué entornos y con qué evidencia. Citar fuentes oficiales e incluir comprobaciones reproducibles cuando estén disponibles.
 
-El catálogo público y la skill permiten consultar la misma documentación. La recolección de fuentes, las capturas de trabajo, el ciclo de investigación y el panel de auditoría se mantienen en local.
+El catálogo en línea y el paquete descargable pueden tener versiones diferentes. Consultá Pages para ver las últimas guías. La recolección de fuentes, las capturas de trabajo, el ciclo de investigación y el panel de auditoría se mantienen en local.
 
 ## De una guía a una decisión de proyecto
 
@@ -64,7 +64,7 @@ Podés aportar en español o inglés. Una primera contribución puede ser una no
 
 ## Inicio local
 
-Desde la raíz, con Node.js 22 o posterior, generá Pages y la skill. El servidor imprime la dirección local de la vista.
+Desde la raíz, con Node.js 22 o posterior, generá el catálogo y Pages. El paquete descargable se mantiene por separado. El servidor imprime la dirección local de la vista.
 
 ```sh
 node tools/build-surfaces.mjs

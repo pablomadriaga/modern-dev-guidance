@@ -2,15 +2,15 @@
   "technology": "android-build",
   "as_of": "2026-12-13",
   "from": "2026-04-13",
-  "available": 13,
-  "total": 13,
+  "available": 14,
+  "total": 14,
   "sources": [
     {
       "url": "https://android-developers.googleblog.com/2025/12/android-16-qpr2-is-released.html",
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "edf74988dfa4d2d09de143e4b7678cdf26f6773f5001cb141f4988807f4a756e",
+        "sha256": "838c19afe18791f4c4afcfbd9e3624f3481c6ad04b607808fe52a1941c496858",
         "records": 1
       }
     },
@@ -19,7 +19,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "7cb53a481bab90f7470dbad97e34d6b7a5985bcc2031d291b2ddfc26f8bb9387",
+        "sha256": "3665044643eea4b12211aefe6adc062988f1e9f94bd15588e642f380d7db305e",
         "records": 1
       }
     },
@@ -28,7 +28,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "69c1134b5e1ba49c74947bed1ecf5cde4ab782f986f1e9fac33f630a73e7e3b0",
+        "sha256": "f744ce3a98fd4ba91b52c61466359856fce41b1e5587db28ce458800bd851685",
         "records": 1
       }
     },
@@ -37,7 +37,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "8cdb6172b4239c6ef70e16d089a46b07609ee05f7c119653e2d142321a7a1bdf",
+        "sha256": "1320ecffb8a4e96968217ce087c19077a9f53b998c6fb984792df808784a3bb5",
         "records": 1
       }
     },
@@ -46,7 +46,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "d0c9780a58a8407c7efe1bc78d9064389793ef794af366c91425bd2f2737a447",
+        "sha256": "ee84be5059612baf1c680d7fe121557585004521e4deb5eee3cc4077162886f6",
         "records": 1
       }
     },
@@ -55,7 +55,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "1f26b71102c019d758e0947bb283f6ef08d04bce9f5b62af6a4cc9c02b946e05",
+        "sha256": "3f8836a23169a1565230b2e17e11fffc2a2609dbce88a2a3ce00a96fa5c2d296",
         "records": 1
       }
     },
@@ -64,7 +64,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "95afb3a68f3a488acd4220d2594b2ff8b95bc7bd92022258d9b296d32d7ac0ac",
+        "sha256": "8c78c3cb57750d678ab405c5c41db7ea24a815d610a39ca70183d5c8a40eac58",
         "records": 1
       }
     },
@@ -73,7 +73,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "cd965b28dbfcf48820148385a62aaf95435a4e97a7518aae34a2338e316ba81c",
+        "sha256": "569c623f374ace0dcf7efebae2e9c89fe1516e68596df77d4c2c7acdaa7740a5",
         "records": 123
       }
     },
@@ -82,7 +82,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "a26b4673bc7cecfa3d17c3052091a39ba52fe586fe7282f9c506774d3bd13967",
+        "sha256": "02c866f4028f64f35b5ee321566ffad9203aaaba50765966b55c12da0025d80c",
         "records": 20
       }
     },
@@ -91,8 +91,17 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "bfa820c6f147379a384392dc144152835c6b7f02ab96929c19a661354dc15827",
+        "sha256": "94b4a46afada3cba8dd1f924e53070aea13dfbc92a6f2d2db5c05b8964e86cf3",
         "records": 9
+      }
+    },
+    {
+      "url": "https://docs.gradle.org/current/userguide/compatibility.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-13",
+        "sha256": "d3a6d8f267161e163ddc02c7ed406442e44c3d43758649bf2d633bc88d91f7ec",
+        "records": 1
       }
     },
     {

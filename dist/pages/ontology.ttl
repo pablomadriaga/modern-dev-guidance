@@ -9,6 +9,9 @@
 
 mdg:Snapshot a owl:Class .
 mdg:Guide a owl:Class .
+mdg:Statement a owl:Class ;
+    rdfs:comment "A statement in a snapshot. Its location does not imply verification."@en .
+mdg:statedIn a owl:ObjectProperty ; rdfs:domain mdg:Statement .
 mdg:TechnologyRelationship a owl:Class ;
     rdfs:comment "A direct, scoped assertion. Paths between assertions do not establish compatibility."@en .
 mdg:Declaration a owl:Class .

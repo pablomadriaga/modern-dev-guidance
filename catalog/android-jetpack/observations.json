@@ -2,15 +2,15 @@
   "technology": "android-jetpack",
   "as_of": "2026-12-13",
   "from": "2026-04-13",
-  "available": 7,
-  "total": 7,
+  "available": 8,
+  "total": 8,
   "sources": [
     {
       "url": "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release?hl=en",
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "f4fcd3ab6a59994b1f712e81484ec25b335d5a16945c1f410c0a00496dbd52ce",
+        "sha256": "88bf50d217479203e299f2db0cf155e638efe5a462591d3261e7375abae177f7",
         "records": 1
       }
     },
@@ -19,7 +19,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "2920c3a4421aebf5c595799f945f13d80f46ca8b72805463a109748c2de2b8af",
+        "sha256": "50668b7cfc790a9ab2f99c768420f6a58610c2731f8ae016336b3a04d0785720",
         "records": 1
       }
     },
@@ -28,7 +28,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "682c6844478f830802a9dde417a8adf9319e32f686a195ddc170478968c640e1",
+        "sha256": "7456aa2b34ccc719e397f9172b9a02cfebbb2a5465492831833cc1f420f5cf12",
         "records": 1
       }
     },
@@ -37,7 +37,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "9e194036509562770529c8457457b4d133c3cd4c174fadcbd143807de247d03d",
+        "sha256": "2c7f90655a11e21a63c0121df262c5b45d73a872553c5de7501917a7bf70474b",
         "records": 1
       }
     },
@@ -46,7 +46,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "9cbbe4cfdfab4a9ccfe1e026c8c792cda63f5b516d368c3fc27b87fd02888385",
+        "sha256": "371c92b1f7a92ec5018a3696761af5a77848f59db67c8e03aaa67e373f106d74",
         "records": 1
       }
     },
@@ -55,7 +55,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "56171e44fbd1dd1dd7557fe5a3ff1b3c036a91ac7f462d4c52d89ec3061c3e4b",
+        "sha256": "2a77006b8353d1126c7394f03234dde237ca1591289a35ec2c123497b2d188b0",
         "records": 1
       }
     },
@@ -64,8 +64,17 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "39fbd36e01177fe028a0f43708e40bbabea5f2d99577d6729b303a75c4de54d3",
+        "sha256": "8c8942ef36ef84288903d0a949f33b6b0812f508235533cc424a08f4ee2f7989",
         "records": 251
+      }
+    },
+    {
+      "url": "https://developer.android.com/reference/kotlin/androidx/compose/foundation/layout/FlexBoxConfigScope?hl=en",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-13",
+        "sha256": "71eade7b80a1bded6c3c7f2d09dd177b17d167c9b7f9283fbf5c08e22d2145bd",
+        "records": 1
       }
     }
   ]

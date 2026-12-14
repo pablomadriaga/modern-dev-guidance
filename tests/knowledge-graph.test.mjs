@@ -5,6 +5,21 @@ import { buildKnowledgeGraph, indexKnowledgeGraph } from '../lib/knowledge-graph
 
 const catalog = JSON.parse(readFileSync(new URL('../dist/catalog.json', import.meta.url), 'utf8'));
 
+test('statements locate the exact text without inheriting blanket endorsement or exposing private findings',()=>{
+  const nodes=buildKnowledgeGraph(catalog)['@graph'];
+  const byId=new Map(nodes.map(n=>[n['@id'],n]));
+  const statements=nodes.filter(n=>n['@type']==='mdg:Statement');
+  assert.equal(byId.size,nodes.length);
+  for (const s of statements) {
+    assert.ok(['mdg:Guide','mdg:Change'].includes(byId.get(s.statedIn)?.['@type']));
+    assert.equal(s.status,undefined);
+    assert.equal(s.documentedBy,undefined);
+  }
+  const locations=new Set(statements.map(s=>s.statedIn));
+  assert.ok(nodes.filter(n=>n['@type']==='mdg:Guide').every(n=>locations.has(n['@id'])));
+  assert.equal(statements.filter(s=>s.statedIn==='mdgr:change/sqlite.runtime-version.upstream-3541').length,2);
+});
+
 test('technology links are direct scoped declarations, independent of fixture observations', () => {
   const graph = buildKnowledgeGraph(catalog);
   const rows = indexKnowledgeGraph(graph).resources('relationship', 'jdk', false);

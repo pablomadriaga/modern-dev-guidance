@@ -30,6 +30,28 @@ function readIndex(directory, output = 'dist') {
   return JSON.parse(readFileSync(join(directory, output, 'catalog.json'), 'utf8'));
 }
 
+test('only an enumerated, complete and distinct publication list can have an empty backlog', t=>{
+  const dir=copyProject(t);
+  const file=join(dir,'catalog/coverage.json');
+  const data=JSON.parse(readFileSync(file,'utf8'));
+  const c=data.find(r=>r.status==='enumerated'&&r.publications.length>1);
+  const run=()=>{
+    writeFileSync(file,JSON.stringify(data));
+    return build(dir);
+  };
+  c.remaining='';
+  const closed=run();
+  assert.equal(closed.status,0,closed.stderr);
+  c.status='pending';
+  assert.match(run().stderr,/invalid coverage record/);
+  c.status='enumerated';
+  c.expected_count++;
+  assert.match(run().stderr,/invalid coverage record/);
+  c.expected_count--;
+  c.publications[1]=c.publications[0];
+  assert.match(run().stderr,/invalid coverage record/);
+});
+
 test('generates all source guides and reproducible bytes without Git metadata or upstream', (t) => {
   const directory = copyProject(t);
   for (const name of ['.git', '.gitmodules', 'upstream', 'node_modules']) {

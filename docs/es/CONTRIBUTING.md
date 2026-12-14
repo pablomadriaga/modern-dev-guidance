@@ -4,6 +4,8 @@
 
 Podés aportar en español o inglés. El catálogo usa inglés como idioma principal.
 
+Para continuar una revisión, indicá el identificador de la guía, el evento o la evidencia. Aportá solo el pasaje, la versión o la excepción nueva y su fuente primaria. Si la pregunta sigue abierta, explicá qué falta y qué evidencia permitiría resolverla. Mencioná las demás guías con el mismo alcance para que una revisión les sirva a todas.
+
 Abrí un [issue](https://github.com/pablomadriaga/modern-dev-guidance/issues/new?template=catalog.yml) para compartir una fuente, un resultado o una corrección. Usá [Discussions](https://github.com/pablomadriaga/modern-dev-guidance/discussions) para preguntas o propuestas de tecnologías, o abrí un pull request si ya tenés un cambio. La [vista de cobertura](https://pablomadriaga.github.io/modern-dev-guidance/#coverage) muestra qué períodos y publicaciones faltan revisar.
 
 | Aporte | Qué incluir |

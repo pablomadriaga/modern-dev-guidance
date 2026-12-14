@@ -10,67 +10,67 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "af890dcedb9ff2d5f399f2b3718a64dbc281b6418100aebcf7691963d30200fc",
+        "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
         "records": 11,
         "releases": [
           {
             "version": "8.1.12",
             "published_on": "2026-12-03",
-            "sha256": "af890dcedb9ff2d5f399f2b3718a64dbc281b6418100aebcf7691963d30200fc",
+            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
             "channel": "stable"
           },
           {
             "version": "8.1.11",
             "published_on": "2026-11-26",
-            "sha256": "af890dcedb9ff2d5f399f2b3718a64dbc281b6418100aebcf7691963d30200fc",
+            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
             "channel": "stable"
           },
           {
             "version": "8.1.5",
             "published_on": "2026-10-08",
-            "sha256": "af890dcedb9ff2d5f399f2b3718a64dbc281b6418100aebcf7691963d30200fc",
+            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
             "channel": "stable"
           },
           {
             "version": "8.1.2",
             "published_on": "2026-09-17",
-            "sha256": "af890dcedb9ff2d5f399f2b3718a64dbc281b6418100aebcf7691963d30200fc",
+            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
             "channel": "stable"
           },
           {
             "version": "8.1.1",
             "published_on": "2026-09-10",
-            "sha256": "af890dcedb9ff2d5f399f2b3718a64dbc281b6418100aebcf7691963d30200fc",
+            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
             "channel": "stable"
           },
           {
             "version": "8.0.13",
             "published_on": "2026-08-27",
-            "sha256": "af890dcedb9ff2d5f399f2b3718a64dbc281b6418100aebcf7691963d30200fc",
+            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
             "channel": "stable"
           },
           {
             "version": "8.0.12",
             "published_on": "2026-08-20",
-            "sha256": "af890dcedb9ff2d5f399f2b3718a64dbc281b6418100aebcf7691963d30200fc",
+            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
             "channel": "stable"
           },
           {
             "version": "8.0.7",
             "published_on": "2026-07-17",
-            "sha256": "af890dcedb9ff2d5f399f2b3718a64dbc281b6418100aebcf7691963d30200fc",
+            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
             "channel": "stable"
           },
           {
             "version": "8.0.6",
             "published_on": "2026-07-10",
-            "sha256": "af890dcedb9ff2d5f399f2b3718a64dbc281b6418100aebcf7691963d30200fc",
+            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
             "channel": "stable"
           },
           {
             "version": "8.0.2",
             "published_on": "2026-06-05",
-            "sha256": "af890dcedb9ff2d5f399f2b3718a64dbc281b6418100aebcf7691963d30200fc",
+            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
             "channel": "stable"
           },
           {
@@ -105,7 +105,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "51a4f44d5d6391a054016e6193d512ed4f0a444871cb0f7b13b3433d73048b9c",
+        "sha256": "102b88c49c622d8d885cc446c94d9474c1b7115c8010381f17e04fd9b6e89d31",
         "records": 1
       }
     },
@@ -114,7 +114,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-13",
-        "sha256": "cb9e9aa2182f95c13d9e3a01c9a3932d00fd2c337be3fe79aad78fae4007b86e",
+        "sha256": "91c6f8579e4e3bb55daf6f5c3c1ea65105f422113115f67420b0253366c9acb2",
         "records": 1
       }
     }

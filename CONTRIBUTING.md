@@ -4,6 +4,8 @@
 
 Contributions in English and Spanish are welcome. The catalog uses English as its main language. You can help at any of these levels.
 
+Build on a previous review by naming its guide, event or evidence ID. Share only the new passage, version or exception and its primary source. If the question remains open, explain what is missing and what evidence would settle it. List any other guides that share the same scope so one review can help them all.
+
 An [issue](https://github.com/pablomadriaga/modern-dev-guidance/issues/new?template=catalog.yml) is enough to share a source, a test result, or a correction. Use [Discussions](https://github.com/pablomadriaga/modern-dev-guidance/discussions) for questions or technology proposals, and open a pull request if you already have a change. The [coverage view](https://pablomadriaga.github.io/modern-dev-guidance/#coverage) lists publications and periods that still need review.
 
 | Contribution | What to share |
