@@ -2,13 +2,13 @@
 
 Modern Dev Guidance is an open-source catalog and skill for people and AI coding agents, including Codex and Claude Code.
 
-[Browse the catalog](https://pablomadriaga.github.io/modern-dev-guidance/) · [Download the skill for Codex or Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.25/modern-dev-guidance.zip) · [Releases](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [First release announcement (EN / ES)](https://github.com/pablomadriaga/modern-dev-guidance/discussions/1) · [Español](docs/es/README.md) · [Contribute](CONTRIBUTING.md)
+[Browse the catalog](https://pablomadriaga.github.io/modern-dev-guidance/) · [Download the skill for Codex or Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/skill-v1.0.0/modern-dev-guidance.zip) · [Releases](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [First release announcement (EN / ES)](https://github.com/pablomadriaga/modern-dev-guidance/discussions/1) · [Español](docs/es/README.md) · [Contribute](CONTRIBUTING.md)
 
 ## Mission
 
 Publish guides to modernize existing code and write new code using recent developments in each technology. Document what changed, the earliest applicable version, the environments it applies to, and the supporting evidence. Cite official sources and include reproducible checks when available.
 
-The online catalog and the downloadable package can have different versions. Check Pages for the latest guides. Source collection, working captures, the research cycle, and the audit panel are maintained locally.
+The skill and the catalog were developed together. You can use either independently. We strongly recommend using both. Each task starts from the current guides on GitHub as soon as a technical question is clear. New guides are available without reinstalling the skill.
 
 ## From a guide to a project decision
 
@@ -25,9 +25,9 @@ For example, the [Blob guide](catalog/node/streams/blob-stream-as-text/guide.md)
 
 <!-- catalog-navigation:end -->
 
-## Offline navigation
+## What the download contains
 
-The standalone package includes the [linked library](dist/skill/modern-dev-guidance/references/catalog/README.md), evidence and public examples. Search returns direct paths. When a full query misses, up to five partial matches can suggest related topics. Check the operation and version before relying on one. Use the links without Node or run the query tool in the skill directory.
+The skill includes its instructions, nine method documents and the license. It checks the [live catalog tree](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/TREE.md), follows relevant sources and looks beyond the catalog. Without network access it works with project evidence and identifies what remains unverified. The [catalog](catalog/README.md) is also available in a repository checkout.
 
 ## About the author
 
@@ -41,7 +41,7 @@ Modern Dev Guidance draws inspiration from Google Chrome's Modern Web Guidance f
 
 ## Install and use in Codex
 
-1. Download `modern-dev-guidance.zip` from the [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.25).
+1. Download `modern-dev-guidance.zip` from the [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/skill-v1.0.0).
 2. Extract the entire `modern-dev-guidance` folder into `.agents/skills/` in the root of the project you open in Codex. The entrypoint should be at `.agents/skills/modern-dev-guidance/SKILL.md`. To make it available in all your local projects, use `~/.agents/skills/` instead.
 3. Open the project in Codex and mention `$modern-dev-guidance` in a prompt. In Codex CLI or the IDE extension you can select it from `/skills` or the `$` picker. Restart Codex if the skill does not appear. [OpenAI documentation on local skills](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
@@ -50,11 +50,7 @@ $modern-dev-guidance What version of Go introduced slices.Backward?
 Explain how it handles the original indices and cite the official sources.
 ```
 
-The ZIP includes the catalog and query scripts. Node.js 22 or later runs the local query CLI. For example, from the project root:
-
-```sh
-node .agents/skills/modern-dev-guidance/scripts/query.mjs show go.reverse-slice
-```
+When upgrading from a bundled release, back up your old skill directory and replace it as a unit. Unpacking over it can leave outdated guides and scripts in place. The skill itself requires no Node.js installation.
 
 ## Install and use in Claude Code
 
@@ -117,26 +113,30 @@ node tools/serve-pages.mjs
 
 Open [the local Pages view](http://127.0.0.1:4173/) while the server is running. The build updates the catalog and `dist/pages/` and leaves the standalone package untouched. The view includes task search, technology filters, compatibility facts, sources, and recent and historical changes.
 
-The [standalone package](dist/skill/modern-dev-guidance/SKILL.md) included in the checkout uses its own snapshot.
+Search the catalog from this checkout with Node.js 22 or later. Paths in the output are relative to the repository root.
 
 ```sh
-node dist/skill/modern-dev-guidance/scripts/query.mjs search --query "leer Blob por partes" --technology node
-node dist/skill/modern-dev-guidance/scripts/query.mjs search --technology node --area streams
-node dist/skill/modern-dev-guidance/scripts/query.mjs show node.blob-stream-as-text
+node tools/query.mjs search --query "leer Blob por partes" --technology node
+node tools/query.mjs search --technology node --area streams
+node tools/query.mjs show node.blob-stream-as-text
 ```
 
 Each guide has an evidence graph for its official sources, dated changes, and recorded checks. The FlexBox page documents the compile SDK requirement, and the WorkManager page shows the manifest merger results at API levels 23 and 24. [FlexBox](https://pablomadriaga.github.io/modern-dev-guidance/?guide=android.compose-flexbox#guides) · [WorkManager](https://pablomadriaga.github.io/modern-dev-guidance/?guide=android.workmanager-min-sdk#guides)
 
 Use the [catalog graph](https://pablomadriaga.github.io/modern-dev-guidance/#graph) to find and open guides that share sources, changes or test files. The same relationships are available as [RDF, OWL and a SPARQL query](docs/catalog-graph.md).
 
-### Verify Pages and skill parity
+### Verify Pages and the catalog CLI
 
 ```sh
-node --test
+node --test "tests/*.test.mjs"
 node tests/verify-pages.mjs
 ```
 
-The second command uses a local Chromium browser. Pass `--browser <path>` if needed. It compares the website's catalog data and lookup results with the standalone CLI on a local project subpath.
+The second command uses a local Chromium browser. Pass `--browser <path>` if needed. It compares the website with the repository CLI across all guides.
+
+### Build the skill independently
+
+Run `python tools/build-skill.py` with Python 3.10 or later. It packages [the skill](skill/modern-dev-guidance/SKILL.md), its method files and the license in `dist/skill/modern-dev-guidance/` and `dist/skill/modern-dev-guidance.zip`. Skill releases use `skill-vX.Y.Z` tags. Catalog releases use their own `v…` tags. The catalog build leaves the skill untouched.
 
 ## Reproduce the original cases
 

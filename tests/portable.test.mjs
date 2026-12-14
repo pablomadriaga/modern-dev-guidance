@@ -6,12 +6,12 @@ import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { searchCatalog } from '../lib/decisions.mjs';
 
-const root = fileURLToPath(new URL('../dist/skill/modern-dev-guidance/', import.meta.url));
+const root = fileURLToPath(new URL('../', import.meta.url));
 const read = p => readFileSync(join(root, p), 'utf8');
-const catalog = JSON.parse(read('catalog.json'));
-const query = (...args) => JSON.parse(execFileSync(process.execPath, [join(root, 'scripts/query.mjs'), ...args], {encoding:'utf8'}));
+const catalog = JSON.parse(read('dist/catalog.json'));
+const query = (...args) => JSON.parse(execFileSync(process.execPath, [join(root, 'tools/query.mjs'), ...args], {encoding:'utf8'}));
 
-test('the packaged skill separates JDK releases and direct declarations from Java language tasks', () => {
+test('the catalog CLI separates JDK releases and direct declarations from Java language tasks', () => {
   assert.equal(query('search','--technology','jdk','--query','javac').matches[0].id,'jdk.target-java-release');
   const report = query('relationships','--technology','jdk');
   assert(report.relationships.every(r => r.from === 'jdk' || r.to === 'jdk'));
@@ -48,10 +48,11 @@ test('Spanish questions, paraphrases, English questions and explicit symbols sha
 
 test('each guide opens directly and keeps its neighboring documentation', () => {
   for (const g of catalog.guides) {
-    const path='references/'+g.source_path+'/guide.md';
+    const path=g.source_path+'/guide.md';
     assert.match(read(path),/## Explore this guide/);
+    for (const link of g.links) assert.ok(existsSync(join(root,link.document.replace(/^references\//,'').split('#')[0])), link.document);
     assert.equal(searchCatalog(catalog,{query:g.id})[0]?.id,g.id);
-    assert.equal(read(path),readFileSync(new URL('../'+g.source_path+'/guide.md',import.meta.url),'utf8'));
+    assert.equal(read(path).replaceAll('\r\n', '\n').split('\n## Explore this guide\n')[0].trim(), g.body.trim());
   }
   const doc=query('show','android.workmanager-min-sdk','--profile','workmanager-api-23');
   assert.ok(read(doc.document).includes('workmanager-min-sdk-verification.md'));
@@ -60,10 +61,10 @@ test('each guide opens directly and keeps its neighboring documentation', () => 
   for (const link of doc.links) assert.ok(existsSync(join(root,link.document.split('#')[0])));
 });
 
-test('all local Markdown links stay inside the package and resolve, including anchors', () => {
-  const docs=['SKILL.md',...readdirSync(join(root,'references'),{recursive:true})
-    .filter(x=>x.endsWith('.md')).map(x=>join('references',x))];
+function verifyLinks(root, start, docs) {
+  const read = path => readFileSync(join(root, path), 'utf8');
   const graph=new Map();
+
   for (const p of docs) {
     const edges=[];
     for (const [,url] of read(p).matchAll(/\]\(([^)\s]+)\)/gu)) {
@@ -80,8 +81,33 @@ test('all local Markdown links stay inside the package and resolve, including an
     }
     graph.set(p,edges);
   }
-  const seen=new Set(['SKILL.md']);
-  for (const p of seen) for (const q of graph.get(p)??[]) seen.add(q);
-  for (const g of catalog.guides) assert.ok(seen.has(join('references',g.source_path,'guide.md')),g.id);
-  for (const p of docs) assert.ok(seen.has(p),'Unreachable document '+p);
+  const seen = new Set([start]);
+  for (const p of seen) for (const q of graph.get(p) ?? []) seen.add(q);
+  for (const p of docs) assert.ok(seen.has(p), 'Unreachable document ' + p);
+}
+
+test('the catalog tree reaches every guide and its documentation', () => {
+  const docs = readdirSync(join(root, 'catalog'), { recursive: true })
+    .filter(p => p.endsWith('.md')).map(p => join('catalog', p));
+  verifyLinks(root, join('catalog', 'TREE.md'), docs);
+});
+
+test('the skill ships only its own instructions and the license', () => {
+  const src = join(root, 'skill/modern-dev-guidance');
+  const built = join(root, 'dist/skill/modern-dev-guidance');
+  function inventory(dir) {
+    return readdirSync(dir, { recursive: true, withFileTypes: true }).filter(f => !f.isDirectory()).map(f => {
+      assert.ok(f.isFile());
+      return relative(dir, join(f.parentPath, f.name));
+    }).sort();
+  }
+  const docs = inventory(src);
+  assert.deepEqual(inventory(built), [...docs, 'LICENSE'].sort());
+  for (const p of docs) {
+    assert.ok(p === 'SKILL.md' || (p.startsWith('metodo' + sep) && p.endsWith('.md')));
+    assert.equal(readFileSync(join(src,p), 'utf8').replaceAll('\r\n','\n'),
+      readFileSync(join(built,p), 'utf8').replaceAll('\r\n','\n'));
+  }
+  assert.equal(readFileSync(join(built,'LICENSE'),'utf8').replaceAll('\r\n','\n'), read('LICENSE').replaceAll('\r\n','\n'));
+  verifyLinks(built, 'SKILL.md', docs);
 });

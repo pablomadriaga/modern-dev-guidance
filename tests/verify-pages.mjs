@@ -12,7 +12,7 @@ import { parseArgs } from 'node:util';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const site = join(root, 'dist', 'pages');
-const queryScript = join(root, 'dist', 'skill', 'modern-dev-guidance', 'scripts', 'query.mjs');
+const queryScript = join(root, 'tools', 'query.mjs');
 const guide = 'node.blob-stream-as-text';
 const workGuide = 'android.workmanager-min-sdk';
 const flexGuide = 'android.compose-flexbox';
@@ -137,7 +137,7 @@ async function closeChromium(debugPort) {
   }
 }
 
-function skillDecision(input, guideId = guide, flag = '--profile') {
+function catalogDecision(input, guideId = guide, flag = '--profile') {
   const result = spawnSync(process.execPath, [queryScript, 'show', guideId, flag, input], {
     cwd: tmpdir(),
     encoding: 'utf8',
@@ -169,7 +169,8 @@ const readView = `(() => {
   const visible = (element) => element?.getClientRects().length && element.innerText.trim();
   if (!data?.textContent.trim() || !visible(status) || !visible(evidence)) return null;
   return {
-    decision: JSON.parse(data.textContent),
+    decision: JSON.parse(data.textContent, (key, value) =>
+      key === 'document' && typeof value === 'string' && value.startsWith('references/') ? value.slice(11) : value),
     status: status.innerText,
     evidence: evidence.innerText,
     body: document.body.innerText,
@@ -177,7 +178,7 @@ const readView = `(() => {
 })()`;
 
 assert(existsSync(join(site, 'index.html')), 'Build the Pages package before running browser parity.');
-assert(existsSync(queryScript), 'Build the skill package before running browser parity.');
+assert(existsSync(queryScript), 'Missing catalog query tool.');
 const temp = await mkdtemp(join(tmpdir(), 'mdg-pages-chromium-'));
 const server = servePages();
 let child;
@@ -219,14 +220,14 @@ try {
     });
     const web = await withPage(debugPort, address.href, (evaluate) =>
       waitFor(() => evaluate(readView), `No visible decision for ${profile.id}`));
-    const fromSkill = skillDecision(profile.id);
-    assert.deepEqual(web.decision, fromSkill, `Pages and skill diverged for ${profile.id}`);
+    const fromCatalog = catalogDecision(profile.id);
+    assert.deepEqual(web.decision, fromCatalog, `Pages and the catalog CLI diverged for ${profile.id}`);
     assert.deepEqual(states(web.decision), profile.states, profile.id);
     assert(web.decision.targets.every((target) => !Object.hasOwn(target, 'selected')));
     for (const condition of web.decision.targets.flatMap(({ conditions }) => conditions)) {
       assert(web.body.includes(condition.label), condition.id);
     }
-    console.log(profile.id + ': documented conditions agree in Pages and skill');
+    console.log(profile.id + ': documented conditions agree in Pages and the catalog CLI');
   }
 
   await withPage(debugPort, base.href, async (evaluate) => {
@@ -248,7 +249,7 @@ try {
       const view = await evaluate(readView);
       return view?.decision.targets[0].conditions[0].state === 'mismatch' ? view : null;
     }, 'Selecting the existing project profile did not show the runtime condition.');
-    assert.deepEqual(changed.decision, skillDecision('existing'));
+    assert.deepEqual(changed.decision, catalogDecision('existing'));
     const shareable = await evaluate('Object.fromEntries(new URLSearchParams(location.search))');
     assert.equal(shareable.q, 'leer Blob por partes');
     assert.equal(shareable.technology, 'node');
@@ -311,13 +312,13 @@ try {
     assert.deepEqual(visible.ids, output.matches.map(({ id }) => id));
     assert(visible.links.some((link) => new URL(link).searchParams.get('guide') === 'web.autosize-textarea'));
     assert(visible.links.some((link) => link.includes('/size-aware-styling.md')));
-    console.log('Area filter, reference and guide links agree with the skill.');
+    console.log('Area filter, reference and guide links agree with the catalog CLI.');
   });
   workAddress.searchParams.set('guide', workGuide);
   await withPage(debugPort, workAddress.href, async (evaluate, call) => {
     const initial = await waitFor(() => evaluate(readView), 'WorkManager did not load.');
     assert(await evaluate('Boolean(document.querySelector("#evidence-graph"))'), 'WorkManager has no explorable graph');
-    assert.deepEqual(initial.decision, skillDecision('workmanager-api-23', workGuide));
+    assert.deepEqual(initial.decision, catalogDecision('workmanager-api-23', workGuide));
     assert(await evaluate('document.querySelector("#target-details").open'));
     const source = await inspectNode(evaluate, 'sources');
     assert.deepEqual(new Set(source.links), new Set([
@@ -361,7 +362,7 @@ try {
       }] };
       await writeFile(contextPath, JSON.stringify(profile));
       assert.deepEqual(states(view.decision), [expected]);
-      assert.deepEqual(view.decision, skillDecision(contextPath, workGuide, '--context'));
+      assert.deepEqual(view.decision, catalogDecision(contextPath, workGuide, '--context'));
       const decision = await inspectNode(evaluate, 'decision');
       assert.match(decision.text, /Compatibility/);
       for (const condition of view.decision.targets[0].conditions) assert(decision.text.includes(condition.label));
@@ -372,7 +373,7 @@ try {
       return graph.scrollWidth <= graph.clientWidth + 1 && document.documentElement.scrollWidth <= innerWidth;
     })()`);
     assert(fits, 'WorkManager graph overflows the mobile viewport');
-    console.log('WorkManager graph, source and evidence inspection, live version editing, mobile layout and skill parity passed.');
+    console.log('WorkManager graph, source and evidence inspection, live version editing, mobile layout and catalog CLI parity passed.');
   });
 
   const flexAddress = new URL(base);
@@ -383,7 +384,7 @@ try {
   await withPage(debugPort, flexAddress.href, async (evaluate) => {
     const initial = await waitFor(() => evaluate(readView), 'FlexBox did not load.');
     assert(await evaluate('Boolean(document.querySelector("#evidence-graph"))'), 'FlexBox has no explorable graph');
-    assert.deepEqual(initial.decision, skillDecision(flexProfile.id, flexGuide));
+    assert.deepEqual(initial.decision, catalogDecision(flexProfile.id, flexGuide));
     assert.deepEqual(states(initial.decision), [['mismatch', 'match']]);
     const change = await inspectNode(evaluate, 'events');
     const sourceIds = new Set(initial.decision.events.flatMap(({ source_ids }) => source_ids));
@@ -403,11 +404,11 @@ try {
     const updated = await evaluate(readView);
     assert.deepEqual(states(updated.decision), [['match', 'mismatch']]);
     assert.match(updated.decision.targets[0].conditions[0].label, /maxItemsInEachLine/);
-    assert.deepEqual(updated.decision, skillDecision(path, flexGuide, '--context'));
+    assert.deepEqual(updated.decision, catalogDecision(path, flexGuide, '--context'));
     for (const record of updated.decision.evidence) {
       assert((await inspectNode(evaluate, record.id)).text.includes(record.result));
     }
-    console.log('FlexBox displays the stable API condition at compileSdk 37.1 and returns the same graph evidence as the skill.');
+    console.log('FlexBox displays the stable API condition at compileSdk 37.1 and returns the same graph evidence as the catalog CLI.');
   });
 
   const orientationGuide = 'android.adapt-large-screen-orientation';
@@ -416,7 +417,7 @@ try {
   await withPage(debugPort, orientationAddress.href, async (evaluate) => {
     const initial = await waitFor(() => evaluate(readView), 'The orientation guide did not load.');
     const profile = shippedProfiles.find(({ guide_id }) => guide_id === orientationGuide);
-    assert.deepEqual(initial.decision, skillDecision(profile.id, orientationGuide));
+    assert.deepEqual(initial.decision, catalogDecision(profile.id, orientationGuide));
     assert.deepEqual(states(initial.decision), [['mismatch', 'match']]);
     const context = structuredClone(profile);
     const contextPath = join(temp, 'orientation-context.json');
@@ -434,7 +435,7 @@ try {
       await writeFile(contextPath, JSON.stringify(context));
       const updated = (await evaluate(readView)).decision;
       assert.deepEqual(states(updated), [expected]);
-      assert.deepEqual(updated, skillDecision(contextPath, orientationGuide, '--context'));
+      assert.deepEqual(updated, catalogDecision(contextPath, orientationGuide, '--context'));
     }
     console.log('Android orientation parity passed on target 36/37 and at 320, 600 and 800 dp.');
   });
@@ -486,9 +487,9 @@ try {
       });
       profile.targets[0].facts[edited.dimension] = { value: edited.value, source: 'Entered in Pages' };
       await writeFile(contextPath, JSON.stringify(profile));
-      assert.deepEqual((await evaluate(readView)).decision, skillDecision(contextPath, entry.id, '--context'), entry.id);
+      assert.deepEqual((await evaluate(readView)).decision, catalogDecision(contextPath, entry.id, '--context'), entry.id);
     }
-    console.log(`Verified graph, sources, changes, evidence and edited-version skill parity across all ${shippedCatalog.guides.length} guides.`);
+    console.log(`Verified graph, sources, changes, evidence and edited-version catalog CLI parity across all ${shippedCatalog.guides.length} guides.`);
   });
 
   const graphAddress = new URL(base);
@@ -589,7 +590,7 @@ try {
     assert(!await selectTechnology('android-jetpack'));
     await evaluate('document.querySelector(\'[data-review="android.compose-flexbox.line-item-cap"] [data-graph-guide]\').click()');
     const view = await waitFor(() => evaluate(readView), 'The review link could not open the FlexBox guide.');
-    assert.deepEqual(view.decision, skillDecision(flexProfile.id, flexGuide));
+    assert.deepEqual(view.decision, catalogDecision(flexProfile.id, flexGuide));
     console.log('Verified Android review shows the official source, observed behavior, reproduction and guide.');
   });
 } finally {

@@ -8,7 +8,7 @@ Publicar guías para modernizar código existente y escribir código nuevo aprov
 
 Cada ficha cita fuentes oficiales y registra la fecha del cambio. Cuando el catálogo ejecuta un ejemplo, registra lo que ocurrió en esa versión y entorno.
 
-GitHub Pages y la skill consultan el mismo catálogo por tecnología, área o tarea. Las comparaciones de versiones muestran la correspondencia con los requisitos documentados.
+GitHub Pages presenta el catálogo y la skill consulta las guías vigentes en GitHub. Las comparaciones de versiones muestran la correspondencia con los requisitos documentados.
 
 El actualizador, sus capturas, el ciclo de investigación y el panel de auditoría son herramientas de mantenimiento local. Sus archivos se guardan en `actualizador/`, excluido de Git.
 
@@ -41,7 +41,8 @@ modern-dev-guidance/
 ├── schemas/                       # Contratos de autoría y del índice
 ├── examples/                      # Fixtures propios o adaptados con atribución
 ├── skill/modern-dev-guidance/
-│   └── SKILL.md
+│   ├── SKILL.md
+│   └── metodo/
 ├── site/                          # Plantillas de GitHub Pages
 ├── tools/                         # Validación, generación y adaptadores
 ├── upstream/
@@ -52,7 +53,7 @@ modern-dev-guidance/
 └── .github/                       # Formularios, propietarios y workflows
 ```
 
-Los registros en JSON y las notas en Markdown son las fuentes de autoría. El validador comprueba referencias, fechas, condiciones y cobertura. Un generador produce las páginas estáticas, los índices versionados y la consulta local de la skill. La búsqueda usa texto, sinónimos y metadatos. La automatización del catálogo enumera fuentes y reproduce ejemplos registrados.
+Los registros en JSON y las notas en Markdown son las fuentes de autoría. El validador comprueba referencias, fechas, condiciones y cobertura. El generador del catálogo produce las páginas estáticas y los índices versionados. El buscador del repositorio consulta el índice local. La skill consulta GitHub en línea y se empaqueta de forma independiente.
 
 Cada importación registra repositorio, URL permanente, SHA, ruta, autor o proyecto, licencia del archivo, tipo de uso (`reference`, `adaptation`, `redistribution`), cambios locales y artefactos que lo incorporan. Los tres repos consultados declaran Apache-2.0. Para distribuciones derivadas se preservan la licencia y los avisos aplicables, se acompaña el NOTICE de origen cuando corresponda y se señalan los archivos modificados. Los enlaces a documentación oficial son la opción habitual para referencias puntuales. La propuesta para código y textos propios es Apache-2.0. [Licencias de Chrome distribución](https://github.com/GoogleChrome/modern-web-guidance/blob/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/LICENSE) · [Chrome fuente](https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/LICENSE) · [JetBrains](https://github.com/JetBrains/go-modern-guidelines/blob/155dc7ca10da5e1f6c841503086957b1b37f5815/LICENSE) · [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0#redistribution)
 
@@ -113,7 +114,7 @@ Para la primera publicación propongo cerrar la enumeración y el triaje de ocho
 2. **Hacer triaje.** El mantenedor registra los cambios pertinentes, deduplica eventos y vincula cada cambio con las capacidades y entornos que afecta. Las fichas en elaboración indican fuente primaria, fecha o incertidumbre documentada, y ramas afectadas.
 3. **Registrar evidencia.** Un ejemplo del catálogo puede ilustrar la API, un límite de versión o un comportamiento. Los casos ejecutados consignan la toolchain y el resultado observado. CI valida el esquema, las referencias, las fechas y los ejemplos con un entorno disponible.
 4. **Revisar.** Un revisor de tecnología comprueba fechas, versiones, comportamiento y atribución. La ficha indica qué proviene de la documentación oficial, qué se comprobó localmente y en qué entornos quedan observaciones pendientes.
-5. **Distribuir.** En `main` se valida y genera la vista de Pages. Un tag de catálogo adjunta a GitHub Releases un índice, la skill, el corte, cambios resumidos por tecnología, pendientes y contribuciones. Los artefactos parten del mismo commit y llevan `schema_version`, `catalog_version` y suma de verificación. Si falla un despliegue, la página mantiene su versión visible y el siguiente intento usa el mismo artefacto. [Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
+5. **Distribuir.** Las etiquetas del catálogo identifican cortes de las guías y de los datos de Pages. Las etiquetas `skill-vX.Y.Z` identifican el método y su ZIP. Antes de publicar la skill se comprueba que los datos de ambas ramas conserven sus huellas. Las guías nuevas se consultan en línea sin actualizar el ZIP.
 
 Para actualizar una referencia externa, el PR incluye el viejo y nuevo SHA, el diff de las rutas usadas, cambios en licencias u origen, reglas/guías afectadas y resultados de pruebas. Un job puede detectar diferencias y preparar el resumen. Una persona acepta el gitlink y la actualización de la ficha o el archivo importado en el mismo PR. Los tests de PR sin confianza usan permisos mínimos y fixtures sin credenciales. La página se genera desde archivos propios aprobados y se ve igual en un checkout que no inicializó submódulos.
 
@@ -121,7 +122,7 @@ Para actualizar una referencia externa, el PR incluye el viejo y nuevo SHA, el d
 
 **Persona.** Entra a Pages, busca «leer Blob por partes», y encuentra la ficha con el comportamiento de `Blob.textStream()`, su disponibilidad por rama y las observaciones sobre decodificación UTF-8. Puede abrir la fuente oficial, consultar el ejemplo, ir al histórico y revisar la cobertura.
 
-**Consulta desde la skill.** Los comandos locales `search` y `show` recuperan documentación del snapshot empaquetado. Cada ficha lleva identificadores, fechas, versiones, comportamiento, fuentes y ejemplos. Para una pregunta fuera del catálogo, la skill consulta documentación oficial y comunica el alcance de la información disponible.
+**Consulta desde la skill.** En cada tarea el agente abre el árbol en la rama predeterminada de GitHub y sigue las guías relevantes hasta sus fuentes. Si faltan datos, amplía la búsqueda. Sin acceso trabaja con la evidencia disponible e indica las verificaciones pendientes. Para consultar una copia del catálogo, el repositorio ofrece `node tools/query.mjs`.
 
 **Contribuidor.** Puede elegir una de tres formas de aportar:
 
@@ -133,4 +134,4 @@ La portada, la guía de contribución y sus enlaces salen en inglés y español.
 
 ## Validación de la documentación
 
-La [validación inicial](VALIDACION.md) conserva los resultados de cinco casos históricos. Las comprobaciones actuales revisan que los enlaces y las relaciones del catálogo resuelvan, que las fechas y las condiciones de versión se preserven al generar el índice y que Pages y la skill recuperen la misma información de un snapshot. Los ejemplos reproducen comportamientos concretos en los entornos registrados.
+La [validación inicial](VALIDACION.md) conserva los resultados de cinco casos históricos. Las comprobaciones actuales revisan enlaces, relaciones, fechas y condiciones de versión, comparan Pages con el buscador del repositorio y verifican la navegación de la skill por separado.

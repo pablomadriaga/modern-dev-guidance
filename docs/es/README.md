@@ -2,13 +2,13 @@
 
 Modern Dev Guidance es un catálogo y una skill de código abierto para personas y agentes de programación como Codex y Claude Code.
 
-[Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill para Codex o Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/v0.1.0-alpha.25/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
+[Catálogo en línea](https://pablomadriaga.github.io/modern-dev-guidance/) · [Descargar la skill para Codex o Claude Code](https://github.com/pablomadriaga/modern-dev-guidance/releases/download/skill-v1.0.0/modern-dev-guidance.zip) · [Versiones publicadas](https://github.com/pablomadriaga/modern-dev-guidance/releases) · [English](../../README.md)
 
 ## Misión
 
 Publicar guías para modernizar código existente y escribir código nuevo aprovechando las novedades de cada tecnología. Documentar qué cambió, desde qué versión aplica, en qué entornos y con qué evidencia. Citar fuentes oficiales e incluir comprobaciones reproducibles cuando estén disponibles.
 
-El catálogo en línea y el paquete descargable pueden tener versiones diferentes. Consultá Pages para ver las últimas guías. La recolección de fuentes, las capturas de trabajo, el ciclo de investigación y el panel de auditoría se mantienen en local.
+La skill y el catálogo se desarrollaron juntos. Podés usarlos por separado. Recomendamos firmemente usarlos en conjunto. En cada tarea, apenas se identifica la duda técnica, el agente consulta las guías vigentes en GitHub. Podés aprovechar las nuevas guías sin reinstalar la skill.
 
 ## De una guía a una decisión de proyecto
 
@@ -16,9 +16,9 @@ La [skill de esta copia del repositorio](../../skill/modern-dev-guidance/SKILL.m
 
 Por ejemplo, la [guía de Blob](../../catalog/node/streams/blob-stream-as-text/guide.md) documenta desde cuándo existe una forma más breve de decodificar texto. Para evaluar un cambio, el agente puede comparar ambas implementaciones con los mismos archivos, verificar cómo manejan caracteres divididos entre bloques y bytes inválidos y luego medir el tiempo de procesamiento. Sin conexión, puede realizar pruebas locales e indicar qué evidencia reciente quedó sin consultar.
 
-## Navegación local
+## Qué incluye la descarga
 
-El paquete incluye la [biblioteca enlazada](../../dist/skill/modern-dev-guidance/references/catalog/README.md), evidencias y ejemplos públicos. El buscador devuelve rutas directas. Si falta una coincidencia completa puede sugerir hasta cinco guías relacionadas. Verificá la operación y la versión antes de usar una sugerencia. Podés navegar por enlaces sin Node o consultar desde la carpeta de la skill.
+La skill contiene las instrucciones, nueve documentos de método y la licencia. El agente consulta el [árbol del catálogo en línea](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/TREE.md), verifica las fuentes pertinentes e investiga también fuera del catálogo. Sin red trabaja con la evidencia del proyecto e identifica qué queda pendiente de verificación. Una copia del repositorio también permite leer las [guías](../../catalog/README.md) sin conexión.
 
 ## Sobre el autor
 
@@ -32,7 +32,7 @@ Modern Dev Guidance se inspiró en las guías por tarea de Modern Web Guidance, 
 
 ## Instalar y usar en Codex
 
-1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/v0.1.0-alpha.25).
+1. Descargá `modern-dev-guidance.zip` de la [release](https://github.com/pablomadriaga/modern-dev-guidance/releases/tag/skill-v1.0.0).
 2. Extraé la carpeta completa en `.agents/skills/` en la raíz de tu proyecto. El archivo de entrada queda en `.agents/skills/modern-dev-guidance/SKILL.md`. Para usarla en todos tus proyectos locales, extraela en `~/.agents/skills/`.
 3. Abrí el proyecto en Codex y mencioná `$modern-dev-guidance` en la consulta. En la CLI o la extensión del IDE también podés seleccionarla con `/skills` o desde el selector `$`. Si no aparece, reiniciá Codex. [Documentación oficial de OpenAI](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
@@ -41,7 +41,7 @@ $modern-dev-guidance ¿Desde qué versión de Go existe slices.Backward?
 Explicá qué pasa con los índices originales y citá las fuentes oficiales.
 ```
 
-El ZIP incluye el catálogo y el script de consulta local, que usa Node.js 22 o posterior.
+Si actualizás desde una versión que incluía las guías, guardá una copia de la carpeta anterior y reemplazala completa. Extraer encima puede dejar guías y scripts viejos. La skill funciona sin instalar Node.js.
 
 ## Instalar y usar en Claude Code
 
@@ -71,14 +71,18 @@ node tools/build-surfaces.mjs
 node tools/serve-pages.mjs
 ```
 
-Buscá una tarea desde la vista o consultá la skill empaquetada con estos comandos.
+Desde la raíz del repositorio podés consultar el catálogo con Node.js 22 o posterior. Las rutas que devuelve el buscador parten de esa raíz.
 
 ```sh
-node dist/skill/modern-dev-guidance/scripts/query.mjs search --query "recorrer eventos del más reciente al más antiguo" --technology go
-node dist/skill/modern-dev-guidance/scripts/query.mjs show go.reverse-slice
+node tools/query.mjs search --query "recorrer eventos del más reciente al más antiguo" --technology go
+node tools/query.mjs show go.reverse-slice
 ```
 
-La segunda consulta muestra la ficha de `slices.Backward`, su piso de versión y sus fuentes. [Instrucciones de la skill](../../dist/skill/modern-dev-guidance/SKILL.md)
+La segunda consulta muestra la ficha de `slices.Backward`, su piso de versión y sus fuentes. [Instrucciones de la skill](../../skill/modern-dev-guidance/SKILL.md)
+
+## Construcción independiente de la skill
+
+Ejecutá `python tools/build-skill.py` con Python 3.10 o posterior. Genera la carpeta `dist/skill/modern-dev-guidance/` y el archivo `dist/skill/modern-dev-guidance.zip` con la entrada, los métodos y la licencia. La skill usa etiquetas `skill-vX.Y.Z`. El catálogo conserva sus propias etiquetas `v…`.
 
 Cada ficha tiene un grafo que vincula fuentes, cambios y comprobaciones registradas. La ficha de FlexBox documenta el requisito de `compileSdk`. La de WorkManager registra los resultados del manifest merger en los niveles de API 23 y 24. [FlexBox](https://pablomadriaga.github.io/modern-dev-guidance/?guide=android.compose-flexbox#guides) · [WorkManager](https://pablomadriaga.github.io/modern-dev-guidance/?guide=android.workmanager-min-sdk#guides)
 
@@ -95,7 +99,7 @@ Abrí el [grafo general](https://pablomadriaga.github.io/modern-dev-guidance/#gr
 
 ## Estado del catálogo
 
-El índice generado contiene las guías, áreas, tecnologías, cambios fechados y el corte de la ventana de ocho meses. Podés navegar por tecnología, área y tarea en Markdown o usar los filtros de Pages y la skill. [Catálogo](../../catalog/README.md) · [Índice generado](../../dist/catalog.json) · [Cobertura](../../catalog/coverage.json)
+El índice generado contiene las guías, áreas, tecnologías, cambios fechados y el corte de la ventana de ocho meses. Podés navegar por tecnología, área y tarea en Markdown o usar los filtros de Pages y el buscador del repositorio. [Catálogo](../../catalog/README.md) · [Índice generado](../../dist/catalog.json) · [Cobertura](../../catalog/coverage.json)
 
 Todas las guías enlazan en Markdown los cambios, sus fuentes oficiales, las pruebas, otras guías y el histórico. Podés empezar por [FlexBox](../../catalog/android-jetpack/compose/compose-flexbox/guide.md) o [WorkManager](../../catalog/android-jetpack/background-work/workmanager-min-sdk/guide.md) desde un editor u Obsidian.
 
