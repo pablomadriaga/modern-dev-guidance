@@ -1,7 +1,7 @@
 {
   "technology": "python",
-  "as_of": "2026-12-13",
-  "from": "2026-04-13",
+  "as_of": "2026-12-23",
+  "from": "2026-04-23",
   "available": 5,
   "total": 5,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://devguide.python.org/versions/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "b0ab1338b6b4ac31f423887f3f9ffe272417c65ac7e27bfe129db99573e70d1d",
+        "observed_on": "2026-12-23",
+        "sha256": "bd7770eda6af3dc1472b2425ca245aa3f90e58e77464b730bf1c1bb66d804da8",
         "records": 5
       }
     },
@@ -18,7 +18,7 @@
       "url": "https://docs.python.org/3.12/library/asyncio-task.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "5a2fe860f76c5a60fe673b06d4d7b101c8b1bfea2dd6f48bd99090ada0475943",
         "records": 1
       }
@@ -27,7 +27,7 @@
       "url": "https://peps.python.org/pep-0814/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "3870bbec9e43b030c72a5255ef94d9c33b8d657ed503a127d084b81b2ce23cca",
         "records": 1
       }
@@ -36,8 +36,8 @@
       "url": "https://www.python.org/downloads/release/python-3110/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "90eaefc68b7b6ba939fa8aa40d9f4342503e789dc000dfad98015e210727d0d2",
+        "observed_on": "2026-12-23",
+        "sha256": "9513805064c3b56df8f6b5d3ca23bd64386b016fabd4d80aefd744430d158636",
         "records": 1
       }
     },
@@ -45,8 +45,8 @@
       "url": "https://www.python.org/downloads/release/python-3150/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "333ac832f467d33cd4e7ad52e7c339cd7679193eae9f99100745a1ace6727d8f",
+        "observed_on": "2026-12-23",
+        "sha256": "fd19e674ab0bceb579f734809b911ee7d0124b81de79749b6b2a5f3b80ae9171",
         "records": 1
       }
     }

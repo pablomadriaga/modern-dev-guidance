@@ -84,12 +84,12 @@
       {
         "line": "26",
         "state": "active_lts",
-        "observed_patch": "26.15.0",
+        "observed_patch": "26.15.1",
         "patch_observation": {
-          "version": "26.15.0",
+          "version": "26.15.1",
           "source_id": "node.releases",
-          "observed_on": "2026-12-12",
-          "sha256": "14a06218ecd5f75a27d942c72f45d890b6db4dc8fc28308bbb1b015ee5bbd178"
+          "observed_on": "2026-12-23",
+          "sha256": "1cb388ed8747d68b094a291799f390ca6549e495c1e7b9c16f2e4466cae7eefc"
         }
       },
       {

@@ -1,7 +1,7 @@
 {
   "technology": "r",
-  "as_of": "2026-12-13",
-  "from": "2026-04-13",
+  "as_of": "2026-12-23",
+  "from": "2026-04-23",
   "available": 3,
   "total": 3,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://cran.r-project.org/bin/windows/base/NEWS.R-4.6.2.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "22c799036075496f20d3acd6b708481272bd193be8cb57aecd16f099a9ca9ce3",
         "records": 1
       }
@@ -18,7 +18,7 @@
       "url": "https://developer.r-project.org/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "2fed6f685db31c92855ac422d1d7292d8beba6d5cb681aa2c3b1830bcd8e787a",
         "records": 1
       }
@@ -27,7 +27,7 @@
       "url": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Hypergeometric.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "395cdd93246c89a40f3011fdf5830107a8cd5a272f475cfe50f400e27388657f",
         "records": 1
       }

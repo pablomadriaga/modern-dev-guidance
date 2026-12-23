@@ -1,7 +1,7 @@
 {
   "technology": "gradle",
-  "as_of": "2026-12-13",
-  "from": "2026-04-13",
+  "as_of": "2026-12-23",
+  "from": "2026-04-23",
   "available": 30,
   "total": 30,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://api.github.com/repos/gradle/gradle/security-advisories?per_page=100",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "8a7fbe595ee9aa84ed44624f34e0511fee0f5942e69f9a3b4e87889e6a5340ce",
         "records": 13
       }
@@ -18,8 +18,8 @@
       "url": "https://blog.gradle.org/introducing-isolated-projects",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "b102b25c149e3967ef3257795d20d88574dd9a207f7ae79acbbc90cb453cf539",
+        "observed_on": "2026-12-23",
+        "sha256": "7f65b8c2d846b32e79d5bc996ffa3aa998f026a2b802f3ef338da35fd5b37aa7",
         "records": 1
       }
     },
@@ -27,8 +27,8 @@
       "url": "https://developer.android.com/build/releases/about-agp?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "1320ecffb8a4e96968217ce087c19077a9f53b998c6fb984792df808784a3bb5",
+        "observed_on": "2026-12-23",
+        "sha256": "2106f12c1f345ffe052b07abdc78913ea472090b3f50ed122ed0dc48f42cbcc1",
         "records": 1
       }
     },
@@ -36,8 +36,8 @@
       "url": "https://developer.android.com/build/releases/agp-9-2-0-release-notes?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "3f8836a23169a1565230b2e17e11fffc2a2609dbce88a2a3ce00a96fa5c2d296",
+        "observed_on": "2026-12-23",
+        "sha256": "d8a1ef5122561e3e0d1ff9b23ac76e5223f8f65c8ba01904d8215837236a681c",
         "records": 1
       }
     },
@@ -45,8 +45,8 @@
       "url": "https://docs.gradle.org/6.7/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "f72b5fb96d97e662f6dd2cd8693aa1659684f3565d4f6ece242bab7c75f9de7e",
+        "observed_on": "2026-12-23",
+        "sha256": "5ea746032e24c8286815c01c25f75db7d4b8025b850a25d1bc3387a8f6f291ac",
         "records": 1
       }
     },
@@ -54,14 +54,14 @@
       "url": "https://docs.gradle.org/8.14.5/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "bf35b1a904104379c3bb817514105e3692c0da71f83f2a94780da6a0729097b9",
+        "observed_on": "2026-12-23",
+        "sha256": "e1d8498efebf4ec11a071cf3de05df65fb03b78bb7bda83625575dd3807a016d",
         "records": 1,
         "releases": [
           {
             "version": "8.14.5",
             "published_on": "2026-05-07",
-            "sha256": "bf35b1a904104379c3bb817514105e3692c0da71f83f2a94780da6a0729097b9",
+            "sha256": "e1d8498efebf4ec11a071cf3de05df65fb03b78bb7bda83625575dd3807a016d",
             "channel": "unspecified"
           }
         ]
@@ -71,14 +71,14 @@
       "url": "https://docs.gradle.org/8.14.6/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "c7e74a710e6017f905f2ddb2f282560b5181b0d25a13ee3cd5baf989d13d23df",
+        "observed_on": "2026-12-23",
+        "sha256": "f4a4014f0d93adcb9924f33aa5313b3b3c263e9749693e25fe5f10e9350f17a9",
         "records": 1,
         "releases": [
           {
             "version": "8.14.6",
             "published_on": "2026-10-08",
-            "sha256": "c7e74a710e6017f905f2ddb2f282560b5181b0d25a13ee3cd5baf989d13d23df",
+            "sha256": "f4a4014f0d93adcb9924f33aa5313b3b3c263e9749693e25fe5f10e9350f17a9",
             "channel": "unspecified"
           }
         ]
@@ -88,14 +88,14 @@
       "url": "https://docs.gradle.org/8.14.7/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "393916ab4d30d3f64e5e1b1852dac3bdc2a92f3f64c088d4b7b61c932dc4f713",
+        "observed_on": "2026-12-23",
+        "sha256": "adfdafd3d04422c9e83042f18c9507ce5d583d61fb856fdc62c3eb8c4478c80f",
         "records": 1,
         "releases": [
           {
             "version": "8.14.7",
             "published_on": "2026-11-11",
-            "sha256": "393916ab4d30d3f64e5e1b1852dac3bdc2a92f3f64c088d4b7b61c932dc4f713",
+            "sha256": "adfdafd3d04422c9e83042f18c9507ce5d583d61fb856fdc62c3eb8c4478c80f",
             "channel": "unspecified"
           }
         ]
@@ -105,14 +105,14 @@
       "url": "https://docs.gradle.org/8.14.8/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "f186fe815f8e7d610aff4ea9cc19f6f9a40aba663f0f769e4596a59cfbffac72",
+        "observed_on": "2026-12-23",
+        "sha256": "b397ef2e0ed0b800644f8c3fd7adc1cb36979596430b846ae119872ef61e930a",
         "records": 1,
         "releases": [
           {
             "version": "8.14.8",
             "published_on": "2026-11-19",
-            "sha256": "f186fe815f8e7d610aff4ea9cc19f6f9a40aba663f0f769e4596a59cfbffac72",
+            "sha256": "b397ef2e0ed0b800644f8c3fd7adc1cb36979596430b846ae119872ef61e930a",
             "channel": "unspecified"
           }
         ]
@@ -122,8 +122,8 @@
       "url": "https://docs.gradle.org/8.14.9/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "6dd083c948891ebee2c8ebe1ab489fdf5192d0be5baad140c60142facd395dfd",
+        "observed_on": "2026-12-23",
+        "sha256": "a873f909b7cc015e99bfe2b718e8ac69a1066cc583d0d1569dd9fd6f0c7f1673",
         "records": 1
       }
     },
@@ -131,8 +131,8 @@
       "url": "https://docs.gradle.org/9.5.0/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "08ddd9c7b90138d6aba66115ecf5abfd0e901898da458e0a415d754baecb54ec",
+        "observed_on": "2026-12-23",
+        "sha256": "9838b47d5f68781b17aafa56ecc6cac32d9b45bc336cac188c5acbbcc5e6c12e",
         "records": 1
       }
     },
@@ -140,14 +140,14 @@
       "url": "https://docs.gradle.org/9.5.1/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "2a368671ad78344ad4ecce7614048d1914a0da847c6c79ad91a6e0c8d42afa63",
+        "observed_on": "2026-12-23",
+        "sha256": "207bbad80630e0ab016d08d6e69f825261eaf8137a3117fcc4af2172e9981ff2",
         "records": 1,
         "releases": [
           {
             "version": "9.5.1",
             "published_on": "2026-05-12",
-            "sha256": "2a368671ad78344ad4ecce7614048d1914a0da847c6c79ad91a6e0c8d42afa63",
+            "sha256": "207bbad80630e0ab016d08d6e69f825261eaf8137a3117fcc4af2172e9981ff2",
             "channel": "unspecified"
           }
         ]
@@ -157,14 +157,14 @@
       "url": "https://docs.gradle.org/9.6.0/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "be9a12d4afd0c49929a90de3d62dc869b515230e64b4f06d5af644fd0443da53",
+        "observed_on": "2026-12-23",
+        "sha256": "a4d5c0004010e7d2ceefe36f415453317dd9337d61ebe5e79c78ccea71cb9fdb",
         "records": 1,
         "releases": [
           {
             "version": "9.6.0",
             "published_on": "2026-06-18",
-            "sha256": "be9a12d4afd0c49929a90de3d62dc869b515230e64b4f06d5af644fd0443da53",
+            "sha256": "a4d5c0004010e7d2ceefe36f415453317dd9337d61ebe5e79c78ccea71cb9fdb",
             "channel": "unspecified"
           }
         ]
@@ -174,14 +174,14 @@
       "url": "https://docs.gradle.org/9.6.1/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "fae1c36e688c01ab7a1f814e3002d9e84f2707a9da310a332ae4b1f5e293f365",
+        "observed_on": "2026-12-23",
+        "sha256": "28d4060e52aa4936aa5948665b4fa0d5b90f6a9ab50646c406e3983e14357729",
         "records": 1,
         "releases": [
           {
             "version": "9.6.1",
             "published_on": "2026-06-26",
-            "sha256": "fae1c36e688c01ab7a1f814e3002d9e84f2707a9da310a332ae4b1f5e293f365",
+            "sha256": "28d4060e52aa4936aa5948665b4fa0d5b90f6a9ab50646c406e3983e14357729",
             "channel": "unspecified"
           }
         ]
@@ -191,8 +191,8 @@
       "url": "https://docs.gradle.org/9.7.0/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "f1e4a04f74f341db4b8905d177c5a74f7b03f3d83d144664f216360355d256cc",
+        "observed_on": "2026-12-23",
+        "sha256": "d2a7a7f45e272ef19e47bcad04bcb99eba1b378f22e72bad439323d33d3f8738",
         "records": 1
       }
     },
@@ -200,14 +200,14 @@
       "url": "https://docs.gradle.org/9.7.1/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "a48447e0d266a858614b533363780dac29ad339ac63e361cc056d0d3af3fdd87",
+        "observed_on": "2026-12-23",
+        "sha256": "61bcc8d714a05dbac2ee52607d2351e4e8227e59212fce3107bfee8215d79755",
         "records": 1,
         "releases": [
           {
             "version": "9.7.1",
             "published_on": "2026-08-19",
-            "sha256": "a48447e0d266a858614b533363780dac29ad339ac63e361cc056d0d3af3fdd87",
+            "sha256": "61bcc8d714a05dbac2ee52607d2351e4e8227e59212fce3107bfee8215d79755",
             "channel": "unspecified"
           }
         ]
@@ -217,14 +217,14 @@
       "url": "https://docs.gradle.org/9.8.0/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "594094ecaf4808511a84ddfd99ba9c71a676d253e34b0ed75e5ccc4eb999a6d8",
+        "observed_on": "2026-12-23",
+        "sha256": "db946c477d6048d56aac30c04c2533e5799194e9eae1191983d1e474656e4cc3",
         "records": 1,
         "releases": [
           {
             "version": "9.8.0",
             "published_on": "2026-09-24",
-            "sha256": "594094ecaf4808511a84ddfd99ba9c71a676d253e34b0ed75e5ccc4eb999a6d8",
+            "sha256": "db946c477d6048d56aac30c04c2533e5799194e9eae1191983d1e474656e4cc3",
             "channel": "unspecified"
           }
         ]
@@ -234,14 +234,14 @@
       "url": "https://docs.gradle.org/9.8.1/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "595140e4135c44804bb9e886f0ead9643a0d48255835fe0741b1f3a648c830e3",
+        "observed_on": "2026-12-23",
+        "sha256": "f9de1310ee519900a5e48107c766e34f7e7b8b2f4e07fa5687979d41d360c80f",
         "records": 1,
         "releases": [
           {
             "version": "9.8.1",
             "published_on": "2026-10-07",
-            "sha256": "595140e4135c44804bb9e886f0ead9643a0d48255835fe0741b1f3a648c830e3",
+            "sha256": "f9de1310ee519900a5e48107c766e34f7e7b8b2f4e07fa5687979d41d360c80f",
             "channel": "unspecified"
           }
         ]
@@ -251,14 +251,14 @@
       "url": "https://docs.gradle.org/9.8.2/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "9f539c1b1cc68d315c62d52bd9671e93c2d1508a92447eb05c203bed975777e2",
+        "observed_on": "2026-12-23",
+        "sha256": "b94af776c2e58a47c82a304c27e0943cc24cd6f92c2f5802366bf2562a31bb95",
         "records": 1,
         "releases": [
           {
             "version": "9.8.2",
             "published_on": "2026-10-19",
-            "sha256": "9f539c1b1cc68d315c62d52bd9671e93c2d1508a92447eb05c203bed975777e2",
+            "sha256": "b94af776c2e58a47c82a304c27e0943cc24cd6f92c2f5802366bf2562a31bb95",
             "channel": "unspecified"
           }
         ]
@@ -268,14 +268,14 @@
       "url": "https://docs.gradle.org/9.9.0/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "0e2c6d9fbb3597fd402422eb7dd2aa4d299c52436873de7048e93b9658435bb0",
+        "observed_on": "2026-12-23",
+        "sha256": "764a171fbe471bf7a3a32fa073bdaa53b44fdfebfd1f453c4e61b2c0f8a0f8cd",
         "records": 1,
         "releases": [
           {
             "version": "9.9.0",
             "published_on": "2026-11-06",
-            "sha256": "0e2c6d9fbb3597fd402422eb7dd2aa4d299c52436873de7048e93b9658435bb0",
+            "sha256": "764a171fbe471bf7a3a32fa073bdaa53b44fdfebfd1f453c4e61b2c0f8a0f8cd",
             "channel": "unspecified"
           }
         ]
@@ -285,14 +285,14 @@
       "url": "https://docs.gradle.org/9.9.1/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "2b3b8098a490e3565c6777b4aa8ddcb882792978a7a3fa5404b68d593efb50c5",
+        "observed_on": "2026-12-23",
+        "sha256": "a924d280ec2c1660d023768386ab672b54a0fee6469d06e73d96e54959aa95b2",
         "records": 1,
         "releases": [
           {
             "version": "9.9.1",
             "published_on": "2026-11-10",
-            "sha256": "2b3b8098a490e3565c6777b4aa8ddcb882792978a7a3fa5404b68d593efb50c5",
+            "sha256": "a924d280ec2c1660d023768386ab672b54a0fee6469d06e73d96e54959aa95b2",
             "channel": "unspecified"
           }
         ]
@@ -302,14 +302,14 @@
       "url": "https://docs.gradle.org/9.9.2/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "98c9da9e2e1ef5f5b04093fb16446033969e298d68df120d497522bc833dd78f",
+        "observed_on": "2026-12-23",
+        "sha256": "a96fd16eed928d3ada9b884f67cbf6b4d6418ea244526664671e10fe33471a5f",
         "records": 1,
         "releases": [
           {
             "version": "9.9.2",
             "published_on": "2026-11-19",
-            "sha256": "98c9da9e2e1ef5f5b04093fb16446033969e298d68df120d497522bc833dd78f",
+            "sha256": "a96fd16eed928d3ada9b884f67cbf6b4d6418ea244526664671e10fe33471a5f",
             "channel": "unspecified"
           }
         ]
@@ -319,14 +319,14 @@
       "url": "https://docs.gradle.org/9.9.3/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "1f3fd77bb94e29880dd9101b846237fbc8ae0375d5f674b3ab399a472a273e7e",
+        "observed_on": "2026-12-23",
+        "sha256": "4b3ffb08d84c1801b0ead447627a0b5db9515e3504ae20f9e4d5e68d308d65b6",
         "records": 1,
         "releases": [
           {
             "version": "9.9.3",
             "published_on": "2026-11-27",
-            "sha256": "1f3fd77bb94e29880dd9101b846237fbc8ae0375d5f674b3ab399a472a273e7e",
+            "sha256": "4b3ffb08d84c1801b0ead447627a0b5db9515e3504ae20f9e4d5e68d308d65b6",
             "channel": "unspecified"
           }
         ]
@@ -336,8 +336,8 @@
       "url": "https://docs.gradle.org/9.9.4/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "c3df37e1c3010c16e2b6c4ffd61cda62ff67228d51b9f995f429d30e114fe57d",
+        "observed_on": "2026-12-23",
+        "sha256": "f937adbf975b10aa9b74dc564ac374e3b59beb80972542c2e08ccdbbdd55e6aa",
         "records": 1
       }
     },
@@ -345,8 +345,8 @@
       "url": "https://docs.gradle.org/current/userguide/compatibility.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "d3a6d8f267161e163ddc02c7ed406442e44c3d43758649bf2d633bc88d91f7ec",
+        "observed_on": "2026-12-23",
+        "sha256": "891c0da421de6813a8136a53b01c2d28a93c2388f1f564a2585eb4ab05a690c7",
         "records": 1
       }
     },
@@ -354,8 +354,8 @@
       "url": "https://docs.gradle.org/current/userguide/gradle_wrapper.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "d73abb5cb58906bbd87d8ebdab1de2fb0fe9f33e376b066e239cfdbb8a944615",
+        "observed_on": "2026-12-23",
+        "sha256": "6b8f37baf7b32f4b49761b2f2251feeb505254718f9abb27346cb014cb369b55",
         "records": 1
       }
     },
@@ -363,8 +363,8 @@
       "url": "https://docs.gradle.org/current/userguide/toolchains.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "32a6f9c69714e42ca87eb8b4f444d8cd822ec357556d0b8c4b6d2e83949e6454",
+        "observed_on": "2026-12-23",
+        "sha256": "fa1b364755d8d82fecf5663a3896c268e8d02f3360a631f373163c1d6de284a0",
         "records": 1
       }
     },
@@ -372,7 +372,7 @@
       "url": "https://gradle.org/releases/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "47aa9ba925541cedfd8a297e5ce5ed8e7bb470d0a5609eb5d7dc1621257bfb68",
         "records": 1
       }
@@ -381,8 +381,8 @@
       "url": "https://kotlinlang.org/docs/gradle-configure-project.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "8ef18ac095408365fb001dabaa5ccad34c4aa78f62f4fbf14b42028f3cec66da",
+        "observed_on": "2026-12-23",
+        "sha256": "04493ae916d35ce5d5ab5181e40024067a37dd9ffbfab2fd0be4b041bb61fe0a",
         "records": 1
       }
     },
@@ -390,122 +390,122 @@
       "url": "https://services.gradle.org/versions/all",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+        "observed_on": "2026-12-23",
+        "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
         "records": 19,
         "releases": [
           {
             "version": "8.14.9",
             "published_on": "2026-12-10",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "9.9.4",
             "published_on": "2026-12-10",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "9.9.3",
             "published_on": "2026-11-27",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "8.14.8",
             "published_on": "2026-11-19",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "9.9.2",
             "published_on": "2026-11-19",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "8.14.7",
             "published_on": "2026-11-11",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "9.9.1",
             "published_on": "2026-11-10",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "9.9.0",
             "published_on": "2026-11-06",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "9.8.2",
             "published_on": "2026-10-19",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "8.14.6",
             "published_on": "2026-10-08",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "9.8.1",
             "published_on": "2026-10-07",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "9.8.0",
             "published_on": "2026-09-24",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "9.7.1",
             "published_on": "2026-08-19",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "9.7.0",
             "published_on": "2026-08-06",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "9.6.1",
             "published_on": "2026-06-26",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "9.6.0",
             "published_on": "2026-06-18",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "9.5.1",
             "published_on": "2026-05-12",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "8.14.5",
             "published_on": "2026-05-07",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           },
           {
             "version": "9.5.0",
             "published_on": "2026-04-28",
-            "sha256": "205d65b03d8c426b229ea43b1b4a4825a1dabff20bbb3d506906a65bc3d75631",
+            "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
             "channel": "unspecified"
           }
         ]

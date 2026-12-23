@@ -1,7 +1,7 @@
 {
   "technology": "ci",
-  "as_of": "2026-12-13",
-  "from": "2026-04-13",
+  "as_of": "2026-12-23",
+  "from": "2026-04-23",
   "available": 8,
   "total": 8,
   "sources": [
@@ -9,17 +9,17 @@
       "url": "https://api.github.com/repos/actions/runner-images/releases?per_page=30",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "7aa9870f1ce681d5f3a34915db1969ea64f92df22b8b7b4cdd04b1f72bc1d16a",
-        "records": 404
+        "observed_on": "2026-12-23",
+        "sha256": "5f05833d56a52b751acc470329ca6f34f36d35d28ab42a2d4046e9c884b00046",
+        "records": 401
       }
     },
     {
       "url": "https://api.github.com/zen",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "a6567804b19d46bcaa88c9d21dd20b939813f015eed613f6a35fe44ed223da82",
+        "observed_on": "2026-12-23",
+        "sha256": "350b3f01817326b570872936c7b18f3d420b960f217c0896a115658737d94874",
         "records": 0
       }
     },
@@ -27,17 +27,17 @@
       "url": "https://blog.github.com/changelog/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "79bf6c03c652ddb227f255a4b55117559ac8dd1ceb4df0ba3858d74fa1e09ab5",
-        "records": 47
+        "observed_on": "2026-12-23",
+        "sha256": "3c344a00726598606e3d87d7a32eef69431d02c7dbb1eb30a1797cf971e23d19",
+        "records": 48
       }
     },
     {
       "url": "https://blog.github.com/changelog/2026-07-30-reference-same-repository-actions-with-self-repository-syntax/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "c3accce837d6f23f5f063b8e08f03877ac30b519a0c0db57860109b780e9f433",
+        "observed_on": "2026-12-23",
+        "sha256": "37fbc640a412e491391abfa1452f40b7b2da3b24ff13c70663c947d2b80f53a7",
         "records": 1
       }
     },
@@ -45,8 +45,8 @@
       "url": "https://blog.github.com/changelog/2026-09-24-expired-github-actions-artifacts-no-longer-shown-in-ui-and-api/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "b71f038274f3547c3e789eb41f3a7a7ecb089acefaa663e133601f8e24778209",
+        "observed_on": "2026-12-23",
+        "sha256": "f092f305977b3e01dbbc886abcf46db8ca46039755be91c9b024f8dfe732c5b2",
         "records": 1
       }
     },
@@ -54,8 +54,8 @@
       "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "09d867b1106825b76a5d62b9ab1e847d7dc8e6a3b593812f7082f684ecc32790",
+        "observed_on": "2026-12-23",
+        "sha256": "d88d524278d4d1c858fb658ed57144732141403cf6c308f2cafdf612c4e3aee1",
         "records": 1
       }
     },
@@ -63,8 +63,8 @@
       "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/blob/main/CHANGELOG.md",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "f6915d7a34a5d54a13cdc47e5b45b0deadb508c3f05a2c168923463eec410bdb",
+        "observed_on": "2026-12-23",
+        "sha256": "15156012741f1948fab25e895e387bb6a46534284183531da124a8675974ebe2",
         "records": 1
       }
     },
@@ -72,9 +72,9 @@
       "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/releases.atom",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "6a4bbe342ad47698c5ba741a35a91bf3599fbe8487a391addb8c4fd920b97986",
-        "records": 42
+        "observed_on": "2026-12-23",
+        "sha256": "59ee3204f1b06d98f5b70c9e51379e5e10d2c297a9a0d639c7b9d2c5823b10f9",
+        "records": 43
       }
     }
   ]

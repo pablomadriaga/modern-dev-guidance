@@ -1,7 +1,7 @@
 {
   "technology": "powershell",
-  "as_of": "2026-12-13",
-  "from": "2026-04-13",
+  "as_of": "2026-12-23",
+  "from": "2026-04-23",
   "available": 12,
   "total": 12,
   "sources": [
@@ -9,219 +9,201 @@
       "url": "https://api.github.com/repos/PowerShell/PowerShell/releases?per_page=30",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
-        "records": 35,
+        "observed_on": "2026-12-23",
+        "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
+        "records": 32,
         "releases": [
           {
             "version": "7.6.11",
             "published_on": "2026-12-08",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.7.1",
             "published_on": "2026-12-08",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.6.10",
             "published_on": "2026-11-10",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.7.0",
             "published_on": "2026-11-10",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.7.0-rc.1",
             "published_on": "2026-10-29",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "preview"
           },
           {
             "version": "7.4.22",
             "published_on": "2026-10-25",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.5.13",
             "published_on": "2026-10-25",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.6.9",
             "published_on": "2026-10-25",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.6.8",
             "published_on": "2026-10-22",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.4.21",
             "published_on": "2026-10-13",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.5.12",
             "published_on": "2026-10-13",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.6.7",
             "published_on": "2026-10-13",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.7.0-preview.5",
             "published_on": "2026-09-23",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "preview"
           },
           {
             "version": "7.4.20",
             "published_on": "2026-09-08",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.5.11",
             "published_on": "2026-09-08",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.6.6",
             "published_on": "2026-09-08",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.7.0-preview.4",
             "published_on": "2026-09-01",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "preview"
           },
           {
             "version": "7.4.19",
             "published_on": "2026-08-14",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.5.10",
             "published_on": "2026-08-14",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.6.5",
             "published_on": "2026-08-14",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.4.18",
             "published_on": "2026-07-20",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.5.9",
             "published_on": "2026-07-20",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.6.4",
             "published_on": "2026-07-20",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.7.0-preview.3",
             "published_on": "2026-07-20",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "preview"
           },
           {
             "version": "7.4.17",
             "published_on": "2026-06-16",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.5.8",
             "published_on": "2026-06-16",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.6.3",
             "published_on": "2026-06-16",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.7.0-preview.2",
             "published_on": "2026-05-27",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "preview"
           },
           {
             "version": "7.4.16",
             "published_on": "2026-05-21",
-            "sha256": "8b7369cb4398235523f72182a49004bee9969a40b4029a46c014825d5e468d94",
+            "sha256": "a9ee7768e7248c4436c2baa143de851c6803eb48abed6f72a24e21f8c531ab22",
             "channel": "stable"
           },
           {
             "version": "7.5.7",
             "published_on": "2026-05-21",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.6.2",
             "published_on": "2026-05-21",
-            "sha256": "facdb09e9428ae5b3c1079ac98fb77b50030b540c59a470692eb9fe0deca25e6",
+            "sha256": "837ff4a3a6cc69ee028c954f4bb8e15a949428f3433c948d108c15384c917ecb",
             "channel": "stable"
           },
           {
             "version": "7.7.0-preview.1",
             "published_on": "2026-04-28",
-            "sha256": "8b7369cb4398235523f72182a49004bee9969a40b4029a46c014825d5e468d94",
+            "sha256": "a9ee7768e7248c4436c2baa143de851c6803eb48abed6f72a24e21f8c531ab22",
             "channel": "preview"
-          },
-          {
-            "version": "7.4.15",
-            "published_on": "2026-04-21",
-            "sha256": "8b7369cb4398235523f72182a49004bee9969a40b4029a46c014825d5e468d94",
-            "channel": "stable"
-          },
-          {
-            "version": "7.5.6",
-            "published_on": "2026-04-21",
-            "sha256": "8b7369cb4398235523f72182a49004bee9969a40b4029a46c014825d5e468d94",
-            "channel": "stable"
-          },
-          {
-            "version": "7.6.1",
-            "published_on": "2026-04-21",
-            "sha256": "8b7369cb4398235523f72182a49004bee9969a40b4029a46c014825d5e468d94",
-            "channel": "stable"
           }
         ]
       }
@@ -230,8 +212,8 @@
       "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Nov",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "f2af3406650fb0fa82e2786a9437b862eff9d52dad9d49147c1a08274e9a59cd",
+        "observed_on": "2026-12-23",
+        "sha256": "2535e614648d9e2a871341efc53ae4af613fb4d62eaf04f4380ec31c4b874ada",
         "records": 1
       }
     },
@@ -239,8 +221,8 @@
       "url": "https://devblogs.microsoft.com/powershell/announcing-powershell-7-7/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "233738b08eca55c08cd28ef82f1cddd4abad6d2e30cb141f120e81af1aa9aabc",
+        "observed_on": "2026-12-23",
+        "sha256": "71597b9e14a14a312a8ef062ec65b0e4763d1fc451619e9a1f8f3b4015813dc5",
         "records": 1
       }
     },
@@ -248,8 +230,8 @@
       "url": "https://github.com/PowerShell/PowerShell/pull/28096",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "358e91edb2c8788886a57a1d1b60d69cf4cb114ff8d0db278ea1cc11c2c33202",
+        "observed_on": "2026-12-23",
+        "sha256": "3bc82f3ad3b5be35c9fffaa6fcb3c5a779a8aec3fc2980d7f88f62cf778036d3",
         "records": 1
       }
     },
@@ -257,8 +239,8 @@
       "url": "https://github.com/PowerShell/PowerShell/releases/tag/v7.6.10",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "7469d6b2ae98ad2deb0a0eda3028f3668a9b19e9d52d62d0966065c51268dec2",
+        "observed_on": "2026-12-23",
+        "sha256": "1d8ca83e321d3168689edb210d565261974ffa349a5bbe2e4c5a1b2976af9e41",
         "records": 1
       }
     },
@@ -266,8 +248,8 @@
       "url": "https://github.com/PowerShell/PowerShell/releases/tag/v7.6.7",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "485b5b855ebdeef89fe15f3ba774ef96a5691e496d7fac4b56de7b249e19fcf0",
+        "observed_on": "2026-12-23",
+        "sha256": "33e776ea4c83b202e41e7dddfa878cd1b7a8a6670cbeca7c316713a645ad5ee0",
         "records": 1
       }
     },
@@ -275,8 +257,8 @@
       "url": "https://github.com/PowerShell/PowerShell/releases/tag/v7.7.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "8158354f4b190b2a97ff4f4aa36bff74aeda0b9598d3d13f9b0609cd32d46589",
+        "observed_on": "2026-12-23",
+        "sha256": "0087de9a25887dbf6cd51c4b92d4347aa8d1690c90128d3c385a1340bfee1b60",
         "records": 1
       }
     },
@@ -284,8 +266,8 @@
       "url": "https://github.com/PowerShell/PowerShell/releases/tag/v7.7.0-preview.5",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "96dd8ac1c53395d53db5a4c800261e1d12cb37e65b717abcd13fd3332033c30e",
+        "observed_on": "2026-12-23",
+        "sha256": "20e57d9e9e8bcb014a8389caf62a9e99cbd84b2ddb600af424eec36b0d1f115c",
         "records": 1
       }
     },
@@ -293,8 +275,8 @@
       "url": "https://learn.microsoft.com/en-us/lifecycle/products/powershell",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "eac0ca50923455f359f4f4bbbe6288154b2897a771baa496a3ed2677140ad77f",
+        "observed_on": "2026-12-23",
+        "sha256": "4c218c0482cbdf0b01b920f4cfd81c147dd86837179f307d2d8cd444b2ddee8b",
         "records": 1
       }
     },
@@ -302,8 +284,8 @@
       "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/convertfrom-json?view=powershell-7.5",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "37a5e8d0aede2166f0be706a3ca101f7d79a8f2b8c81916b43975bfdd8c7bbf3",
+        "observed_on": "2026-12-23",
+        "sha256": "ff1c69c55c4e1f19fa20449939bf3269fc0b18c671b7d505940308c4b825d212",
         "records": 1
       }
     },
@@ -311,8 +293,8 @@
       "url": "https://learn.microsoft.com/powershell/scripting/install/powershell-support-lifecycle?view=powershell-7.6",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "ed25da4ef8c606e6559e73dadbee04d885699308a524e6d648b24856f24dbe00",
+        "observed_on": "2026-12-23",
+        "sha256": "fb3816e5e7da2fc88b30743f2d6dd076eacdda930b21195ce692cd445975eebb",
         "records": 1
       }
     },
@@ -320,8 +302,8 @@
       "url": "https://msrc.microsoft.com/update-guide",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "12f89c91083353974cb96da69d9ae547d053c9c0dc1617120c94e38c7b0f33ce",
+        "observed_on": "2026-12-23",
+        "sha256": "31607e3f90a9b48dfe0ea08360e0b4cf58247fbce6a147f2e17bb6c884d376ae",
         "records": 1
       }
     }

@@ -1,7 +1,7 @@
 {
   "technology": "android-platform",
-  "as_of": "2026-12-13",
-  "from": "2026-04-13",
+  "as_of": "2026-12-23",
+  "from": "2026-04-23",
   "available": 11,
   "total": 11,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://developer.android.com/about/versions/16/behavior-changes-16?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "a440a6f1a1c09a42c3cdd2281e24b37d637a9a6b1285487c17570583dcf1e772",
+        "observed_on": "2026-12-23",
+        "sha256": "30514698faf1a170e804441578019832b4d3e094bbe9a7810c9e56a690534b57",
         "records": 1
       }
     },
@@ -18,8 +18,8 @@
       "url": "https://developer.android.com/about/versions/17/behavior-changes-17?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "f295475d533c612e277d2948b6fb748fab56fb1882ca638a573f71e559c56a71",
+        "observed_on": "2026-12-23",
+        "sha256": "a04a742af8f6110be224bcd761e3142b9c2e4d11e3230bf826bb22fbe16a845e",
         "records": 33
       }
     },
@@ -27,8 +27,8 @@
       "url": "https://developer.android.com/about/versions/17/changes/ff-restrictions-ignored?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "8f600de9b2ed7ff6804416f1ae0d445835e0c7713b33c812869629e681df9709",
+        "observed_on": "2026-12-23",
+        "sha256": "f5c5aa575b9d34e9037576e6b5910bd0bbefcfc32f9aa731dd0c860a96b94297",
         "records": 1
       }
     },
@@ -36,8 +36,8 @@
       "url": "https://developer.android.com/about/versions/17/features/contact-picker?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "570230d0fd49fd3981873cd4db7d47a13c74948276540aa3a21a7d72f0955967",
+        "observed_on": "2026-12-23",
+        "sha256": "4563d4633e65fc1152d44cccdc301c4e27f31a9efbbf808700a6a578d1678c25",
         "records": 1
       }
     },
@@ -45,8 +45,8 @@
       "url": "https://developer.android.com/about/versions/17/release-notes?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "884cc3071f72beb4607af8b8e2c916dcb02da725769a968bd2b7ae6dd2f809d4",
+        "observed_on": "2026-12-23",
+        "sha256": "af6a09a17a648465ef6f43bc7098fdef1a9930f837586bc42363d409af65397f",
         "records": 36
       }
     },
@@ -54,8 +54,8 @@
       "url": "https://developer.android.com/blog/posts/android-17-is-here?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "6e8e639a84efd0fc51c93eeb0e8a64fd9da2c29948d3b1bd638247ed694ed6c0",
+        "observed_on": "2026-12-23",
+        "sha256": "f633669af32eb2e86751c7a7f0d8185bd0e5528c2b226d377f2002d53cee5621",
         "records": 1
       }
     },
@@ -63,8 +63,8 @@
       "url": "https://developer.android.com/build/releases/about-agp?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "1320ecffb8a4e96968217ce087c19077a9f53b998c6fb984792df808784a3bb5",
+        "observed_on": "2026-12-23",
+        "sha256": "2106f12c1f345ffe052b07abdc78913ea472090b3f50ed122ed0dc48f42cbcc1",
         "records": 1
       }
     },
@@ -72,8 +72,8 @@
       "url": "https://developer.android.com/build/releases/agp-9-2-0-release-notes?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "3f8836a23169a1565230b2e17e11fffc2a2609dbce88a2a3ce00a96fa5c2d296",
+        "observed_on": "2026-12-23",
+        "sha256": "d8a1ef5122561e3e0d1ff9b23ac76e5223f8f65c8ba01904d8215837236a681c",
         "records": 1
       }
     },
@@ -81,8 +81,8 @@
       "url": "https://developer.android.com/guide/components/intents-common?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "9919037242ffaf9f5ae1544f66bef5601d386f292fde1dca9b1ab39b12e2ec0a",
+        "observed_on": "2026-12-23",
+        "sha256": "7a822a9dfcbd8d94490c292c75cca5a1bf922eb644f35a4f6b9dbe5c03e1eb87",
         "records": 1
       }
     },
@@ -90,8 +90,8 @@
       "url": "https://developer.android.com/reference/android/provider/ContactsPickerSessionContract?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "93d2858a2ffe65c1b56d920c50e6abbd3b17bc625a144d9ad7d96d06596c3145",
+        "observed_on": "2026-12-23",
+        "sha256": "fba746479644884b669a4ba819e56a3ba628f50d83673bdbacf223003a314c79",
         "records": 1
       }
     },
@@ -99,8 +99,8 @@
       "url": "https://source.android.com/docs/security/bulletin/asb-overview",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "f17198056c5b62743e482b6ce6efd46bd10f9f83dbd14e9db7b841517c7772ea",
+        "observed_on": "2026-12-23",
+        "sha256": "636914b32309117bb3f0feee0a1f1ecb151fec6bf126b2f260ee179dc3b92fe1",
         "records": 1
       }
     }

@@ -1,7 +1,7 @@
 {
   "technology": "javascript",
-  "as_of": "2026-12-13",
-  "from": "2026-04-13",
+  "as_of": "2026-12-23",
+  "from": "2026-04-23",
   "available": 5,
   "total": 5,
   "sources": [
@@ -9,74 +9,80 @@
       "url": "https://api.github.com/repos/mdn/browser-compat-data/releases?per_page=30",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
-        "records": 11,
+        "observed_on": "2026-12-23",
+        "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
+        "records": 12,
         "releases": [
+          {
+            "version": "8.1.14",
+            "published_on": "2026-12-17",
+            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
+            "channel": "stable"
+          },
           {
             "version": "8.1.12",
             "published_on": "2026-12-03",
-            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
+            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
             "channel": "stable"
           },
           {
             "version": "8.1.11",
             "published_on": "2026-11-26",
-            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
+            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
             "channel": "stable"
           },
           {
             "version": "8.1.5",
             "published_on": "2026-10-08",
-            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
+            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
             "channel": "stable"
           },
           {
             "version": "8.1.2",
             "published_on": "2026-09-17",
-            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
+            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
             "channel": "stable"
           },
           {
             "version": "8.1.1",
             "published_on": "2026-09-10",
-            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
+            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
             "channel": "stable"
           },
           {
             "version": "8.0.13",
             "published_on": "2026-08-27",
-            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
+            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
             "channel": "stable"
           },
           {
             "version": "8.0.12",
             "published_on": "2026-08-20",
-            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
+            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
             "channel": "stable"
           },
           {
             "version": "8.0.7",
             "published_on": "2026-07-17",
-            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
+            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
             "channel": "stable"
           },
           {
             "version": "8.0.6",
             "published_on": "2026-07-10",
-            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
+            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
             "channel": "stable"
           },
           {
             "version": "8.0.2",
             "published_on": "2026-06-05",
-            "sha256": "a86940b7870fc42675494b4505f025b83c4cfa2cfd9e23ac90c94a74cd28c437",
+            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
             "channel": "stable"
           },
           {
             "version": "7.3.15",
             "published_on": "2026-05-08",
-            "sha256": "b15ec5cd674e3559e0c5582ffb2a50c0c4e7e2e2dd1f3d43e7c70d5c5a32abb8",
+            "sha256": "760361ff46946fab810234ccd0d159a134b6bce67f795f6f00a92124ad7214e7",
             "channel": "stable"
           }
         ]
@@ -86,8 +92,8 @@
       "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import/defer",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "ccd90762dc0330b650e4161e1937c5547ff2d556415e7ef3d182af3c93bf9d73",
+        "observed_on": "2026-12-23",
+        "sha256": "3e99ba7a2ee30adb8d65ba30a771337e99e20b0cfc58f93e057ba142564172e9",
         "records": 1
       }
     },
@@ -95,8 +101,8 @@
       "url": "https://ecma-international.org/publications-and-standards/standards/ecma-262/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "b7d57a2f4b3ce8d35da87633bb4f5291d7fe036c06fb5c88f786541836cc0693",
+        "observed_on": "2026-12-23",
+        "sha256": "25030caf47241babc13760bf8a2b754df89737e059cbda5aaf3dd54881f91946",
         "records": 1
       }
     },
@@ -104,8 +110,8 @@
       "url": "https://github.com/mdn/browser-compat-data/releases/tag/v8.1.1",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "102b88c49c622d8d885cc446c94d9474c1b7115c8010381f17e04fd9b6e89d31",
+        "observed_on": "2026-12-23",
+        "sha256": "6301625e78cf140923f263a4383dfc199fdace1903c3da196496040fb75167a0",
         "records": 1
       }
     },
@@ -113,8 +119,8 @@
       "url": "https://github.com/mdn/browser-compat-data/releases/tag/v8.1.11",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "91c6f8579e4e3bb55daf6f5c3c1ea65105f422113115f67420b0253366c9acb2",
+        "observed_on": "2026-12-23",
+        "sha256": "c6f86e0332b3ed2f45e9ebb615f690ea2623d0ae6fac849ed2fbee276a0ddfd9",
         "records": 1
       }
     }

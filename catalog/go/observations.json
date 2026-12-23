@@ -1,7 +1,7 @@
 {
   "technology": "go",
-  "as_of": "2026-12-13",
-  "from": "2026-04-13",
+  "as_of": "2026-12-23",
+  "from": "2026-04-23",
   "available": 26,
   "total": 26,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://cveawg.mitre.org/api/cve/CVE-2025-68119",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "790e91aebb4c09587568a20309d3d96343a69ddb2de7ab3df60dd9d7a3adbb7c",
         "records": 1
       }
@@ -18,7 +18,7 @@
       "url": "https://cveawg.mitre.org/api/cve/CVE-2026-27139",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "6c4f6129ff46cf471f726e00b4f527df15c7e1f370f1596941cb77e121c12cc0",
         "records": 1
       }
@@ -27,7 +27,7 @@
       "url": "https://go-review.googlesource.com/changes/736710/detail?o=CURRENT_REVISION",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "ad5a8db5c7b52cd8bcbadbaa3da0676c752a4a84fc5777d4a313bd847cba3182",
         "records": 1
       }
@@ -36,8 +36,8 @@
       "url": "https://go.dev/blog/go1.23",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "02c73ddda4db791865834c2eacb9dfca5c2a5133cb8b895155423df0202f82a7",
+        "observed_on": "2026-12-23",
+        "sha256": "8ccb231feb3519d7d305b5b66b7c8c9415cd00ecda919ff04fb534a56f8a5d95",
         "records": 1
       }
     },
@@ -45,7 +45,7 @@
       "url": "https://go.dev/dl/?mode=json",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "0f0446ed18ef65dcd404c0ffcbfcec0d9bdd24b9dd32d18b1a75265afdd8dfe5",
         "records": 1
       }
@@ -54,7 +54,7 @@
       "url": "https://go.dev/doc/devel/release",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "dbe6b1a96f73e794f8fb8ee44f34656cc276bb6df56ad7b4fdc867dc38ec8ef9",
         "records": 21,
         "releases": [
@@ -191,7 +191,7 @@
       "url": "https://go.dev/doc/go1.19",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "25237faa47e4e4975e595aba28e1d76d2cd31cffffd104eaab4d04fab5275bbe",
         "records": 1
       }
@@ -200,7 +200,7 @@
       "url": "https://go.dev/doc/go1.25",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "c9d872d374a3d52bbd5e1fad7d99b9eb44a7dac45d7032314d8cacd0702d38fd",
         "records": 1
       }
@@ -209,7 +209,7 @@
       "url": "https://go.dev/doc/go1.27",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "a4c56ba584ac26614537ac40bf07aa638314decdacf32ea96acb60dbfe57393e",
         "records": 1
       }
@@ -218,7 +218,7 @@
       "url": "https://go.dev/doc/security/vuln/database",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "dda67f78a8f6fa869342b55a56f17256fbab72e207c96f314e8faaa9ef1d4707",
         "records": 1
       }
@@ -227,7 +227,7 @@
       "url": "https://go.googlesource.com/go/+log/refs/tags/go1.24.11..refs/tags/go1.24.12?format=JSON&n=100",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "994a2db4bdbb246427f29ed6ae950e6850cf9c4b9c71568e9076c032eb66b032",
         "records": 1
       }
@@ -236,7 +236,7 @@
       "url": "https://go.googlesource.com/go/+log/refs/tags/go1.24.12..refs/tags/go1.24.13?format=JSON&n=100",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "d30e00a8580c2ab31ebc16d70a1e6961b2f3fb9b7c4605c1ef2dd9d9927555f2",
         "records": 1
       }
@@ -245,8 +245,8 @@
       "url": "https://groups.google.com/g/golang-announce/c/EdhZqrQ98hk",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "63f5b6f9349e3de0ac48c5e91595e47de5d7263d27b697f9d658691abe4e702c",
+        "observed_on": "2026-12-23",
+        "sha256": "b56cdd8fbbc3708f2adac0bcd6cc9c66735a4cbda54bc1f497b1b5c09fbd162b",
         "records": 1
       }
     },
@@ -254,8 +254,8 @@
       "url": "https://groups.google.com/g/golang-announce/c/Vd2tYVM8eUc",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "ec79fcb9e0fae0dde3d0fda7760d6652a936e5902cd9b2eee4853244b3f98aec",
+        "observed_on": "2026-12-23",
+        "sha256": "4674a16983abfdffaaa375876fb2afe7fc8a9f4ce0fe52380f7269b777a06ff6",
         "records": 1
       }
     },
@@ -263,8 +263,8 @@
       "url": "https://pkg.go.dev/golang.org/x/tools/go/analysis/passes/modernize",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "d579ee1c06214cb4fcee7657a3625845e4b91702b4da397e60f6eb193586dcf3",
+        "observed_on": "2026-12-23",
+        "sha256": "028ef9497198163e53bcd3b482f36281fbd2df73bc427493da5fc028e5cc0096",
         "records": 1
       }
     },
@@ -272,8 +272,8 @@
       "url": "https://pkg.go.dev/net/http@go1.25.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "8d434259f27c412dadd989bf09bbe2a71b51b1c6cb015b2dd36674c3fca23e41",
+        "observed_on": "2026-12-23",
+        "sha256": "e5a3357e32791ab9d0ec91d507068458ceca22ed87bc7b6c4d98b138300cf57d",
         "records": 1
       }
     },
@@ -281,8 +281,8 @@
       "url": "https://pkg.go.dev/slices",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "c265b87edc6165e90b03e35873d34875b1fec00dcbba2b14f7928b0a3381bcfb",
+        "observed_on": "2026-12-23",
+        "sha256": "53d1d2a29cedab29e5be250955e2465dc2352eeb5ae42352690eca7a9265f6f5",
         "records": 1
       }
     },
@@ -290,8 +290,8 @@
       "url": "https://pkg.go.dev/sync",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "c64047a3767d21c238935237354d16d107caf2471bcccd75d7a75cf9c2d3c18e",
+        "observed_on": "2026-12-23",
+        "sha256": "877868c4b88212a84d27d38c7074f52d370c8b30b33aa4f8930683638839a8d7",
         "records": 1
       }
     },
@@ -299,8 +299,8 @@
       "url": "https://pkg.go.dev/sync/atomic",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "bbcafeadd4be3f2e48b3034e68b9ff31689e8d3e8a80bc188c8c12e17eb3ef1f",
+        "observed_on": "2026-12-23",
+        "sha256": "ddd6d0ab697971de36815a0a6f171fa96f578e3251a8561d6c0ea77a16a25b0c",
         "records": 1
       }
     },
@@ -308,8 +308,8 @@
       "url": "https://pkg.go.dev/vuln/GO-2026-4338",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "6ab2b2891918906a46dac5c08c1918109ecdf8bfce5ebaede9102ee75b5830f2",
+        "observed_on": "2026-12-23",
+        "sha256": "44e186ee9e8d0fc8fedc7359e20c6fe04e035e9dcde173aa7969ba19832011be",
         "records": 1
       }
     },
@@ -317,8 +317,8 @@
       "url": "https://pkg.go.dev/vuln/GO-2026-4602",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "46a01674c3bb318108237b6856a466e6f6fda13eb968b59d4036eddac9e9bfc4",
+        "observed_on": "2026-12-23",
+        "sha256": "2c8ee9fae45d608733815608289f2656d83b965121558610ebb9c7a4e9766421",
         "records": 1
       }
     },
@@ -326,7 +326,7 @@
       "url": "https://vuln.go.dev/ID/GO-2026-4338.json",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "09e6d38fc403b34a147fa3d680723ad512f8415bcd96242ce9d64e98afa564cd",
         "records": 1
       }
@@ -335,7 +335,7 @@
       "url": "https://vuln.go.dev/ID/GO-2026-4602.json",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "55ff9b5fafe9f5a238832de35b7f9b978ecf9ed8dbd991209091afbfc4d32df5",
         "records": 1
       }
@@ -344,17 +344,17 @@
       "url": "https://vuln.go.dev/index/modules.json",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "6dbe9c5390e1180d20582100b4848e7dddedc95848e33b3476fd74be74996627",
-        "records": 63
+        "observed_on": "2026-12-23",
+        "sha256": "f642f3ab40aa590da6a2013f0e97766ae62e7d6b7fcf54db515817e91fb4cb2b",
+        "records": 62
       }
     },
     {
       "url": "https://www.cve.org/CVERecord?id=CVE-2025-68119",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "d9efb9d50134ab9fa6971319a5df7892bc9f23590d1c20683537362538b10b16",
+        "observed_on": "2026-12-23",
+        "sha256": "6f8fe71a51b4af62ec32a434131f0882115fc1968399f3b166e531bc6fcdd9f2",
         "records": 1
       }
     },
@@ -362,8 +362,8 @@
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-27139",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "d9efb9d50134ab9fa6971319a5df7892bc9f23590d1c20683537362538b10b16",
+        "observed_on": "2026-12-23",
+        "sha256": "6f8fe71a51b4af62ec32a434131f0882115fc1968399f3b166e531bc6fcdd9f2",
         "records": 1
       }
     }

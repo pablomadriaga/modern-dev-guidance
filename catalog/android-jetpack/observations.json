@@ -1,7 +1,7 @@
 {
   "technology": "android-jetpack",
-  "as_of": "2026-12-13",
-  "from": "2026-04-13",
+  "as_of": "2026-12-23",
+  "from": "2026-04-23",
   "available": 8,
   "total": 8,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "88bf50d217479203e299f2db0cf155e638efe5a462591d3261e7375abae177f7",
+        "observed_on": "2026-12-23",
+        "sha256": "4531a3042772fe859e4a70352b79f8cacc18dd85eb6f023bd13f08ac25d8843b",
         "records": 1
       }
     },
@@ -18,8 +18,8 @@
       "url": "https://developer.android.com/develop/adaptive-apps/guides/flexbox?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "50668b7cfc790a9ab2f99c768420f6a58610c2731f8ae016336b3a04d0785720",
+        "observed_on": "2026-12-23",
+        "sha256": "cb4952f1893788e2361b033b7993c68f3eff16ad4474bdb5823b99bb5e720071",
         "records": 1
       }
     },
@@ -27,8 +27,8 @@
       "url": "https://developer.android.com/develop/ui/compose/bom/bom-mapping?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "7456aa2b34ccc719e397f9172b9a02cfebbb2a5465492831833cc1f420f5cf12",
+        "observed_on": "2026-12-23",
+        "sha256": "faf40af059c3b977ffa342c52a9272001e32ec0a1c963e5939426dc54ef6d625",
         "records": 1
       }
     },
@@ -36,8 +36,8 @@
       "url": "https://developer.android.com/develop/ui/compose/setup-compose-dependencies-and-compiler?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "2c7f90655a11e21a63c0121df262c5b45d73a872553c5de7501917a7bf70474b",
+        "observed_on": "2026-12-23",
+        "sha256": "1de478a78a0d5edd14d1c1a989047eb988178fac3c868f430bdf7ac59b885f35",
         "records": 1
       }
     },
@@ -45,8 +45,8 @@
       "url": "https://developer.android.com/jetpack/androidx/releases/appfunctions?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "371c92b1f7a92ec5018a3696761af5a77848f59db67c8e03aaa67e373f106d74",
+        "observed_on": "2026-12-23",
+        "sha256": "8a623973eaf3c1dd5d50a2932ca327c9460b2a4e09059f9a2b7fb2ca6c32603e",
         "records": 1
       }
     },
@@ -54,8 +54,8 @@
       "url": "https://developer.android.com/jetpack/androidx/releases/work?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "2a77006b8353d1126c7394f03234dde237ca1591289a35ec2c123497b2d188b0",
+        "observed_on": "2026-12-23",
+        "sha256": "5281dbdf8e5bf5e9366b831be95ff49e7abad4ed9a362d5b0a7bb4ea4abf1c8c",
         "records": 1
       }
     },
@@ -63,17 +63,17 @@
       "url": "https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "8c8942ef36ef84288903d0a949f33b6b0812f508235533cc424a08f4ee2f7989",
-        "records": 251
+        "observed_on": "2026-12-23",
+        "sha256": "2c22f3ca3908bd2ec553ef2f2f22da18206648c0fbb6d386f4b00ff41501a979",
+        "records": 254
       }
     },
     {
       "url": "https://developer.android.com/reference/kotlin/androidx/compose/foundation/layout/FlexBoxConfigScope?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "71eade7b80a1bded6c3c7f2d09dd177b17d167c9b7f9283fbf5c08e22d2145bd",
+        "observed_on": "2026-12-23",
+        "sha256": "de0c97c33612b677424ccb14818c8a2548ea48880835c2d3f0ed2b0c6f36ab3a",
         "records": 1
       }
     }

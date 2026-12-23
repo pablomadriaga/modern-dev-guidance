@@ -1,7 +1,7 @@
 {
   "technology": "json-schema",
-  "as_of": "2026-12-13",
-  "from": "2026-04-13",
+  "as_of": "2026-12-23",
+  "from": "2026-04-23",
   "available": 6,
   "total": 6,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://bowtie.report/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "7a26425b340a0552d0167aa385036b56feb43bf2536c61899ac6f74b288091d4",
+        "observed_on": "2026-12-23",
+        "sha256": "e14ae4c04f71fc3549c555aae525c5d6a3a146ea654012148466f327b229100e",
         "records": 1
       }
     },
@@ -18,8 +18,8 @@
       "url": "https://bowtie.report/draft2020-12.json",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "d5ab5494a7e8dbd8f9ba7d88c65b0723cfbad979e22561f57fa3425b10444108",
+        "observed_on": "2026-12-23",
+        "sha256": "52225fab6de90d610d30d41d99134061159c9e06c11479c9861c16c72cbf4253",
         "records": 2
       }
     },
@@ -27,8 +27,8 @@
       "url": "https://bowtie.report/draft7.json",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "9ca8e6f35b8576dc1d439bed028035736ddf9f8826cae2e33d8dda0bfcb80cac",
+        "observed_on": "2026-12-23",
+        "sha256": "de33446bad19666237bad5c84f817cccb3a3c1bfdd7c4d12acfb1d419d2ef66a",
         "records": 2
       }
     },
@@ -36,7 +36,7 @@
       "url": "https://datatracker.ietf.org/api/v1/doc/docevent/?doc__name=draft-ietf-jsonschema-json-schema&type=new_revision&limit=50&format=json",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
+        "observed_on": "2026-12-23",
         "sha256": "4e4e7f26d8a7221824c0170bd8b8cb5edeffd5606fbe1e26b3046cc6fa29a1c4",
         "records": 5
       }
@@ -45,8 +45,8 @@
       "url": "https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "3dcc3dae37471011907cad6b988d7998b16823d63656bb7314661ba9fb3c7c68",
+        "observed_on": "2026-12-23",
+        "sha256": "f6077edd78d17d9135111f43d3673056f67c53f3e4336fec30331c0698b756bc",
         "records": 1
       }
     },
@@ -54,8 +54,8 @@
       "url": "https://json-schema.org/draft/2020-12/release-notes",
       "available": true,
       "last": {
-        "observed_on": "2026-12-13",
-        "sha256": "ee924830507e1e7d2eb2e85b604925ccdd2996d09eb3b5958960315794b78daa",
+        "observed_on": "2026-12-23",
+        "sha256": "f346b54ec9148665a57c0b614f64358728ec26784b636654181ca8d1ab539bd9",
         "records": 1
       }
     }
