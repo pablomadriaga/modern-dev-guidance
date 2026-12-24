@@ -152,7 +152,7 @@
       "@type": "mdg:Snapshot",
       "key": "catalog",
       "label": "Modern Dev Guidance",
-      "version": "0.1.0-alpha.28",
+      "version": "0.1.0-alpha.29",
       "date": "2026-12-24"
     },
     {
@@ -4460,7 +4460,14 @@
       "@id": "mdgr:statement/guide%2Fandroid-build.align-agp-sdk-gradle%2F8%2F1",
       "@type": "mdg:Statement",
       "key": "guide/android-build.align-agp-sdk-gradle/8/1",
-      "label": "- Documentation updated 2026-12-22 · [Android API 37.2](https://developer.android.com/build/releases/about-agp?hl=en) · Documentation — Google lists Android Gradle Plugin 9.4.0 as the minimum for this API level.\n- Index updated 2026-12-17 · [Android Gradle Plugin 9.7.0-alpha01](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Alpha\n- Index updated 2026-12-17 · [Android Gradle Plugin 9.6.0-rc01](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Release candidate\n- Index updated 2026-12-17 · [Android Gradle Plugin 9.5.3](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Stable — AGP 9.5 requires Gradle 9.6.0 or later. [Details](https://developer.android.com/build/releases/about-agp?hl=en)",
+      "label": "- Documentation updated 2026-12-22 · [Android API 37.2](https://developer.android.com/build/releases/about-agp?hl=en) · Documentation — Google lists Android Gradle Plugin 9.4.0 as the minimum for this API level.\n- Index updated 2026-12-17 · [Android Gradle Plugin 9.7.0-alpha01](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Alpha — Google lists an application packaging performance fix for this plugin build. [Details](https://developer.android.com/studio/releases/fixed-bugs/studio/2026.3.2?hl=en)\n- Index updated 2026-12-17 · [Android Gradle Plugin 9.6.0-rc01](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Release candidate — Shipped with Android Studio Stingray 1 RC 1.",
+      "statedIn": "mdgr:guide/android-build.align-agp-sdk-gradle"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fandroid-build.align-agp-sdk-gradle%2F8%2F2",
+      "@type": "mdg:Statement",
+      "key": "guide/android-build.align-agp-sdk-gradle/8/2",
+      "label": "Google reports minor fixes without listing individual issues. [Details](https://developer.android.com/studio/releases/fixed-bugs/studio/2026.3.1?hl=en)\n- Index updated 2026-12-17 · [Android Gradle Plugin 9.5.3](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Stable — AGP 9.5 requires Gradle 9.6.0 or later. [Details](https://developer.android.com/build/releases/about-agp?hl=en)",
       "statedIn": "mdgr:guide/android-build.align-agp-sdk-gradle"
     },
     {
@@ -4579,7 +4586,7 @@
       "@id": "mdgr:statement/guide%2Fandroid-build.emulator-cold-boot%2F10%2F1",
       "@type": "mdg:Statement",
       "key": "guide/android-build.emulator-cold-boot/10/1",
-      "label": "- 2026-11-19 · [Android Emulator 37.3.10](https://developer.android.com/studio/releases/emulator?hl=en) · Stable",
+      "label": "- 2026-11-19 · [Android Emulator 37.3.10](https://developer.android.com/studio/releases/emulator?hl=en) · Stable — Enables SD cards on ARM64 virtual devices running in QEMU.",
       "statedIn": "mdgr:guide/android-build.emulator-cold-boot"
     },
     {
@@ -4614,7 +4621,7 @@
       "@id": "mdgr:statement/guide%2Fandroid-build.opengl-es-host-memory%2F8%2F1",
       "@type": "mdg:Statement",
       "key": "guide/android-build.opengl-es-host-memory/8/1",
-      "label": "- 2026-11-19 · [Android Emulator 37.3.10](https://developer.android.com/studio/releases/emulator?hl=en) · Stable",
+      "label": "- 2026-11-19 · [Android Emulator 37.3.10](https://developer.android.com/studio/releases/emulator?hl=en) · Stable — Enables SD cards on ARM64 virtual devices running in QEMU.",
       "statedIn": "mdgr:guide/android-build.opengl-es-host-memory"
     },
     {
@@ -4649,7 +4656,7 @@
       "@id": "mdgr:statement/guide%2Fandroid-jetpack.stable-artifact-set%2F8%2F1",
       "@type": "mdg:Statement",
       "key": "guide/android-jetpack.stable-artifact-set/8/1",
-      "label": "- 2026-11-18 · [AndroidX AppFunctions 1.0.0](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable",
+      "label": "- 2026-11-18 · [AndroidX AppFunctions 1.0.0](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable — The AppFunctions runtime, compiler and testing artifacts reached stable status together. [Details](https://developer.android.com/jetpack/androidx/releases/appfunctions?hl=en)",
       "statedIn": "mdgr:guide/android-jetpack.stable-artifact-set"
     },
     {
@@ -4684,7 +4691,7 @@
       "@id": "mdgr:statement/guide%2Fandroid-platform.cross-profile-loopback%2F8%2F1",
       "@type": "mdg:Statement",
       "key": "guide/android-platform.cross-profile-loopback/8/1",
-      "label": "- Documentation updated 2026-12-22 · [Android 17 QPR2 API 37.2](https://developer.android.com/about/versions/17/qpr2/release-notes?hl=en) · Documentation — Apps can no longer keep their processes alive by repeatedly broadcasting to themselves.\n- 2026-12-16 · [Android 17 QPR3 Beta 6](https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en) · Preview",
+      "label": "- Documentation updated 2026-12-22 · [Android 17 QPR2 API 37.2](https://developer.android.com/about/versions/17/qpr2/release-notes?hl=en) · Documentation — Apps can no longer keep their processes alive by repeatedly broadcasting to themselves.\n- 2026-12-16 · [Android 17 QPR3 Beta 6](https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en) · Preview — Fixes microphone dropouts on VoIP calls with Bluetooth LE Audio headsets.",
       "statedIn": "mdgr:guide/android-platform.cross-profile-loopback"
     },
     {
@@ -4754,7 +4761,7 @@
       "@id": "mdgr:statement/guide%2Fandroid.adapt-large-screen-orientation%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/android.adapt-large-screen-orientation/5/1",
-      "label": "- Documentation updated 2026-12-22 · [Android 17 QPR2 API 37.2](https://developer.android.com/about/versions/17/qpr2/release-notes?hl=en) · Documentation — Apps can no longer keep their processes alive by repeatedly broadcasting to themselves.\n- 2026-12-16 · [Android 17 QPR3 Beta 6](https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en) · Preview",
+      "label": "- Documentation updated 2026-12-22 · [Android 17 QPR2 API 37.2](https://developer.android.com/about/versions/17/qpr2/release-notes?hl=en) · Documentation — Apps can no longer keep their processes alive by repeatedly broadcasting to themselves.\n- 2026-12-16 · [Android 17 QPR3 Beta 6](https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en) · Preview — Fixes microphone dropouts on VoIP calls with Bluetooth LE Audio headsets.",
       "statedIn": "mdgr:guide/android.adapt-large-screen-orientation"
     },
     {
@@ -4845,7 +4852,7 @@
       "@id": "mdgr:statement/guide%2Fandroid.compose-flexbox%2F6%2F1",
       "@type": "mdg:Statement",
       "key": "guide/android.compose-flexbox/6/1",
-      "label": "- 2026-12-02 · [Compose Foundation 1.13.1](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable",
+      "label": "- 2026-12-02 · [Compose Foundation 1.13.1](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable — LazyLayoutCacheWindow now recognizes changes to isNonScrollCachingEnabled even when no other setting changes. [Details](https://developer.android.com/jetpack/androidx/releases/compose-foundation?hl=en)",
       "statedIn": "mdgr:guide/android.compose-flexbox"
     },
     {
@@ -4908,7 +4915,7 @@
       "@id": "mdgr:statement/guide%2Fandroid.contacts-picker%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/android.contacts-picker/5/1",
-      "label": "- Documentation updated 2026-12-22 · [Android 17 QPR2 API 37.2](https://developer.android.com/about/versions/17/qpr2/release-notes?hl=en) · Documentation — Apps can no longer keep their processes alive by repeatedly broadcasting to themselves.\n- 2026-12-16 · [Android 17 QPR3 Beta 6](https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en) · Preview",
+      "label": "- Documentation updated 2026-12-22 · [Android 17 QPR2 API 37.2](https://developer.android.com/about/versions/17/qpr2/release-notes?hl=en) · Documentation — Apps can no longer keep their processes alive by repeatedly broadcasting to themselves.\n- 2026-12-16 · [Android 17 QPR3 Beta 6](https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en) · Preview — Fixes microphone dropouts on VoIP calls with Bluetooth LE Audio headsets.",
       "statedIn": "mdgr:guide/android.contacts-picker"
     },
     {
@@ -4957,7 +4964,7 @@
       "@id": "mdgr:statement/guide%2Fandroid.workmanager-min-sdk%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/android.workmanager-min-sdk/5/1",
-      "label": "- 2026-09-23 · [WorkManager 2.12.0](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable",
+      "label": "- 2026-09-23 · [WorkManager 2.12.0](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable — Raises the minimum Android API level from 23 to 24. [Details](https://developer.android.com/jetpack/androidx/releases/work?hl=en)",
       "statedIn": "mdgr:guide/android.workmanager-min-sdk"
     },
     {
@@ -4992,7 +4999,7 @@
       "@id": "mdgr:statement/guide%2Fbuild-release.goreleaser-zstd-settings%2F8%2F1",
       "@type": "mdg:Statement",
       "key": "guide/build-release.goreleaser-zstd-settings/8/1",
-      "label": "- 2026-12-22 · [GoReleaser 2.20.7](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.7) · Stable",
+      "label": "- 2026-12-22 · [GoReleaser 2.20.7](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.7) · Stable — Archives now include binaries in a deterministic order.",
       "statedIn": "mdgr:guide/build-release.goreleaser-zstd-settings"
     },
     {
@@ -5069,7 +5076,14 @@
       "@id": "mdgr:statement/guide%2Fbuild-release.shared-build-test-presets%2F6%2F1",
       "@type": "mdg:Statement",
       "key": "guide/build-release.shared-build-test-presets/6/1",
-      "label": "- 2026-12-18 · [CMake 4.5.2](https://github.com/Kitware/CMake/releases/tag/v4.5.2) · Stable",
+      "label": "- 2026-12-18 · [CMake 4.5.2](https://github.com/Kitware/CMake/releases/tag/v4.5.2) · Stable — Maintenance changes address regressions or ecosystem updates.",
+      "statedIn": "mdgr:guide/build-release.shared-build-test-presets"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fbuild-release.shared-build-test-presets%2F6%2F2",
+      "@type": "mdg:Statement",
+      "key": "guide/build-release.shared-build-test-presets/6/2",
+      "label": "Documented interfaces and features are unchanged. [Details](https://cmake.org/cmake/help/v4.5/release/4.5.html)",
       "statedIn": "mdgr:guide/build-release.shared-build-test-presets"
     },
     {
@@ -5356,7 +5370,7 @@
       "@id": "mdgr:statement/guide%2Ffastify.find-route-method-normalization%2F8%2F1",
       "@type": "mdg:Statement",
       "key": "guide/fastify.find-route-method-normalization/8/1",
-      "label": "- 2026-12-23 · [Fastify 6.0.0-rc.0](https://github.com/fastify/fastify/releases/tag/v6.0.0-rc.0) · Release candidate\n- 2026-12-18 · [Fastify 5.12.10](https://github.com/fastify/fastify/releases/tag/v5.12.10) · Stable — The maintainers identify this as a security release.",
+      "label": "- 2026-12-23 · [Fastify 6.0.0-rc.0](https://github.com/fastify/fastify/releases/tag/v6.0.0-rc.0) · Release candidate — Moves serializerOpts to schemaController.serializerOptions.\n- 2026-12-18 · [Fastify 5.12.10](https://github.com/fastify/fastify/releases/tag/v5.12.10) · Stable — The maintainers identify this as a security release.",
       "statedIn": "mdgr:guide/fastify.find-route-method-normalization"
     },
     {
@@ -5419,7 +5433,7 @@
       "@id": "mdgr:statement/guide%2Ffastify.full-route-schemas%2F6%2F1",
       "@type": "mdg:Statement",
       "key": "guide/fastify.full-route-schemas/6/1",
-      "label": "- 2026-12-23 · [Fastify 6.0.0-rc.0](https://github.com/fastify/fastify/releases/tag/v6.0.0-rc.0) · Release candidate\n- 2026-12-18 · [Fastify 5.12.10](https://github.com/fastify/fastify/releases/tag/v5.12.10) · Stable — The maintainers identify this as a security release.",
+      "label": "- 2026-12-23 · [Fastify 6.0.0-rc.0](https://github.com/fastify/fastify/releases/tag/v6.0.0-rc.0) · Release candidate — Moves serializerOpts to schemaController.serializerOptions.\n- 2026-12-18 · [Fastify 5.12.10](https://github.com/fastify/fastify/releases/tag/v5.12.10) · Stable — The maintainers identify this as a security release.",
       "statedIn": "mdgr:guide/fastify.full-route-schemas"
     },
     {
@@ -5468,7 +5482,7 @@
       "@id": "mdgr:statement/guide%2Fgit.first-parent-oldest%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/git.first-parent-oldest/5/1",
-      "label": "- 2026-12-21 · [Git manual 2.98.0](https://git-scm.com/docs/git/2.55.0) · Documentation",
+      "label": "- 2026-12-21 · [Git manual 2.98.0](https://git-scm.com/docs/git/2.98.0) · Documentation — The experimental git history command can squash a range of commits into one. [Details](https://raw.githubusercontent.com/git/git/v2.98.0/Documentation/RelNotes/2.98.0.adoc)",
       "statedIn": "mdgr:guide/git.first-parent-oldest"
     },
     {
@@ -5503,7 +5517,7 @@
       "@id": "mdgr:statement/guide%2Fgit.windows-81-compatibility%2F8%2F1",
       "@type": "mdg:Statement",
       "key": "guide/git.windows-81-compatibility/8/1",
-      "label": "- 2026-12-09 · [Git for Windows 2.98.0-rc1.windows.1](https://github.com/git-for-windows/git/releases/tag/v2.98.0-rc1.windows.1) · Release candidate\n- 2026-11-30 · [Git for Windows 2.56.1.windows.2](https://github.com/git-for-windows/git/releases/tag/v2.56.1.windows.2) · Stable",
+      "label": "- 2026-12-09 · [Git for Windows 2.98.0-rc1.windows.1](https://github.com/git-for-windows/git/releases/tag/v2.98.0-rc1.windows.1) · Release candidate — The Git and Bash launchers start faster on Windows.\n- 2026-11-30 · [Git for Windows 2.56.1.windows.2](https://github.com/git-for-windows/git/releases/tag/v2.56.1.windows.2) · Stable — Updates the bundled Bash shell to 5.3.20.",
       "statedIn": "mdgr:guide/git.windows-81-compatibility"
     },
     {
@@ -5559,7 +5573,7 @@
       "@id": "mdgr:statement/guide%2Fgo.cmd-go-module-build-advisory%2F13%2F1",
       "@type": "mdg:Statement",
       "key": "guide/go.cmd-go-module-build-advisory/13/1",
-      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release",
+      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release — Fixes bugs in the net/http package.",
       "statedIn": "mdgr:guide/go.cmd-go-module-build-advisory"
     },
     {
@@ -5615,7 +5629,7 @@
       "@id": "mdgr:statement/guide%2Fgo.http-origin-protection%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/go.http-origin-protection/5/1",
-      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release",
+      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release — Fixes bugs in the net/http package.",
       "statedIn": "mdgr:guide/go.http-origin-protection"
     },
     {
@@ -5671,7 +5685,7 @@
       "@id": "mdgr:statement/guide%2Fgo.http1-short-response-reuse%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/go.http1-short-response-reuse/5/1",
-      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release",
+      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release — Fixes bugs in the net/http package.",
       "statedIn": "mdgr:guide/go.http1-short-response-reuse"
     },
     {
@@ -5720,7 +5734,7 @@
       "@id": "mdgr:statement/guide%2Fgo.os-root-directory-advisory%2F11%2F1",
       "@type": "mdg:Statement",
       "key": "guide/go.os-root-directory-advisory/11/1",
-      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release",
+      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release — Fixes bugs in the net/http package.",
       "statedIn": "mdgr:guide/go.os-root-directory-advisory"
     },
     {
@@ -5769,7 +5783,7 @@
       "@id": "mdgr:statement/guide%2Fgo.reverse-slice%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/go.reverse-slice/5/1",
-      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release",
+      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release — Fixes bugs in the net/http package.",
       "statedIn": "mdgr:guide/go.reverse-slice"
     },
     {
@@ -5825,7 +5839,7 @@
       "@id": "mdgr:statement/guide%2Fgo.typed-atomics%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/go.typed-atomics/5/1",
-      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release",
+      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release — Fixes bugs in the net/http package.",
       "statedIn": "mdgr:guide/go.typed-atomics"
     },
     {
@@ -5888,7 +5902,7 @@
       "@id": "mdgr:statement/guide%2Fgo.waitgroup-go%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/go.waitgroup-go/5/1",
-      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release",
+      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release — Fixes bugs in the net/http package.",
       "statedIn": "mdgr:guide/go.waitgroup-go"
     },
     {
@@ -6098,7 +6112,7 @@
       "@id": "mdgr:statement/guide%2Fjava.close-owned-resources%2F5%2F2",
       "@type": "mdg:Statement",
       "key": "guide/java.close-owned-resources/5/2",
-      "label": "The feature list includes structured concurrency and an incubating JSON API. [Details](https://openjdk.org/projects/jdk/28/)\n- 2026-09-15 · [OpenJDK 27](https://openjdk.org/projects/jdk/) · Release",
+      "label": "The feature list includes structured concurrency and an incubating JSON API. [Details](https://openjdk.org/projects/jdk/28/)\n- 2026-09-15 · [OpenJDK 27](https://openjdk.org/projects/jdk/) · Release — G1 becomes the default garbage collector in all environments (JEP 523). [Details](https://openjdk.org/projects/jdk/27/)",
       "statedIn": "mdgr:guide/java.close-owned-resources"
     },
     {
@@ -6140,7 +6154,7 @@
       "@id": "mdgr:statement/guide%2Fjava.http3-http-client%2F8%2F2",
       "@type": "mdg:Statement",
       "key": "guide/java.http3-http-client/8/2",
-      "label": "The feature list includes structured concurrency and an incubating JSON API. [Details](https://openjdk.org/projects/jdk/28/)\n- 2026-09-15 · [OpenJDK 27](https://openjdk.org/projects/jdk/) · Release",
+      "label": "The feature list includes structured concurrency and an incubating JSON API. [Details](https://openjdk.org/projects/jdk/28/)\n- 2026-09-15 · [OpenJDK 27](https://openjdk.org/projects/jdk/) · Release — G1 becomes the default garbage collector in all environments (JEP 523). [Details](https://openjdk.org/projects/jdk/27/)",
       "statedIn": "mdgr:guide/java.http3-http-client"
     },
     {
@@ -6189,7 +6203,7 @@
       "@id": "mdgr:statement/guide%2Fjavascript.deferred-module-evaluation%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/javascript.deferred-module-evaluation/5/1",
-      "label": "- 2026-12-17 · [MDN Browser Compatibility Data 8.1.14](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.14) · Stable",
+      "label": "- 2026-12-17 · [MDN Browser Compatibility Data 8.1.14](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.14) · Stable — Removes compatibility data for api.Request.destination.speculationrules.",
       "statedIn": "mdgr:guide/javascript.deferred-module-evaluation"
     },
     {
@@ -6224,7 +6238,7 @@
       "@id": "mdgr:statement/guide%2Fjavascript.intl-locales-first-day-data%2F8%2F1",
       "@type": "mdg:Statement",
       "key": "guide/javascript.intl-locales-first-day-data/8/1",
-      "label": "- 2026-12-17 · [MDN Browser Compatibility Data 8.1.14](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.14) · Stable",
+      "label": "- 2026-12-17 · [MDN Browser Compatibility Data 8.1.14](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.14) · Stable — Removes compatibility data for api.Request.destination.speculationrules.",
       "statedIn": "mdgr:guide/javascript.intl-locales-first-day-data"
     },
     {
@@ -6350,7 +6364,7 @@
       "@id": "mdgr:statement/guide%2Fjdk.target-java-release%2F7%2F2",
       "@type": "mdg:Statement",
       "key": "guide/jdk.target-java-release/7/2",
-      "label": "The feature list includes structured concurrency and an incubating JSON API. [Details](https://openjdk.org/projects/jdk/28/)\n- 2026-12-17 · [OpenJDK 29 build 3](https://jdk.java.net/29/) · Early access\n- 2026-11-17 · [Oracle JDK 11.0.33.1](https://www.oracle.com/java/technologies/javase/11all-relnotes.html) · Release\n- 2026-11-17 · [Oracle JDK 17.0.21.1](https://www.oracle.com/java/technologies/javase/17all-relnotes.html) · Release\n- 2026-11-17 · [Oracle JDK 21.0.13.1](https://www.oracle.com/java/technologies/javase/21all-relnotes.html) · Release\n- 2026-11-17 · [Oracle JDK 25.0.5.1](https://www.oracle.com/java/technologies/javase/25all-relnotes.html) · Release\n- 2026-11-17 · [Oracle JDK 27.0.1.1](https://www.oracle.com/java/technologies/javase/27all-relnotes.html) · Release\n- 2026-11-17 · [Oracle JDK 8u513](https://www.oracle.com/java/technologies/javase/8all-relnotes.html) · Release\n- 2026-09-15 · [OpenJDK 27](https://openjdk.org/projects/jdk/) · Release\n- 2026-08-18 · [Oracle JDK 26.0.2.1](https://www.oracle.com/java/technologies/javase/26all-relnotes.html) · Release",
+      "label": "The feature list includes structured concurrency and an incubating JSON API. [Details](https://openjdk.org/projects/jdk/28/)\n- 2026-12-17 · [OpenJDK 29 build 3](https://jdk.java.net/29/) · Early access — Fixes an HttpClient bug that treated an interim response as final after an Expect-Continue request (JDK-8398818). [Details](https://bugs.openjdk.org/issues/?jql=project%20%3D%20JDK%20AND%20fixversion%20%3D%2029%20and%20%22resolved%20in%20build%22%20%3D%20b03%20order%20by%20component%2C%20subcomponent)\n- 2026-11-17 · [Oracle JDK 11.0.33.1](https://www.oracle.com/java/technologies/javase/11all-relnotes.html) · Release — Enables cross-realm path checks for Kerberos service tickets that lack the TRANSIT_POLICY_CHECKED flag.\n- 2026-11-17 · [Oracle JDK 17.0.21.1](https://www.oracle.com/java/technologies/javase/17all-relnotes.html) · Release — Enables cross-realm path checks for Kerberos service tickets that lack the TRANSIT_POLICY_CHECKED flag.\n- 2026-11-17 · [Oracle JDK 21.0.13.1](https://www.oracle.com/java/technologies/javase/21all-relnotes.html) · Release — Enables cross-realm path checks for Kerberos service tickets that lack the TRANSIT_POLICY_CHECKED flag.\n- 2026-11-17 · [Oracle JDK 25.0.5.1](https://www.oracle.com/java/technologies/javase/25all-relnotes.html) · Release — Enables cross-realm path checks for Kerberos service tickets that lack the TRANSIT_POLICY_CHECKED flag.\n- 2026-11-17 · [Oracle JDK 27.0.1.1](https://www.oracle.com/java/technologies/javase/27all-relnotes.html) · Release — Enables cross-realm path checks for Kerberos service tickets that lack the TRANSIT_POLICY_CHECKED flag.\n- 2026-11-17 · [Oracle JDK 8u513](https://www.oracle.com/java/technologies/javase/8all-relnotes.html) · Release — Enables cross-realm path checks for Kerberos service tickets that lack the TRANSIT_POLICY_CHECKED flag.\n- 2026-09-15 · [OpenJDK 27](https://openjdk.org/projects/jdk/) · Release — G1 becomes the default garbage collector in all environments (JEP 523). [Details](https://openjdk.org/projects/jdk/27/)\n- 2026-08-18 · [Oracle JDK 26.0.2.1](https://www.oracle.com/java/technologies/javase/26all-relnotes.html) · Release — Includes security fixes from the Oracle Critical Patch Update.",
       "statedIn": "mdgr:guide/jdk.target-java-release"
     },
     {
@@ -6469,7 +6483,7 @@
       "@id": "mdgr:statement/guide%2Fjson-schema.ajv-draft-2020-12-compatibility%2F9%2F1",
       "@type": "mdg:Statement",
       "key": "guide/json-schema.ajv-draft-2020-12-compatibility/9/1",
-      "label": "- 2026-10-14 · [JSON Schema core revision 04](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04) · Draft",
+      "label": "- 2026-10-14 · [JSON Schema core revision 04](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04) · Draft — The draft tightens the requirements for format and proposes an IANA registry for format attributes.",
       "statedIn": "mdgr:guide/json-schema.ajv-draft-2020-12-compatibility"
     },
     {
@@ -6511,7 +6525,7 @@
       "@id": "mdgr:statement/guide%2Fjson-schema.validate-tuple-by-dialect%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/json-schema.validate-tuple-by-dialect/5/1",
-      "label": "- 2026-10-14 · [JSON Schema core revision 04](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04) · Draft",
+      "label": "- 2026-10-14 · [JSON Schema core revision 04](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04) · Draft — The draft tightens the requirements for format and proposes an IANA registry for format attributes.",
       "statedIn": "mdgr:guide/json-schema.validate-tuple-by-dialect"
     },
     {
@@ -6826,7 +6840,7 @@
       "@id": "mdgr:statement/guide%2Fmcp.negotiate-protocol-era%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/mcp.negotiate-protocol-era/5/1",
-      "label": "- 2026-07-28 · [Model Context Protocol](https://modelcontextprotocol.io/specification/) · Specification",
+      "label": "- 2026-07-28 · [Model Context Protocol](https://modelcontextprotocol.io/specification/) · Specification — Removes protocol-level sessions and the Mcp-Session-Id header from Streamable HTTP. [Details](https://modelcontextprotocol.io/specification/2026-07-28/changelog)",
       "statedIn": "mdgr:guide/mcp.negotiate-protocol-era"
     },
     {
@@ -6861,7 +6875,7 @@
       "@id": "mdgr:statement/guide%2Fmcp.tasks-as-extension%2F8%2F1",
       "@type": "mdg:Statement",
       "key": "guide/mcp.tasks-as-extension/8/1",
-      "label": "- 2026-07-28 · [Model Context Protocol](https://modelcontextprotocol.io/specification/) · Specification",
+      "label": "- 2026-07-28 · [Model Context Protocol](https://modelcontextprotocol.io/specification/) · Specification — Removes protocol-level sessions and the Mcp-Session-Id header from Streamable HTTP. [Details](https://modelcontextprotocol.io/specification/2026-07-28/changelog)",
       "statedIn": "mdgr:guide/mcp.tasks-as-extension"
     },
     {
@@ -6917,7 +6931,21 @@
       "@id": "mdgr:statement/guide%2Fnode.blob-stream-as-text%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/node.blob-stream-as-text/5/1",
-      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release",
+      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha — Adds UTIME_NOW and UTIME_OMIT constants to the file system module. [Details](https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0)\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release — Buffer.indexOf no longer limits byteOffset to a signed 32-bit integer. [Details](https://nodejs.org/en/blog/release/v26.15.1)\n- Distribution dated 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release — Fixes an HTTP/2 issue by keeping the file handle alive until pending reads finish.",
+      "statedIn": "mdgr:guide/node.blob-stream-as-text"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnode.blob-stream-as-text%2F5%2F2",
+      "@type": "mdg:Statement",
+      "key": "guide/node.blob-stream-as-text/5/2",
+      "label": "Release notes dated 2026-12-09. [Details](https://nodejs.org/en/blog/release/v22.24.0)\n- Distribution dated 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release — Fixes an HTTP/2 issue by keeping the file handle alive until pending reads finish.",
+      "statedIn": "mdgr:guide/node.blob-stream-as-text"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnode.blob-stream-as-text%2F5%2F3",
+      "@type": "mdg:Statement",
+      "key": "guide/node.blob-stream-as-text/5/3",
+      "label": "Release notes dated 2026-12-09. [Details](https://nodejs.org/en/blog/release/v24.24.0)",
       "statedIn": "mdgr:guide/node.blob-stream-as-text"
     },
     {
@@ -6952,7 +6980,21 @@
       "@id": "mdgr:statement/guide%2Fnode.buffer-string-length%2F8%2F1",
       "@type": "mdg:Statement",
       "key": "guide/node.buffer-string-length/8/1",
-      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release",
+      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha — Adds UTIME_NOW and UTIME_OMIT constants to the file system module. [Details](https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0)\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release — Buffer.indexOf no longer limits byteOffset to a signed 32-bit integer. [Details](https://nodejs.org/en/blog/release/v26.15.1)\n- Distribution dated 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release — Fixes an HTTP/2 issue by keeping the file handle alive until pending reads finish.",
+      "statedIn": "mdgr:guide/node.buffer-string-length"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnode.buffer-string-length%2F8%2F2",
+      "@type": "mdg:Statement",
+      "key": "guide/node.buffer-string-length/8/2",
+      "label": "Release notes dated 2026-12-09. [Details](https://nodejs.org/en/blog/release/v22.24.0)\n- Distribution dated 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release — Fixes an HTTP/2 issue by keeping the file handle alive until pending reads finish.",
+      "statedIn": "mdgr:guide/node.buffer-string-length"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnode.buffer-string-length%2F8%2F3",
+      "@type": "mdg:Statement",
+      "key": "guide/node.buffer-string-length/8/3",
+      "label": "Release notes dated 2026-12-09. [Details](https://nodejs.org/en/blog/release/v24.24.0)",
       "statedIn": "mdgr:guide/node.buffer-string-length"
     },
     {
@@ -7029,7 +7071,21 @@
       "@id": "mdgr:statement/guide%2Fnode.http-request-cancellation%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/node.http-request-cancellation/5/1",
-      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release",
+      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha — Adds UTIME_NOW and UTIME_OMIT constants to the file system module. [Details](https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0)\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release — Buffer.indexOf no longer limits byteOffset to a signed 32-bit integer. [Details](https://nodejs.org/en/blog/release/v26.15.1)\n- Distribution dated 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release — Fixes an HTTP/2 issue by keeping the file handle alive until pending reads finish.",
+      "statedIn": "mdgr:guide/node.http-request-cancellation"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnode.http-request-cancellation%2F5%2F2",
+      "@type": "mdg:Statement",
+      "key": "guide/node.http-request-cancellation/5/2",
+      "label": "Release notes dated 2026-12-09. [Details](https://nodejs.org/en/blog/release/v22.24.0)\n- Distribution dated 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release — Fixes an HTTP/2 issue by keeping the file handle alive until pending reads finish.",
+      "statedIn": "mdgr:guide/node.http-request-cancellation"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnode.http-request-cancellation%2F5%2F3",
+      "@type": "mdg:Statement",
+      "key": "guide/node.http-request-cancellation/5/3",
+      "label": "Release notes dated 2026-12-09. [Details](https://nodejs.org/en/blog/release/v24.24.0)",
       "statedIn": "mdgr:guide/node.http-request-cancellation"
     },
     {
@@ -7099,7 +7155,21 @@
       "@id": "mdgr:statement/guide%2Fnode.sqlite-statement-lifetime%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/node.sqlite-statement-lifetime/5/1",
-      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release",
+      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha — Adds UTIME_NOW and UTIME_OMIT constants to the file system module. [Details](https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0)\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release — Buffer.indexOf no longer limits byteOffset to a signed 32-bit integer. [Details](https://nodejs.org/en/blog/release/v26.15.1)\n- Distribution dated 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release — Fixes an HTTP/2 issue by keeping the file handle alive until pending reads finish.",
+      "statedIn": "mdgr:guide/node.sqlite-statement-lifetime"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnode.sqlite-statement-lifetime%2F5%2F2",
+      "@type": "mdg:Statement",
+      "key": "guide/node.sqlite-statement-lifetime/5/2",
+      "label": "Release notes dated 2026-12-09. [Details](https://nodejs.org/en/blog/release/v22.24.0)\n- Distribution dated 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release — Fixes an HTTP/2 issue by keeping the file handle alive until pending reads finish.",
+      "statedIn": "mdgr:guide/node.sqlite-statement-lifetime"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnode.sqlite-statement-lifetime%2F5%2F3",
+      "@type": "mdg:Statement",
+      "key": "guide/node.sqlite-statement-lifetime/5/3",
+      "label": "Release notes dated 2026-12-09. [Details](https://nodejs.org/en/blog/release/v24.24.0)",
       "statedIn": "mdgr:guide/node.sqlite-statement-lifetime"
     },
     {
@@ -7155,7 +7225,21 @@
       "@id": "mdgr:statement/guide%2Fnode.temporal-calendar-dates%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/node.temporal-calendar-dates/5/1",
-      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release",
+      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha — Adds UTIME_NOW and UTIME_OMIT constants to the file system module. [Details](https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0)\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release — Buffer.indexOf no longer limits byteOffset to a signed 32-bit integer. [Details](https://nodejs.org/en/blog/release/v26.15.1)\n- Distribution dated 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release — Fixes an HTTP/2 issue by keeping the file handle alive until pending reads finish.",
+      "statedIn": "mdgr:guide/node.temporal-calendar-dates"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnode.temporal-calendar-dates%2F5%2F2",
+      "@type": "mdg:Statement",
+      "key": "guide/node.temporal-calendar-dates/5/2",
+      "label": "Release notes dated 2026-12-09. [Details](https://nodejs.org/en/blog/release/v22.24.0)\n- Distribution dated 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release — Fixes an HTTP/2 issue by keeping the file handle alive until pending reads finish.",
+      "statedIn": "mdgr:guide/node.temporal-calendar-dates"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnode.temporal-calendar-dates%2F5%2F3",
+      "@type": "mdg:Statement",
+      "key": "guide/node.temporal-calendar-dates/5/3",
+      "label": "Release notes dated 2026-12-09. [Details](https://nodejs.org/en/blog/release/v24.24.0)",
       "statedIn": "mdgr:guide/node.temporal-calendar-dates"
     },
     {
@@ -7414,7 +7498,7 @@
       "@id": "mdgr:statement/guide%2Fr.rd2txt-paragraphs%2F8%2F1",
       "@type": "mdg:Statement",
       "key": "guide/r.rd2txt-paragraphs/8/1",
-      "label": "- 2026-10-29 · [R 4.6.2](https://developer.r-project.org/) · Release",
+      "label": "- 2026-10-29 · [R 4.6.2](https://developer.r-project.org/) · Release — Restores paragraph recognition in plain-text help when a paragraph starts with an unindented Rd comment. [Details](https://cran.r-project.org/bin/windows/base/NEWS.R-4.6.2.html)",
       "statedIn": "mdgr:guide/r.rd2txt-paragraphs"
     },
     {
@@ -7449,7 +7533,7 @@
       "@id": "mdgr:statement/guide%2Fr.rhyper-large-populations%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/r.rhyper-large-populations/5/1",
-      "label": "- 2026-10-29 · [R 4.6.2](https://developer.r-project.org/) · Release",
+      "label": "- 2026-10-29 · [R 4.6.2](https://developer.r-project.org/) · Release — Restores paragraph recognition in plain-text help when a paragraph starts with an unindented Rd comment. [Details](https://cran.r-project.org/bin/windows/base/NEWS.R-4.6.2.html)",
       "statedIn": "mdgr:guide/r.rhyper-large-populations"
     },
     {
@@ -7498,7 +7582,7 @@
       "@id": "mdgr:statement/guide%2Fsqlite.alter-not-null%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/sqlite.alter-not-null/5/1",
-      "label": "- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release",
+      "label": "- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release — The command-line shell adds .if, .elseif, .else and .endif for conditional scripts. [Details](https://sqlite.org/changes.html)",
       "statedIn": "mdgr:guide/sqlite.alter-not-null"
     },
     {
@@ -7533,7 +7617,7 @@
       "@id": "mdgr:statement/guide%2Fsqlite.diskused-dot-command%2F8%2F1",
       "@type": "mdg:Statement",
       "key": "guide/sqlite.diskused-dot-command/8/1",
-      "label": "- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release",
+      "label": "- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release — The command-line shell adds .if, .elseif, .else and .endif for conditional scripts. [Details](https://sqlite.org/changes.html)",
       "statedIn": "mdgr:guide/sqlite.diskused-dot-command"
     },
     {
@@ -7596,7 +7680,7 @@
       "@id": "mdgr:statement/guide%2Fsqlite.enforce-foreign-keys%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/sqlite.enforce-foreign-keys/5/1",
-      "label": "- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release",
+      "label": "- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release — The command-line shell adds .if, .elseif, .else and .endif for conditional scripts. [Details](https://sqlite.org/changes.html)",
       "statedIn": "mdgr:guide/sqlite.enforce-foreign-keys"
     },
     {
@@ -7743,7 +7827,7 @@
       "@id": "mdgr:statement/guide%2Fsqlite.runtime-version%2F14%2F1",
       "@type": "mdg:Statement",
       "key": "guide/sqlite.runtime-version/14/1",
-      "label": "- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release",
+      "label": "- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release — The command-line shell adds .if, .elseif, .else and .endif for conditional scripts. [Details](https://sqlite.org/changes.html)",
       "statedIn": "mdgr:guide/sqlite.runtime-version"
     },
     {
@@ -7953,7 +8037,7 @@
       "@id": "mdgr:statement/guide%2Fwindows.per-monitor-dpi%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/windows.per-monitor-dpi/5/1",
-      "label": "- 2026-12-08 · [Windows App SDK 2.7.2](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads) · Stable",
+      "label": "- 2026-12-08 · [Windows App SDK 2.7.2](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads) · Stable — Updates the Windows ML dependency to 2.5.103. [Details](https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/release-notes/windows-app-sdk-2-0?pivots=stable)",
       "statedIn": "mdgr:guide/windows.per-monitor-dpi"
     },
     {
@@ -7981,7 +8065,7 @@
       "@id": "mdgr:statement/guide%2Fwindows.windows-app-sdk-runtime-270%2F8%2F1",
       "@type": "mdg:Statement",
       "key": "guide/windows.windows-app-sdk-runtime-270/8/1",
-      "label": "- 2026-12-08 · [Windows App SDK 2.7.2](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads) · Stable",
+      "label": "- 2026-12-08 · [Windows App SDK 2.7.2](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads) · Stable — Updates the Windows ML dependency to 2.5.103. [Details](https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/release-notes/windows-app-sdk-2-0?pivots=stable)",
       "statedIn": "mdgr:guide/windows.windows-app-sdk-runtime-270"
     },
     {

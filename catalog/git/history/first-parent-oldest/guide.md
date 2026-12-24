@@ -6,7 +6,7 @@ The catalog fixture builds a temporary history with a side merge. It compares th
 
 ## Official updates
 
-- 2026-12-21 · [Git manual 2.98.0](https://git-scm.com/docs/git/2.55.0) · Documentation
+- 2026-12-21 · [Git manual 2.98.0](https://git-scm.com/docs/git/2.98.0) · Documentation — The experimental git history command can squash a range of commits into one. [Details](https://raw.githubusercontent.com/git/git/v2.98.0/Documentation/RelNotes/2.98.0.adoc)
 
 ## Explore this guide
 

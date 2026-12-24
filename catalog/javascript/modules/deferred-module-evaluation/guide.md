@@ -6,7 +6,7 @@
 
 ## Official updates
 
-- 2026-12-17 · [MDN Browser Compatibility Data 8.1.14](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.14) · Stable
+- 2026-12-17 · [MDN Browser Compatibility Data 8.1.14](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.14) · Stable — Removes compatibility data for api.Request.destination.speculationrules.
 
 ## Explore this guide
 

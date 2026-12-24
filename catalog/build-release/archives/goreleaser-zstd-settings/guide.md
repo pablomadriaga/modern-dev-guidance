@@ -12,7 +12,7 @@ The release note concerns GoReleaser archive settings for zstd. It supplies no c
 
 ## Official updates
 
-- 2026-12-22 · [GoReleaser 2.20.7](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.7) · Stable
+- 2026-12-22 · [GoReleaser 2.20.7](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.7) · Stable — Archives now include binaries in a deterministic order.
 
 ## Explore this guide
 

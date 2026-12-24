@@ -13,8 +13,8 @@ When moving to Kotlin Gradle plugin 2.5.0, compare the wrapper and Android plugi
 ## Official updates
 
 - Documentation updated 2026-12-22 · [Android API 37.2](https://developer.android.com/build/releases/about-agp?hl=en) · Documentation — Google lists Android Gradle Plugin 9.4.0 as the minimum for this API level.
-- Index updated 2026-12-17 · [Android Gradle Plugin 9.7.0-alpha01](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Alpha
-- Index updated 2026-12-17 · [Android Gradle Plugin 9.6.0-rc01](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Release candidate
+- Index updated 2026-12-17 · [Android Gradle Plugin 9.7.0-alpha01](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Alpha — Google lists an application packaging performance fix for this plugin build. [Details](https://developer.android.com/studio/releases/fixed-bugs/studio/2026.3.2?hl=en)
+- Index updated 2026-12-17 · [Android Gradle Plugin 9.6.0-rc01](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Release candidate — Shipped with Android Studio Stingray 1 RC 1. Google reports minor fixes without listing individual issues. [Details](https://developer.android.com/studio/releases/fixed-bugs/studio/2026.3.1?hl=en)
 - Index updated 2026-12-17 · [Android Gradle Plugin 9.5.3](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Stable — AGP 9.5 requires Gradle 9.6.0 or later. [Details](https://developer.android.com/build/releases/about-agp?hl=en)
 
 ## Explore this guide

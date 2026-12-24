@@ -19,7 +19,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "410364f991cda7f0ccbe142393a5e0b23c28843414bc932cf2058a2695ca71aa",
+        "sha256": "949c62903a120dbb14cdc9d80e007f374d7d1327aedcea46bfe4a49cc2edc05b",
         "records": 33
       }
     },
@@ -46,7 +46,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "efd982d514d3e9b0b36a1837d8468885bf12764d79d89909caf23a1bb50405fd",
+        "sha256": "109b58832b096e710080f26b660599cfd952a7ba031c58891e0212448e4aac55",
         "records": 36
       }
     },
@@ -64,7 +64,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "71c037b401f552a27a80c3df053996930381fe65cc7e2eda6ee517ce2cbd950d",
+        "sha256": "63a6164dc37d596bea68bfe9436df622c10b5a1148193f0a548b719968876625",
         "records": 1
       }
     },
@@ -73,7 +73,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "530dc51af4476ddf7bbe510aeac3c44d7d6cb49406c746d8eead563adfad3a95",
+        "sha256": "66eb06abb4c846052d824330e60aa248d2486c4dd44ccd543f267735aa123be2",
         "records": 1
       }
     },
@@ -122,6 +122,7 @@
       "day": "2026-12-16",
       "channel": "Preview",
       "url": "https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en",
+      "detail": "Fixes microphone dropouts on VoIP calls with Bluetooth LE Audio headsets.",
       "guide": "android-platform.cross-profile-loopback"
     },
     {
@@ -140,6 +141,7 @@
       "day": "2026-12-16",
       "channel": "Preview",
       "url": "https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en",
+      "detail": "Fixes microphone dropouts on VoIP calls with Bluetooth LE Audio headsets.",
       "guide": "android.adapt-large-screen-orientation"
     },
     {
@@ -158,6 +160,7 @@
       "day": "2026-12-16",
       "channel": "Preview",
       "url": "https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en",
+      "detail": "Fixes microphone dropouts on VoIP calls with Bluetooth LE Audio headsets.",
       "guide": "android.contacts-picker"
     }
   ]

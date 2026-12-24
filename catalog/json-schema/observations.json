@@ -67,6 +67,7 @@
       "version": "04",
       "day": "2026-10-14",
       "url": "https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04",
+      "detail": "The draft tightens the requirements for format and proposes an IANA registry for format attributes.",
       "guide": "json-schema.ajv-draft-2020-12-compatibility"
     },
     {
@@ -75,6 +76,7 @@
       "version": "04",
       "day": "2026-10-14",
       "url": "https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04",
+      "detail": "The draft tightens the requirements for format and proposes an IANA registry for format attributes.",
       "guide": "json-schema.validate-tuple-by-dialect"
     }
   ]

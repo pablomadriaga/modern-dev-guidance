@@ -8,7 +8,7 @@ In the Windows fixture with CMake 4.3.2 and Ninja, explicit commands and the sch
 
 ## Official updates
 
-- 2026-12-18 · [CMake 4.5.2](https://github.com/Kitware/CMake/releases/tag/v4.5.2) · Stable
+- 2026-12-18 · [CMake 4.5.2](https://github.com/Kitware/CMake/releases/tag/v4.5.2) · Stable — Maintenance changes address regressions or ecosystem updates. Documented interfaces and features are unchanged. [Details](https://cmake.org/cmake/help/v4.5/release/4.5.html)
 
 ## Explore this guide
 

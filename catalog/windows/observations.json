@@ -94,6 +94,8 @@
       "day": "2026-12-08",
       "channel": "Stable",
       "url": "https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads",
+      "detail": "Updates the Windows ML dependency to 2.5.103.",
+      "detailUrl": "https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/release-notes/windows-app-sdk-2-0?pivots=stable",
       "guide": "windows.per-monitor-dpi"
     },
     {
@@ -102,6 +104,8 @@
       "day": "2026-12-08",
       "channel": "Stable",
       "url": "https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads",
+      "detail": "Updates the Windows ML dependency to 2.5.103.",
+      "detailUrl": "https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/release-notes/windows-app-sdk-2-0?pivots=stable",
       "guide": "windows.windows-app-sdk-runtime-270"
     }
   ]

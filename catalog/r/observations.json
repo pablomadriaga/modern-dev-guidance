@@ -40,6 +40,8 @@
       "version": "4.6.2",
       "day": "2026-10-29",
       "url": "https://developer.r-project.org/",
+      "detail": "Restores paragraph recognition in plain-text help when a paragraph starts with an unindented Rd comment.",
+      "detailUrl": "https://cran.r-project.org/bin/windows/base/NEWS.R-4.6.2.html",
       "guide": "r.rd2txt-paragraphs"
     },
     {
@@ -48,6 +50,8 @@
       "version": "4.6.2",
       "day": "2026-10-29",
       "url": "https://developer.r-project.org/",
+      "detail": "Restores paragraph recognition in plain-text help when a paragraph starts with an unindented Rd comment.",
+      "detailUrl": "https://cran.r-project.org/bin/windows/base/NEWS.R-4.6.2.html",
       "guide": "r.rhyper-large-populations"
     }
   ]

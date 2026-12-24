@@ -12,7 +12,7 @@ The version describes the AndroidX artifacts. Platform availability and Android 
 
 ## Official updates
 
-- 2026-11-18 · [AndroidX AppFunctions 1.0.0](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable
+- 2026-11-18 · [AndroidX AppFunctions 1.0.0](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable — The AppFunctions runtime, compiler and testing artifacts reached stable status together. [Details](https://developer.android.com/jetpack/androidx/releases/appfunctions?hl=en)
 
 ## Explore this guide
 

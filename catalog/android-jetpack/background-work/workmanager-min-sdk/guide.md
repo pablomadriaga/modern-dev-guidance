@@ -6,7 +6,7 @@ On Windows, the standalone fixture and an existing app copy both accepted **2.11
 
 ## Official updates
 
-- 2026-09-23 · [WorkManager 2.12.0](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable
+- 2026-09-23 · [WorkManager 2.12.0](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable — Raises the minimum Android API level from 23 to 24. [Details](https://developer.android.com/jetpack/androidx/releases/work?hl=en)
 
 ## Explore this guide
 

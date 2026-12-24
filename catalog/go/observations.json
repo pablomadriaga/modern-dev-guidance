@@ -246,7 +246,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "fd88ff55edb9700aba7fd217c8bd487313dfadf8f6a6738f73ff3c7b41cf3f4e",
+        "sha256": "f919e9ebb4a23ba9f7b7f831d9c2480cb67f0c6fe9006d2cae9b8ffc0f1bf2c7",
         "records": 1
       }
     },
@@ -255,7 +255,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "dbf54b32c9eec20248de09979034fd9b2fa17aa9e895d48cf47a81c8bd6bf234",
+        "sha256": "404a38ebee24fdcd02a3a8c4b30442ef65fe3ed5377a8bb84d505e204fd1c011",
         "records": 1
       }
     },
@@ -393,6 +393,7 @@
       "channel": "Release",
       "url": "https://go.dev/doc/devel/release#go1.25.14",
       "day": "2026-08-19",
+      "detail": "Fixes bugs in the net/http package.",
       "guide": "go.cmd-go-module-build-advisory"
     },
     {
@@ -419,6 +420,7 @@
       "channel": "Release",
       "url": "https://go.dev/doc/devel/release#go1.25.14",
       "day": "2026-08-19",
+      "detail": "Fixes bugs in the net/http package.",
       "guide": "go.http-origin-protection"
     },
     {
@@ -445,6 +447,7 @@
       "channel": "Release",
       "url": "https://go.dev/doc/devel/release#go1.25.14",
       "day": "2026-08-19",
+      "detail": "Fixes bugs in the net/http package.",
       "guide": "go.http1-short-response-reuse"
     },
     {
@@ -471,6 +474,7 @@
       "channel": "Release",
       "url": "https://go.dev/doc/devel/release#go1.25.14",
       "day": "2026-08-19",
+      "detail": "Fixes bugs in the net/http package.",
       "guide": "go.os-root-directory-advisory"
     },
     {
@@ -497,6 +501,7 @@
       "channel": "Release",
       "url": "https://go.dev/doc/devel/release#go1.25.14",
       "day": "2026-08-19",
+      "detail": "Fixes bugs in the net/http package.",
       "guide": "go.reverse-slice"
     },
     {
@@ -523,6 +528,7 @@
       "channel": "Release",
       "url": "https://go.dev/doc/devel/release#go1.25.14",
       "day": "2026-08-19",
+      "detail": "Fixes bugs in the net/http package.",
       "guide": "go.typed-atomics"
     },
     {
@@ -549,6 +555,7 @@
       "channel": "Release",
       "url": "https://go.dev/doc/devel/release#go1.25.14",
       "day": "2026-08-19",
+      "detail": "Fixes bugs in the net/http package.",
       "guide": "go.waitgroup-go"
     }
   ]

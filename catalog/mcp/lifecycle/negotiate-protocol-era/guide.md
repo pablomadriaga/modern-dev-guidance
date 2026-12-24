@@ -6,7 +6,7 @@ The **2025-11-25** lifecycle uses `initialize` and `notifications/initialized` f
 
 ## Official updates
 
-- 2026-07-28 · [Model Context Protocol](https://modelcontextprotocol.io/specification/) · Specification
+- 2026-07-28 · [Model Context Protocol](https://modelcontextprotocol.io/specification/) · Specification — Removes protocol-level sessions and the Mcp-Session-Id header from Streamable HTTP. [Details](https://modelcontextprotocol.io/specification/2026-07-28/changelog)
 
 ## Explore this guide
 

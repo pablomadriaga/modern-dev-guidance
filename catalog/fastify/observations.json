@@ -216,7 +216,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "b2266afe62f3489903a09b2940a26acf0deaa510ca80cc4d2cc4dff608ed3667",
+        "sha256": "f588c4246b3b92317291d815fdff392e1eef5e0c426d00ffa90596e037fc3fdf",
         "records": 1
       }
     }
@@ -228,6 +228,7 @@
       "channel": "Release candidate",
       "url": "https://github.com/fastify/fastify/releases/tag/v6.0.0-rc.0",
       "day": "2026-12-23",
+      "detail": "Moves serializerOpts to schemaController.serializerOptions.",
       "guide": "fastify.find-route-method-normalization"
     },
     {
@@ -245,6 +246,7 @@
       "channel": "Release candidate",
       "url": "https://github.com/fastify/fastify/releases/tag/v6.0.0-rc.0",
       "day": "2026-12-23",
+      "detail": "Moves serializerOpts to schemaController.serializerOptions.",
       "guide": "fastify.full-route-schemas"
     },
     {

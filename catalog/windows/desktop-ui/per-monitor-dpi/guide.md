@@ -6,7 +6,7 @@ An ordered manifest value such as `PerMonitorV2, system` models the modes suppor
 
 ## Official updates
 
-- 2026-12-08 · [Windows App SDK 2.7.2](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads) · Stable
+- 2026-12-08 · [Windows App SDK 2.7.2](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads) · Stable — Updates the Windows ML dependency to 2.5.103. [Details](https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/release-notes/windows-app-sdk-2-0?pivots=stable)
 
 ## Explore this guide
 

@@ -6,7 +6,7 @@
 
 ## Official updates
 
-- 2026-10-29 · [R 4.6.2](https://developer.r-project.org/) · Release
+- 2026-10-29 · [R 4.6.2](https://developer.r-project.org/) · Release — Restores paragraph recognition in plain-text help when a paragraph starts with an unindented Rd comment. [Details](https://cran.r-project.org/bin/windows/base/NEWS.R-4.6.2.html)
 
 ## Explore this guide
 

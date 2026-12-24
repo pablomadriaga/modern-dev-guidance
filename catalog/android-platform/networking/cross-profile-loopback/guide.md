@@ -13,7 +13,7 @@ This entry covers the Android operating-system behavior described in the release
 ## Official updates
 
 - Documentation updated 2026-12-22 · [Android 17 QPR2 API 37.2](https://developer.android.com/about/versions/17/qpr2/release-notes?hl=en) · Documentation — Apps can no longer keep their processes alive by repeatedly broadcasting to themselves.
-- 2026-12-16 · [Android 17 QPR3 Beta 6](https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en) · Preview
+- 2026-12-16 · [Android 17 QPR3 Beta 6](https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en) · Preview — Fixes microphone dropouts on VoIP calls with Bluetooth LE Audio headsets.
 
 ## Explore this guide
 

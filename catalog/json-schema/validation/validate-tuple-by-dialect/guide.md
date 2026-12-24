@@ -6,7 +6,7 @@ Draft 2020-12 uses `prefixItems` for positions in a tuple, and `items` for the r
 
 ## Official updates
 
-- 2026-10-14 · [JSON Schema core revision 04](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04) · Draft
+- 2026-10-14 · [JSON Schema core revision 04](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04) · Draft — The draft tightens the requirements for format and proposes an IANA registry for format attributes.
 
 ## Explore this guide
 

@@ -41,7 +41,7 @@ Compare the reported engine with the minimum for the feature and rerun the relev
 
 ## Official updates
 
-- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release
+- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release — The command-line shell adds .if, .elseif, .else and .endif for conditional scripts. [Details](https://sqlite.org/changes.html)
 
 ## Explore this guide
 

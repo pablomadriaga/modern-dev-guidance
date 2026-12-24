@@ -37,7 +37,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "b8ad723b7019f6e8ed84407d2cadbd7fce44fb09ca5e3493ea72163dafd29e48",
+        "sha256": "ec7d5dea7cb9d7d95230bcdcf5552761406dc6d0a0dc7fe36b89cc4e020f85c1",
         "records": 1
       }
     },
@@ -64,7 +64,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "29eac45b85af15dc8026c944442158d494efe446b2bf9e214bf41d9320a0a589",
+        "sha256": "78df49b342704678cf4b89f89e1edfa4cc39acce0adbf02c937727df71d5bcba",
         "records": 254
       }
     },
@@ -85,6 +85,8 @@
       "day": "2026-11-18",
       "channel": "Stable",
       "url": "https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en",
+      "detail": "The AppFunctions runtime, compiler and testing artifacts reached stable status together.",
+      "detailUrl": "https://developer.android.com/jetpack/androidx/releases/appfunctions?hl=en",
       "guide": "android-jetpack.stable-artifact-set"
     },
     {
@@ -93,6 +95,8 @@
       "day": "2026-12-02",
       "channel": "Stable",
       "url": "https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en",
+      "detail": "LazyLayoutCacheWindow now recognizes changes to isNonScrollCachingEnabled even when no other setting changes.",
+      "detailUrl": "https://developer.android.com/jetpack/androidx/releases/compose-foundation?hl=en",
       "guide": "android.compose-flexbox"
     },
     {
@@ -101,6 +105,8 @@
       "day": "2026-09-23",
       "channel": "Stable",
       "url": "https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en",
+      "detail": "Raises the minimum Android API level from 23 to 24.",
+      "detailUrl": "https://developer.android.com/jetpack/androidx/releases/work?hl=en",
       "guide": "android.workmanager-min-sdk"
     }
   ]

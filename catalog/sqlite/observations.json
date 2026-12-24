@@ -269,6 +269,8 @@
       "channel": "Release",
       "url": "https://sqlite.org/chronology.html",
       "day": "2026-12-07",
+      "detail": "The command-line shell adds .if, .elseif, .else and .endif for conditional scripts.",
+      "detailUrl": "https://sqlite.org/changes.html",
       "guide": "sqlite.alter-not-null"
     },
     {
@@ -277,6 +279,8 @@
       "channel": "Release",
       "url": "https://sqlite.org/chronology.html",
       "day": "2026-12-07",
+      "detail": "The command-line shell adds .if, .elseif, .else and .endif for conditional scripts.",
+      "detailUrl": "https://sqlite.org/changes.html",
       "guide": "sqlite.diskused-dot-command"
     },
     {
@@ -285,6 +289,8 @@
       "channel": "Release",
       "url": "https://sqlite.org/chronology.html",
       "day": "2026-12-07",
+      "detail": "The command-line shell adds .if, .elseif, .else and .endif for conditional scripts.",
+      "detailUrl": "https://sqlite.org/changes.html",
       "guide": "sqlite.enforce-foreign-keys"
     },
     {
@@ -293,6 +299,8 @@
       "channel": "Release",
       "url": "https://sqlite.org/chronology.html",
       "day": "2026-12-07",
+      "detail": "The command-line shell adds .if, .elseif, .else and .endif for conditional scripts.",
+      "detailUrl": "https://sqlite.org/changes.html",
       "guide": "sqlite.runtime-version"
     }
   ]

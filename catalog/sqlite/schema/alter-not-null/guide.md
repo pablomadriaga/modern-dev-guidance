@@ -6,7 +6,7 @@ SQLite **3.53.0** added `ALTER TABLE … ALTER COLUMN … SET NOT NULL` on April
 
 ## Official updates
 
-- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release
+- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release — The command-line shell adds .if, .elseif, .else and .endif for conditional scripts. [Details](https://sqlite.org/changes.html)
 
 ## Explore this guide
 

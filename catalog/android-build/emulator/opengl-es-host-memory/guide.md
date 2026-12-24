@@ -12,7 +12,7 @@ The version is the host Emulator package. The note covers OpenGL ES resource cle
 
 ## Official updates
 
-- 2026-11-19 · [Android Emulator 37.3.10](https://developer.android.com/studio/releases/emulator?hl=en) · Stable
+- 2026-11-19 · [Android Emulator 37.3.10](https://developer.android.com/studio/releases/emulator?hl=en) · Stable — Enables SD cards on ARM64 virtual devices running in QEMU.
 
 ## Explore this guide
 

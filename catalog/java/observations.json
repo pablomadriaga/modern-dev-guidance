@@ -37,7 +37,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "ae3b9cf8b7cbc8f6d9fe168d1b636c99fb9d674ff627110db1bbbfcd2b4bc223",
+        "sha256": "531e616b8b68982373153eef647fdd40228fdfe655c85f30bb3c0d1061206ad9",
         "records": 12
       }
     },
@@ -95,6 +95,8 @@
       "channel": "Release",
       "url": "https://openjdk.org/projects/jdk/",
       "day": "2026-09-15",
+      "detail": "G1 becomes the default garbage collector in all environments (JEP 523).",
+      "detailUrl": "https://openjdk.org/projects/jdk/27/",
       "guide": "java.close-owned-resources"
     },
     {
@@ -113,6 +115,8 @@
       "channel": "Release",
       "url": "https://openjdk.org/projects/jdk/",
       "day": "2026-09-15",
+      "detail": "G1 becomes the default garbage collector in all environments (JEP 523).",
+      "detailUrl": "https://openjdk.org/projects/jdk/27/",
       "guide": "java.http3-http-client"
     }
   ]

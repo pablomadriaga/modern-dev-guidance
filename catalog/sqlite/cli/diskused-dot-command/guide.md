@@ -12,7 +12,7 @@ The dot-command belongs to the sqlite3 shell. The optional SQL extension and emb
 
 ## Official updates
 
-- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release
+- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release — The command-line shell adds .if, .elseif, .else and .endif for conditional scripts. [Details](https://sqlite.org/changes.html)
 
 ## Explore this guide
 

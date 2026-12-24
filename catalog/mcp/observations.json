@@ -76,6 +76,8 @@
       "day": "2026-07-28",
       "channel": "Specification",
       "url": "https://modelcontextprotocol.io/specification/",
+      "detail": "Removes protocol-level sessions and the Mcp-Session-Id header from Streamable HTTP.",
+      "detailUrl": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
       "guide": "mcp.negotiate-protocol-era"
     },
     {
@@ -84,6 +86,8 @@
       "day": "2026-07-28",
       "channel": "Specification",
       "url": "https://modelcontextprotocol.io/specification/",
+      "detail": "Removes protocol-level sessions and the Mcp-Session-Id header from Streamable HTTP.",
+      "detailUrl": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
       "guide": "mcp.tasks-as-extension"
     }
   ]

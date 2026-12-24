@@ -8,7 +8,7 @@ The catalog fixture uses `inject` with Fastify 4 or 5 to exercise a valid query,
 
 ## Official updates
 
-- 2026-12-23 · [Fastify 6.0.0-rc.0](https://github.com/fastify/fastify/releases/tag/v6.0.0-rc.0) · Release candidate
+- 2026-12-23 · [Fastify 6.0.0-rc.0](https://github.com/fastify/fastify/releases/tag/v6.0.0-rc.0) · Release candidate — Moves serializerOpts to schemaController.serializerOptions.
 - 2026-12-18 · [Fastify 5.12.10](https://github.com/fastify/fastify/releases/tag/v5.12.10) · Stable — The maintainers identify this as a security release.
 
 ## Explore this guide

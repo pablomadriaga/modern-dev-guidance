@@ -37,7 +37,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "71c037b401f552a27a80c3df053996930381fe65cc7e2eda6ee517ce2cbd950d",
+        "sha256": "63a6164dc37d596bea68bfe9436df622c10b5a1148193f0a548b719968876625",
         "records": 1
       }
     },
@@ -55,7 +55,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "530dc51af4476ddf7bbe510aeac3c44d7d6cb49406c746d8eead563adfad3a95",
+        "sha256": "66eb06abb4c846052d824330e60aa248d2486c4dd44ccd543f267735aa123be2",
         "records": 1
       }
     },
@@ -73,7 +73,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "5be2d59ba9c57abfe4c39da546c4c5f7fd5486eb4a3cce278ebe1c753516a8cc",
+        "sha256": "1bd6160ad1a89d507fc8fdd1a132b2fbe6e84ef0670b8c730d5454b124b1885b",
         "records": 123
       }
     },
@@ -82,7 +82,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "22d0019ff4654c218bc28d150c5df839b30cc333dfcd97c02e496bb9c6ba58fb",
+        "sha256": "4845039095f6723520e18ea84823d36e7b7aa08229de79f039e0901faee674d2",
         "records": 20
       }
     },
@@ -91,7 +91,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "ce88f687da423c22fc6bb5ccb65d6056982dffc730feef3c9565b85a64de8f0a",
+        "sha256": "a438488e1d52d546cd722e060b191e78b5fabb94a14302ae8e46cdb25e94e28b",
         "records": 9
       }
     },
@@ -167,6 +167,8 @@
       "channel": "Alpha",
       "url": "https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml",
       "stamp": "Index updated",
+      "detail": "Google lists an application packaging performance fix for this plugin build.",
+      "detailUrl": "https://developer.android.com/studio/releases/fixed-bugs/studio/2026.3.2?hl=en",
       "guide": "android-build.align-agp-sdk-gradle"
     },
     {
@@ -176,6 +178,8 @@
       "channel": "Release candidate",
       "url": "https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml",
       "stamp": "Index updated",
+      "detail": "Shipped with Android Studio Stingray 1 RC 1. Google reports minor fixes without listing individual issues.",
+      "detailUrl": "https://developer.android.com/studio/releases/fixed-bugs/studio/2026.3.1?hl=en",
       "guide": "android-build.align-agp-sdk-gradle"
     },
     {
@@ -195,6 +199,7 @@
       "day": "2026-11-19",
       "channel": "Stable",
       "url": "https://developer.android.com/studio/releases/emulator?hl=en",
+      "detail": "Enables SD cards on ARM64 virtual devices running in QEMU.",
       "guide": "android-build.emulator-cold-boot"
     },
     {
@@ -203,6 +208,7 @@
       "day": "2026-11-19",
       "channel": "Stable",
       "url": "https://developer.android.com/studio/releases/emulator?hl=en",
+      "detail": "Enables SD cards on ARM64 virtual devices running in QEMU.",
       "guide": "android-build.opengl-es-host-memory"
     }
   ]

@@ -8,7 +8,7 @@ With Gradle 9.6.0, JDK 21, SDK 37.1, and Robolectric 4.18.1 simulating API 37, t
 
 ## Official updates
 
-- 2026-12-02 · [Compose Foundation 1.13.1](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable
+- 2026-12-02 · [Compose Foundation 1.13.1](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable — LazyLayoutCacheWindow now recognizes changes to isNonScrollCachingEnabled even when no other setting changes. [Details](https://developer.android.com/jetpack/androidx/releases/compose-foundation?hl=en)
 
 ## Explore this guide
 

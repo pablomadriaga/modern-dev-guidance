@@ -10,7 +10,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "530dc51af4476ddf7bbe510aeac3c44d7d6cb49406c746d8eead563adfad3a95",
+        "sha256": "66eb06abb4c846052d824330e60aa248d2486c4dd44ccd543f267735aa123be2",
         "records": 1
       }
     },
@@ -400,6 +400,8 @@
       "day": "2026-12-17",
       "channel": "Early access",
       "url": "https://jdk.java.net/29/",
+      "detail": "Fixes an HttpClient bug that treated an interim response as final after an Expect-Continue request (JDK-8398818).",
+      "detailUrl": "https://bugs.openjdk.org/issues/?jql=project%20%3D%20JDK%20AND%20fixversion%20%3D%2029%20and%20%22resolved%20in%20build%22%20%3D%20b03%20order%20by%20component%2C%20subcomponent",
       "guide": "jdk.target-java-release"
     },
     {
@@ -408,6 +410,7 @@
       "channel": "Release",
       "url": "https://www.oracle.com/java/technologies/javase/11all-relnotes.html",
       "day": "2026-11-17",
+      "detail": "Enables cross-realm path checks for Kerberos service tickets that lack the TRANSIT_POLICY_CHECKED flag.",
       "guide": "jdk.target-java-release"
     },
     {
@@ -416,6 +419,7 @@
       "channel": "Release",
       "url": "https://www.oracle.com/java/technologies/javase/17all-relnotes.html",
       "day": "2026-11-17",
+      "detail": "Enables cross-realm path checks for Kerberos service tickets that lack the TRANSIT_POLICY_CHECKED flag.",
       "guide": "jdk.target-java-release"
     },
     {
@@ -424,6 +428,7 @@
       "channel": "Release",
       "url": "https://www.oracle.com/java/technologies/javase/21all-relnotes.html",
       "day": "2026-11-17",
+      "detail": "Enables cross-realm path checks for Kerberos service tickets that lack the TRANSIT_POLICY_CHECKED flag.",
       "guide": "jdk.target-java-release"
     },
     {
@@ -432,6 +437,7 @@
       "channel": "Release",
       "url": "https://www.oracle.com/java/technologies/javase/25all-relnotes.html",
       "day": "2026-11-17",
+      "detail": "Enables cross-realm path checks for Kerberos service tickets that lack the TRANSIT_POLICY_CHECKED flag.",
       "guide": "jdk.target-java-release"
     },
     {
@@ -440,6 +446,7 @@
       "channel": "Release",
       "url": "https://www.oracle.com/java/technologies/javase/27all-relnotes.html",
       "day": "2026-11-17",
+      "detail": "Enables cross-realm path checks for Kerberos service tickets that lack the TRANSIT_POLICY_CHECKED flag.",
       "guide": "jdk.target-java-release"
     },
     {
@@ -448,6 +455,7 @@
       "channel": "Release",
       "url": "https://www.oracle.com/java/technologies/javase/8all-relnotes.html",
       "day": "2026-11-17",
+      "detail": "Enables cross-realm path checks for Kerberos service tickets that lack the TRANSIT_POLICY_CHECKED flag.",
       "guide": "jdk.target-java-release"
     },
     {
@@ -456,6 +464,8 @@
       "channel": "Release",
       "url": "https://openjdk.org/projects/jdk/",
       "day": "2026-09-15",
+      "detail": "G1 becomes the default garbage collector in all environments (JEP 523).",
+      "detailUrl": "https://openjdk.org/projects/jdk/27/",
       "guide": "jdk.target-java-release"
     },
     {
@@ -464,6 +474,7 @@
       "channel": "Release",
       "url": "https://www.oracle.com/java/technologies/javase/26all-relnotes.html",
       "day": "2026-08-18",
+      "detail": "Includes security fixes from the Oracle Critical Patch Update.",
       "guide": "jdk.target-java-release"
     }
   ]
