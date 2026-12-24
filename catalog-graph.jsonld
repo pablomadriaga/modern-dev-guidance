@@ -152,7 +152,7 @@
       "@type": "mdg:Snapshot",
       "key": "catalog",
       "label": "Modern Dev Guidance",
-      "version": "0.1.0-alpha.30",
+      "version": "0.1.0-alpha.31",
       "date": "2026-12-24"
     },
     {
@@ -6333,7 +6333,7 @@
       "@id": "mdgr:statement/guide%2Fgo.waitgroup-go%2F3%2F2",
       "@type": "mdg:Statement",
       "key": "guide/go.waitgroup-go/3/2",
-      "label": "The verification note describes a fixture with gated workers for comparing task completion observed after `Wait`.",
+      "label": "The **Documentary evidence** section describes a fixture with gated workers for comparing task completion observed after `Wait`.",
       "statedIn": "mdgr:guide/go.waitgroup-go"
     },
     {
@@ -7271,7 +7271,7 @@
       "@id": "mdgr:statement/guide%2Fmcp.negotiate-protocol-era%2F3%2F3",
       "@type": "mdg:Statement",
       "key": "guide/mcp.negotiate-protocol-era/3/3",
-      "label": "The linked notes identify the official binding and the catalog's open verification cases.",
+      "label": "The linked notes identify the official binding and the catalog's open cases.",
       "statedIn": "mdgr:guide/mcp.negotiate-protocol-era"
     },
     {
@@ -7775,7 +7775,7 @@
       "@id": "mdgr:statement/guide%2Fpowershell.preserve-json-timestamps%2F3%2F2",
       "@type": "mdg:Statement",
       "key": "guide/powershell.preserve-json-timestamps/3/2",
-      "label": "The linked verification note records the behavior in PowerShell 7.6.9.",
+      "label": "The **Documentary evidence** section records the behavior in PowerShell 7.6.9.",
       "statedIn": "mdgr:guide/powershell.preserve-json-timestamps"
     },
     {
@@ -8013,7 +8013,7 @@
       "@id": "mdgr:statement/guide%2Fsqlite.alter-not-null%2F3%2F3",
       "@type": "mdg:Statement",
       "key": "guide/sqlite.alter-not-null/3/3",
-      "label": "The verification note records the native and earlier-engine fixtures.",
+      "label": "The **Documentary evidence** section records the native and earlier-engine fixtures.",
       "statedIn": "mdgr:guide/sqlite.alter-not-null"
     },
     {
