@@ -1,0 +1,48 @@
+{
+  "technology": "c",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
+  "available": 3,
+  "total": 3,
+  "sources": [
+    {
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/c.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "ef447f6825b1e64949f2ee2894eb264b34c6635bc7b5ca839d04abec02a33efd",
+        "records": 5
+      }
+    },
+    {
+      "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "8080d9954f468c48a5ba378c526de969de90a8a5b137aefbc37abfe094b2a1f2",
+        "records": 17
+      }
+    },
+    {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "d3e24f5dc19b8b51f6c0670bcf6dcfd5f6a9e3871e72cd428beede40e8d58938",
+        "records": 2
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "C in ESP-IDF",
+      "version": "6.1.1",
+      "day": "2026-11-16",
+      "channel": "Documentation",
+      "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+      "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/c.html",
+      "detail": "For ESP32, the documented default is GNU C23 (--std=gnu23).",
+      "guide": "c.esp32-c-dialect"
+    }
+  ]
+}

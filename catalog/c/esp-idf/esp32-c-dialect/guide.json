@@ -1,0 +1,25 @@
+{
+  "alternatives": [],
+  "id": "c.esp32-c-dialect",
+  "technology": "c",
+  "task": "C dialect and standard library on ESP32",
+  "aliases": [
+    "C",
+    "C23",
+    "GNU C23",
+    "gnu23",
+    "Picolibc",
+    "Newlib",
+    "CONFIG_LIBC_NEWLIB"
+  ],
+  "event_ids": [
+    "c.esp32-c-dialect.documented"
+  ],
+  "support_id": "c.esp32-c-dialect.support",
+  "source_ids": [
+    "esp-idf-c",
+    "esp-idf-611",
+    "c-wg14"
+  ],
+  "status": "documented"
+}

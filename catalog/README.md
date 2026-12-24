@@ -43,3 +43,11 @@ Technology relationships record dated vendor statements or checks in the named e
 - [Markdown](markdown/README.md).
 
 - [R](r/README.md).
+
+- [C](c/README.md). C dialect and standard library on ESP32.
+
+- [C++](cpp/README.md). C++ dialect and exceptions on ESP32.
+
+- [ESP-IDF](esp-idf/README.md). What changed in ESP-IDF 6.1.1 · Kconfig option visibility and generated names.
+
+- [FreeRTOS](freertos/README.md). FreeRTOS kernel variants in ESP-IDF 6.1.1.

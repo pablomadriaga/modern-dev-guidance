@@ -37,10 +37,16 @@
 
 ## [Build and release tooling](build-release/README.md)
 
+- [CMake configuration and delivery](build-release/cmake/README.md)
+  - [CMake project files for ESP-IDF 6.1.1](build-release/cmake/esp-idf-project/guide.md)
+  - [CMake configure, build, and test presets](build-release/cmake/shared-build-test-presets/guide.md)
 - [Build archives](build-release/archives/README.md)
   - [GoReleaser zstd archive settings](build-release/archives/goreleaser-zstd-settings/guide.md)
-- [CMake configuration and delivery](build-release/cmake/README.md)
-  - [CMake configure, build, and test presets](build-release/cmake/shared-build-test-presets/guide.md)
+
+## [C](c/README.md)
+
+- [ESP-IDF on ESP32](c/esp-idf/README.md)
+  - [C dialect and standard library on ESP32](c/esp-idf/esp32-c-dialect/guide.md)
 
 ## [Continuous integration](ci/README.md)
 
@@ -49,12 +55,24 @@
 - [Workflow dependencies](ci/workflows/README.md)
   - [Commit-relative action references in GitHub Actions](ci/workflows/same-repo-actions/guide.md)
 
+## [C++](cpp/README.md)
+
+- [ESP-IDF on ESP32](cpp/esp-idf/README.md)
+  - [C++ dialect and exceptions on ESP32](cpp/esp-idf/esp32-cpp-dialect/guide.md)
+
 ## [curl and libcurl](curl/README.md)
 
 - [File transfers](curl/files/README.md)
   - [Named output globs for curl uploads](curl/files/named-upload-globs/guide.md)
 - [Downloads](curl/downloads/README.md)
   - [Preserving existing downloads with curl --no-clobber](curl/downloads/no-clobber-output-names/guide.md)
+
+## [ESP-IDF](esp-idf/README.md)
+
+- [Project configuration](esp-idf/configuration/README.md)
+  - [Kconfig option visibility and generated names](esp-idf/configuration/kconfig-options/guide.md)
+- [SDK releases](esp-idf/releases/README.md)
+  - [What changed in ESP-IDF 6.1.1](esp-idf/releases/release-6-1-1/guide.md)
 
 ## [Express](express/README.md)
 
@@ -69,6 +87,11 @@
   - [HTTP method normalization in Fastify findRoute](fastify/routing/find-route-method-normalization/guide.md)
 - [Request and response validation](fastify/validation/README.md)
   - [Full route JSON Schemas in Fastify 5](fastify/validation/full-route-schemas/guide.md)
+
+## [FreeRTOS](freertos/README.md)
+
+- [ESP-IDF on ESP32](freertos/esp-idf/README.md)
+  - [FreeRTOS kernel variants in ESP-IDF 6.1.1](freertos/esp-idf/kernel-variants/guide.md)
 
 ## [Git](git/README.md)
 

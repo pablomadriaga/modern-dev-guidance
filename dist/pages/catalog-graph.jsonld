@@ -152,7 +152,7 @@
       "@type": "mdg:Snapshot",
       "key": "catalog",
       "label": "Modern Dev Guidance",
-      "version": "0.1.0-alpha.29",
+      "version": "0.1.0-alpha.30",
       "date": "2026-12-24"
     },
     {
@@ -236,6 +236,20 @@
       }
     },
     {
+      "@id": "mdgr:technology/c",
+      "@type": "skos:Concept",
+      "key": "c",
+      "label": "C",
+      "skos:notation": "c",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "C",
+        "@language": "en"
+      }
+    },
+    {
       "@id": "mdgr:technology/ci",
       "@type": "skos:Concept",
       "key": "ci",
@@ -250,6 +264,20 @@
       }
     },
     {
+      "@id": "mdgr:technology/cpp",
+      "@type": "skos:Concept",
+      "key": "cpp",
+      "label": "C++",
+      "skos:notation": "cpp",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "C++",
+        "@language": "en"
+      }
+    },
+    {
       "@id": "mdgr:technology/curl",
       "@type": "skos:Concept",
       "key": "curl",
@@ -260,6 +288,20 @@
       },
       "skos:prefLabel": {
         "@value": "curl and libcurl",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/esp-idf",
+      "@type": "skos:Concept",
+      "key": "esp-idf",
+      "label": "ESP-IDF",
+      "skos:notation": "esp-idf",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "ESP-IDF",
         "@language": "en"
       }
     },
@@ -288,6 +330,20 @@
       },
       "skos:prefLabel": {
         "@value": "Fastify",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/freertos",
+      "@type": "skos:Concept",
+      "key": "freertos",
+      "label": "FreeRTOS",
+      "skos:notation": "freertos",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "FreeRTOS",
         "@language": "en"
       }
     },
@@ -947,6 +1003,14 @@
       "url": "https://github.com/goreleaser/goreleaser/releases"
     },
     {
+      "@id": "mdgr:source/c-wg14",
+      "@type": "mdg:Source",
+      "key": "c-wg14",
+      "label": "C language standard and WG14 documents",
+      "owner": "ISO/IEC JTC1/SC22/WG14",
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/"
+    },
+    {
       "@id": "mdgr:source/ci.actions-images",
       "@type": "mdg:Source",
       "key": "ci.actions-images",
@@ -995,6 +1059,14 @@
       "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/blob/main/CHANGELOG.md"
     },
     {
+      "@id": "mdgr:source/cpp-wg21",
+      "@type": "mdg:Source",
+      "key": "cpp-wg21",
+      "label": "C++ standards committee papers and mailings",
+      "owner": "ISO/IEC JTC1/SC22/WG21",
+      "url": "https://www.open-std.org/jtc1/sc22/wg21/"
+    },
+    {
       "@id": "mdgr:source/curl.no-clobber",
       "@type": "mdg:Source",
       "key": "curl.no-clobber",
@@ -1017,6 +1089,62 @@
       "label": "curl 8.23.0 release and output collision changes",
       "owner": "curl project",
       "url": "https://curl.se/ch/8.23.0.html"
+    },
+    {
+      "@id": "mdgr:source/esp-idf-611",
+      "@type": "mdg:Source",
+      "key": "esp-idf-611",
+      "label": "ESP-IDF 6.1.1 release notes and changes to the HTTP server",
+      "owner": "Espressif Systems",
+      "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1"
+    },
+    {
+      "@id": "mdgr:source/esp-idf-c",
+      "@type": "mdg:Source",
+      "key": "esp-idf-c",
+      "label": "ESP-IDF 6.1.1 C dialect and C library options for ESP32",
+      "owner": "Espressif Systems",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/c.html"
+    },
+    {
+      "@id": "mdgr:source/esp-idf-cmake",
+      "@type": "mdg:Source",
+      "key": "esp-idf-cmake",
+      "label": "ESP-IDF 6.1.1 build system for ESP32 and minimum CMake version",
+      "owner": "Espressif Systems",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/build-system.html"
+    },
+    {
+      "@id": "mdgr:source/esp-idf-cpp",
+      "@type": "mdg:Source",
+      "key": "esp-idf-cpp",
+      "label": "ESP-IDF 6.1.1 C++ dialects and exception settings for ESP32",
+      "owner": "Espressif Systems",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/cplusplus.html"
+    },
+    {
+      "@id": "mdgr:source/esp-idf-freertos",
+      "@type": "mdg:Source",
+      "key": "esp-idf-freertos",
+      "label": "FreeRTOS implementations in ESP-IDF 6.1.1 for ESP32",
+      "owner": "Espressif Systems",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/system/freertos.html"
+    },
+    {
+      "@id": "mdgr:source/esp-idf-kconfig",
+      "@type": "mdg:Source",
+      "key": "esp-idf-kconfig",
+      "label": "ESP-IDF 6.1.1 Kconfig options and generated names for ESP32",
+      "owner": "Espressif Systems",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/kconfig-reference.html"
+    },
+    {
+      "@id": "mdgr:source/esp-idf-releases",
+      "@type": "mdg:Source",
+      "key": "esp-idf-releases",
+      "label": "ESP-IDF releases across maintained branches",
+      "owner": "Espressif Systems",
+      "url": "https://github.com/espressif/esp-idf/releases"
     },
     {
       "@id": "mdgr:source/express.community",
@@ -1113,6 +1241,14 @@
       "label": "Official Fastify LTS policy and major release dates",
       "owner": "Fastify project",
       "url": "https://fastify.dev/docs/latest/Reference/LTS/"
+    },
+    {
+      "@id": "mdgr:source/freertos-kernel",
+      "@type": "mdg:Source",
+      "key": "freertos-kernel",
+      "label": "Upstream FreeRTOS Kernel releases",
+      "owner": "FreeRTOS",
+      "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/releases"
     },
     {
       "@id": "mdgr:source/git.notes",
@@ -1721,6 +1857,14 @@
       "label": "Version 2.1.0",
       "owner": "github.com",
       "url": "https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.1.0"
+    },
+    {
+      "@id": "mdgr:source/kconfig-releases",
+      "@type": "mdg:Source",
+      "key": "kconfig-releases",
+      "label": "Espressif Kconfig tools, released independently of ESP-IDF",
+      "owner": "Espressif Systems",
+      "url": "https://github.com/espressif/esp-idf-kconfig/releases"
     },
     {
       "@id": "mdgr:source/kotlin.gradle-compatibility",
@@ -2662,6 +2806,19 @@
       ]
     },
     {
+      "@id": "mdgr:change/build-release.esp-idf-project.documented",
+      "@type": "mdg:Change",
+      "key": "build-release.esp-idf-project.documented",
+      "label": "ESP-IDF 6.1.1",
+      "version": "ESP-IDF 6.1.1",
+      "date": "2026-11-16",
+      "description": "ESP-IDF 6.1.1 documents CMake 3.22 as the minimum for the ESP32 project build.",
+      "documentedBy": [
+        "mdgr:source/esp-idf-cmake",
+        "mdgr:source/esp-idf-611"
+      ]
+    },
+    {
       "@id": "mdgr:change/build-release.goreleaser-zstd-settings.documented",
       "@type": "mdg:Change",
       "key": "build-release.goreleaser-zstd-settings.documented",
@@ -2690,6 +2847,19 @@
       ]
     },
     {
+      "@id": "mdgr:change/c.esp32-c-dialect.documented",
+      "@type": "mdg:Change",
+      "key": "c.esp32-c-dialect.documented",
+      "label": "ESP-IDF 6.1.1",
+      "version": "ESP-IDF 6.1.1",
+      "date": "2026-11-16",
+      "description": "On ESP32, ESP-IDF 6.1.1 defaults to the GNU dialect of C23 (--std=gnu23).",
+      "documentedBy": [
+        "mdgr:source/esp-idf-c",
+        "mdgr:source/esp-idf-611"
+      ]
+    },
+    {
       "@id": "mdgr:change/ci.expired-artifact-visibility.documented",
       "@type": "mdg:Change",
       "key": "ci.expired-artifact-visibility.documented",
@@ -2715,6 +2885,19 @@
       ]
     },
     {
+      "@id": "mdgr:change/cpp.esp32-cpp-dialect.documented",
+      "@type": "mdg:Change",
+      "key": "cpp.esp32-cpp-dialect.documented",
+      "label": "ESP-IDF 6.1.1",
+      "version": "ESP-IDF 6.1.1",
+      "date": "2026-11-16",
+      "description": "For chip targets such as ESP32, ESP-IDF 6.1.1 uses C++26 with GNU extensions (-std=gnu++26) by default.",
+      "documentedBy": [
+        "mdgr:source/esp-idf-cpp",
+        "mdgr:source/esp-idf-611"
+      ]
+    },
+    {
       "@id": "mdgr:change/curl.named-upload-globs.documented",
       "@type": "mdg:Change",
       "key": "curl.named-upload-globs.documented",
@@ -2736,6 +2919,31 @@
       "description": "curl 8.23.0 changed the collision suffix to precede the extension when --no-clobber writes to an occupied filename.",
       "documentedBy": [
         "mdgr:source/curl.no-clobber-output-names.documented.official-source"
+      ]
+    },
+    {
+      "@id": "mdgr:change/esp-idf.kconfig-options.documented",
+      "@type": "mdg:Change",
+      "key": "esp-idf.kconfig-options.documented",
+      "label": "ESP-IDF 6.1.1",
+      "version": "ESP-IDF 6.1.1",
+      "date": "2026-11-16",
+      "description": "In ESP-IDF 6.1.1 for ESP32, dependencies between Kconfig options can hide entries in menuconfig.",
+      "documentedBy": [
+        "mdgr:source/esp-idf-kconfig",
+        "mdgr:source/esp-idf-611"
+      ]
+    },
+    {
+      "@id": "mdgr:change/esp-idf.release-6-1-1.documented",
+      "@type": "mdg:Change",
+      "key": "esp-idf.release-6-1-1.documented",
+      "label": "ESP-IDF 6.1.1",
+      "version": "ESP-IDF 6.1.1",
+      "date": "2026-11-16",
+      "description": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch.",
+      "documentedBy": [
+        "mdgr:source/esp-idf-611"
       ]
     },
     {
@@ -2788,6 +2996,19 @@
         "mdgr:source/fastify.v5-release",
         "mdgr:source/fastify.migrate-5",
         "mdgr:source/fastify.version-support"
+      ]
+    },
+    {
+      "@id": "mdgr:change/freertos.kernel-variants.documented",
+      "@type": "mdg:Change",
+      "key": "freertos.kernel-variants.documented",
+      "label": "ESP-IDF 6.1.1",
+      "version": "ESP-IDF 6.1.1",
+      "date": "2026-11-16",
+      "description": "The default ESP-IDF FreeRTOS implementation in ESP-IDF 6.1.1 for ESP32 is based on Vanilla FreeRTOS 10.5.1 with changes for symmetric multiprocessing (SMP).",
+      "documentedBy": [
+        "mdgr:source/esp-idf-freertos",
+        "mdgr:source/esp-idf-611"
       ]
     },
     {
@@ -3687,6 +3908,13 @@
       "statedIn": "mdgr:change/android.workmanager.min-sdk-24"
     },
     {
+      "@id": "mdgr:statement/event%2Fbuild-release.esp-idf-project.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/build-release.esp-idf-project.documented/1/1",
+      "label": "ESP-IDF 6.1.1 documents CMake 3.22 as the minimum for the ESP32 project build.",
+      "statedIn": "mdgr:change/build-release.esp-idf-project.documented"
+    },
+    {
       "@id": "mdgr:statement/event%2Fbuild-release.goreleaser-zstd-settings.documented%2F1%2F1",
       "@type": "mdg:Statement",
       "key": "event/build-release.goreleaser-zstd-settings.documented/1/1",
@@ -3699,6 +3927,13 @@
       "key": "event/build-release.shared-build-test-presets.availability/1/1",
       "label": "Share CMake configure, build and test settings with CI",
       "statedIn": "mdgr:change/build-release.shared-build-test-presets.availability"
+    },
+    {
+      "@id": "mdgr:statement/event%2Fc.esp32-c-dialect.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/c.esp32-c-dialect.documented/1/1",
+      "label": "On ESP32, ESP-IDF 6.1.1 defaults to the GNU dialect of C23 (--std=gnu23).",
+      "statedIn": "mdgr:change/c.esp32-c-dialect.documented"
     },
     {
       "@id": "mdgr:statement/event%2Fci.expired-artifact-visibility.documented%2F1%2F1",
@@ -3715,6 +3950,13 @@
       "statedIn": "mdgr:change/ci.same-repo-actions.introduced"
     },
     {
+      "@id": "mdgr:statement/event%2Fcpp.esp32-cpp-dialect.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/cpp.esp32-cpp-dialect.documented/1/1",
+      "label": "For chip targets such as ESP32, ESP-IDF 6.1.1 uses C++26 with GNU extensions (-std=gnu++26) by default.",
+      "statedIn": "mdgr:change/cpp.esp32-cpp-dialect.documented"
+    },
+    {
       "@id": "mdgr:statement/event%2Fcurl.named-upload-globs.documented%2F1%2F1",
       "@type": "mdg:Statement",
       "key": "event/curl.named-upload-globs.documented/1/1",
@@ -3727,6 +3969,20 @@
       "key": "event/curl.no-clobber-output-names.documented/1/1",
       "label": "curl 8.23.0 changed the collision suffix to precede the extension when --no-clobber writes to an occupied filename.",
       "statedIn": "mdgr:change/curl.no-clobber-output-names.documented"
+    },
+    {
+      "@id": "mdgr:statement/event%2Fesp-idf.kconfig-options.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/esp-idf.kconfig-options.documented/1/1",
+      "label": "In ESP-IDF 6.1.1 for ESP32, dependencies between Kconfig options can hide entries in menuconfig.",
+      "statedIn": "mdgr:change/esp-idf.kconfig-options.documented"
+    },
+    {
+      "@id": "mdgr:statement/event%2Fesp-idf.release-6-1-1.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/esp-idf.release-6-1-1.documented/1/1",
+      "label": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch.",
+      "statedIn": "mdgr:change/esp-idf.release-6-1-1.documented"
     },
     {
       "@id": "mdgr:statement/event%2Fexpress.named-wildcards.5-0%2F1%2F1",
@@ -3762,6 +4018,13 @@
       "key": "event/fastify.full-route-schemas.5-0/1/1",
       "label": "Fastify 5 removed shorthand route schemas and requires complete schemas when using the default schema compiler pipeline.",
       "statedIn": "mdgr:change/fastify.full-route-schemas.5-0"
+    },
+    {
+      "@id": "mdgr:statement/event%2Ffreertos.kernel-variants.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/freertos.kernel-variants.documented/1/1",
+      "label": "The default ESP-IDF FreeRTOS implementation in ESP-IDF 6.1.1 for ESP32 is based on Vanilla FreeRTOS 10.5.1 with changes for symmetric multiprocessing (SMP).",
+      "statedIn": "mdgr:change/freertos.kernel-variants.documented"
     },
     {
       "@id": "mdgr:statement/event%2Fgit.rev-list-oldest.introduced%2F1%2F1",
@@ -4968,6 +5231,41 @@
       "statedIn": "mdgr:guide/android.workmanager-min-sdk"
     },
     {
+      "@id": "mdgr:statement/guide%2Fbuild-release.esp-idf-project%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/build-release.esp-idf-project/3/1",
+      "label": "ESP-IDF 6.1.1 documents CMake 3.22 as the minimum for the ESP32 project build.",
+      "statedIn": "mdgr:guide/build-release.esp-idf-project"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fbuild-release.esp-idf-project%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/build-release.esp-idf-project/4/1",
+      "label": "The first line of the project CMakeLists.txt declares cmake_minimum_required(VERSION 3.22).",
+      "statedIn": "mdgr:guide/build-release.esp-idf-project"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fbuild-release.esp-idf-project%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/build-release.esp-idf-project/5/1",
+      "label": "The next two lines load project.cmake from IDF_PATH/tools/cmake for component discovery and call project() to name the project.",
+      "statedIn": "mdgr:guide/build-release.esp-idf-project"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fbuild-release.esp-idf-project%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/build-release.esp-idf-project/8/1",
+      "label": "- 2026-12-18 · [CMake 4.5.2](https://github.com/Kitware/CMake/releases/tag/v4.5.2) · Stable — Maintenance changes address regressions or ecosystem updates.",
+      "statedIn": "mdgr:guide/build-release.esp-idf-project"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fbuild-release.esp-idf-project%2F8%2F2",
+      "@type": "mdg:Statement",
+      "key": "guide/build-release.esp-idf-project/8/2",
+      "label": "Documented interfaces and features are unchanged. [Details](https://cmake.org/cmake/help/v4.5/release/4.5.html)\n- 2026-11-16 · [CMake in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — The documented project minimum is CMake 3.22. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/build-system.html)",
+      "statedIn": "mdgr:guide/build-release.esp-idf-project"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fbuild-release.goreleaser-zstd-settings%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/build-release.goreleaser-zstd-settings/2/1",
@@ -5087,6 +5385,34 @@
       "statedIn": "mdgr:guide/build-release.shared-build-test-presets"
     },
     {
+      "@id": "mdgr:statement/guide%2Fc.esp32-c-dialect%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/c.esp32-c-dialect/3/1",
+      "label": "On ESP32, ESP-IDF 6.1.1 defaults to the GNU dialect of C23 (--std=gnu23).",
+      "statedIn": "mdgr:guide/c.esp32-c-dialect"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fc.esp32-c-dialect%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/c.esp32-c-dialect/4/1",
+      "label": "The default C library is Picolibc, with Newlib available through CONFIG_LIBC_NEWLIB.",
+      "statedIn": "mdgr:guide/c.esp32-c-dialect"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fc.esp32-c-dialect%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/c.esp32-c-dialect/5/1",
+      "label": "WG14 records the adoption of C23 as ISO/IEC 9899 in 2024.",
+      "statedIn": "mdgr:guide/c.esp32-c-dialect"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fc.esp32-c-dialect%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/c.esp32-c-dialect/8/1",
+      "label": "- 2026-11-16 · [C in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — For ESP32, the documented default is GNU C23 (--std=gnu23). [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/c.html)",
+      "statedIn": "mdgr:guide/c.esp32-c-dialect"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fci.expired-artifact-visibility%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/ci.expired-artifact-visibility/2/1",
@@ -5178,6 +5504,34 @@
       "statedIn": "mdgr:guide/ci.same-repo-actions"
     },
     {
+      "@id": "mdgr:statement/guide%2Fcpp.esp32-cpp-dialect%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/cpp.esp32-cpp-dialect/3/1",
+      "label": "For chip targets such as ESP32, ESP-IDF 6.1.1 uses C++26 with GNU extensions (-std=gnu++26) by default.",
+      "statedIn": "mdgr:guide/cpp.esp32-cpp-dialect"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fcpp.esp32-cpp-dialect%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/cpp.esp32-cpp-dialect/4/1",
+      "label": "For Linux targets, ESP-IDF selects the highest language standard supported by the host compiler.",
+      "statedIn": "mdgr:guide/cpp.esp32-cpp-dialect"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fcpp.esp32-cpp-dialect%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/cpp.esp32-cpp-dialect/5/1",
+      "label": "C++ exceptions default to off and can be enabled with CONFIG_COMPILER_CXX_EXCEPTIONS.",
+      "statedIn": "mdgr:guide/cpp.esp32-cpp-dialect"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fcpp.esp32-cpp-dialect%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/cpp.esp32-cpp-dialect/8/1",
+      "label": "- 2026-11-16 · [C++ in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — Chip targets use GNU C++26 (-std=gnu++26) by default. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/cplusplus.html)",
+      "statedIn": "mdgr:guide/cpp.esp32-cpp-dialect"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fcurl.named-upload-globs%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/curl.named-upload-globs/2/1",
@@ -5239,6 +5593,62 @@
       "key": "guide/curl.no-clobber-output-names/5/1",
       "label": "- 2026-12-09 · [curl 8.24.0](https://curl.se/changes.html) · Release — The project removed NTLM support.",
       "statedIn": "mdgr:guide/curl.no-clobber-output-names"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fesp-idf.kconfig-options%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/esp-idf.kconfig-options/3/1",
+      "label": "In ESP-IDF 6.1.1 for ESP32, dependencies between Kconfig options can hide entries in menuconfig.",
+      "statedIn": "mdgr:guide/esp-idf.kconfig-options"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fesp-idf.kconfig-options%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/esp-idf.kconfig-options/4/1",
+      "label": "Kconfig adds the CONFIG_ prefix to option names in sdkconfig and sdkconfig.h.",
+      "statedIn": "mdgr:guide/esp-idf.kconfig-options"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fesp-idf.kconfig-options%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/esp-idf.kconfig-options/5/1",
+      "label": "For example, selecting ENABLE_FOO produces CONFIG_ENABLE_FOO in both files.",
+      "statedIn": "mdgr:guide/esp-idf.kconfig-options"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fesp-idf.kconfig-options%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/esp-idf.kconfig-options/8/1",
+      "label": "- 2026-11-30 · [esp-idf-kconfig 3.15.0](https://github.com/espressif/esp-idf-kconfig/releases/tag/v3.15.0) · Stable — The Espressif Kconfig tools can read the parser version from the root Kconfig file.\n- 2026-11-16 · [Kconfig in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — Generated option names in sdkconfig and sdkconfig.h use the CONFIG_ prefix. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/kconfig-reference.html)",
+      "statedIn": "mdgr:guide/esp-idf.kconfig-options"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fesp-idf.release-6-1-1%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/esp-idf.release-6-1-1/3/1",
+      "label": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch.",
+      "statedIn": "mdgr:guide/esp-idf.release-6-1-1"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fesp-idf.release-6-1-1%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/esp-idf.release-6-1-1/4/1",
+      "label": "The HTTP server fix addresses truncation of Content-Length and adds HTTPD_MAX_REQ_BODY_LEN_KB to cap the accepted request body size.",
+      "statedIn": "mdgr:guide/esp-idf.release-6-1-1"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fesp-idf.release-6-1-1%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/esp-idf.release-6-1-1/5/1",
+      "label": "The default limit is 16 MB.",
+      "statedIn": "mdgr:guide/esp-idf.release-6-1-1"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fesp-idf.release-6-1-1%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/esp-idf.release-6-1-1/8/1",
+      "label": "- 2026-11-16 · [ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Release — The HTTP server adds a configurable request body limit of 16 MB by default.",
+      "statedIn": "mdgr:guide/esp-idf.release-6-1-1"
     },
     {
       "@id": "mdgr:statement/guide%2Fexpress.named-route-wildcards%2F2%2F1",
@@ -5435,6 +5845,34 @@
       "key": "guide/fastify.full-route-schemas/6/1",
       "label": "- 2026-12-23 · [Fastify 6.0.0-rc.0](https://github.com/fastify/fastify/releases/tag/v6.0.0-rc.0) · Release candidate — Moves serializerOpts to schemaController.serializerOptions.\n- 2026-12-18 · [Fastify 5.12.10](https://github.com/fastify/fastify/releases/tag/v5.12.10) · Stable — The maintainers identify this as a security release.",
       "statedIn": "mdgr:guide/fastify.full-route-schemas"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Ffreertos.kernel-variants%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/freertos.kernel-variants/3/1",
+      "label": "The default ESP-IDF FreeRTOS implementation in ESP-IDF 6.1.1 for ESP32 is based on Vanilla FreeRTOS 10.5.1 with changes for symmetric multiprocessing (SMP).",
+      "statedIn": "mdgr:guide/freertos.kernel-variants"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Ffreertos.kernel-variants%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/freertos.kernel-variants/4/1",
+      "label": "This implementation supports at most two cores.",
+      "statedIn": "mdgr:guide/freertos.kernel-variants"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Ffreertos.kernel-variants%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/freertos.kernel-variants/5/1",
+      "label": "On ESP32, CONFIG_FREERTOS_SMP selects the alternative Amazon SMP FreeRTOS implementation.",
+      "statedIn": "mdgr:guide/freertos.kernel-variants"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Ffreertos.kernel-variants%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/freertos.kernel-variants/8/1",
+      "label": "- 2026-11-16 · [FreeRTOS in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — Espressif bases its implementation on Vanilla FreeRTOS 10.5.1 and modifies it for SMP. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/system/freertos.html)\n- 2026-10-30 · [FreeRTOS Kernel 11.3.3](https://github.com/FreeRTOS/FreeRTOS-Kernel/releases/tag/V11.3.3) · Stable — The FreeRTOS maintainers republished this kernel release to make it immutable.",
+      "statedIn": "mdgr:guide/freertos.kernel-variants"
     },
     {
       "@id": "mdgr:statement/guide%2Fgit.first-parent-oldest%2F2%2F1",
@@ -8397,6 +8835,15 @@
       "evidenceFixture": "mdgr:fixture/examples%2Fandroid%2Fworkmanager-min-sdk%2Fverify.ps1"
     },
     {
+      "@id": "mdgr:evidence/build-release.esp-idf-project.source",
+      "@type": "mdg:Evidence",
+      "key": "build-release.esp-idf-project.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-24",
+      "description": "ESP-IDF 6.1.1 documents CMake 3.22 as the minimum for the ESP32 project build."
+    },
+    {
       "@id": "mdgr:evidence/build-release.goreleaser-zstd-settings.documented.source",
       "@type": "mdg:Evidence",
       "key": "build-release.goreleaser-zstd-settings.documented.source",
@@ -8417,6 +8864,15 @@
       "evidenceFixture": "mdgr:fixture/examples%2Fbuild-release%2Fshared-build-test-presets%2Fverify.mjs"
     },
     {
+      "@id": "mdgr:evidence/c.esp32-c-dialect.source",
+      "@type": "mdg:Evidence",
+      "key": "c.esp32-c-dialect.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-24",
+      "description": "On ESP32, ESP-IDF 6.1.1 defaults to the GNU dialect of C23 (--std=gnu23)."
+    },
+    {
       "@id": "mdgr:evidence/ci.expired-artifact-visibility.documented.source",
       "@type": "mdg:Evidence",
       "key": "ci.expired-artifact-visibility.documented.source",
@@ -8432,6 +8888,15 @@
       "label": "behavior",
       "status": "pending",
       "description": "The snapshot includes the documented reference rules. Hosted workflow resolution and checkout behavior were outside the recorded evidence."
+    },
+    {
+      "@id": "mdgr:evidence/cpp.esp32-cpp-dialect.source",
+      "@type": "mdg:Evidence",
+      "key": "cpp.esp32-cpp-dialect.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-24",
+      "description": "For chip targets such as ESP32, ESP-IDF 6.1.1 uses C++26 with GNU extensions (-std=gnu++26) by default."
     },
     {
       "@id": "mdgr:evidence/curl.named-upload-globs.documented.source",
@@ -8450,6 +8915,24 @@
       "status": "passed",
       "date": "2026-12-01",
       "description": "Archived official publication for 8.23.0."
+    },
+    {
+      "@id": "mdgr:evidence/esp-idf.kconfig-options.source",
+      "@type": "mdg:Evidence",
+      "key": "esp-idf.kconfig-options.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-24",
+      "description": "In ESP-IDF 6.1.1 for ESP32, dependencies between Kconfig options can hide entries in menuconfig."
+    },
+    {
+      "@id": "mdgr:evidence/esp-idf.release-6-1-1.source",
+      "@type": "mdg:Evidence",
+      "key": "esp-idf.release-6-1-1.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-24",
+      "description": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch."
     },
     {
       "@id": "mdgr:evidence/express.named-route-wildcards.matrix",
@@ -8484,6 +8967,15 @@
       "label": "behavior",
       "status": "pending",
       "description": "No Fastify runtime result was recorded in this snapshot."
+    },
+    {
+      "@id": "mdgr:evidence/freertos.kernel-variants.source",
+      "@type": "mdg:Evidence",
+      "key": "freertos.kernel-variants.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-24",
+      "description": "The default ESP-IDF FreeRTOS implementation in ESP-IDF 6.1.1 for ESP32 is based on Vanilla FreeRTOS 10.5.1 with changes for symmetric multiprocessing (SMP)."
     },
     {
       "@id": "mdgr:evidence/git.first-parent-oldest.behavior",
@@ -11033,6 +11525,30 @@
       ]
     },
     {
+      "@id": "mdgr:guide/build-release.esp-idf-project",
+      "@type": "mdg:Guide",
+      "key": "build-release.esp-idf-project",
+      "label": "CMake project files for ESP-IDF 6.1.1",
+      "technology": "mdgr:technology/build-release",
+      "referencesRelationship": [],
+      "guidePath": "catalog/build-release/cmake/esp-idf-project",
+      "area": "cmake",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/build-release.esp-idf-project.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/esp-idf-cmake",
+        "mdgr:source/esp-idf-611"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/build-release.esp-idf-project.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/build-release.goreleaser-zstd-settings",
       "@type": "mdg:Guide",
       "key": "build-release.goreleaser-zstd-settings",
@@ -11085,6 +11601,31 @@
       ]
     },
     {
+      "@id": "mdgr:guide/c.esp32-c-dialect",
+      "@type": "mdg:Guide",
+      "key": "c.esp32-c-dialect",
+      "label": "C dialect and standard library on ESP32",
+      "technology": "mdgr:technology/c",
+      "referencesRelationship": [],
+      "guidePath": "catalog/c/esp-idf/esp32-c-dialect",
+      "area": "esp-idf",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/c.esp32-c-dialect.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/esp-idf-c",
+        "mdgr:source/esp-idf-611",
+        "mdgr:source/c-wg14"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/c.esp32-c-dialect.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/ci.expired-artifact-visibility",
       "@type": "mdg:Guide",
       "key": "ci.expired-artifact-visibility",
@@ -11126,6 +11667,31 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/ci.same-repo-actions.hosted"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/cpp.esp32-cpp-dialect",
+      "@type": "mdg:Guide",
+      "key": "cpp.esp32-cpp-dialect",
+      "label": "C++ dialect and exceptions on ESP32",
+      "technology": "mdgr:technology/cpp",
+      "referencesRelationship": [],
+      "guidePath": "catalog/cpp/esp-idf/esp32-cpp-dialect",
+      "area": "esp-idf",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/cpp.esp32-cpp-dialect.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/esp-idf-cpp",
+        "mdgr:source/esp-idf-611",
+        "mdgr:source/cpp-wg21"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/cpp.esp32-cpp-dialect.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],
@@ -11174,6 +11740,55 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/curl.no-clobber-output-names.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/esp-idf.kconfig-options",
+      "@type": "mdg:Guide",
+      "key": "esp-idf.kconfig-options",
+      "label": "Kconfig option visibility and generated names",
+      "technology": "mdgr:technology/esp-idf",
+      "referencesRelationship": [],
+      "guidePath": "catalog/esp-idf/configuration/kconfig-options",
+      "area": "configuration",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/esp-idf.kconfig-options.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/esp-idf-kconfig",
+        "mdgr:source/esp-idf-611",
+        "mdgr:source/kconfig-releases"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/esp-idf.kconfig-options.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/esp-idf.release-6-1-1",
+      "@type": "mdg:Guide",
+      "key": "esp-idf.release-6-1-1",
+      "label": "What changed in ESP-IDF 6.1.1",
+      "technology": "mdgr:technology/esp-idf",
+      "referencesRelationship": [],
+      "guidePath": "catalog/esp-idf/releases/release-6-1-1",
+      "area": "releases",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/esp-idf.release-6-1-1.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/esp-idf-611",
+        "mdgr:source/esp-idf-releases"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/esp-idf.release-6-1-1.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],
@@ -11274,6 +11889,31 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/fastify.full-route-schemas.matrix"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/freertos.kernel-variants",
+      "@type": "mdg:Guide",
+      "key": "freertos.kernel-variants",
+      "label": "FreeRTOS kernel variants in ESP-IDF 6.1.1",
+      "technology": "mdgr:technology/freertos",
+      "referencesRelationship": [],
+      "guidePath": "catalog/freertos/esp-idf/kernel-variants",
+      "area": "esp-idf",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/freertos.kernel-variants.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/esp-idf-freertos",
+        "mdgr:source/esp-idf-611",
+        "mdgr:source/freertos-kernel"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/freertos.kernel-variants.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],

@@ -1,0 +1,48 @@
+{
+  "technology": "cpp",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
+  "available": 3,
+  "total": 3,
+  "sources": [
+    {
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/cplusplus.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "cd76055562a118195d4bd7dbf7a907f498512dc49d49a8dca4c90d1b9c07ee2f",
+        "records": 16
+      }
+    },
+    {
+      "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "8080d9954f468c48a5ba378c526de969de90a8a5b137aefbc37abfe094b2a1f2",
+        "records": 17
+      }
+    },
+    {
+      "url": "https://www.open-std.org/jtc1/sc22/wg21/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "18d1a785ec108160d9c6c7171f33269a7f245ce340438f399bb2cae0640c4270",
+        "records": 2
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "C++ in ESP-IDF",
+      "version": "6.1.1",
+      "day": "2026-11-16",
+      "channel": "Documentation",
+      "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+      "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/cplusplus.html",
+      "detail": "Chip targets use GNU C++26 (-std=gnu++26) by default.",
+      "guide": "cpp.esp32-cpp-dialect"
+    }
+  ]
+}

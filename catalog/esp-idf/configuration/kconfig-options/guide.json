@@ -1,0 +1,24 @@
+{
+  "alternatives": [],
+  "id": "esp-idf.kconfig-options",
+  "technology": "esp-idf",
+  "task": "Kconfig option visibility and generated names",
+  "aliases": [
+    "Kconfig",
+    "menuconfig",
+    "sdkconfig",
+    "sdkconfig.h",
+    "CONFIG_",
+    "ESP32 configuration"
+  ],
+  "event_ids": [
+    "esp-idf.kconfig-options.documented"
+  ],
+  "support_id": "esp-idf.kconfig-options.support",
+  "source_ids": [
+    "esp-idf-kconfig",
+    "esp-idf-611",
+    "kconfig-releases"
+  ],
+  "status": "documented"
+}

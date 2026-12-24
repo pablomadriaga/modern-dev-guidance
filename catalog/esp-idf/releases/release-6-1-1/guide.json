@@ -1,0 +1,21 @@
+{
+  "alternatives": [],
+  "id": "esp-idf.release-6-1-1",
+  "technology": "esp-idf",
+  "task": "What changed in ESP-IDF 6.1.1",
+  "aliases": [
+    "Espressif IoT Development Framework",
+    "ESP-IDF 6.1.1",
+    "ESP HTTP Server",
+    "HTTPD_MAX_REQ_BODY_LEN_KB"
+  ],
+  "event_ids": [
+    "esp-idf.release-6-1-1.documented"
+  ],
+  "support_id": "esp-idf.release-6-1-1.support",
+  "source_ids": [
+    "esp-idf-611",
+    "esp-idf-releases"
+  ],
+  "status": "documented"
+}

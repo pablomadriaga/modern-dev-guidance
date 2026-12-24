@@ -1,0 +1,23 @@
+{
+  "alternatives": [],
+  "id": "cpp.esp32-cpp-dialect",
+  "technology": "cpp",
+  "task": "C++ dialect and exceptions on ESP32",
+  "aliases": [
+    "C++",
+    "C++26",
+    "GNU C++26",
+    "gnu++26",
+    "CONFIG_COMPILER_CXX_EXCEPTIONS"
+  ],
+  "event_ids": [
+    "cpp.esp32-cpp-dialect.documented"
+  ],
+  "support_id": "cpp.esp32-cpp-dialect.support",
+  "source_ids": [
+    "esp-idf-cpp",
+    "esp-idf-611",
+    "cpp-wg21"
+  ],
+  "status": "documented"
+}

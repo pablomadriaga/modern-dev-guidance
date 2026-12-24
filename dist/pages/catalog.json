@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "catalog_version": "0.1.0-alpha.29",
+  "catalog_version": "0.1.0-alpha.30",
   "source_as_of": "2026-12-24",
   "as_of": "2026-12-24",
   "window": {
@@ -77,7 +77,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "8ed12588af30a43d55e8a8a814efa96e09fd32dcffbc1ef41290a5d2ad0badaf",
+              "sha256": "26304875a914ff5ec21b83c8730601f1070e4cffef8a617ede3ae6fca13d5e03",
               "records": 248
             }
           },
@@ -86,277 +86,277 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+              "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
               "records": 104,
               "releases": [
                 {
                   "version": "1.26.1",
                   "published_on": "2026-12-22",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.26.0",
                   "published_on": "2026-12-16",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.25.0",
                   "published_on": "2026-12-11",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.24.0",
                   "published_on": "2026-12-09",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.23.0",
                   "published_on": "2026-12-07",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.23.1",
                   "published_on": "2026-12-07",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.22.0",
                   "published_on": "2026-11-23",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.21.0",
                   "published_on": "2026-11-21",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.21.1",
                   "published_on": "2026-11-21",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.21.2",
                   "published_on": "2026-11-21",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.20.0",
                   "published_on": "2026-11-20",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.19.0",
                   "published_on": "2026-11-18",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.18.0",
                   "published_on": "2026-11-14",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.17.0",
                   "published_on": "2026-11-10",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.16.0",
                   "published_on": "2026-11-09",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.15.1",
                   "published_on": "2026-11-02",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.15.0",
                   "published_on": "2026-11-01",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.14.0",
                   "published_on": "2026-10-30",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.13.0",
                   "published_on": "2026-10-27",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.12.0",
                   "published_on": "2026-10-16",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.11.0",
                   "published_on": "2026-10-09",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.10.2",
                   "published_on": "2026-10-01",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.10.0",
                   "published_on": "2026-09-30",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.10.1",
                   "published_on": "2026-09-30",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.9.0",
                   "published_on": "2026-09-18",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.9.1",
                   "published_on": "2026-09-18",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.8.0",
                   "published_on": "2026-09-17",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.7.0",
                   "published_on": "2026-08-20",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.6.0",
                   "published_on": "2026-07-21",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.5.0",
                   "published_on": "2026-07-20",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.3.0",
                   "published_on": "2026-07-06",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.4.0",
                   "published_on": "2026-07-06",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.2.0",
                   "published_on": "2026-06-29",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.0.0",
                   "published_on": "2026-06-24",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "1.1.0",
                   "published_on": "2026-06-24",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.8",
                   "published_on": "2026-06-18",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "0.14.0",
                   "published_on": "2026-06-18",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.7",
                   "published_on": "2026-06-16",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.6",
                   "published_on": "2026-06-05",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.5",
                   "published_on": "2026-06-01",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.4",
                   "published_on": "2026-05-27",
-                  "sha256": "a39d4afa53b5cc018ae9c263746e9a86fc0db339edfe1b8a48cac43eb46761ef",
+                  "sha256": "3f3a27d74ca3c8328a0b5e9530c41a9b70a55dc2210c04ce2879c863aff06e8f",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.3",
                   "published_on": "2026-05-22",
-                  "sha256": "15856b1fe21ae6ba212a91c965f0561813bc02752576ee3b8a7489195f2e5b40",
+                  "sha256": "0d0205b7a00681c5e479ccfef1bb04b58b3c844cf92860e8c09e426ed3c5c967",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.2",
                   "published_on": "2026-05-17",
-                  "sha256": "15856b1fe21ae6ba212a91c965f0561813bc02752576ee3b8a7489195f2e5b40",
+                  "sha256": "0d0205b7a00681c5e479ccfef1bb04b58b3c844cf92860e8c09e426ed3c5c967",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.1",
                   "published_on": "2026-05-16",
-                  "sha256": "15856b1fe21ae6ba212a91c965f0561813bc02752576ee3b8a7489195f2e5b40",
+                  "sha256": "0d0205b7a00681c5e479ccfef1bb04b58b3c844cf92860e8c09e426ed3c5c967",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.0",
                   "published_on": "2026-05-12",
-                  "sha256": "15856b1fe21ae6ba212a91c965f0561813bc02752576ee3b8a7489195f2e5b40",
+                  "sha256": "0d0205b7a00681c5e479ccfef1bb04b58b3c844cf92860e8c09e426ed3c5c967",
                   "channel": "stable"
                 }
               ]
@@ -480,7 +480,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "63a6164dc37d596bea68bfe9436df622c10b5a1148193f0a548b719968876625",
+              "sha256": "cc9063367b4cfeaa17421ced8e561690942e2a24316d0959b6fa154dfe293851",
               "records": 1
             }
           },
@@ -498,7 +498,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "66eb06abb4c846052d824330e60aa248d2486c4dd44ccd543f267735aa123be2",
+              "sha256": "3f9bb1593dd72251d7d4fc79a053910834293f8f5c1aa792c0a19c06b90932c9",
               "records": 1
             }
           },
@@ -516,7 +516,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "1bd6160ad1a89d507fc8fdd1a132b2fbe6e84ef0670b8c730d5454b124b1885b",
+              "sha256": "1900070d87468daed3c8bec27e860c430c51604a8e0c79d7d658f8e1ea75d197",
               "records": 123
             }
           },
@@ -525,7 +525,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "4845039095f6723520e18ea84823d36e7b7aa08229de79f039e0901faee674d2",
+              "sha256": "c3979feba9d2fb141c045fefb04fe9c018ab372e2682880e9fb4039206da2cc0",
               "records": 20
             }
           },
@@ -534,7 +534,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "a438488e1d52d546cd722e060b191e78b5fabb94a14302ae8e46cdb25e94e28b",
+              "sha256": "4a0c5742b66e37f43cb0f0221cf65525f59a2c3ed607498d3ec87543fee29c94",
               "records": 9
             }
           },
@@ -718,7 +718,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "ec7d5dea7cb9d7d95230bcdcf5552761406dc6d0a0dc7fe36b89cc4e020f85c1",
+              "sha256": "6ae47d598f26c0b057eecba8ee6443627db7b18d39a343a5233ab839dcddffa8",
               "records": 1
             }
           },
@@ -745,7 +745,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "78df49b342704678cf4b89f89e1edfa4cc39acce0adbf02c937727df71d5bcba",
+              "sha256": "17edf4919135427e8a2e40dda1e5fbacd94f8bde9a6ccf72b43d98ef3239c44e",
               "records": 254
             }
           },
@@ -839,7 +839,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "949c62903a120dbb14cdc9d80e007f374d7d1327aedcea46bfe4a49cc2edc05b",
+              "sha256": "7a759a461b5e3ed924689416091997d09966498867b5ad6503273d3964176308",
               "records": 33
             }
           },
@@ -866,7 +866,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "109b58832b096e710080f26b660599cfd952a7ba031c58891e0212448e4aac55",
+              "sha256": "21780ce0f4876060b3b4aa3bcab50b52d68d6a6a0519da59908517c2898f0f71",
               "records": 36
             }
           },
@@ -884,7 +884,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "63a6164dc37d596bea68bfe9436df622c10b5a1148193f0a548b719968876625",
+              "sha256": "cc9063367b4cfeaa17421ced8e561690942e2a24316d0959b6fa154dfe293851",
               "records": 1
             }
           },
@@ -893,7 +893,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "66eb06abb4c846052d824330e60aa248d2486c4dd44ccd543f267735aa123be2",
+              "sha256": "3f9bb1593dd72251d7d4fc79a053910834293f8f5c1aa792c0a19c06b90932c9",
               "records": 1
             }
           },
@@ -1010,8 +1010,8 @@
         "technology": "build-release",
         "as_of": "2026-12-24",
         "from": "2026-04-24",
-        "available": 8,
-        "total": 8,
+        "available": 10,
+        "total": 10,
         "sources": [
           {
             "url": "https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html",
@@ -1050,143 +1050,161 @@
             }
           },
           {
+            "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/build-system.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "151a804e87f7f9fa9879fdd6a45c5dd29891053d442a17ec589c04b1246437e1",
+              "records": 1
+            }
+          },
+          {
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "8080d9954f468c48a5ba378c526de969de90a8a5b137aefbc37abfe094b2a1f2",
+              "records": 17
+            }
+          },
+          {
             "url": "https://github.com/goreleaser/goreleaser/releases",
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+              "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
               "records": 22,
               "releases": [
                 {
                   "version": "2.21.0-cf0a85938-nightly",
                   "published_on": "2026-12-24",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "preview"
                 },
                 {
                   "version": "2.21.0-e30a3e02f-nightly",
                   "published_on": "2026-12-23",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "preview"
                 },
                 {
                   "version": "2.20.7",
                   "published_on": "2026-12-22",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.21.0-241b44bb9-nightly",
                   "published_on": "2026-12-21",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "preview"
                 },
                 {
                   "version": "2.21.0-9e8a28993-nightly",
                   "published_on": "2026-12-20",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "preview"
                 },
                 {
                   "version": "2.21.0-438e5e7d2-nightly",
                   "published_on": "2026-12-19",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "preview"
                 },
                 {
                   "version": "2.21.0-7e81ddfe7-nightly",
                   "published_on": "2026-12-15",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "preview"
                 },
                 {
                   "version": "2.20.6",
                   "published_on": "2026-12-10",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.5",
                   "published_on": "2026-12-06",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.4",
                   "published_on": "2026-12-04",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.3",
                   "published_on": "2026-11-20",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.2",
                   "published_on": "2026-11-12",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.1",
                   "published_on": "2026-11-11",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.0",
                   "published_on": "2026-11-04",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.19.0",
                   "published_on": "2026-10-22",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.18.3",
                   "published_on": "2026-10-09",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.18.2",
                   "published_on": "2026-09-17",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.18.1",
                   "published_on": "2026-09-05",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.18.0",
                   "published_on": "2026-08-24",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.17.1",
                   "published_on": "2026-07-26",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.17.0",
                   "published_on": "2026-07-04",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 },
                 {
                   "version": "2.16.0",
                   "published_on": "2026-05-24",
-                  "sha256": "2b858c16863a7aaf7612b43fb74e83f356f1786a3fb879a38da844cba3ca886b",
+                  "sha256": "df85a03edc7ac94a6bb8bd8f8ec75a6f895c84c3818a8be6326b9973e6fc5a01",
                   "channel": "stable"
                 }
               ]
@@ -1206,157 +1224,157 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+              "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
               "records": 25,
               "releases": [
                 {
                   "version": "4.5.2",
                   "published_on": "2026-12-18",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.2.9",
                   "published_on": "2026-12-16",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.3.7",
                   "published_on": "2026-12-16",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.6",
                   "published_on": "2026-12-16",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.5.1",
                   "published_on": "2026-11-19",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.5.0",
                   "published_on": "2026-11-12",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.5.0-rc3",
                   "published_on": "2026-11-04",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "preview"
                 },
                 {
                   "version": "4.5.0-rc2",
                   "published_on": "2026-10-28",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "preview"
                 },
                 {
                   "version": "4.3.6",
                   "published_on": "2026-10-27",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.5",
                   "published_on": "2026-10-27",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.5.0-rc1",
                   "published_on": "2026-10-15",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "preview"
                 },
                 {
                   "version": "4.4.4",
                   "published_on": "2026-10-02",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.2.8",
                   "published_on": "2026-09-04",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.3.5",
                   "published_on": "2026-09-04",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.3",
                   "published_on": "2026-08-25",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.2",
                   "published_on": "2026-07-31",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.1",
                   "published_on": "2026-07-28",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.0",
                   "published_on": "2026-07-09",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.0-rc3",
                   "published_on": "2026-06-29",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "preview"
                 },
                 {
                   "version": "4.2.7",
                   "published_on": "2026-06-17",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.3.4",
                   "published_on": "2026-06-17",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.0-rc2",
                   "published_on": "2026-06-17",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "preview"
                 },
                 {
                   "version": "4.4.0-rc1",
                   "published_on": "2026-06-11",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "preview"
                 },
                 {
                   "version": "4.2.6",
                   "published_on": "2026-05-21",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 },
                 {
                   "version": "4.3.3",
                   "published_on": "2026-05-21",
-                  "sha256": "deebbd7de1cd2517d7dc302ed80f3269951cbb54d003b47183a77a226a1c6cf8",
+                  "sha256": "3c488411cb40be00049bd3c19cc32e9c16c782a2cb89a6f8f012c63f40ffb4c7",
                   "channel": "stable"
                 }
               ]
@@ -1373,6 +1391,26 @@
           }
         ],
         "official_updates": [
+          {
+            "product": "CMake",
+            "version": "4.5.2",
+            "channel": "Stable",
+            "url": "https://github.com/Kitware/CMake/releases/tag/v4.5.2",
+            "day": "2026-12-18",
+            "detail": "Maintenance changes address regressions or ecosystem updates. Documented interfaces and features are unchanged.",
+            "detailUrl": "https://cmake.org/cmake/help/v4.5/release/4.5.html",
+            "guide": "build-release.esp-idf-project"
+          },
+          {
+            "product": "CMake in ESP-IDF",
+            "version": "6.1.1",
+            "day": "2026-11-16",
+            "channel": "Documentation",
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/build-system.html",
+            "detail": "The documented project minimum is CMake 3.22.",
+            "guide": "build-release.esp-idf-project"
+          },
           {
             "product": "GoReleaser",
             "version": "2.20.7",
@@ -1391,6 +1429,68 @@
             "detail": "Maintenance changes address regressions or ecosystem updates. Documented interfaces and features are unchanged.",
             "detailUrl": "https://cmake.org/cmake/help/v4.5/release/4.5.html",
             "guide": "build-release.shared-build-test-presets"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "dimensions": [
+        "esp-idf.version",
+        "esp-idf.target",
+        "c.standard"
+      ],
+      "source_ids": [
+        "esp-idf-c",
+        "c-wg14"
+      ],
+      "support_policy": "On ESP32, ESP-IDF 6.1.1 defaults to the GNU dialect of C23 (--std=gnu23).",
+      "observations": {
+        "technology": "c",
+        "as_of": "2026-12-24",
+        "from": "2026-04-24",
+        "available": 3,
+        "total": 3,
+        "sources": [
+          {
+            "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/c.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "ef447f6825b1e64949f2ee2894eb264b34c6635bc7b5ca839d04abec02a33efd",
+              "records": 5
+            }
+          },
+          {
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "8080d9954f468c48a5ba378c526de969de90a8a5b137aefbc37abfe094b2a1f2",
+              "records": 17
+            }
+          },
+          {
+            "url": "https://www.open-std.org/jtc1/sc22/wg14/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "d3e24f5dc19b8b51f6c0670bcf6dcfd5f6a9e3871e72cd428beede40e8d58938",
+              "records": 2
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "C in ESP-IDF",
+            "version": "6.1.1",
+            "day": "2026-11-16",
+            "channel": "Documentation",
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/c.html",
+            "detail": "For ESP32, the documented default is GNU C23 (--std=gnu23).",
+            "guide": "c.esp32-c-dialect"
           }
         ]
       }
@@ -1422,7 +1522,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "cca6a89529e8de5218955e8a972f5b156175b155bd3de458d00deae1203742fc",
+              "sha256": "14257b377388ccc39af817d8920aabb2316f4efea700fa624480844e3bd0d0ac",
               "records": 0
             }
           },
@@ -1467,7 +1567,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "72634febcd0f93e85ac037a7e2ebbbc5de79bcadd9620e3169ff5798616cdeb5",
+              "sha256": "929f4db430c67a5e9427c1ad030f5f827646ce54713f34d9e9cf0e7c8fac8954",
               "records": 401
             }
           },
@@ -1508,6 +1608,68 @@
             "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
             "detail": "GitHub Apps now trust Actions workflows as credentials.",
             "guide": "ci.same-repo-actions"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "dimensions": [
+        "esp-idf.version",
+        "esp-idf.target",
+        "cpp.standard"
+      ],
+      "source_ids": [
+        "esp-idf-cpp",
+        "cpp-wg21"
+      ],
+      "support_policy": "For chip targets such as ESP32, ESP-IDF 6.1.1 uses C++26 with GNU extensions (-std=gnu++26) by default.",
+      "observations": {
+        "technology": "cpp",
+        "as_of": "2026-12-24",
+        "from": "2026-04-24",
+        "available": 3,
+        "total": 3,
+        "sources": [
+          {
+            "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/cplusplus.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "cd76055562a118195d4bd7dbf7a907f498512dc49d49a8dca4c90d1b9c07ee2f",
+              "records": 16
+            }
+          },
+          {
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "8080d9954f468c48a5ba378c526de969de90a8a5b137aefbc37abfe094b2a1f2",
+              "records": 17
+            }
+          },
+          {
+            "url": "https://www.open-std.org/jtc1/sc22/wg21/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "18d1a785ec108160d9c6c7171f33269a7f245ce340438f399bb2cae0640c4270",
+              "records": 2
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "C++ in ESP-IDF",
+            "version": "6.1.1",
+            "day": "2026-11-16",
+            "channel": "Documentation",
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/cplusplus.html",
+            "detail": "Chip targets use GNU C++26 (-std=gnu++26) by default.",
+            "guide": "cpp.esp32-cpp-dialect"
           }
         ]
       }
@@ -1577,6 +1739,251 @@
             "url": "https://curl.se/changes.html",
             "detail": "The project removed NTLM support.",
             "guide": "curl.no-clobber-output-names"
+          }
+        ]
+      }
+    },
+    {
+      "id": "esp-idf",
+      "name": "ESP-IDF",
+      "dimensions": [
+        "esp-idf.version",
+        "esp-idf.target",
+        "esp-idf.configuration"
+      ],
+      "source_ids": [
+        "esp-idf-611",
+        "esp-idf-releases",
+        "esp-idf-kconfig",
+        "kconfig-releases"
+      ],
+      "support_policy": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch.",
+      "observations": {
+        "technology": "esp-idf",
+        "as_of": "2026-12-24",
+        "from": "2026-04-24",
+        "available": 4,
+        "total": 4,
+        "sources": [
+          {
+            "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/kconfig-reference.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "2b1e405353450f63bee40ca2795b945e84542f29fc56f69d80da300ddd265d9a",
+              "records": 2896
+            }
+          },
+          {
+            "url": "https://github.com/espressif/esp-idf-kconfig/releases",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+              "records": 10,
+              "releases": [
+                {
+                  "version": "2.6.0",
+                  "published_on": "2026-11-30",
+                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "channel": "stable"
+                },
+                {
+                  "version": "3.15.0",
+                  "published_on": "2026-11-30",
+                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "channel": "stable"
+                },
+                {
+                  "version": "3.14.0",
+                  "published_on": "2026-10-12",
+                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "channel": "stable"
+                },
+                {
+                  "version": "3.13.0",
+                  "published_on": "2026-09-07",
+                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "channel": "stable"
+                },
+                {
+                  "version": "3.12.0",
+                  "published_on": "2026-07-20",
+                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "channel": "stable"
+                },
+                {
+                  "version": "3.11.1",
+                  "published_on": "2026-06-09",
+                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "channel": "stable"
+                },
+                {
+                  "version": "3.11.0",
+                  "published_on": "2026-05-25",
+                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "channel": "stable"
+                },
+                {
+                  "version": "3.10.0",
+                  "published_on": "2026-05-20",
+                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "channel": "stable"
+                },
+                {
+                  "version": "3.9.0",
+                  "published_on": "2026-05-19",
+                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "channel": "stable"
+                },
+                {
+                  "version": "3.8.1",
+                  "published_on": "2026-04-27",
+                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "channel": "stable"
+                }
+              ]
+            }
+          },
+          {
+            "url": "https://github.com/espressif/esp-idf/releases",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+              "records": 15,
+              "releases": [
+                {
+                  "version": "5.5.7",
+                  "published_on": "2026-12-16",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "stable"
+                },
+                {
+                  "version": "6.2-beta1",
+                  "published_on": "2026-12-08",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "preview"
+                },
+                {
+                  "version": "5.4.5",
+                  "published_on": "2026-11-27",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "stable"
+                },
+                {
+                  "version": "6.1.1",
+                  "published_on": "2026-11-16",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "stable"
+                },
+                {
+                  "version": "5.5.6",
+                  "published_on": "2026-10-16",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "stable"
+                },
+                {
+                  "version": "5.3.6",
+                  "published_on": "2026-09-15",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "stable"
+                },
+                {
+                  "version": "5.2.8",
+                  "published_on": "2026-09-11",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "stable"
+                },
+                {
+                  "version": "6.0.3",
+                  "published_on": "2026-09-02",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "stable"
+                },
+                {
+                  "version": "6.1",
+                  "published_on": "2026-08-27",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "stable"
+                },
+                {
+                  "version": "6.1-rc1",
+                  "published_on": "2026-08-18",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "preview"
+                },
+                {
+                  "version": "5.5.5",
+                  "published_on": "2026-07-17",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "stable"
+                },
+                {
+                  "version": "6.0.2",
+                  "published_on": "2026-06-29",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "stable"
+                },
+                {
+                  "version": "6.1-beta1",
+                  "published_on": "2026-06-29",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "preview"
+                },
+                {
+                  "version": "5.2.7",
+                  "published_on": "2026-05-19",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "stable"
+                },
+                {
+                  "version": "6.0.1",
+                  "published_on": "2026-04-27",
+                  "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+                  "channel": "stable"
+                }
+              ]
+            }
+          },
+          {
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "8080d9954f468c48a5ba378c526de969de90a8a5b137aefbc37abfe094b2a1f2",
+              "records": 17
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "esp-idf-kconfig",
+            "version": "3.15.0",
+            "channel": "Stable",
+            "url": "https://github.com/espressif/esp-idf-kconfig/releases/tag/v3.15.0",
+            "day": "2026-11-30",
+            "detail": "The Espressif Kconfig tools can read the parser version from the root Kconfig file.",
+            "guide": "esp-idf.kconfig-options"
+          },
+          {
+            "product": "Kconfig in ESP-IDF",
+            "version": "6.1.1",
+            "day": "2026-11-16",
+            "channel": "Documentation",
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/kconfig-reference.html",
+            "detail": "Generated option names in sdkconfig and sdkconfig.h use the CONFIG_ prefix.",
+            "guide": "esp-idf.kconfig-options"
+          },
+          {
+            "product": "ESP-IDF",
+            "version": "6.1.1",
+            "day": "2026-11-16",
+            "channel": "Release",
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "detail": "The HTTP server adds a configurable request body limit of 16 MB by default.",
+            "guide": "esp-idf.release-6-1-1"
           }
         ]
       }
@@ -1934,7 +2341,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "f588c4246b3b92317291d815fdff392e1eef5e0c426d00ffa90596e037fc3fdf",
+              "sha256": "bd192dafb72214af31eac8f044b190934f5b13855deeeebe371815c46f374042",
               "records": 1
             }
           }
@@ -1975,6 +2382,97 @@
             "day": "2026-12-18",
             "detail": "The maintainers identify this as a security release.",
             "guide": "fastify.full-route-schemas"
+          }
+        ]
+      }
+    },
+    {
+      "id": "freertos",
+      "name": "FreeRTOS",
+      "dimensions": [
+        "esp-idf.version",
+        "esp-idf.target",
+        "freertos.kernel"
+      ],
+      "source_ids": [
+        "esp-idf-freertos",
+        "freertos-kernel"
+      ],
+      "support_policy": "The default ESP-IDF FreeRTOS implementation in ESP-IDF 6.1.1 for ESP32 is based on Vanilla FreeRTOS 10.5.1 with changes for symmetric multiprocessing (SMP).",
+      "observations": {
+        "technology": "freertos",
+        "as_of": "2026-12-24",
+        "from": "2026-04-24",
+        "available": 3,
+        "total": 3,
+        "sources": [
+          {
+            "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/system/freertos.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "2bb55f7be359299e6775d00f262dd33edf0a745693a068b7fda6da5b04236ac6",
+              "records": 15
+            }
+          },
+          {
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "8080d9954f468c48a5ba378c526de969de90a8a5b137aefbc37abfe094b2a1f2",
+              "records": 17
+            }
+          },
+          {
+            "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/releases",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "f700fe94dd1e3c9987d80bbc918c7a0a88e377754343ea305807918e1157962e",
+              "records": 3,
+              "releases": [
+                {
+                  "version": "11.3.3",
+                  "published_on": "2026-10-30",
+                  "sha256": "f700fe94dd1e3c9987d80bbc918c7a0a88e377754343ea305807918e1157962e",
+                  "channel": "stable"
+                },
+                {
+                  "version": "11.3.2",
+                  "published_on": "2026-10-16",
+                  "sha256": "f700fe94dd1e3c9987d80bbc918c7a0a88e377754343ea305807918e1157962e",
+                  "channel": "stable"
+                },
+                {
+                  "version": "11.3.1",
+                  "published_on": "2026-08-21",
+                  "sha256": "f700fe94dd1e3c9987d80bbc918c7a0a88e377754343ea305807918e1157962e",
+                  "channel": "stable"
+                }
+              ]
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "FreeRTOS in ESP-IDF",
+            "version": "6.1.1",
+            "day": "2026-11-16",
+            "channel": "Documentation",
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/system/freertos.html",
+            "detail": "Espressif bases its implementation on Vanilla FreeRTOS 10.5.1 and modifies it for SMP.",
+            "guide": "freertos.kernel-variants"
+          },
+          {
+            "product": "FreeRTOS Kernel",
+            "version": "11.3.3",
+            "channel": "Stable",
+            "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/releases/tag/V11.3.3",
+            "day": "2026-10-30",
+            "detail": "The FreeRTOS maintainers republished this kernel release to make it immutable.",
+            "guide": "freertos.kernel-variants"
           }
         ]
       }
@@ -2022,139 +2520,139 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+              "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
               "records": 22,
               "releases": [
                 {
                   "version": "2.98.0-rc1.windows.1",
                   "published_on": "2026-12-09",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "preview"
                 },
                 {
                   "version": "2.98.0-rc0.windows.1",
                   "published_on": "2026-12-03",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "preview"
                 },
                 {
                   "version": "2.56.1.windows.2",
                   "published_on": "2026-11-30",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.1.windows.1",
                   "published_on": "2026-11-10",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0.windows.4",
                   "published_on": "2026-10-26",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0.windows.3",
                   "published_on": "2026-10-22",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0.windows.2",
                   "published_on": "2026-10-05",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0.windows.1",
                   "published_on": "2026-09-28",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0-rc2.windows.1",
                   "published_on": "2026-09-22",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "preview"
                 },
                 {
                   "version": "2.56.0-rc1.windows.1",
                   "published_on": "2026-09-17",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "preview"
                 },
                 {
                   "version": "2.56.0-rc0.windows.1",
                   "published_on": "2026-09-14",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0.windows.5",
                   "published_on": "2026-08-20",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "stable"
                 },
                 {
                   "version": "2.53.0.windows.4",
                   "published_on": "2026-08-11",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "preview"
                 },
                 {
                   "version": "2.54.0.windows.3",
                   "published_on": "2026-08-11",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0.windows.4",
                   "published_on": "2026-08-11",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "stable"
                 },
                 {
                   "version": "2.54.0.windows.2",
                   "published_on": "2026-07-14",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0.windows.3",
                   "published_on": "2026-07-14",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "stable"
                 },
                 {
                   "version": "2.55.0.windows.2",
                   "published_on": "2026-07-02",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "stable"
                 },
                 {
                   "version": "2.55.0.windows.1",
                   "published_on": "2026-06-29",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "stable"
                 },
                 {
                   "version": "2.55.0-rc2.windows.1",
                   "published_on": "2026-06-24",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0-rc1.windows.1",
                   "published_on": "2026-06-18",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0-rc0.windows.1",
                   "published_on": "2026-06-12",
-                  "sha256": "ae0aeddf1883953b251de053c265bc94df82bc3a57af5f693949955abbe6f281",
+                  "sha256": "ac9053958e49595bac3fc1387168cf1edbefcedee9a1f8d79bce9c2909e436b4",
                   "channel": "preview"
                 }
               ]
@@ -2183,7 +2681,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "dcaf6561eed5ef2bf366784831e1957a0a33d85402f3a6f982df0c5dbf5b1d20",
+              "sha256": "5e46df2211bc214c1f7ead674f95c81f9685fb0ea79520318a7a63d9baf0f7d6",
               "records": 12
             }
           }
@@ -2489,7 +2987,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "f919e9ebb4a23ba9f7b7f831d9c2480cb67f0c6fe9006d2cae9b8ffc0f1bf2c7",
+              "sha256": "9ff5c989cdaf340f9feb6e32a29f651cb1580b7d13f9e65f082c4e7433f0afd1",
               "records": 1
             }
           },
@@ -2498,7 +2996,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "404a38ebee24fdcd02a3a8c4b30442ef65fe3ed5377a8bb84d505e204fd1c011",
+              "sha256": "8006fb794c532ddbbd1e672335cec279ee3c54685e80846bfbbdca339bec9d70",
               "records": 1
             }
           },
@@ -2854,7 +3352,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "63a6164dc37d596bea68bfe9436df622c10b5a1148193f0a548b719968876625",
+              "sha256": "cc9063367b4cfeaa17421ced8e561690942e2a24316d0959b6fa154dfe293851",
               "records": 1
             }
           },
@@ -2863,7 +3361,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "66eb06abb4c846052d824330e60aa248d2486c4dd44ccd543f267735aa123be2",
+              "sha256": "3f9bb1593dd72251d7d4fc79a053910834293f8f5c1aa792c0a19c06b90932c9",
               "records": 1
             }
           },
@@ -3465,7 +3963,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "531e616b8b68982373153eef647fdd40228fdfe655c85f30bb3c0d1061206ad9",
+              "sha256": "19f0ab1e9db192b09faf2b4f14195bfe787b26879a8b6e256b7d6d68116ea7e4",
               "records": 12
             }
           },
@@ -3592,79 +4090,79 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "05139d71f7c0b0d7f61fad0663831e8c2737a8dc259c295624d39e64e736be62",
+              "sha256": "4dd4cdfbff0bc671a0b37c00ef12fe4e761560481ec481d92ff644f824236050",
               "records": 12,
               "releases": [
                 {
                   "version": "8.1.14",
                   "published_on": "2026-12-17",
-                  "sha256": "05139d71f7c0b0d7f61fad0663831e8c2737a8dc259c295624d39e64e736be62",
+                  "sha256": "4dd4cdfbff0bc671a0b37c00ef12fe4e761560481ec481d92ff644f824236050",
                   "channel": "stable"
                 },
                 {
                   "version": "8.1.12",
                   "published_on": "2026-12-03",
-                  "sha256": "05139d71f7c0b0d7f61fad0663831e8c2737a8dc259c295624d39e64e736be62",
+                  "sha256": "4dd4cdfbff0bc671a0b37c00ef12fe4e761560481ec481d92ff644f824236050",
                   "channel": "stable"
                 },
                 {
                   "version": "8.1.11",
                   "published_on": "2026-11-26",
-                  "sha256": "05139d71f7c0b0d7f61fad0663831e8c2737a8dc259c295624d39e64e736be62",
+                  "sha256": "4dd4cdfbff0bc671a0b37c00ef12fe4e761560481ec481d92ff644f824236050",
                   "channel": "stable"
                 },
                 {
                   "version": "8.1.5",
                   "published_on": "2026-10-08",
-                  "sha256": "05139d71f7c0b0d7f61fad0663831e8c2737a8dc259c295624d39e64e736be62",
+                  "sha256": "4dd4cdfbff0bc671a0b37c00ef12fe4e761560481ec481d92ff644f824236050",
                   "channel": "stable"
                 },
                 {
                   "version": "8.1.2",
                   "published_on": "2026-09-17",
-                  "sha256": "05139d71f7c0b0d7f61fad0663831e8c2737a8dc259c295624d39e64e736be62",
+                  "sha256": "4dd4cdfbff0bc671a0b37c00ef12fe4e761560481ec481d92ff644f824236050",
                   "channel": "stable"
                 },
                 {
                   "version": "8.1.1",
                   "published_on": "2026-09-10",
-                  "sha256": "05139d71f7c0b0d7f61fad0663831e8c2737a8dc259c295624d39e64e736be62",
+                  "sha256": "4dd4cdfbff0bc671a0b37c00ef12fe4e761560481ec481d92ff644f824236050",
                   "channel": "stable"
                 },
                 {
                   "version": "8.0.13",
                   "published_on": "2026-08-27",
-                  "sha256": "05139d71f7c0b0d7f61fad0663831e8c2737a8dc259c295624d39e64e736be62",
+                  "sha256": "4dd4cdfbff0bc671a0b37c00ef12fe4e761560481ec481d92ff644f824236050",
                   "channel": "stable"
                 },
                 {
                   "version": "8.0.12",
                   "published_on": "2026-08-20",
-                  "sha256": "05139d71f7c0b0d7f61fad0663831e8c2737a8dc259c295624d39e64e736be62",
+                  "sha256": "4dd4cdfbff0bc671a0b37c00ef12fe4e761560481ec481d92ff644f824236050",
                   "channel": "stable"
                 },
                 {
                   "version": "8.0.7",
                   "published_on": "2026-07-17",
-                  "sha256": "05139d71f7c0b0d7f61fad0663831e8c2737a8dc259c295624d39e64e736be62",
+                  "sha256": "4dd4cdfbff0bc671a0b37c00ef12fe4e761560481ec481d92ff644f824236050",
                   "channel": "stable"
                 },
                 {
                   "version": "8.0.6",
                   "published_on": "2026-07-10",
-                  "sha256": "05139d71f7c0b0d7f61fad0663831e8c2737a8dc259c295624d39e64e736be62",
+                  "sha256": "4dd4cdfbff0bc671a0b37c00ef12fe4e761560481ec481d92ff644f824236050",
                   "channel": "stable"
                 },
                 {
                   "version": "8.0.2",
                   "published_on": "2026-06-05",
-                  "sha256": "05139d71f7c0b0d7f61fad0663831e8c2737a8dc259c295624d39e64e736be62",
+                  "sha256": "4dd4cdfbff0bc671a0b37c00ef12fe4e761560481ec481d92ff644f824236050",
                   "channel": "stable"
                 },
                 {
                   "version": "7.3.15",
                   "published_on": "2026-05-08",
-                  "sha256": "05139d71f7c0b0d7f61fad0663831e8c2737a8dc259c295624d39e64e736be62",
+                  "sha256": "4dd4cdfbff0bc671a0b37c00ef12fe4e761560481ec481d92ff644f824236050",
                   "channel": "stable"
                 }
               ]
@@ -3751,7 +4249,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "66eb06abb4c846052d824330e60aa248d2486c4dd44ccd543f267735aa123be2",
+              "sha256": "3f9bb1593dd72251d7d4fc79a053910834293f8f5c1aa792c0a19c06b90932c9",
               "records": 1
             }
           },
@@ -4576,7 +5074,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "ec7d5dea7cb9d7d95230bcdcf5552761406dc6d0a0dc7fe36b89cc4e020f85c1",
+              "sha256": "6ae47d598f26c0b057eecba8ee6443627db7b18d39a343a5233ab839dcddffa8",
               "records": 1
             }
           },
@@ -5696,199 +6194,199 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+              "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
               "records": 32,
               "releases": [
                 {
                   "version": "7.6.11",
                   "published_on": "2026-12-08",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.1",
                   "published_on": "2026-12-08",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.10",
                   "published_on": "2026-11-10",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0",
                   "published_on": "2026-11-10",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-rc.1",
                   "published_on": "2026-10-29",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.22",
                   "published_on": "2026-10-25",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.13",
                   "published_on": "2026-10-25",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.9",
                   "published_on": "2026-10-25",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.8",
                   "published_on": "2026-10-22",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.4.21",
                   "published_on": "2026-10-13",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.12",
                   "published_on": "2026-10-13",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.7",
                   "published_on": "2026-10-13",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.5",
                   "published_on": "2026-09-23",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.20",
                   "published_on": "2026-09-08",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.11",
                   "published_on": "2026-09-08",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.6",
                   "published_on": "2026-09-08",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.4",
                   "published_on": "2026-09-01",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.19",
                   "published_on": "2026-08-14",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.10",
                   "published_on": "2026-08-14",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.5",
                   "published_on": "2026-08-14",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.4.18",
                   "published_on": "2026-07-20",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.9",
                   "published_on": "2026-07-20",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.4",
                   "published_on": "2026-07-20",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.3",
                   "published_on": "2026-07-20",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.17",
                   "published_on": "2026-06-16",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.8",
                   "published_on": "2026-06-16",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.3",
                   "published_on": "2026-06-16",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.2",
                   "published_on": "2026-05-27",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.16",
                   "published_on": "2026-05-21",
-                  "sha256": "c1741cb1a6bc1a2e4da22cd83e464629d2539706c7c2658bc48efa408c1045b0",
+                  "sha256": "b40778700d90f8dda9200d4d31aecf71d561b9ad4cac8531cdae4a4db2dc9ecd",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.7",
                   "published_on": "2026-05-21",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.2",
                   "published_on": "2026-05-21",
-                  "sha256": "5bf343052fd1d2a29ebbaf77679fdc15073c65a6da7187b30eb876ef4e7cb678",
+                  "sha256": "628f7c6fd2772fd3b7a47f494859f1985323d76d29d658655ad8fa60ad38fc71",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.1",
                   "published_on": "2026-04-28",
-                  "sha256": "c1741cb1a6bc1a2e4da22cd83e464629d2539706c7c2658bc48efa408c1045b0",
+                  "sha256": "b40778700d90f8dda9200d4d31aecf71d561b9ad4cac8531cdae4a4db2dc9ecd",
                   "channel": "preview"
                 }
               ]
@@ -6670,199 +7168,199 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+              "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
               "records": 34,
               "releases": [
                 {
                   "version": "3.51.0",
                   "published_on": "2026-12-17",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.50.0",
                   "published_on": "2026-12-10",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.49.0",
                   "published_on": "2026-12-03",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.48.0",
                   "published_on": "2026-11-26",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.47.0",
                   "published_on": "2026-11-19",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.46.0",
                   "published_on": "2026-11-12",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.45.0",
                   "published_on": "2026-11-02",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.44.0",
                   "published_on": "2026-10-22",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.43.0",
                   "published_on": "2026-10-15",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.42.0",
                   "published_on": "2026-10-09",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.41.0",
                   "published_on": "2026-10-08",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.40.1",
                   "published_on": "2026-10-01",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.40.0",
                   "published_on": "2026-09-24",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.39.0",
                   "published_on": "2026-09-17",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.38.0",
                   "published_on": "2026-09-10",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.37.0",
                   "published_on": "2026-09-03",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.36.0",
                   "published_on": "2026-08-27",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.35.1",
                   "published_on": "2026-08-21",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.35.0",
                   "published_on": "2026-08-17",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.34.3",
                   "published_on": "2026-08-03",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.34.2",
                   "published_on": "2026-07-24",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.34.1",
                   "published_on": "2026-07-20",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.34.0",
                   "published_on": "2026-07-15",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.33.0",
                   "published_on": "2026-07-06",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.32.0",
                   "published_on": "2026-06-25",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.31.0",
                   "published_on": "2026-06-19",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.30.0",
                   "published_on": "2026-06-05",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.29.0",
                   "published_on": "2026-05-22",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.28.0",
                   "published_on": "2026-05-18",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.27.0",
                   "published_on": "2026-05-08",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.26.0",
                   "published_on": "2026-05-01",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 },
                 {
                   "version": "3.25.0",
                   "published_on": "2026-04-28",
-                  "sha256": "dfca122923a4dd7bb273f6dcfaae92501d6285c7b87fc7d0444d77ebb777ef6e",
+                  "sha256": "d58bc268ec35c1a88f273f647af94b64754e94b027c44d32375492e66c7b98b6",
                   "channel": "stable"
                 }
               ]
@@ -7042,7 +7540,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "326551759690836cf8aeb61cdf3f21ab8546dbd052feb758efaa50dacb5b4670",
+              "sha256": "1e8373de0e9818ab906e5f78f0e3bbc7a2d9ff179f858dc7f4da3c75909f9854",
               "records": 13
             }
           },
@@ -7051,7 +7549,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "a02adf6e2efc558136d2f2d19a7bd9b129973324931ae3a847537480570664d1",
+              "sha256": "7ff47dd59cbc151a9b2b5b59c7dcdcc6a76b72b3af90c6b116afb199e73ed5b4",
               "records": 10
             }
           }
@@ -7359,6 +7857,12 @@
       "url": "https://github.com/goreleaser/goreleaser/releases"
     },
     {
+      "id": "c-wg14",
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/",
+      "owner": "ISO/IEC JTC1/SC22/WG14",
+      "scope": "C language standard and WG14 documents"
+    },
+    {
       "id": "ci.actions-images",
       "owner": "GitHub",
       "scope": "GitHub Actions runner image releases",
@@ -7395,6 +7899,12 @@
       "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/blob/main/CHANGELOG.md"
     },
     {
+      "id": "cpp-wg21",
+      "url": "https://www.open-std.org/jtc1/sc22/wg21/",
+      "owner": "ISO/IEC JTC1/SC22/WG21",
+      "scope": "C++ standards committee papers and mailings"
+    },
+    {
       "id": "curl.no-clobber",
       "owner": "curl project",
       "scope": "--no-clobber contract and incompatibility with --continue-at",
@@ -7411,6 +7921,48 @@
       "owner": "curl project",
       "scope": "curl 8.23.0 release and output collision changes",
       "url": "https://curl.se/ch/8.23.0.html"
+    },
+    {
+      "id": "esp-idf-611",
+      "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+      "owner": "Espressif Systems",
+      "scope": "ESP-IDF 6.1.1 release notes and changes to the HTTP server"
+    },
+    {
+      "id": "esp-idf-c",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/c.html",
+      "owner": "Espressif Systems",
+      "scope": "ESP-IDF 6.1.1 C dialect and C library options for ESP32"
+    },
+    {
+      "id": "esp-idf-cmake",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/build-system.html",
+      "owner": "Espressif Systems",
+      "scope": "ESP-IDF 6.1.1 build system for ESP32 and minimum CMake version"
+    },
+    {
+      "id": "esp-idf-cpp",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/cplusplus.html",
+      "owner": "Espressif Systems",
+      "scope": "ESP-IDF 6.1.1 C++ dialects and exception settings for ESP32"
+    },
+    {
+      "id": "esp-idf-freertos",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/system/freertos.html",
+      "owner": "Espressif Systems",
+      "scope": "FreeRTOS implementations in ESP-IDF 6.1.1 for ESP32"
+    },
+    {
+      "id": "esp-idf-kconfig",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/kconfig-reference.html",
+      "owner": "Espressif Systems",
+      "scope": "ESP-IDF 6.1.1 Kconfig options and generated names for ESP32"
+    },
+    {
+      "id": "esp-idf-releases",
+      "url": "https://github.com/espressif/esp-idf/releases",
+      "owner": "Espressif Systems",
+      "scope": "ESP-IDF releases across maintained branches"
     },
     {
       "id": "express.community",
@@ -7483,6 +8035,12 @@
       "owner": "Fastify project",
       "scope": "Official Fastify LTS policy and major release dates",
       "url": "https://fastify.dev/docs/latest/Reference/LTS/"
+    },
+    {
+      "id": "freertos-kernel",
+      "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/releases",
+      "owner": "FreeRTOS",
+      "scope": "Upstream FreeRTOS Kernel releases"
     },
     {
       "id": "git.notes",
@@ -7939,6 +8497,12 @@
       "owner": "github.com",
       "scope": "Version 2.1.0",
       "url": "https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.1.0"
+    },
+    {
+      "id": "kconfig-releases",
+      "url": "https://github.com/espressif/esp-idf-kconfig/releases",
+      "owner": "Espressif Systems",
+      "scope": "Espressif Kconfig tools, released independently of ESP-IDF"
     },
     {
       "id": "kotlin.gradle-compatibility",
@@ -8697,6 +9261,19 @@
       ]
     },
     {
+      "id": "build-release.esp-idf-project.documented",
+      "technology": "build-release",
+      "kind": "documentation",
+      "date": "2026-11-16",
+      "found_on": "2026-12-24",
+      "version": "ESP-IDF 6.1.1",
+      "summary": "ESP-IDF 6.1.1 documents CMake 3.22 as the minimum for the ESP32 project build.",
+      "source_ids": [
+        "esp-idf-cmake",
+        "esp-idf-611"
+      ]
+    },
+    {
       "id": "build-release.goreleaser-zstd-settings.documented",
       "kind": "source_observed",
       "summary": "GoReleaser 2.19.0 includes configuration for zstd compression level and window size in archive generation.",
@@ -8725,6 +9302,19 @@
       ]
     },
     {
+      "id": "c.esp32-c-dialect.documented",
+      "technology": "c",
+      "kind": "documentation",
+      "date": "2026-11-16",
+      "found_on": "2026-12-24",
+      "version": "ESP-IDF 6.1.1",
+      "summary": "On ESP32, ESP-IDF 6.1.1 defaults to the GNU dialect of C23 (--std=gnu23).",
+      "source_ids": [
+        "esp-idf-c",
+        "esp-idf-611"
+      ]
+    },
+    {
       "id": "ci.expired-artifact-visibility.documented",
       "kind": "service_change",
       "summary": "GitHub Actions changed how expired artifacts are listed in its run summary and REST API.",
@@ -8750,6 +9340,19 @@
       ]
     },
     {
+      "id": "cpp.esp32-cpp-dialect.documented",
+      "technology": "cpp",
+      "kind": "documentation",
+      "date": "2026-11-16",
+      "found_on": "2026-12-24",
+      "version": "ESP-IDF 6.1.1",
+      "summary": "For chip targets such as ESP32, ESP-IDF 6.1.1 uses C++26 with GNU extensions (-std=gnu++26) by default.",
+      "source_ids": [
+        "esp-idf-cpp",
+        "esp-idf-611"
+      ]
+    },
+    {
       "id": "curl.named-upload-globs.documented",
       "kind": "source_observed",
       "summary": "curl 8.21.0 lists named output filename globs for upload glob references.",
@@ -8771,6 +9374,31 @@
       "version": "8.23.0",
       "source_ids": [
         "curl.no-clobber-output-names.documented.official-source"
+      ]
+    },
+    {
+      "id": "esp-idf.kconfig-options.documented",
+      "technology": "esp-idf",
+      "kind": "documentation",
+      "date": "2026-11-16",
+      "found_on": "2026-12-24",
+      "version": "ESP-IDF 6.1.1",
+      "summary": "In ESP-IDF 6.1.1 for ESP32, dependencies between Kconfig options can hide entries in menuconfig.",
+      "source_ids": [
+        "esp-idf-kconfig",
+        "esp-idf-611"
+      ]
+    },
+    {
+      "id": "esp-idf.release-6-1-1.documented",
+      "technology": "esp-idf",
+      "kind": "release",
+      "date": "2026-11-16",
+      "found_on": "2026-12-24",
+      "version": "ESP-IDF 6.1.1",
+      "summary": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch.",
+      "source_ids": [
+        "esp-idf-611"
       ]
     },
     {
@@ -8823,6 +9451,19 @@
         "fastify.v5-release",
         "fastify.migrate-5",
         "fastify.version-support"
+      ]
+    },
+    {
+      "id": "freertos.kernel-variants.documented",
+      "technology": "freertos",
+      "kind": "documentation",
+      "date": "2026-11-16",
+      "found_on": "2026-12-24",
+      "version": "ESP-IDF 6.1.1",
+      "summary": "The default ESP-IDF FreeRTOS implementation in ESP-IDF 6.1.1 for ESP32 is based on Vanilla FreeRTOS 10.5.1 with changes for symmetric multiprocessing (SMP).",
+      "source_ids": [
+        "esp-idf-freertos",
+        "esp-idf-611"
       ]
     },
     {
@@ -9827,6 +10468,21 @@
       ]
     },
     {
+      "id": "build-release.esp-idf-project.support",
+      "technology": "build-release",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "esp-idf-cmake"
+      ],
+      "versions": [
+        {
+          "line": "ESP-IDF 6.1.1",
+          "state": "documented",
+          "notes": "ESP-IDF 6.1.1 documents CMake 3.22 as the minimum for the ESP32 project build."
+        }
+      ]
+    },
+    {
       "id": "build-release.goreleaser-zstd-settings.support",
       "technology": "build-release",
       "as_of": "2026-12-07",
@@ -9857,6 +10513,21 @@
           "line": "3.20.0",
           "state": "documented_compatibility",
           "notes": "Configure presets begin in CMake 3.19 with schema 1. Schema 2 adds build and test presets in 3.20, schema 3 adds conditions and toolchainFile in 3.21, and schema 4 adds include in 3.23. Package and workflow presets start at schema 6 with CMake 3.25."
+        }
+      ]
+    },
+    {
+      "id": "c.esp32-c-dialect.support",
+      "technology": "c",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "esp-idf-c"
+      ],
+      "versions": [
+        {
+          "line": "ESP-IDF 6.1.1",
+          "state": "documented",
+          "notes": "On ESP32, ESP-IDF 6.1.1 defaults to the GNU dialect of C23 (--std=gnu23)."
         }
       ]
     },
@@ -9896,6 +10567,21 @@
       ]
     },
     {
+      "id": "cpp.esp32-cpp-dialect.support",
+      "technology": "cpp",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "esp-idf-cpp"
+      ],
+      "versions": [
+        {
+          "line": "ESP-IDF 6.1.1",
+          "state": "documented",
+          "notes": "For chip targets such as ESP32, ESP-IDF 6.1.1 uses C++26 with GNU extensions (-std=gnu++26) by default."
+        }
+      ]
+    },
+    {
       "id": "curl.named-upload-globs.support",
       "technology": "curl",
       "as_of": "2026-12-07",
@@ -9927,6 +10613,36 @@
           "line": "curl 8.23.0",
           "state": "behavior_changed",
           "notes": "Changes the extension-aware name used for collision handling."
+        }
+      ]
+    },
+    {
+      "id": "esp-idf.kconfig-options.support",
+      "technology": "esp-idf",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "esp-idf-kconfig"
+      ],
+      "versions": [
+        {
+          "line": "ESP-IDF 6.1.1",
+          "state": "documented",
+          "notes": "In ESP-IDF 6.1.1 for ESP32, dependencies between Kconfig options can hide entries in menuconfig."
+        }
+      ]
+    },
+    {
+      "id": "esp-idf.release-6-1-1.support",
+      "technology": "esp-idf",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "esp-idf-611"
+      ],
+      "versions": [
+        {
+          "line": "ESP-IDF 6.1.1",
+          "state": "documented",
+          "notes": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch."
         }
       ]
     },
@@ -9998,6 +10714,21 @@
           "line": "4.x",
           "state": "eol",
           "notes": "The published LTS period ended on 2025-06-30."
+        }
+      ]
+    },
+    {
+      "id": "freertos.kernel-variants.support",
+      "technology": "freertos",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "esp-idf-freertos"
+      ],
+      "versions": [
+        {
+          "line": "ESP-IDF 6.1.1",
+          "state": "documented",
+          "notes": "The default ESP-IDF FreeRTOS implementation in ESP-IDF 6.1.1 for ESP32 is based on Vanilla FreeRTOS 10.5.1 with changes for symmetric multiprocessing (SMP)."
         }
       ]
     },
@@ -10861,6 +11592,22 @@
       "remaining": "Inventory CMake and GoReleaser releases for the initial tool set."
     },
     {
+      "id": "c.window",
+      "technology": "c",
+      "source_ids": [
+        "esp-idf-c",
+        "c-wg14"
+      ],
+      "from": "2026-04-24",
+      "through": "2026-12-24",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "ESP-IDF 6.1.1 C dialect and C library options for ESP32"
+      ],
+      "remaining": "The sample covers ESP-IDF 6.1.1. Other releases and targets remain outside this review."
+    },
+    {
       "id": "ci.window",
       "technology": "ci",
       "source_ids": [
@@ -10879,6 +11626,22 @@
       "remaining": "Inventory other Actions service changes, runner images, and GitLab Runner releases."
     },
     {
+      "id": "cpp.window",
+      "technology": "cpp",
+      "source_ids": [
+        "esp-idf-cpp",
+        "cpp-wg21"
+      ],
+      "from": "2026-04-24",
+      "through": "2026-12-24",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "ESP-IDF 6.1.1 C++ dialects and exception settings for ESP32"
+      ],
+      "remaining": "The sample covers ESP-IDF 6.1.1. Other releases and targets remain outside this review."
+    },
+    {
       "id": "curl.window",
       "technology": "curl",
       "source_ids": [
@@ -10892,6 +11655,25 @@
       "expected_count": null,
       "publications": [],
       "remaining": "Inventory publications in this window and review their impact on the existing guides."
+    },
+    {
+      "id": "esp-idf.window",
+      "technology": "esp-idf",
+      "source_ids": [
+        "esp-idf-611",
+        "esp-idf-releases",
+        "esp-idf-kconfig",
+        "kconfig-releases"
+      ],
+      "from": "2026-04-24",
+      "through": "2026-12-24",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "ESP-IDF 6.1.1 release notes and changes to the HTTP server",
+        "ESP-IDF 6.1.1 Kconfig options and generated names for ESP32"
+      ],
+      "remaining": "The sample covers ESP-IDF 6.1.1. Other releases and targets remain outside this review."
     },
     {
       "id": "express.window",
@@ -10920,6 +11702,22 @@
       "expected_count": null,
       "publications": [],
       "remaining": "Current support and team source reviewed. The guide covers a historical version change. Inventory Fastify release notes for the recent window."
+    },
+    {
+      "id": "freertos.window",
+      "technology": "freertos",
+      "source_ids": [
+        "esp-idf-freertos",
+        "freertos-kernel"
+      ],
+      "from": "2026-04-24",
+      "through": "2026-12-24",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "FreeRTOS implementations in ESP-IDF 6.1.1 for ESP32"
+      ],
+      "remaining": "The sample covers ESP-IDF 6.1.1. Other releases and targets remain outside this review."
     },
     {
       "id": "git.window",
@@ -11712,6 +12510,18 @@
       "result": "The existing app copy and standalone fixture accepted 2.11.2 at minSdk 23, reported a minSdk 24 error for 2.12.0 at minSdk 23, and accepted 2.12.0 at minSdk 24. The accepted manifests contain the expected minimum and WorkManager service."
     },
     {
+      "id": "build-release.esp-idf-project.source",
+      "guide_id": "build-release.esp-idf-project",
+      "kind": "source",
+      "observed_on": "2026-12-24",
+      "status": "passed",
+      "environment": {
+        "esp-idf.version": "6.1.1",
+        "esp-idf.target": "esp32"
+      },
+      "result": "ESP-IDF 6.1.1 documents CMake 3.22 as the minimum for the ESP32 project build."
+    },
+    {
       "id": "build-release.goreleaser-zstd-settings.documented.source",
       "observed_on": "2026-12-07",
       "guide_id": "build-release.goreleaser-zstd-settings",
@@ -11749,6 +12559,18 @@
       "command": "node examples/build-release/shared-build-test-presets/verify.mjs"
     },
     {
+      "id": "c.esp32-c-dialect.source",
+      "guide_id": "c.esp32-c-dialect",
+      "kind": "source",
+      "observed_on": "2026-12-24",
+      "status": "passed",
+      "environment": {
+        "esp-idf.version": "6.1.1",
+        "esp-idf.target": "esp32"
+      },
+      "result": "On ESP32, ESP-IDF 6.1.1 defaults to the GNU dialect of C23 (--std=gnu23)."
+    },
+    {
       "id": "ci.expired-artifact-visibility.documented.source",
       "observed_on": "2026-12-07",
       "guide_id": "ci.expired-artifact-visibility",
@@ -11779,6 +12601,18 @@
         "runner": ">=2.336.0"
       },
       "result": "The snapshot includes the documented reference rules. Hosted workflow resolution and checkout behavior were outside the recorded evidence."
+    },
+    {
+      "id": "cpp.esp32-cpp-dialect.source",
+      "guide_id": "cpp.esp32-cpp-dialect",
+      "kind": "source",
+      "observed_on": "2026-12-24",
+      "status": "passed",
+      "environment": {
+        "esp-idf.version": "6.1.1",
+        "esp-idf.target": "esp32"
+      },
+      "result": "For chip targets such as ESP32, ESP-IDF 6.1.1 uses C++26 with GNU extensions (-std=gnu++26) by default."
     },
     {
       "id": "curl.named-upload-globs.documented.source",
@@ -11821,6 +12655,29 @@
         "source_sha256": "7114062135a7eb9f3194a9c512d508016a8f1fbbfdaab00f1643de2107a3ba4a",
         "match_sha256": "7839a40e34a41b3df5c14a25d425fb76aca6161cb1aae23e4d02a30b7e15e334"
       }
+    },
+    {
+      "id": "esp-idf.kconfig-options.source",
+      "guide_id": "esp-idf.kconfig-options",
+      "kind": "source",
+      "observed_on": "2026-12-24",
+      "status": "passed",
+      "environment": {
+        "esp-idf.version": "6.1.1",
+        "esp-idf.target": "esp32"
+      },
+      "result": "In ESP-IDF 6.1.1 for ESP32, dependencies between Kconfig options can hide entries in menuconfig."
+    },
+    {
+      "id": "esp-idf.release-6-1-1.source",
+      "guide_id": "esp-idf.release-6-1-1",
+      "kind": "source",
+      "observed_on": "2026-12-24",
+      "status": "passed",
+      "environment": {
+        "esp-idf.version": "6.1.1"
+      },
+      "result": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch."
     },
     {
       "id": "express.named-route-wildcards.matrix",
@@ -11892,6 +12749,18 @@
         "schema_compiler": "Default"
       },
       "result": "No Fastify runtime result was recorded in this snapshot."
+    },
+    {
+      "id": "freertos.kernel-variants.source",
+      "guide_id": "freertos.kernel-variants",
+      "kind": "source",
+      "observed_on": "2026-12-24",
+      "status": "passed",
+      "environment": {
+        "esp-idf.version": "6.1.1",
+        "esp-idf.target": "esp32"
+      },
+      "result": "The default ESP-IDF FreeRTOS implementation in ESP-IDF 6.1.1 for ESP32 is based on Vanilla FreeRTOS 10.5.1 with changes for symmetric multiprocessing (SMP)."
     },
     {
       "id": "git.first-parent-oldest.behavior",
@@ -13433,7 +14302,14 @@
       "id": "cmake",
       "title": "CMake configuration and delivery",
       "path": "catalog/build-release/cmake/README.md",
-      "body": "# CMake configuration and delivery\n\n## Guides\n\n- [CMake configure, build, and test presets](shared-build-test-presets/guide.md). CMake 3.20 supports all three kinds of preset through schema 2. User-specific settings have a separate file in the CMake preset model.\n\n[Browse the technology](../README.md)\n"
+      "body": "# CMake configuration and delivery\n\n## Guides\n\n- [CMake configure, build, and test presets](shared-build-test-presets/guide.md). CMake 3.20 supports all three kinds of preset through schema 2. User-specific settings have a separate file in the CMake preset model.\n\n- [CMake project files for ESP-IDF 6.1.1](esp-idf-project/guide.md). ESP-IDF 6.1.1 documents CMake 3.22 as the minimum for the ESP32 project build.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "c",
+      "id": "esp-idf",
+      "title": "ESP-IDF on ESP32",
+      "path": "catalog/c/esp-idf/README.md",
+      "body": "# ESP-IDF on ESP32\n\n## Guides\n\n- [C dialect and standard library on ESP32](esp32-c-dialect/guide.md). On ESP32, ESP-IDF 6.1.1 defaults to the GNU dialect of C23 (--std=gnu23).\n\n[Browse the technology](../README.md)\n"
     },
     {
       "technology": "ci",
@@ -13450,6 +14326,13 @@
       "body": "# Workflow dependencies\n\n## Guides\n\n- [Commit-relative action references in GitHub Actions](same-repo-actions/guide.md). A `$/` reference follows the containing workflow's repository and revision. A `./` reference resolves against the runner workspace.\n\n[Browse the technology](../README.md)\n"
     },
     {
+      "technology": "cpp",
+      "id": "esp-idf",
+      "title": "ESP-IDF on ESP32",
+      "path": "catalog/cpp/esp-idf/README.md",
+      "body": "# ESP-IDF on ESP32\n\n## Guides\n\n- [C++ dialect and exceptions on ESP32](esp32-cpp-dialect/guide.md). For chip targets such as ESP32, ESP-IDF 6.1.1 uses C++26 with GNU extensions (-std=gnu++26) by default.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
       "technology": "curl",
       "id": "downloads",
       "title": "Downloads",
@@ -13462,6 +14345,20 @@
       "title": "File transfers",
       "path": "catalog/curl/files/README.md",
       "body": "# File transfers\n\n## Find a task\n\n- [Named output globs for curl uploads](named-upload-globs/guide.md)\n"
+    },
+    {
+      "technology": "esp-idf",
+      "id": "configuration",
+      "title": "Project configuration",
+      "path": "catalog/esp-idf/configuration/README.md",
+      "body": "# Project configuration\n\n## Guides\n\n- [Kconfig option visibility and generated names](kconfig-options/guide.md). In ESP-IDF 6.1.1 for ESP32, dependencies between Kconfig options can hide entries in menuconfig.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "esp-idf",
+      "id": "releases",
+      "title": "SDK releases",
+      "path": "catalog/esp-idf/releases/README.md",
+      "body": "# SDK releases\n\n## Guides\n\n- [What changed in ESP-IDF 6.1.1](release-6-1-1/guide.md). Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch.\n\n[Browse the technology](../README.md)\n"
     },
     {
       "technology": "express",
@@ -13490,6 +14387,13 @@
       "title": "Request and response validation",
       "path": "catalog/fastify/validation/README.md",
       "body": "# Request and response validation\n\n## Guides\n\n- [Full route JSON Schemas in Fastify 5](full-route-schemas/guide.md). Default validation and serialization use full schemas. A route may use custom compilers for either stage.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "freertos",
+      "id": "esp-idf",
+      "title": "ESP-IDF on ESP32",
+      "path": "catalog/freertos/esp-idf/README.md",
+      "body": "# ESP-IDF on ESP32\n\n## Guides\n\n- [FreeRTOS kernel variants in ESP-IDF 6.1.1](kernel-variants/guide.md). The default ESP-IDF FreeRTOS implementation in ESP-IDF 6.1.1 for ESP32 is based on Vanilla FreeRTOS 10.5.1 with changes for symmetric multiprocessing (SMP).\n\n[Browse the technology](../README.md)\n"
     },
     {
       "technology": "git",
@@ -14628,6 +15532,55 @@
     },
     {
       "alternatives": [],
+      "id": "build-release.esp-idf-project",
+      "technology": "build-release",
+      "task": "CMake project files for ESP-IDF 6.1.1",
+      "aliases": [
+        "CMake",
+        "CMakeLists.txt",
+        "cmake_minimum_required",
+        "project.cmake",
+        "ESP32 build"
+      ],
+      "event_ids": [
+        "build-release.esp-idf-project.documented"
+      ],
+      "support_id": "build-release.esp-idf-project.support",
+      "source_ids": [
+        "esp-idf-cmake",
+        "esp-idf-611"
+      ],
+      "status": "documented",
+      "area": "cmake",
+      "area_title": "CMake configuration and delivery",
+      "source_path": "catalog/build-release/cmake/esp-idf-project",
+      "body": "# CMake project files for ESP-IDF 6.1.1\n\n## ESP-IDF 6.1.1 · ESP32\n\nESP-IDF 6.1.1 documents CMake 3.22 as the minimum for the ESP32 project build.\n\nThe first line of the project CMakeLists.txt declares cmake_minimum_required(VERSION 3.22).\n\nThe next two lines load project.cmake from IDF_PATH/tools/cmake for component discovery and call project() to name the project.\n\n[ESP-IDF 6.1.1 build system for ESP32 and minimum CMake version](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/build-system.html)\n\n## Official updates\n\n- 2026-12-18 · [CMake 4.5.2](https://github.com/Kitware/CMake/releases/tag/v4.5.2) · Stable — Maintenance changes address regressions or ecosystem updates. Documented interfaces and features are unchanged. [Details](https://cmake.org/cmake/help/v4.5/release/4.5.html)\n- 2026-11-16 · [CMake in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — The documented project minimum is CMake 3.22. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/build-system.html)\n",
+      "document": "references/catalog/build-release/cmake/esp-idf-project/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/build-release/cmake/esp-idf-project/esp-idf-project-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/build-release/cmake/esp-idf-project/esp-idf-project-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/build-release/cmake/esp-idf-project/esp-idf-project-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/build-release/cmake/esp-idf-project/esp-idf-project-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/build-release/cmake/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
       "id": "build-release.goreleaser-zstd-settings",
       "technology": "build-release",
       "task": "GoReleaser zstd archive settings",
@@ -14725,6 +15678,58 @@
         {
           "label": "Browse related tasks in this area",
           "document": "references/catalog/build-release/cmake/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
+      "id": "c.esp32-c-dialect",
+      "technology": "c",
+      "task": "C dialect and standard library on ESP32",
+      "aliases": [
+        "C",
+        "C23",
+        "GNU C23",
+        "gnu23",
+        "Picolibc",
+        "Newlib",
+        "CONFIG_LIBC_NEWLIB"
+      ],
+      "event_ids": [
+        "c.esp32-c-dialect.documented"
+      ],
+      "support_id": "c.esp32-c-dialect.support",
+      "source_ids": [
+        "esp-idf-c",
+        "esp-idf-611",
+        "c-wg14"
+      ],
+      "status": "documented",
+      "area": "esp-idf",
+      "area_title": "ESP-IDF on ESP32",
+      "source_path": "catalog/c/esp-idf/esp32-c-dialect",
+      "body": "# C dialect and standard library on ESP32\n\n## ESP-IDF 6.1.1 · ESP32\n\nOn ESP32, ESP-IDF 6.1.1 defaults to the GNU dialect of C23 (--std=gnu23).\n\nThe default C library is Picolibc, with Newlib available through CONFIG_LIBC_NEWLIB.\n\nWG14 records the adoption of C23 as ISO/IEC 9899 in 2024.\n\n[ESP-IDF 6.1.1 C dialect and C library options for ESP32](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/c.html)\n\n## Official updates\n\n- 2026-11-16 · [C in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — For ESP32, the documented default is GNU C23 (--std=gnu23). [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/c.html)\n",
+      "document": "references/catalog/c/esp-idf/esp32-c-dialect/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/c/esp-idf/esp32-c-dialect/esp32-c-dialect-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/c/esp-idf/esp32-c-dialect/esp32-c-dialect-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/c/esp-idf/esp32-c-dialect/esp32-c-dialect-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/c/esp-idf/esp32-c-dialect/esp32-c-dialect-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/c/esp-idf/README.md"
         }
       ]
     },
@@ -14864,6 +15869,56 @@
     },
     {
       "alternatives": [],
+      "id": "cpp.esp32-cpp-dialect",
+      "technology": "cpp",
+      "task": "C++ dialect and exceptions on ESP32",
+      "aliases": [
+        "C++",
+        "C++26",
+        "GNU C++26",
+        "gnu++26",
+        "CONFIG_COMPILER_CXX_EXCEPTIONS"
+      ],
+      "event_ids": [
+        "cpp.esp32-cpp-dialect.documented"
+      ],
+      "support_id": "cpp.esp32-cpp-dialect.support",
+      "source_ids": [
+        "esp-idf-cpp",
+        "esp-idf-611",
+        "cpp-wg21"
+      ],
+      "status": "documented",
+      "area": "esp-idf",
+      "area_title": "ESP-IDF on ESP32",
+      "source_path": "catalog/cpp/esp-idf/esp32-cpp-dialect",
+      "body": "# C++ dialect and exceptions on ESP32\n\n## ESP-IDF 6.1.1 · ESP32\n\nFor chip targets such as ESP32, ESP-IDF 6.1.1 uses C++26 with GNU extensions (-std=gnu++26) by default.\n\nFor Linux targets, ESP-IDF selects the highest language standard supported by the host compiler.\n\nC++ exceptions default to off and can be enabled with CONFIG_COMPILER_CXX_EXCEPTIONS.\n\n[ESP-IDF 6.1.1 C++ dialects and exception settings for ESP32](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/cplusplus.html)\n\n## Official updates\n\n- 2026-11-16 · [C++ in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — Chip targets use GNU C++26 (-std=gnu++26) by default. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/cplusplus.html)\n",
+      "document": "references/catalog/cpp/esp-idf/esp32-cpp-dialect/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/cpp/esp-idf/esp32-cpp-dialect/esp32-cpp-dialect-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/cpp/esp-idf/esp32-cpp-dialect/esp32-cpp-dialect-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/cpp/esp-idf/esp32-cpp-dialect/esp32-cpp-dialect-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/cpp/esp-idf/esp32-cpp-dialect/esp32-cpp-dialect-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/cpp/esp-idf/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
       "id": "curl.named-upload-globs",
       "technology": "curl",
       "task": "Named output globs for curl uploads",
@@ -14966,6 +16021,105 @@
         {
           "label": "Browse this area",
           "document": "references/catalog/curl/downloads/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
+      "id": "esp-idf.kconfig-options",
+      "technology": "esp-idf",
+      "task": "Kconfig option visibility and generated names",
+      "aliases": [
+        "Kconfig",
+        "menuconfig",
+        "sdkconfig",
+        "sdkconfig.h",
+        "CONFIG_",
+        "ESP32 configuration"
+      ],
+      "event_ids": [
+        "esp-idf.kconfig-options.documented"
+      ],
+      "support_id": "esp-idf.kconfig-options.support",
+      "source_ids": [
+        "esp-idf-kconfig",
+        "esp-idf-611",
+        "kconfig-releases"
+      ],
+      "status": "documented",
+      "area": "configuration",
+      "area_title": "Project configuration",
+      "source_path": "catalog/esp-idf/configuration/kconfig-options",
+      "body": "# Kconfig option visibility and generated names\n\n## ESP-IDF 6.1.1 · ESP32\n\nIn ESP-IDF 6.1.1 for ESP32, dependencies between Kconfig options can hide entries in menuconfig.\n\nKconfig adds the CONFIG_ prefix to option names in sdkconfig and sdkconfig.h.\n\nFor example, selecting ENABLE_FOO produces CONFIG_ENABLE_FOO in both files.\n\n[ESP-IDF 6.1.1 Kconfig options and generated names for ESP32](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/kconfig-reference.html)\n\n## Official updates\n\n- 2026-11-30 · [esp-idf-kconfig 3.15.0](https://github.com/espressif/esp-idf-kconfig/releases/tag/v3.15.0) · Stable — The Espressif Kconfig tools can read the parser version from the root Kconfig file.\n- 2026-11-16 · [Kconfig in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — Generated option names in sdkconfig and sdkconfig.h use the CONFIG_ prefix. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/kconfig-reference.html)\n",
+      "document": "references/catalog/esp-idf/configuration/kconfig-options/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/esp-idf/configuration/kconfig-options/kconfig-options-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/esp-idf/configuration/kconfig-options/kconfig-options-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/esp-idf/configuration/kconfig-options/kconfig-options-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/esp-idf/configuration/kconfig-options/kconfig-options-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/esp-idf/configuration/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
+      "id": "esp-idf.release-6-1-1",
+      "technology": "esp-idf",
+      "task": "What changed in ESP-IDF 6.1.1",
+      "aliases": [
+        "Espressif IoT Development Framework",
+        "ESP-IDF 6.1.1",
+        "ESP HTTP Server",
+        "HTTPD_MAX_REQ_BODY_LEN_KB"
+      ],
+      "event_ids": [
+        "esp-idf.release-6-1-1.documented"
+      ],
+      "support_id": "esp-idf.release-6-1-1.support",
+      "source_ids": [
+        "esp-idf-611",
+        "esp-idf-releases"
+      ],
+      "status": "documented",
+      "area": "releases",
+      "area_title": "SDK releases",
+      "source_path": "catalog/esp-idf/releases/release-6-1-1",
+      "body": "# What changed in ESP-IDF 6.1.1\n\n## ESP-IDF 6.1.1 · Release notes\n\nEspressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch.\n\nThe HTTP server fix addresses truncation of Content-Length and adds HTTPD_MAX_REQ_BODY_LEN_KB to cap the accepted request body size.\n\nThe default limit is 16 MB.\n\n[ESP-IDF 6.1.1 release notes and changes to the HTTP server](https://github.com/espressif/esp-idf/releases/tag/v6.1.1)\n\n## Official updates\n\n- 2026-11-16 · [ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Release — The HTTP server adds a configurable request body limit of 16 MB by default.\n",
+      "document": "references/catalog/esp-idf/releases/release-6-1-1/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/esp-idf/releases/release-6-1-1/release-6-1-1-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/esp-idf/releases/release-6-1-1/release-6-1-1-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/esp-idf/releases/release-6-1-1/release-6-1-1-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/esp-idf/releases/release-6-1-1/release-6-1-1-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/esp-idf/releases/README.md"
         }
       ]
     },
@@ -15273,6 +16427,57 @@
         {
           "label": "Browse this area",
           "document": "references/catalog/fastify/validation/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
+      "id": "freertos.kernel-variants",
+      "technology": "freertos",
+      "task": "FreeRTOS kernel variants in ESP-IDF 6.1.1",
+      "aliases": [
+        "FreeRTOS",
+        "Vanilla FreeRTOS",
+        "ESP-IDF FreeRTOS",
+        "Amazon SMP FreeRTOS",
+        "CONFIG_FREERTOS_SMP",
+        "ESP32"
+      ],
+      "event_ids": [
+        "freertos.kernel-variants.documented"
+      ],
+      "support_id": "freertos.kernel-variants.support",
+      "source_ids": [
+        "esp-idf-freertos",
+        "esp-idf-611",
+        "freertos-kernel"
+      ],
+      "status": "documented",
+      "area": "esp-idf",
+      "area_title": "ESP-IDF on ESP32",
+      "source_path": "catalog/freertos/esp-idf/kernel-variants",
+      "body": "# FreeRTOS kernel variants in ESP-IDF 6.1.1\n\n## ESP-IDF 6.1.1 · ESP32\n\nThe default ESP-IDF FreeRTOS implementation in ESP-IDF 6.1.1 for ESP32 is based on Vanilla FreeRTOS 10.5.1 with changes for symmetric multiprocessing (SMP).\n\nThis implementation supports at most two cores.\n\nOn ESP32, CONFIG_FREERTOS_SMP selects the alternative Amazon SMP FreeRTOS implementation.\n\n[FreeRTOS implementations in ESP-IDF 6.1.1 for ESP32](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/system/freertos.html)\n\n## Official updates\n\n- 2026-11-16 · [FreeRTOS in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — Espressif bases its implementation on Vanilla FreeRTOS 10.5.1 and modifies it for SMP. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/system/freertos.html)\n- 2026-10-30 · [FreeRTOS Kernel 11.3.3](https://github.com/FreeRTOS/FreeRTOS-Kernel/releases/tag/V11.3.3) · Stable — The FreeRTOS maintainers republished this kernel release to make it immutable.\n",
+      "document": "references/catalog/freertos/esp-idf/kernel-variants/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/freertos/esp-idf/kernel-variants/kernel-variants-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/freertos/esp-idf/kernel-variants/kernel-variants-sources.md"
+        },
+        {
+          "label": "Verification",
+          "document": "references/catalog/freertos/esp-idf/kernel-variants/kernel-variants-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/freertos/esp-idf/kernel-variants/kernel-variants-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/freertos/esp-idf/README.md"
         }
       ]
     },
@@ -18505,6 +19710,12 @@
       "android.compose.flexbox-line-item-cap",
       "android.compose.flexbox-stable",
       "windows.windows-app-sdk-runtime-270.documented",
+      "build-release.esp-idf-project.documented",
+      "c.esp32-c-dialect.documented",
+      "cpp.esp32-cpp-dialect.documented",
+      "esp-idf.kconfig-options.documented",
+      "esp-idf.release-6-1-1.documented",
+      "freertos.kernel-variants.documented",
       "powershell.sha1-file-catalog-warning.documented",
       "r.rd2txt-paragraphs.documented",
       "r.rhyper-large-populations.documented",
@@ -18593,16 +19804,22 @@
       "android.compose-flexbox",
       "android.contacts-picker",
       "android.workmanager-min-sdk",
+      "build-release.esp-idf-project",
       "build-release.goreleaser-zstd-settings",
       "build-release.shared-build-test-presets",
+      "c.esp32-c-dialect",
       "ci.expired-artifact-visibility",
       "ci.same-repo-actions",
+      "cpp.esp32-cpp-dialect",
       "curl.named-upload-globs",
       "curl.no-clobber-output-names",
+      "esp-idf.kconfig-options",
+      "esp-idf.release-6-1-1",
       "express.named-route-wildcards",
       "express.repeated-query-keys",
       "fastify.find-route-method-normalization",
       "fastify.full-route-schemas",
+      "freertos.kernel-variants",
       "git.first-parent-oldest",
       "git.windows-81-compatibility",
       "go.cmd-go-module-build-advisory",

@@ -1133,5 +1133,95 @@
         "notes": "Documented version 2.7.0"
       }
     ]
+  },
+  {
+    "id": "esp-idf.release-6-1-1.support",
+    "technology": "esp-idf",
+    "as_of": "2026-12-24",
+    "source_ids": [
+      "esp-idf-611"
+    ],
+    "versions": [
+      {
+        "line": "ESP-IDF 6.1.1",
+        "state": "documented",
+        "notes": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch."
+      }
+    ]
+  },
+  {
+    "id": "c.esp32-c-dialect.support",
+    "technology": "c",
+    "as_of": "2026-12-24",
+    "source_ids": [
+      "esp-idf-c"
+    ],
+    "versions": [
+      {
+        "line": "ESP-IDF 6.1.1",
+        "state": "documented",
+        "notes": "On ESP32, ESP-IDF 6.1.1 defaults to the GNU dialect of C23 (--std=gnu23)."
+      }
+    ]
+  },
+  {
+    "id": "cpp.esp32-cpp-dialect.support",
+    "technology": "cpp",
+    "as_of": "2026-12-24",
+    "source_ids": [
+      "esp-idf-cpp"
+    ],
+    "versions": [
+      {
+        "line": "ESP-IDF 6.1.1",
+        "state": "documented",
+        "notes": "For chip targets such as ESP32, ESP-IDF 6.1.1 uses C++26 with GNU extensions (-std=gnu++26) by default."
+      }
+    ]
+  },
+  {
+    "id": "build-release.esp-idf-project.support",
+    "technology": "build-release",
+    "as_of": "2026-12-24",
+    "source_ids": [
+      "esp-idf-cmake"
+    ],
+    "versions": [
+      {
+        "line": "ESP-IDF 6.1.1",
+        "state": "documented",
+        "notes": "ESP-IDF 6.1.1 documents CMake 3.22 as the minimum for the ESP32 project build."
+      }
+    ]
+  },
+  {
+    "id": "esp-idf.kconfig-options.support",
+    "technology": "esp-idf",
+    "as_of": "2026-12-24",
+    "source_ids": [
+      "esp-idf-kconfig"
+    ],
+    "versions": [
+      {
+        "line": "ESP-IDF 6.1.1",
+        "state": "documented",
+        "notes": "In ESP-IDF 6.1.1 for ESP32, dependencies between Kconfig options can hide entries in menuconfig."
+      }
+    ]
+  },
+  {
+    "id": "freertos.kernel-variants.support",
+    "technology": "freertos",
+    "as_of": "2026-12-24",
+    "source_ids": [
+      "esp-idf-freertos"
+    ],
+    "versions": [
+      {
+        "line": "ESP-IDF 6.1.1",
+        "state": "documented",
+        "notes": "The default ESP-IDF FreeRTOS implementation in ESP-IDF 6.1.1 for ESP32 is based on Vanilla FreeRTOS 10.5.1 with changes for symmetric multiprocessing (SMP)."
+      }
+    ]
   }
 ]

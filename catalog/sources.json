@@ -237,5 +237,16 @@
   {"id":"go.os-root-directory-advisory.cve-20b668586d81d0054a590935.record","owner":"CVE Program","scope":"CVE-2026-27139","url":"https://www.cve.org/CVERecord?id=CVE-2026-27139"},
   {"id":"go.os-root-directory-advisory.history-b0a0ff88156dabaf6791813b","owner":"Go project","scope":"Go release history","url":"https://go.dev/doc/devel/release"},
   {"id":"go.os-root-directory-advisory.announcement-2762bd8a20addf7370183a5f","owner":"Go project","scope":"Go release announcement","url":"https://groups.google.com/g/golang-announce/c/EdhZqrQ98hk"},
-  {"id":"go.os-root-directory-advisory.release-1.25.8","owner":"Go project","scope":"Go 1.25.8 release note","url":"https://go.dev/doc/devel/release#go1.25.8"}
+  {"id":"go.os-root-directory-advisory.release-1.25.8","owner":"Go project","scope":"Go 1.25.8 release note","url":"https://go.dev/doc/devel/release#go1.25.8"},
+  {"id":"esp-idf-611","url":"https://github.com/espressif/esp-idf/releases/tag/v6.1.1","owner":"Espressif Systems","scope":"ESP-IDF 6.1.1 release notes and changes to the HTTP server"},
+  {"id":"esp-idf-cmake","url":"https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/build-system.html","owner":"Espressif Systems","scope":"ESP-IDF 6.1.1 build system for ESP32 and minimum CMake version"},
+  {"id":"esp-idf-kconfig","url":"https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/kconfig-reference.html","owner":"Espressif Systems","scope":"ESP-IDF 6.1.1 Kconfig options and generated names for ESP32"},
+  {"id":"esp-idf-c","url":"https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/c.html","owner":"Espressif Systems","scope":"ESP-IDF 6.1.1 C dialect and C library options for ESP32"},
+  {"id":"esp-idf-cpp","url":"https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/cplusplus.html","owner":"Espressif Systems","scope":"ESP-IDF 6.1.1 C++ dialects and exception settings for ESP32"},
+  {"id":"esp-idf-freertos","url":"https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/system/freertos.html","owner":"Espressif Systems","scope":"FreeRTOS implementations in ESP-IDF 6.1.1 for ESP32"},
+  {"id":"freertos-kernel","url":"https://github.com/FreeRTOS/FreeRTOS-Kernel/releases","owner":"FreeRTOS","scope":"Upstream FreeRTOS Kernel releases"},
+  {"id":"kconfig-releases","url":"https://github.com/espressif/esp-idf-kconfig/releases","owner":"Espressif Systems","scope":"Espressif Kconfig tools, released independently of ESP-IDF"},
+  {"id":"esp-idf-releases","url":"https://github.com/espressif/esp-idf/releases","owner":"Espressif Systems","scope":"ESP-IDF releases across maintained branches"},
+  {"id":"c-wg14","url":"https://www.open-std.org/jtc1/sc22/wg14/","owner":"ISO/IEC JTC1/SC22/WG14","scope":"C language standard and WG14 documents"},
+  {"id":"cpp-wg21","url":"https://www.open-std.org/jtc1/sc22/wg21/","owner":"ISO/IEC JTC1/SC22/WG21","scope":"C++ standards committee papers and mailings"}
 ]

@@ -1,0 +1,77 @@
+{
+  "technology": "freertos",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
+  "available": 3,
+  "total": 3,
+  "sources": [
+    {
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/system/freertos.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "2bb55f7be359299e6775d00f262dd33edf0a745693a068b7fda6da5b04236ac6",
+        "records": 15
+      }
+    },
+    {
+      "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "8080d9954f468c48a5ba378c526de969de90a8a5b137aefbc37abfe094b2a1f2",
+        "records": 17
+      }
+    },
+    {
+      "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/releases",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "f700fe94dd1e3c9987d80bbc918c7a0a88e377754343ea305807918e1157962e",
+        "records": 3,
+        "releases": [
+          {
+            "version": "11.3.3",
+            "published_on": "2026-10-30",
+            "sha256": "f700fe94dd1e3c9987d80bbc918c7a0a88e377754343ea305807918e1157962e",
+            "channel": "stable"
+          },
+          {
+            "version": "11.3.2",
+            "published_on": "2026-10-16",
+            "sha256": "f700fe94dd1e3c9987d80bbc918c7a0a88e377754343ea305807918e1157962e",
+            "channel": "stable"
+          },
+          {
+            "version": "11.3.1",
+            "published_on": "2026-08-21",
+            "sha256": "f700fe94dd1e3c9987d80bbc918c7a0a88e377754343ea305807918e1157962e",
+            "channel": "stable"
+          }
+        ]
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "FreeRTOS in ESP-IDF",
+      "version": "6.1.1",
+      "day": "2026-11-16",
+      "channel": "Documentation",
+      "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+      "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/system/freertos.html",
+      "detail": "Espressif bases its implementation on Vanilla FreeRTOS 10.5.1 and modifies it for SMP.",
+      "guide": "freertos.kernel-variants"
+    },
+    {
+      "product": "FreeRTOS Kernel",
+      "version": "11.3.3",
+      "channel": "Stable",
+      "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/releases/tag/V11.3.3",
+      "day": "2026-10-30",
+      "detail": "The FreeRTOS maintainers republished this kernel release to make it immutable.",
+      "guide": "freertos.kernel-variants"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "technology": "esp-idf",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
+  "available": 4,
+  "total": 4,
+  "sources": [
+    {
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/kconfig-reference.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "2b1e405353450f63bee40ca2795b945e84542f29fc56f69d80da300ddd265d9a",
+        "records": 2896
+      }
+    },
+    {
+      "url": "https://github.com/espressif/esp-idf-kconfig/releases",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+        "records": 10,
+        "releases": [
+          {
+            "version": "2.6.0",
+            "published_on": "2026-11-30",
+            "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+            "channel": "stable"
+          },
+          {
+            "version": "3.15.0",
+            "published_on": "2026-11-30",
+            "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+            "channel": "stable"
+          },
+          {
+            "version": "3.14.0",
+            "published_on": "2026-10-12",
+            "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+            "channel": "stable"
+          },
+          {
+            "version": "3.13.0",
+            "published_on": "2026-09-07",
+            "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+            "channel": "stable"
+          },
+          {
+            "version": "3.12.0",
+            "published_on": "2026-07-20",
+            "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+            "channel": "stable"
+          },
+          {
+            "version": "3.11.1",
+            "published_on": "2026-06-09",
+            "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+            "channel": "stable"
+          },
+          {
+            "version": "3.11.0",
+            "published_on": "2026-05-25",
+            "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+            "channel": "stable"
+          },
+          {
+            "version": "3.10.0",
+            "published_on": "2026-05-20",
+            "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+            "channel": "stable"
+          },
+          {
+            "version": "3.9.0",
+            "published_on": "2026-05-19",
+            "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+            "channel": "stable"
+          },
+          {
+            "version": "3.8.1",
+            "published_on": "2026-04-27",
+            "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+            "channel": "stable"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/espressif/esp-idf/releases",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+        "records": 15,
+        "releases": [
+          {
+            "version": "5.5.7",
+            "published_on": "2026-12-16",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "stable"
+          },
+          {
+            "version": "6.2-beta1",
+            "published_on": "2026-12-08",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "preview"
+          },
+          {
+            "version": "5.4.5",
+            "published_on": "2026-11-27",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "stable"
+          },
+          {
+            "version": "6.1.1",
+            "published_on": "2026-11-16",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "stable"
+          },
+          {
+            "version": "5.5.6",
+            "published_on": "2026-10-16",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "stable"
+          },
+          {
+            "version": "5.3.6",
+            "published_on": "2026-09-15",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "stable"
+          },
+          {
+            "version": "5.2.8",
+            "published_on": "2026-09-11",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "stable"
+          },
+          {
+            "version": "6.0.3",
+            "published_on": "2026-09-02",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "stable"
+          },
+          {
+            "version": "6.1",
+            "published_on": "2026-08-27",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "stable"
+          },
+          {
+            "version": "6.1-rc1",
+            "published_on": "2026-08-18",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "preview"
+          },
+          {
+            "version": "5.5.5",
+            "published_on": "2026-07-17",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "stable"
+          },
+          {
+            "version": "6.0.2",
+            "published_on": "2026-06-29",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "stable"
+          },
+          {
+            "version": "6.1-beta1",
+            "published_on": "2026-06-29",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "preview"
+          },
+          {
+            "version": "5.2.7",
+            "published_on": "2026-05-19",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "stable"
+          },
+          {
+            "version": "6.0.1",
+            "published_on": "2026-04-27",
+            "sha256": "000b0705381e60d47a51e149f9dad6ace1787dbe28a02efae6bca0e3e353c84d",
+            "channel": "stable"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "8080d9954f468c48a5ba378c526de969de90a8a5b137aefbc37abfe094b2a1f2",
+        "records": 17
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "esp-idf-kconfig",
+      "version": "3.15.0",
+      "channel": "Stable",
+      "url": "https://github.com/espressif/esp-idf-kconfig/releases/tag/v3.15.0",
+      "day": "2026-11-30",
+      "detail": "The Espressif Kconfig tools can read the parser version from the root Kconfig file.",
+      "guide": "esp-idf.kconfig-options"
+    },
+    {
+      "product": "Kconfig in ESP-IDF",
+      "version": "6.1.1",
+      "day": "2026-11-16",
+      "channel": "Documentation",
+      "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+      "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/kconfig-reference.html",
+      "detail": "Generated option names in sdkconfig and sdkconfig.h use the CONFIG_ prefix.",
+      "guide": "esp-idf.kconfig-options"
+    },
+    {
+      "product": "ESP-IDF",
+      "version": "6.1.1",
+      "day": "2026-11-16",
+      "channel": "Release",
+      "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+      "detail": "The HTTP server adds a configurable request body limit of 16 MB by default.",
+      "guide": "esp-idf.release-6-1-1"
+    }
+  ]
+}

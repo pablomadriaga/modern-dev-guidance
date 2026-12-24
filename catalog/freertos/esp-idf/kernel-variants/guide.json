@@ -1,0 +1,24 @@
+{
+  "alternatives": [],
+  "id": "freertos.kernel-variants",
+  "technology": "freertos",
+  "task": "FreeRTOS kernel variants in ESP-IDF 6.1.1",
+  "aliases": [
+    "FreeRTOS",
+    "Vanilla FreeRTOS",
+    "ESP-IDF FreeRTOS",
+    "Amazon SMP FreeRTOS",
+    "CONFIG_FREERTOS_SMP",
+    "ESP32"
+  ],
+  "event_ids": [
+    "freertos.kernel-variants.documented"
+  ],
+  "support_id": "freertos.kernel-variants.support",
+  "source_ids": [
+    "esp-idf-freertos",
+    "esp-idf-611",
+    "freertos-kernel"
+  ],
+  "status": "documented"
+}

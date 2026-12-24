@@ -985,5 +985,76 @@
   {"id":"web.typed-om-baseline-evidence.documented.source","observed_on":"2026-12-07","guide_id":"web.typed-om-baseline-evidence","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 3.48.0.","review":{"candidate_key":"documentation/web.typed-om-baseline-evidence/3.48.0/f3a7e604fc1e04858d9d476a136ec6393a005e97cf2988fb48f114aa71f8d265","candidate_label":"Baseline evidence for CSS Typed OM","event_id":"web.typed-om-baseline-evidence.documented","source_id":"web.typed-om-baseline-evidence.documented.official-source","source_anchor":"","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"9cfbe2cad04f5016c5f2f089251c976507e7f919a29cfd9e26e19b58f8c55bef","match_sha256":"f3a7e604fc1e04858d9d476a136ec6393a005e97cf2988fb48f114aa71f8d265"}},
   {"id":"windows.windows-app-sdk-runtime-270.documented.source","observed_on":"2026-12-07","guide_id":"windows.windows-app-sdk-runtime-270","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 2.7.0.","review":{"candidate_key":"documentation/windows.windows-app-sdk-runtime-270/2.7.0/cd0b1f5465e4b006479a13709e3292382f8b43e8576e966841a462c7e4f92535","candidate_label":"Runtime artifacts for Windows App SDK","event_id":"windows.windows-app-sdk-runtime-270.documented","source_id":"windows.app-sdk","source_anchor":"windows-app-sdk-20","capture_id":"maintenance-2026-12-01-b6b2897cda6bb803","captured_on":"2026-12-01","found_on":"2026-12-01","source_sha256":"019e82f1f5b0bde9810f8c314d7b6c8f8601b04b715b0c68a48abd349e57766e","match_sha256":"cd0b1f5465e4b006479a13709e3292382f8b43e8576e966841a462c7e4f92535"}},
   {"id":"go.cmd-go-module-build-advisory.fix-1.25.6.source","observed_on":"2026-12-07","guide_id":"go.cmd-go-module-build-advisory","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 1.25.6.","review":{"candidate_key":"go-advisory/GO-2026-4338/1.25.6/af2cf0874ec98e757b8dfd304b46acaa687cefc64cb9ca2b49e74c20f5e46909","candidate_label":"Go 1.25.6 release note","event_id":"go.cmd-go-module-build-advisory.fix-1.25.6","source_id":"go.history","source_anchor":"go1.25.6","capture_id":"maintenance-2026-12-07-1ac82720dc3b9660","captured_on":"2026-12-07","found_on":"2026-12-07","source_sha256":"516ce7d271d59f8246610d969ccd67261573a8a3f9cae4ea525f710f984345e5","match_sha256":"af2cf0874ec98e757b8dfd304b46acaa687cefc64cb9ca2b49e74c20f5e46909"}},
-  {"id":"go.os-root-directory-advisory.fix-1.26.1.source","observed_on":"2026-12-07","guide_id":"go.os-root-directory-advisory","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 1.26.1.","review":{"candidate_key":"go-advisory/GO-2026-4602/1.26.1/91b65762e29de3b37fc9d040ed9346757de531c41987c00415e0e9c1c4401e98","candidate_label":"Go 1.26.1 release note","event_id":"go.os-root-directory-advisory.fix-1.26.1","source_id":"go.history","source_anchor":"go1.26.1","capture_id":"maintenance-2026-12-07-1ac82720dc3b9660","captured_on":"2026-12-07","found_on":"2026-12-07","source_sha256":"516ce7d271d59f8246610d969ccd67261573a8a3f9cae4ea525f710f984345e5","match_sha256":"91b65762e29de3b37fc9d040ed9346757de531c41987c00415e0e9c1c4401e98"}}
+  {"id":"go.os-root-directory-advisory.fix-1.26.1.source","observed_on":"2026-12-07","guide_id":"go.os-root-directory-advisory","kind":"source","status":"passed","environment":{},"result":"Archived official publication for 1.26.1.","review":{"candidate_key":"go-advisory/GO-2026-4602/1.26.1/91b65762e29de3b37fc9d040ed9346757de531c41987c00415e0e9c1c4401e98","candidate_label":"Go 1.26.1 release note","event_id":"go.os-root-directory-advisory.fix-1.26.1","source_id":"go.history","source_anchor":"go1.26.1","capture_id":"maintenance-2026-12-07-1ac82720dc3b9660","captured_on":"2026-12-07","found_on":"2026-12-07","source_sha256":"516ce7d271d59f8246610d969ccd67261573a8a3f9cae4ea525f710f984345e5","match_sha256":"91b65762e29de3b37fc9d040ed9346757de531c41987c00415e0e9c1c4401e98"}},
+  {
+    "id": "esp-idf.release-6-1-1.source",
+    "guide_id": "esp-idf.release-6-1-1",
+    "kind": "source",
+    "observed_on": "2026-12-24",
+    "status": "passed",
+    "environment": {
+      "esp-idf.version": "6.1.1"
+    },
+    "result": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch."
+  },
+  {
+    "id": "c.esp32-c-dialect.source",
+    "guide_id": "c.esp32-c-dialect",
+    "kind": "source",
+    "observed_on": "2026-12-24",
+    "status": "passed",
+    "environment": {
+      "esp-idf.version": "6.1.1",
+      "esp-idf.target": "esp32"
+    },
+    "result": "On ESP32, ESP-IDF 6.1.1 defaults to the GNU dialect of C23 (--std=gnu23)."
+  },
+  {
+    "id": "cpp.esp32-cpp-dialect.source",
+    "guide_id": "cpp.esp32-cpp-dialect",
+    "kind": "source",
+    "observed_on": "2026-12-24",
+    "status": "passed",
+    "environment": {
+      "esp-idf.version": "6.1.1",
+      "esp-idf.target": "esp32"
+    },
+    "result": "For chip targets such as ESP32, ESP-IDF 6.1.1 uses C++26 with GNU extensions (-std=gnu++26) by default."
+  },
+  {
+    "id": "build-release.esp-idf-project.source",
+    "guide_id": "build-release.esp-idf-project",
+    "kind": "source",
+    "observed_on": "2026-12-24",
+    "status": "passed",
+    "environment": {
+      "esp-idf.version": "6.1.1",
+      "esp-idf.target": "esp32"
+    },
+    "result": "ESP-IDF 6.1.1 documents CMake 3.22 as the minimum for the ESP32 project build."
+  },
+  {
+    "id": "esp-idf.kconfig-options.source",
+    "guide_id": "esp-idf.kconfig-options",
+    "kind": "source",
+    "observed_on": "2026-12-24",
+    "status": "passed",
+    "environment": {
+      "esp-idf.version": "6.1.1",
+      "esp-idf.target": "esp32"
+    },
+    "result": "In ESP-IDF 6.1.1 for ESP32, dependencies between Kconfig options can hide entries in menuconfig."
+  },
+  {
+    "id": "freertos.kernel-variants.source",
+    "guide_id": "freertos.kernel-variants",
+    "kind": "source",
+    "observed_on": "2026-12-24",
+    "status": "passed",
+    "environment": {
+      "esp-idf.version": "6.1.1",
+      "esp-idf.target": "esp32"
+    },
+    "result": "The default ESP-IDF FreeRTOS implementation in ESP-IDF 6.1.1 for ESP32 is based on Vanilla FreeRTOS 10.5.1 with changes for symmetric multiprocessing (SMP)."
+  }
 ]

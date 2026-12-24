@@ -1,0 +1,22 @@
+{
+  "alternatives": [],
+  "id": "build-release.esp-idf-project",
+  "technology": "build-release",
+  "task": "CMake project files for ESP-IDF 6.1.1",
+  "aliases": [
+    "CMake",
+    "CMakeLists.txt",
+    "cmake_minimum_required",
+    "project.cmake",
+    "ESP32 build"
+  ],
+  "event_ids": [
+    "build-release.esp-idf-project.documented"
+  ],
+  "support_id": "build-release.esp-idf-project.support",
+  "source_ids": [
+    "esp-idf-cmake",
+    "esp-idf-611"
+  ],
+  "status": "documented"
+}
