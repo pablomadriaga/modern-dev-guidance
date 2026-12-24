@@ -152,7 +152,7 @@
       "@type": "mdg:Snapshot",
       "key": "catalog",
       "label": "Modern Dev Guidance",
-      "version": "0.1.0-alpha.31",
+      "version": "0.1.0-alpha.32",
       "date": "2026-12-24"
     },
     {
@@ -390,6 +390,34 @@
       }
     },
     {
+      "@id": "mdgr:technology/i2c",
+      "@type": "skos:Concept",
+      "key": "i2c",
+      "label": "I²C",
+      "skos:notation": "i2c",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "I²C",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/i2s",
+      "@type": "skos:Concept",
+      "key": "i2s",
+      "label": "I²S",
+      "skos:notation": "i2s",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "I²S",
+        "@language": "en"
+      }
+    },
+    {
       "@id": "mdgr:technology/java",
       "@type": "skos:Concept",
       "key": "java",
@@ -530,6 +558,48 @@
       }
     },
     {
+      "@id": "mdgr:technology/nvs",
+      "@type": "skos:Concept",
+      "key": "nvs",
+      "label": "NVS",
+      "skos:notation": "nvs",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "NVS",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/openai-live",
+      "@type": "skos:Concept",
+      "key": "openai-live",
+      "label": "OpenAI GPT-Live",
+      "skos:notation": "openai-live",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "OpenAI GPT-Live",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/opus",
+      "@type": "skos:Concept",
+      "key": "opus",
+      "label": "Opus",
+      "skos:notation": "opus",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Opus",
+        "@language": "en"
+      }
+    },
+    {
       "@id": "mdgr:technology/powershell",
       "@type": "skos:Concept",
       "key": "powershell",
@@ -586,6 +656,20 @@
       }
     },
     {
+      "@id": "mdgr:technology/tls",
+      "@type": "skos:Concept",
+      "key": "tls",
+      "label": "TLS",
+      "skos:notation": "tls",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "TLS",
+        "@language": "en"
+      }
+    },
+    {
       "@id": "mdgr:technology/web",
       "@type": "skos:Concept",
       "key": "web",
@@ -596,6 +680,20 @@
       },
       "skos:prefLabel": {
         "@value": "Web platform",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/webrtc",
+      "@type": "skos:Concept",
+      "key": "webrtc",
+      "label": "WebRTC",
+      "skos:notation": "webrtc",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "WebRTC",
         "@language": "en"
       }
     },
@@ -1131,6 +1229,22 @@
       "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/system/freertos.html"
     },
     {
+      "@id": "mdgr:source/esp-idf-i2c",
+      "@type": "mdg:Source",
+      "key": "esp-idf-i2c",
+      "label": "ESP-IDF 6.1.1 · ESP32 I2C bus and controllers",
+      "owner": "Espressif Systems",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2c.html"
+    },
+    {
+      "@id": "mdgr:source/esp-idf-i2s",
+      "@type": "mdg:Source",
+      "key": "esp-idf-i2s",
+      "label": "ESP-IDF 6.1.1 · ESP32 I2S signals and peripherals",
+      "owner": "Espressif Systems",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2s.html"
+    },
+    {
       "@id": "mdgr:source/esp-idf-kconfig",
       "@type": "mdg:Source",
       "key": "esp-idf-kconfig",
@@ -1139,12 +1253,28 @@
       "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/kconfig-reference.html"
     },
     {
+      "@id": "mdgr:source/esp-idf-nvs",
+      "@type": "mdg:Source",
+      "key": "esp-idf-nvs",
+      "label": "ESP-IDF 6.1.1 · Flash storage and namespaces on ESP32",
+      "owner": "Espressif Systems",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/storage/nvs_flash.html"
+    },
+    {
       "@id": "mdgr:source/esp-idf-releases",
       "@type": "mdg:Source",
       "key": "esp-idf-releases",
       "label": "ESP-IDF releases across maintained branches",
       "owner": "Espressif Systems",
       "url": "https://github.com/espressif/esp-idf/releases"
+    },
+    {
+      "@id": "mdgr:source/esp-idf-tls",
+      "@type": "mdg:Source",
+      "key": "esp-idf-tls",
+      "label": "ESP-IDF 6.1.1 · ESP-TLS connection functions on ESP32",
+      "owner": "Espressif Systems",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/protocols/esp_tls.html"
     },
     {
       "@id": "mdgr:source/express.community",
@@ -2179,6 +2309,46 @@
       "url": "https://github.com/nodejs/node/pull/61806"
     },
     {
+      "@id": "mdgr:source/openai-live",
+      "@type": "mdg:Source",
+      "key": "openai-live",
+      "label": "GPT-Live · Voice conversations and WebRTC video",
+      "owner": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/guides/live"
+    },
+    {
+      "@id": "mdgr:source/openai-live-changelog",
+      "@type": "mdg:Source",
+      "key": "openai-live-changelog",
+      "label": "OpenAI API changelog · GPT-Live sessions",
+      "owner": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "@id": "mdgr:source/opus-downloads",
+      "@type": "mdg:Source",
+      "key": "opus-downloads",
+      "label": "Xiph.Org · Stable libopus source releases",
+      "owner": "Xiph.Org Foundation",
+      "url": "https://www.opus-codec.org/downloads/"
+    },
+    {
+      "@id": "mdgr:source/opus-dred",
+      "@type": "mdg:Source",
+      "key": "opus-dred",
+      "label": "IETF · Opus deep audio redundancy draft and revision history",
+      "owner": "IETF",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-mlcodec-opus-dred/"
+    },
+    {
+      "@id": "mdgr:source/opus-rfc",
+      "@type": "mdg:Source",
+      "key": "opus-rfc",
+      "label": "RFC 6716 · Interactive speech and audio",
+      "owner": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc6716.html"
+    },
+    {
       "@id": "mdgr:source/ps.750",
       "@type": "mdg:Source",
       "key": "ps.750",
@@ -2459,6 +2629,14 @@
       "url": "https://tc39.es/proposal-temporal/docs/plaindate.html"
     },
     {
+      "@id": "mdgr:source/tls-13",
+      "@type": "mdg:Source",
+      "key": "tls-13",
+      "label": "RFC 8446 · TLS 1.3",
+      "owner": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446.html"
+    },
+    {
       "@id": "mdgr:source/web.baseline-june",
       "@type": "mdg:Source",
       "key": "web.baseline-june",
@@ -2561,6 +2739,22 @@
       "label": "Baseline evidence for CSS Typed OM",
       "owner": "github.com",
       "url": "https://github.com/web-platform-dx/web-features/releases/tag/v3.48.0"
+    },
+    {
+      "@id": "mdgr:source/webrtc-audio",
+      "@type": "mdg:Source",
+      "key": "webrtc-audio",
+      "label": "RFC 7874 · Audio codecs required for WebRTC endpoints",
+      "owner": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc7874.html"
+    },
+    {
+      "@id": "mdgr:source/webrtc-w3c",
+      "@type": "mdg:Source",
+      "key": "webrtc-w3c",
+      "label": "WebRTC browser APIs and RTCPeerConnection",
+      "owner": "W3C",
+      "url": "https://www.w3.org/TR/webrtc/"
     },
     {
       "@id": "mdgr:source/windows.app-sdk",
@@ -3211,6 +3405,30 @@
       ]
     },
     {
+      "@id": "mdgr:change/i2c.bus-controllers.documented",
+      "@type": "mdg:Change",
+      "key": "i2c.bus-controllers.documented",
+      "label": "ESP-IDF 6.1.1",
+      "version": "ESP-IDF 6.1.1",
+      "date": "2026-11-16",
+      "description": "ESP32 has two I²C controllers, each of which can operate as a master or a slave.",
+      "documentedBy": [
+        "mdgr:source/esp-idf-i2c"
+      ]
+    },
+    {
+      "@id": "mdgr:change/i2s.audio-signals.documented",
+      "@type": "mdg:Change",
+      "key": "i2s.audio-signals.documented",
+      "label": "ESP-IDF 6.1.1",
+      "version": "ESP-IDF 6.1.1",
+      "date": "2026-11-16",
+      "description": "ESP32 has two I²S peripherals that can receive and transmit audio samples.",
+      "documentedBy": [
+        "mdgr:source/esp-idf-i2s"
+      ]
+    },
+    {
       "@id": "mdgr:change/java.close-owned-resources.availability",
       "@type": "mdg:Change",
       "key": "java.close-owned-resources.availability",
@@ -3562,6 +3780,42 @@
       ]
     },
     {
+      "@id": "mdgr:change/nvs.flash-storage.documented",
+      "@type": "mdg:Change",
+      "key": "nvs.flash-storage.documented",
+      "label": "ESP-IDF 6.1.1",
+      "version": "ESP-IDF 6.1.1",
+      "date": "2026-11-16",
+      "description": "The NVS library stores key-value pairs in flash memory.",
+      "documentedBy": [
+        "mdgr:source/esp-idf-nvs"
+      ]
+    },
+    {
+      "@id": "mdgr:change/openai-live.voice-and-video.documented",
+      "@type": "mdg:Change",
+      "key": "openai-live.voice-and-video.documented",
+      "label": "GPT-Live-1.2",
+      "version": "GPT-Live-1.2",
+      "date": "2026-12-18",
+      "description": "GPT-Live-1.2 accepts live camera input during a voice call when the WebRTC offer includes video.",
+      "documentedBy": [
+        "mdgr:source/openai-live-changelog"
+      ]
+    },
+    {
+      "@id": "mdgr:change/opus.codec-and-library.documented",
+      "@type": "mdg:Change",
+      "key": "opus.codec-and-library.documented",
+      "label": "libopus 1.6.1",
+      "version": "libopus 1.6.1",
+      "date": "2026-01-14",
+      "description": "Xiph.Org lists libopus 1.6.1 as a stable release with fixes for issues found after 1.6.",
+      "documentedBy": [
+        "mdgr:source/opus-downloads"
+      ]
+    },
+    {
       "@id": "mdgr:change/powershell.autosize.lts",
       "@type": "mdg:Change",
       "key": "powershell.autosize.lts",
@@ -3711,6 +3965,18 @@
       ]
     },
     {
+      "@id": "mdgr:change/tls.connections.documented",
+      "@type": "mdg:Change",
+      "key": "tls.connections.documented",
+      "label": "ESP-IDF 6.1.1",
+      "version": "ESP-IDF 6.1.1",
+      "date": "2026-11-16",
+      "description": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async().",
+      "documentedBy": [
+        "mdgr:source/esp-idf-tls"
+      ]
+    },
+    {
       "@id": "mdgr:change/web.dialog-closedby.chrome-134",
       "@type": "mdg:Change",
       "key": "web.dialog-closedby.chrome-134",
@@ -3770,6 +4036,18 @@
       "description": "The Web Features 3.48.0 snapshot records CSS Typed OM as newly available in its Baseline data.",
       "documentedBy": [
         "mdgr:source/web.typed-om-baseline-evidence.documented.official-source"
+      ]
+    },
+    {
+      "@id": "mdgr:change/webrtc.media-and-data.documented",
+      "@type": "mdg:Change",
+      "key": "webrtc.media-and-data.documented",
+      "label": "W3C Recommendation 2025",
+      "version": "W3C Recommendation 2025",
+      "date": "2025-03-13",
+      "description": "WebRTC exposes browser APIs for exchanging media and application data with another browser or device.",
+      "documentedBy": [
+        "mdgr:source/webrtc-w3c"
       ]
     },
     {
@@ -4139,6 +4417,20 @@
       "statedIn": "mdgr:change/gradle.settings-plugin-type-safe-accessors.documented"
     },
     {
+      "@id": "mdgr:statement/event%2Fi2c.bus-controllers.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/i2c.bus-controllers.documented/1/1",
+      "label": "ESP32 has two I²C controllers, each of which can operate as a master or a slave.",
+      "statedIn": "mdgr:change/i2c.bus-controllers.documented"
+    },
+    {
+      "@id": "mdgr:statement/event%2Fi2s.audio-signals.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/i2s.audio-signals.documented/1/1",
+      "label": "ESP32 has two I²S peripherals that can receive and transmit audio samples.",
+      "statedIn": "mdgr:change/i2s.audio-signals.documented"
+    },
+    {
       "@id": "mdgr:statement/event%2Fjava.close-owned-resources.availability%2F1%2F1",
       "@type": "mdg:Statement",
       "key": "event/java.close-owned-resources.availability/1/1",
@@ -4335,6 +4627,27 @@
       "statedIn": "mdgr:change/node.temporal.default.26-0"
     },
     {
+      "@id": "mdgr:statement/event%2Fnvs.flash-storage.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/nvs.flash-storage.documented/1/1",
+      "label": "The NVS library stores key-value pairs in flash memory.",
+      "statedIn": "mdgr:change/nvs.flash-storage.documented"
+    },
+    {
+      "@id": "mdgr:statement/event%2Fopenai-live.voice-and-video.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/openai-live.voice-and-video.documented/1/1",
+      "label": "GPT-Live-1.2 accepts live camera input during a voice call when the WebRTC offer includes video.",
+      "statedIn": "mdgr:change/openai-live.voice-and-video.documented"
+    },
+    {
+      "@id": "mdgr:statement/event%2Fopus.codec-and-library.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/opus.codec-and-library.documented/1/1",
+      "label": "Xiph.Org lists libopus 1.6.1 as a stable release with fixes for issues found after 1.6.",
+      "statedIn": "mdgr:change/opus.codec-and-library.documented"
+    },
+    {
       "@id": "mdgr:statement/event%2Fpowershell.autosize.lts%2F1%2F1",
       "@type": "mdg:Statement",
       "key": "event/powershell.autosize.lts/1/1",
@@ -4426,6 +4739,13 @@
       "statedIn": "mdgr:change/sqlite.runtime-version.upstream-3541"
     },
     {
+      "@id": "mdgr:statement/event%2Ftls.connections.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/tls.connections.documented/1/1",
+      "label": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async().",
+      "statedIn": "mdgr:change/tls.connections.documented"
+    },
+    {
       "@id": "mdgr:statement/event%2Fweb.dialog-closedby.chrome-134%2F1%2F1",
       "@type": "mdg:Statement",
       "key": "event/web.dialog-closedby.chrome-134/1/1",
@@ -4459,6 +4779,13 @@
       "key": "event/web.typed-om-baseline-evidence.documented/1/1",
       "label": "The Web Features 3.48.0 snapshot records CSS Typed OM as newly available in its Baseline data.",
       "statedIn": "mdgr:change/web.typed-om-baseline-evidence.documented"
+    },
+    {
+      "@id": "mdgr:statement/event%2Fwebrtc.media-and-data.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/webrtc.media-and-data.documented/1/1",
+      "label": "WebRTC exposes browser APIs for exchanging media and application data with another browser or device.",
+      "statedIn": "mdgr:change/webrtc.media-and-data.documented"
     },
     {
       "@id": "mdgr:statement/event%2Fwindows.per-monitor-dpi.availability%2F1%2F1",
@@ -6498,6 +6825,69 @@
       "statedIn": "mdgr:guide/gradle.settings-plugin-type-safe-accessors"
     },
     {
+      "@id": "mdgr:statement/guide%2Fi2c.bus-controllers%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/i2c.bus-controllers/3/1",
+      "label": "ESP32 has two I²C controllers, each of which can operate as a master or a slave.",
+      "statedIn": "mdgr:guide/i2c.bus-controllers"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fi2c.bus-controllers%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/i2c.bus-controllers/4/1",
+      "label": "Multiple devices share a synchronous, half-duplex bus.",
+      "statedIn": "mdgr:guide/i2c.bus-controllers"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fi2c.bus-controllers%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/i2c.bus-controllers/5/1",
+      "label": "SDA carries data and SCL carries the clock signal.",
+      "statedIn": "mdgr:guide/i2c.bus-controllers"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fi2c.bus-controllers%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/i2c.bus-controllers/6/1",
+      "label": "Both lines are bidirectional and use open-drain outputs with pull-up resistors.",
+      "statedIn": "mdgr:guide/i2c.bus-controllers"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fi2c.bus-controllers%2F9%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/i2c.bus-controllers/9/1",
+      "label": "- 2026-11-16 · [I2C in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — Each of the two ESP32 I2C controllers can operate as a master or a slave. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2c.html)",
+      "statedIn": "mdgr:guide/i2c.bus-controllers"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fi2s.audio-signals%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/i2s.audio-signals/3/1",
+      "label": "ESP32 has two I²S peripherals that can receive and transmit audio samples.",
+      "statedIn": "mdgr:guide/i2s.audio-signals"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fi2s.audio-signals%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/i2s.audio-signals/4/1",
+      "label": "In standard mode, BCLK clocks the bits, WS selects the slot and DIN and DOUT carry serial data.",
+      "statedIn": "mdgr:guide/i2s.audio-signals"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fi2s.audio-signals%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/i2s.audio-signals/5/1",
+      "label": "The master clock line (MCLK) is optional, depending on the clock requirements of the I²S slave device.",
+      "statedIn": "mdgr:guide/i2s.audio-signals"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fi2s.audio-signals%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/i2s.audio-signals/8/1",
+      "label": "- 2026-11-16 · [I2S in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — The ESP32 driver can receive and transmit samples through two I2S peripherals. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2s.html)",
+      "statedIn": "mdgr:guide/i2s.audio-signals"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fjava.close-owned-resources%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/java.close-owned-resources/2/1",
@@ -7681,6 +8071,90 @@
       "statedIn": "mdgr:guide/node.temporal-calendar-dates"
     },
     {
+      "@id": "mdgr:statement/guide%2Fnvs.flash-storage%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/nvs.flash-storage/3/1",
+      "label": "The NVS library stores key-value pairs in flash memory.",
+      "statedIn": "mdgr:guide/nvs.flash-storage"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnvs.flash-storage%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/nvs.flash-storage/4/1",
+      "label": "A handle identifies a partition and a namespace, so different namespaces can use the same key.",
+      "statedIn": "mdgr:guide/nvs.flash-storage"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnvs.flash-storage%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/nvs.flash-storage/5/1",
+      "label": "After a value is set, nvs_commit() ensures that pending changes reach non-volatile storage.",
+      "statedIn": "mdgr:guide/nvs.flash-storage"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnvs.flash-storage%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/nvs.flash-storage/8/1",
+      "label": "- 2026-11-16 · [NVS in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — On ESP32, nvs_commit() makes pending values persistent after a write. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/storage/nvs_flash.html)",
+      "statedIn": "mdgr:guide/nvs.flash-storage"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopenai-live.voice-and-video%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/openai-live.voice-and-video/3/1",
+      "label": "GPT-Live can listen while speaking and continue a conversation while a backend agent works.",
+      "statedIn": "mdgr:guide/openai-live.voice-and-video"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopenai-live.voice-and-video%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/openai-live.voice-and-video/4/1",
+      "label": "The OpenAI example sends microphone audio and video over one WebRTC connection.",
+      "statedIn": "mdgr:guide/openai-live.voice-and-video"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopenai-live.voice-and-video%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/openai-live.voice-and-video/5/1",
+      "label": "GPT-Live-1.2 accepts live camera input during a voice call when the WebRTC offer includes video.",
+      "statedIn": "mdgr:guide/openai-live.voice-and-video"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopenai-live.voice-and-video%2F9%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/openai-live.voice-and-video/9/1",
+      "label": "- 2026-12-18 · [OpenAI GPT-Live 1.2](https://developers.openai.com/api/docs/changelog) · Release — Callers can share live video during a voice session when the WebRTC offer includes video.",
+      "statedIn": "mdgr:guide/openai-live.voice-and-video"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopus.codec-and-library%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/opus.codec-and-library/3/1",
+      "label": "RFC 6716 defines Opus for interactive speech and audio, including voice calls and videoconferencing.",
+      "statedIn": "mdgr:guide/opus.codec-and-library"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopus.codec-and-library%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/opus.codec-and-library/4/1",
+      "label": "For WebRTC endpoints, RFC 7874 requires Opus with the payload format defined by RFC 7587.",
+      "statedIn": "mdgr:guide/opus.codec-and-library"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopus.codec-and-library%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/opus.codec-and-library/5/1",
+      "label": "Xiph.Org lists libopus 1.6.1 as a stable release with fixes for issues found after 1.6.",
+      "statedIn": "mdgr:guide/opus.codec-and-library"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopus.codec-and-library%2F10%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/opus.codec-and-library/10/1",
+      "label": "- 2026-08-04 · [Opus DRED 07](https://datatracker.ietf.org/doc/draft-ietf-mlcodec-opus-dred/) · Draft — The IETF working group draft proposes carrying low-bitrate audio redundancy in the Opus bitstream.",
+      "statedIn": "mdgr:guide/opus.codec-and-library"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fpowershell.autosize-default-tables%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/powershell.autosize-default-tables/2/1",
@@ -8269,6 +8743,41 @@
       "statedIn": "mdgr:guide/sqlite.runtime-version"
     },
     {
+      "@id": "mdgr:statement/guide%2Ftls.connections%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/tls.connections/3/1",
+      "label": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async().",
+      "statedIn": "mdgr:guide/tls.connections"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Ftls.connections%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/tls.connections/4/1",
+      "label": "The esp_tls_init() function initializes the connection handle and esp_tls_conn_destroy() frees the connection.",
+      "statedIn": "mdgr:guide/tls.connections"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Ftls.connections%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/tls.connections/5/1",
+      "label": "ESP-TLS uses esp_tls_cfg_t for connection settings such as SNI and ALPN negotiation.",
+      "statedIn": "mdgr:guide/tls.connections"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Ftls.connections%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/tls.connections/6/1",
+      "label": "RFC 8446 defines version 1.3 of the Transport Layer Security protocol for client and server communication.",
+      "statedIn": "mdgr:guide/tls.connections"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Ftls.connections%2F10%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/tls.connections/10/1",
+      "label": "- 2026-11-16 · [ESP-TLS in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — ESP-TLS exposes separate calls for opening blocking and non-blocking connections on ESP32. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/protocols/esp_tls.html)",
+      "statedIn": "mdgr:guide/tls.connections"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fweb.autosize-textarea%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/web.autosize-textarea/2/1",
@@ -8407,6 +8916,34 @@
       "key": "guide/web.typed-om-baseline-evidence/8/1",
       "label": "- 2026-12-17 · [Web Features 3.51.0](https://github.com/web-platform-dx/web-features/releases/tag/v3.51.0) · Stable — The data set lists 28 feature status changes.",
       "statedIn": "mdgr:guide/web.typed-om-baseline-evidence"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fwebrtc.media-and-data%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/webrtc.media-and-data/3/1",
+      "label": "WebRTC exposes browser APIs for exchanging media and application data with another browser or device.",
+      "statedIn": "mdgr:guide/webrtc.media-and-data"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fwebrtc.media-and-data%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/webrtc.media-and-data/4/1",
+      "label": "The RTP media API extends RTCPeerConnection to send and receive MediaStreamTrack objects.",
+      "statedIn": "mdgr:guide/webrtc.media-and-data"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fwebrtc.media-and-data%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/webrtc.media-and-data/5/1",
+      "label": "RFC 7874 requires WebRTC endpoints to implement Opus, PCMA and PCMU.",
+      "statedIn": "mdgr:guide/webrtc.media-and-data"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fwebrtc.media-and-data%2F9%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/webrtc.media-and-data/9/1",
+      "label": "- 2026-12-18 · [OpenAI GPT-Live 1.2](https://developers.openai.com/api/docs/changelog) · Release — Callers can share live video during a voice session when the WebRTC offer includes video.",
+      "statedIn": "mdgr:guide/webrtc.media-and-data"
     },
     {
       "@id": "mdgr:statement/guide%2Fwindows.per-monitor-dpi%2F2%2F1",
@@ -9145,6 +9682,24 @@
       "description": "Archived official publication for 9.5.0."
     },
     {
+      "@id": "mdgr:evidence/i2c.bus-controllers.source",
+      "@type": "mdg:Evidence",
+      "key": "i2c.bus-controllers.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-24",
+      "description": "ESP32 has two I²C controllers, each of which can operate as a master or a slave."
+    },
+    {
+      "@id": "mdgr:evidence/i2s.audio-signals.source",
+      "@type": "mdg:Evidence",
+      "key": "i2s.audio-signals.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-24",
+      "description": "ESP32 has two I²S peripherals that can receive and transmit audio samples."
+    },
+    {
       "@id": "mdgr:evidence/java.close-owned-resources.behavior",
       "@type": "mdg:Evidence",
       "key": "java.close-owned-resources.behavior",
@@ -9393,6 +9948,33 @@
       "description": "Unflagged Node 26 and cross-time-zone runtime behavior were outside the snapshot."
     },
     {
+      "@id": "mdgr:evidence/nvs.flash-storage.source",
+      "@type": "mdg:Evidence",
+      "key": "nvs.flash-storage.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-24",
+      "description": "The NVS library stores key-value pairs in flash memory."
+    },
+    {
+      "@id": "mdgr:evidence/openai-live.voice-and-video.source",
+      "@type": "mdg:Evidence",
+      "key": "openai-live.voice-and-video.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-24",
+      "description": "GPT-Live can listen while speaking and continue a conversation while a backend agent works."
+    },
+    {
+      "@id": "mdgr:evidence/opus.codec-and-library.source",
+      "@type": "mdg:Evidence",
+      "key": "opus.codec-and-library.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-24",
+      "description": "RFC 6716 defines Opus for interactive speech and audio, including voice calls and videoconferencing."
+    },
+    {
       "@id": "mdgr:evidence/powershell.autosize.behavior",
       "@type": "mdg:Evidence",
       "key": "powershell.autosize.behavior",
@@ -9540,6 +10122,15 @@
       "description": "Archived official publication for 3.54.1."
     },
     {
+      "@id": "mdgr:evidence/tls.connections.source",
+      "@type": "mdg:Evidence",
+      "key": "tls.connections.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-24",
+      "description": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async()."
+    },
+    {
       "@id": "mdgr:evidence/web.autosize.chromium",
       "@type": "mdg:Evidence",
       "key": "web.autosize.chromium",
@@ -9585,6 +10176,15 @@
       "status": "passed",
       "date": "2026-12-07",
       "description": "Archived official publication for 3.48.0."
+    },
+    {
+      "@id": "mdgr:evidence/webrtc.media-and-data.source",
+      "@type": "mdg:Evidence",
+      "key": "webrtc.media-and-data.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-24",
+      "description": "WebRTC exposes browser APIs for exchanging media and application data with another browser or device."
     },
     {
       "@id": "mdgr:evidence/windows.per-monitor-dpi.behavior",
@@ -12246,6 +12846,52 @@
       "usesFixture": []
     },
     {
+      "@id": "mdgr:guide/i2c.bus-controllers",
+      "@type": "mdg:Guide",
+      "key": "i2c.bus-controllers",
+      "label": "I²C bus lines and controller roles on ESP32",
+      "technology": "mdgr:technology/i2c",
+      "referencesRelationship": [],
+      "guidePath": "catalog/i2c/esp-idf/bus-controllers",
+      "area": "esp-idf",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/i2c.bus-controllers.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/esp-idf-i2c"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/i2c.bus-controllers.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/i2s.audio-signals",
+      "@type": "mdg:Guide",
+      "key": "i2s.audio-signals",
+      "label": "I²S audio signals on ESP32",
+      "technology": "mdgr:technology/i2s",
+      "referencesRelationship": [],
+      "guidePath": "catalog/i2s/esp-idf/audio-signals",
+      "area": "esp-idf",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/i2s.audio-signals.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/esp-idf-i2s"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/i2s.audio-signals.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/java.close-owned-resources",
       "@type": "mdg:Guide",
       "key": "java.close-owned-resources",
@@ -12830,6 +13476,79 @@
       ]
     },
     {
+      "@id": "mdgr:guide/nvs.flash-storage",
+      "@type": "mdg:Guide",
+      "key": "nvs.flash-storage",
+      "label": "NVS keys, namespaces and commits on ESP32",
+      "technology": "mdgr:technology/nvs",
+      "referencesRelationship": [],
+      "guidePath": "catalog/nvs/esp-idf/flash-storage",
+      "area": "esp-idf",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/nvs.flash-storage.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/esp-idf-nvs"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/nvs.flash-storage.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/openai-live.voice-and-video",
+      "@type": "mdg:Guide",
+      "key": "openai-live.voice-and-video",
+      "label": "GPT-Live voice conversations and video over WebRTC",
+      "technology": "mdgr:technology/openai-live",
+      "referencesRelationship": [],
+      "guidePath": "catalog/openai-live/sessions/voice-and-video",
+      "area": "sessions",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/openai-live.voice-and-video.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/openai-live-changelog",
+        "mdgr:source/openai-live"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/openai-live.voice-and-video.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/opus.codec-and-library",
+      "@type": "mdg:Guide",
+      "key": "opus.codec-and-library",
+      "label": "Opus audio and the libopus implementation",
+      "technology": "mdgr:technology/opus",
+      "referencesRelationship": [],
+      "guidePath": "catalog/opus/audio/codec-and-library",
+      "area": "audio",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/opus.codec-and-library.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/opus-downloads",
+        "mdgr:source/opus-rfc",
+        "mdgr:source/opus-dred",
+        "mdgr:source/webrtc-audio"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/opus.codec-and-library.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/powershell.autosize-default-tables",
       "@type": "mdg:Guide",
       "key": "powershell.autosize-default-tables",
@@ -13131,6 +13850,30 @@
       "usesFixture": []
     },
     {
+      "@id": "mdgr:guide/tls.connections",
+      "@type": "mdg:Guide",
+      "key": "tls.connections",
+      "label": "TLS and ESP-TLS connection modes on ESP32",
+      "technology": "mdgr:technology/tls",
+      "referencesRelationship": [],
+      "guidePath": "catalog/tls/esp-idf/connections",
+      "area": "esp-idf",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/tls.connections.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/esp-idf-tls",
+        "mdgr:source/tls-13"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/tls.connections.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/web.autosize-textarea",
       "@type": "mdg:Guide",
       "key": "web.autosize-textarea",
@@ -13211,6 +13954,31 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/web.typed-om-baseline-evidence.documented.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/webrtc.media-and-data",
+      "@type": "mdg:Guide",
+      "key": "webrtc.media-and-data",
+      "label": "WebRTC media, application data and audio codecs",
+      "technology": "mdgr:technology/webrtc",
+      "referencesRelationship": [],
+      "guidePath": "catalog/webrtc/browser/media-and-data",
+      "area": "browser",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/webrtc.media-and-data.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/webrtc-w3c",
+        "mdgr:source/webrtc-audio",
+        "mdgr:source/openai-live-changelog"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/webrtc.media-and-data.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],
