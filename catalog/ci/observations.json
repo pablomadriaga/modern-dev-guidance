@@ -1,24 +1,15 @@
 {
   "technology": "ci",
-  "as_of": "2026-12-23",
-  "from": "2026-04-23",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
   "available": 8,
   "total": 8,
   "sources": [
     {
-      "url": "https://api.github.com/repos/actions/runner-images/releases?per_page=30",
-      "available": true,
-      "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "5f05833d56a52b751acc470329ca6f34f36d35d28ab42a2d4046e9c884b00046",
-        "records": 401
-      }
-    },
-    {
       "url": "https://api.github.com/zen",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "350b3f01817326b570872936c7b18f3d420b960f217c0896a115658737d94874",
         "records": 0
       }
@@ -27,16 +18,16 @@
       "url": "https://blog.github.com/changelog/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "3c344a00726598606e3d87d7a32eef69431d02c7dbb1eb30a1797cf971e23d19",
-        "records": 48
+        "records": 47
       }
     },
     {
       "url": "https://blog.github.com/changelog/2026-07-30-reference-same-repository-actions-with-self-repository-syntax/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "37fbc640a412e491391abfa1452f40b7b2da3b24ff13c70663c947d2b80f53a7",
         "records": 1
       }
@@ -45,7 +36,7 @@
       "url": "https://blog.github.com/changelog/2026-09-24-expired-github-actions-artifacts-no-longer-shown-in-ui-and-api/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "f092f305977b3e01dbbc886abcf46db8ca46039755be91c9b024f8dfe732c5b2",
         "records": 1
       }
@@ -54,17 +45,26 @@
       "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "d88d524278d4d1c858fb658ed57144732141403cf6c308f2cafdf612c4e3aee1",
         "records": 1
+      }
+    },
+    {
+      "url": "https://github.com/actions/runner-images/releases",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "b972c88f98d5eddc50ce9afbd76f18b1105dbbbcf5db329ccfd31d5b088b2ba4",
+        "records": 401
       }
     },
     {
       "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/blob/main/CHANGELOG.md",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "15156012741f1948fab25e895e387bb6a46534284183531da124a8675974ebe2",
+        "observed_on": "2026-12-24",
+        "sha256": "4f44d7fb2e7870c0baefa0009439e3b843627a2b7a0d5ad7b579ad20d2c26378",
         "records": 1
       }
     },
@@ -72,10 +72,30 @@
       "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/releases.atom",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "59ee3204f1b06d98f5b70c9e51379e5e10d2c297a9a0d639c7b9d2c5823b10f9",
         "records": 43
       }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "GitHub Actions",
+      "channel": "Announcement",
+      "version": "2026-12-18",
+      "day": "2026-12-18",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "detail": "GitHub Apps now trust Actions workflows as credentials.",
+      "guide": "ci.expired-artifact-visibility"
+    },
+    {
+      "product": "GitHub Actions",
+      "channel": "Announcement",
+      "version": "2026-12-18",
+      "day": "2026-12-18",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "detail": "GitHub Apps now trust Actions workflows as credentials.",
+      "guide": "ci.same-repo-actions"
     }
   ]
 }

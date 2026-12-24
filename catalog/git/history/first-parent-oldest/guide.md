@@ -4,6 +4,10 @@ Git **2.55** adds `git rev-list --first-parent --max-count-oldest=N --reverse <r
 
 The catalog fixture builds a temporary history with a side merge. It compares the native flag with truncating the output of `git rev-list --first-parent --reverse <ref>` and confirms that `-n 3` produces a different selection.
 
+## Official updates
+
+- 2026-12-21 · [Git manual 2.98.0](https://git-scm.com/docs/git/2.55.0) · Documentation
+
 ## Explore this guide
 
 [What changed](first-parent-oldest-changes.md) · [Official sources](first-parent-oldest-sources.md) · [Tests and pending checks](first-parent-oldest-verification.md) · [History](first-parent-oldest-history.md)

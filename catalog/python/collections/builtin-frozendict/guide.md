@@ -10,6 +10,10 @@ The confirmed version refers to the CPython release. Availability from other Pyt
 
 [Official source](https://www.python.org/downloads/release/python-3150/)
 
+## Official updates
+
+- 2026-10-09 · [Python 3.15](https://devguide.python.org/versions/) · Release — The Python development guide lists this branch in bugfix support.
+
 ## Explore this guide
 
 [Changes](builtin-frozendict-changes.md) · [Official sources](builtin-frozendict-sources.md) · [Verification](builtin-frozendict-verification.md) · [History](builtin-frozendict-history.md)

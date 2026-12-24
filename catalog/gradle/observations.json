@@ -1,7 +1,7 @@
 {
   "technology": "gradle",
-  "as_of": "2026-12-23",
-  "from": "2026-04-23",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
   "available": 30,
   "total": 30,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://api.github.com/repos/gradle/gradle/security-advisories?per_page=100",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "8a7fbe595ee9aa84ed44624f34e0511fee0f5942e69f9a3b4e87889e6a5340ce",
         "records": 13
       }
@@ -18,7 +18,7 @@
       "url": "https://blog.gradle.org/introducing-isolated-projects",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "7f65b8c2d846b32e79d5bc996ffa3aa998f026a2b802f3ef338da35fd5b37aa7",
         "records": 1
       }
@@ -27,8 +27,8 @@
       "url": "https://developer.android.com/build/releases/about-agp?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "2106f12c1f345ffe052b07abdc78913ea472090b3f50ed122ed0dc48f42cbcc1",
+        "observed_on": "2026-12-24",
+        "sha256": "71c037b401f552a27a80c3df053996930381fe65cc7e2eda6ee517ce2cbd950d",
         "records": 1
       }
     },
@@ -36,8 +36,8 @@
       "url": "https://developer.android.com/build/releases/agp-9-2-0-release-notes?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "d8a1ef5122561e3e0d1ff9b23ac76e5223f8f65c8ba01904d8215837236a681c",
+        "observed_on": "2026-12-24",
+        "sha256": "530dc51af4476ddf7bbe510aeac3c44d7d6cb49406c746d8eead563adfad3a95",
         "records": 1
       }
     },
@@ -45,7 +45,7 @@
       "url": "https://docs.gradle.org/6.7/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "5ea746032e24c8286815c01c25f75db7d4b8025b850a25d1bc3387a8f6f291ac",
         "records": 1
       }
@@ -54,7 +54,7 @@
       "url": "https://docs.gradle.org/8.14.5/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "e1d8498efebf4ec11a071cf3de05df65fb03b78bb7bda83625575dd3807a016d",
         "records": 1,
         "releases": [
@@ -71,7 +71,7 @@
       "url": "https://docs.gradle.org/8.14.6/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "f4a4014f0d93adcb9924f33aa5313b3b3c263e9749693e25fe5f10e9350f17a9",
         "records": 1,
         "releases": [
@@ -88,7 +88,7 @@
       "url": "https://docs.gradle.org/8.14.7/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "adfdafd3d04422c9e83042f18c9507ce5d583d61fb856fdc62c3eb8c4478c80f",
         "records": 1,
         "releases": [
@@ -105,7 +105,7 @@
       "url": "https://docs.gradle.org/8.14.8/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "b397ef2e0ed0b800644f8c3fd7adc1cb36979596430b846ae119872ef61e930a",
         "records": 1,
         "releases": [
@@ -122,7 +122,7 @@
       "url": "https://docs.gradle.org/8.14.9/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "a873f909b7cc015e99bfe2b718e8ac69a1066cc583d0d1569dd9fd6f0c7f1673",
         "records": 1
       }
@@ -131,7 +131,7 @@
       "url": "https://docs.gradle.org/9.5.0/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "9838b47d5f68781b17aafa56ecc6cac32d9b45bc336cac188c5acbbcc5e6c12e",
         "records": 1
       }
@@ -140,7 +140,7 @@
       "url": "https://docs.gradle.org/9.5.1/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "207bbad80630e0ab016d08d6e69f825261eaf8137a3117fcc4af2172e9981ff2",
         "records": 1,
         "releases": [
@@ -157,7 +157,7 @@
       "url": "https://docs.gradle.org/9.6.0/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "a4d5c0004010e7d2ceefe36f415453317dd9337d61ebe5e79c78ccea71cb9fdb",
         "records": 1,
         "releases": [
@@ -174,7 +174,7 @@
       "url": "https://docs.gradle.org/9.6.1/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "28d4060e52aa4936aa5948665b4fa0d5b90f6a9ab50646c406e3983e14357729",
         "records": 1,
         "releases": [
@@ -191,7 +191,7 @@
       "url": "https://docs.gradle.org/9.7.0/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "d2a7a7f45e272ef19e47bcad04bcb99eba1b378f22e72bad439323d33d3f8738",
         "records": 1
       }
@@ -200,7 +200,7 @@
       "url": "https://docs.gradle.org/9.7.1/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "61bcc8d714a05dbac2ee52607d2351e4e8227e59212fce3107bfee8215d79755",
         "records": 1,
         "releases": [
@@ -217,7 +217,7 @@
       "url": "https://docs.gradle.org/9.8.0/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "db946c477d6048d56aac30c04c2533e5799194e9eae1191983d1e474656e4cc3",
         "records": 1,
         "releases": [
@@ -234,7 +234,7 @@
       "url": "https://docs.gradle.org/9.8.1/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "f9de1310ee519900a5e48107c766e34f7e7b8b2f4e07fa5687979d41d360c80f",
         "records": 1,
         "releases": [
@@ -251,7 +251,7 @@
       "url": "https://docs.gradle.org/9.8.2/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "b94af776c2e58a47c82a304c27e0943cc24cd6f92c2f5802366bf2562a31bb95",
         "records": 1,
         "releases": [
@@ -268,7 +268,7 @@
       "url": "https://docs.gradle.org/9.9.0/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "764a171fbe471bf7a3a32fa073bdaa53b44fdfebfd1f453c4e61b2c0f8a0f8cd",
         "records": 1,
         "releases": [
@@ -285,7 +285,7 @@
       "url": "https://docs.gradle.org/9.9.1/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "a924d280ec2c1660d023768386ab672b54a0fee6469d06e73d96e54959aa95b2",
         "records": 1,
         "releases": [
@@ -302,7 +302,7 @@
       "url": "https://docs.gradle.org/9.9.2/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "a96fd16eed928d3ada9b884f67cbf6b4d6418ea244526664671e10fe33471a5f",
         "records": 1,
         "releases": [
@@ -319,7 +319,7 @@
       "url": "https://docs.gradle.org/9.9.3/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "4b3ffb08d84c1801b0ead447627a0b5db9515e3504ae20f9e4d5e68d308d65b6",
         "records": 1,
         "releases": [
@@ -336,7 +336,7 @@
       "url": "https://docs.gradle.org/9.9.4/release-notes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "f937adbf975b10aa9b74dc564ac374e3b59beb80972542c2e08ccdbbdd55e6aa",
         "records": 1
       }
@@ -345,7 +345,7 @@
       "url": "https://docs.gradle.org/current/userguide/compatibility.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "891c0da421de6813a8136a53b01c2d28a93c2388f1f564a2585eb4ab05a690c7",
         "records": 1
       }
@@ -354,7 +354,7 @@
       "url": "https://docs.gradle.org/current/userguide/gradle_wrapper.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "6b8f37baf7b32f4b49761b2f2251feeb505254718f9abb27346cb014cb369b55",
         "records": 1
       }
@@ -363,7 +363,7 @@
       "url": "https://docs.gradle.org/current/userguide/toolchains.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "fa1b364755d8d82fecf5663a3896c268e8d02f3360a631f373163c1d6de284a0",
         "records": 1
       }
@@ -372,7 +372,7 @@
       "url": "https://gradle.org/releases/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "47aa9ba925541cedfd8a297e5ce5ed8e7bb470d0a5609eb5d7dc1621257bfb68",
         "records": 1
       }
@@ -381,7 +381,7 @@
       "url": "https://kotlinlang.org/docs/gradle-configure-project.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "04493ae916d35ce5d5ab5181e40024067a37dd9ffbfab2fd0be4b041bb61fe0a",
         "records": 1
       }
@@ -390,7 +390,7 @@
       "url": "https://services.gradle.org/versions/all",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "1a799aac87d77f7ef0f538999f6fdc7184b28642cc4bb14588c6584e5485293a",
         "records": 19,
         "releases": [
@@ -522,6 +522,62 @@
       "id": "android-plugin-floors",
       "guide": "gradle.select-jdk-toolchains",
       "paragraph": "For Android Gradle Plugin 9.2, check three constraints together. The wrapper must use Gradle 9.4.1 or later, the build JVM needs JDK 17 or later, and the maximum supported Android API level is 37.0. If a dependency requires `compileSdk` 37.1, select an AGP line that supports that API level before updating the dependency. [AGP 9.2 release notes](https://developer.android.com/build/releases/agp-9-2-0-release-notes) · [Gradle minimums by plugin version](https://developer.android.com/build/releases/about-agp)"
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "Gradle",
+      "version": "9.10.0-milestone-3",
+      "day": "2026-12-23",
+      "channel": "Milestone",
+      "url": "https://docs.gradle.org/9.10.0-milestone-3/release-notes.html",
+      "detail": "The Test task can retry failures without a separate retry plugin.",
+      "guide": "gradle.select-jdk-toolchains"
+    },
+    {
+      "product": "Gradle",
+      "version": "8.14.9",
+      "channel": "Release",
+      "url": "https://docs.gradle.org/8.14.9/release-notes.html",
+      "day": "2026-12-10",
+      "detail": "This release addresses two security vulnerabilities.",
+      "guide": "gradle.select-jdk-toolchains"
+    },
+    {
+      "product": "Gradle",
+      "version": "9.9.4",
+      "channel": "Release",
+      "url": "https://docs.gradle.org/9.9.4/release-notes.html",
+      "day": "2026-12-10",
+      "detail": "This release addresses two security vulnerabilities.",
+      "guide": "gradle.select-jdk-toolchains"
+    },
+    {
+      "product": "Gradle",
+      "version": "9.10.0-milestone-3",
+      "day": "2026-12-23",
+      "channel": "Milestone",
+      "url": "https://docs.gradle.org/9.10.0-milestone-3/release-notes.html",
+      "detail": "The Test task can retry failures without a separate retry plugin.",
+      "guide": "gradle.settings-plugin-type-safe-accessors"
+    },
+    {
+      "product": "Gradle",
+      "version": "8.14.9",
+      "channel": "Release",
+      "url": "https://docs.gradle.org/8.14.9/release-notes.html",
+      "day": "2026-12-10",
+      "detail": "This release addresses two security vulnerabilities.",
+      "guide": "gradle.settings-plugin-type-safe-accessors"
+    },
+    {
+      "product": "Gradle",
+      "version": "9.9.4",
+      "channel": "Release",
+      "url": "https://docs.gradle.org/9.9.4/release-notes.html",
+      "day": "2026-12-10",
+      "detail": "This release addresses two security vulnerabilities.",
+      "guide": "gradle.settings-plugin-type-safe-accessors"
     }
   ]
 }

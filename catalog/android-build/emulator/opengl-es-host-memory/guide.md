@@ -10,6 +10,10 @@ The version is the host Emulator package. The note covers OpenGL ES resource cle
 
 [Official source](https://developer.android.com/studio/releases/emulator#37-2-13)
 
+## Official updates
+
+- 2026-11-19 · [Android Emulator 37.3.10](https://developer.android.com/studio/releases/emulator?hl=en) · Stable
+
 ## Explore this guide
 
 [Changes](opengl-es-host-memory-changes.md) · [Official sources](opengl-es-host-memory-sources.md) · [Verification](opengl-es-host-memory-verification.md) · [History](opengl-es-host-memory-history.md)

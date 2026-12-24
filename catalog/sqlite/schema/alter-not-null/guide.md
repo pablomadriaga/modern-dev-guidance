@@ -4,6 +4,10 @@ SQLite **3.53.0** added `ALTER TABLE … ALTER COLUMN … SET NOT NULL` on April
 
 `SELECT sqlite_version()` reports the engine version on the connection executing the statement. Node.js, CPython, and the system CLI can embed or load different versions. The verification note records the native and earlier-engine fixtures.
 
+## Official updates
+
+- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release
+
 ## Explore this guide
 
 [What changed](alter-not-null-changes.md) · [Official sources](alter-not-null-sources.md) · [Tests and pending checks](alter-not-null-verification.md) · [History](alter-not-null-history.md)

@@ -4,6 +4,10 @@ SQLite has supported foreign-key enforcement since **3.6.19**. The engine's comp
 
 With enforcement enabled, an orphan insert violates the foreign-key constraint. `PRAGMA foreign_key_check` reports existing violations. The catalog note records examples across the embedded SQLite engines it exercised.
 
+## Official updates
+
+- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release
+
 ## Explore this guide
 
 [What changed](enforce-foreign-keys-changes.md) · [Official sources](enforce-foreign-keys-sources.md) · [Tests and pending checks](enforce-foreign-keys-verification.md) · [History](enforce-foreign-keys-history.md)

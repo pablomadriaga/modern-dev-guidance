@@ -19,6 +19,10 @@ The stable release fixes a slow headless cold boot on Windows with hybrid Intel 
 
 Four fresh AOSP ATD API 37 runs with WHPX reached `sys.boot_completed=1`. The mean was **36.6 s** on 36.5.10 and **34.8 s** on 37.3.10. The newer version recorded both the fastest and slowest run. The accepted runs left **zero files under the temporary AVD snapshot directories**. This benchmark covers cold boot on one host. Quick Boot restore and the hybrid Intel regression were outside its scope. [Benchmark setup and results](emulator-cold-boot-verification.md)
 
+## Official updates
+
+- 2026-11-19 · [Android Emulator 37.3.10](https://developer.android.com/studio/releases/emulator?hl=en) · Stable
+
 ## Explore this guide
 
 [What changed](emulator-cold-boot-changes.md) · [Official sources](emulator-cold-boot-sources.md) · [Benchmark and pending checks](emulator-cold-boot-verification.md) · [History](emulator-cold-boot-history.md)

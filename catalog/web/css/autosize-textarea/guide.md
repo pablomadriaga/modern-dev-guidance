@@ -4,6 +4,10 @@
 
 The catalog references the Chrome team's form-sizing example and runs a fixture that measures growth, shrink, scroll, and submitted form data. Firefox 151 and 152 fixture runs remain pending.
 
+## Official updates
+
+- 2026-12-17 · [Web Features 3.51.0](https://github.com/web-platform-dx/web-features/releases/tag/v3.51.0) · Stable — The data set lists 28 feature status changes.
+
 ## Explore this guide
 
 [What changed](autosize-textarea-changes.md) · [Official sources](autosize-textarea-sources.md) · [Tests and pending checks](autosize-textarea-verification.md) · [History](autosize-textarea-history.md)

@@ -4,6 +4,13 @@ A `Temporal.PlainDate` represents a calendar date without a time or time zone. F
 
 Node **26.0.0** enables Temporal by default. In the catalog fixture, Node **24.19.0** and **24.22.3** exercised the UTC-based implementation. The native Node 26 fixture run remains pending. [Node.js 26.0.0 release](https://nodejs.org/en/blog/release/v26.0.0/#temporal-api) · [Upstream implementation](https://github.com/nodejs/node/pull/61806)
 
+## Official updates
+
+- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha
+- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release
+- 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release
+- 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release
+
 ## Explore this guide
 
 [What changed](temporal-calendar-dates-changes.md) · [Official sources](temporal-calendar-dates-sources.md) · [Tests and pending checks](temporal-calendar-dates-verification.md) · [History](temporal-calendar-dates-history.md)

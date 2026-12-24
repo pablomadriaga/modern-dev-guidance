@@ -152,8 +152,8 @@
       "@type": "mdg:Snapshot",
       "key": "catalog",
       "label": "Modern Dev Guidance",
-      "version": "0.1.0-alpha.27",
-      "date": "2026-12-23"
+      "version": "0.1.0-alpha.28",
+      "date": "2026-12-24"
     },
     {
       "@id": "mdgr:scheme/technologies",
@@ -4240,6 +4240,13 @@
       "statedIn": "mdgr:guide/acp.boolean-config-types"
     },
     {
+      "@id": "mdgr:statement/guide%2Facp.boolean-config-types%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/acp.boolean-config-types/8/1",
+      "label": "- 2026-12-22 · [Agent Client Protocol 1.26.1](https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.26.1) · Stable — Clarifies how replayed tool calls reference unavailable sessions.",
+      "statedIn": "mdgr:guide/acp.boolean-config-types"
+    },
+    {
       "@id": "mdgr:statement/guide%2Facp.resume-retained-session%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/acp.resume-retained-session/2/1",
@@ -4314,6 +4321,13 @@
       "@type": "mdg:Statement",
       "key": "guide/acp.resume-retained-session/4/4",
       "label": "Keep rollback disabled until the peer supports a compatible rewind contract. [Release notes](https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.25.0)",
+      "statedIn": "mdgr:guide/acp.resume-retained-session"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Facp.resume-retained-session%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/acp.resume-retained-session/6/1",
+      "label": "- 2026-12-22 · [Agent Client Protocol 1.26.1](https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.26.1) · Stable — Clarifies how replayed tool calls reference unavailable sessions.",
       "statedIn": "mdgr:guide/acp.resume-retained-session"
     },
     {
@@ -4443,6 +4457,13 @@
       "statedIn": "mdgr:guide/android-build.align-agp-sdk-gradle"
     },
     {
+      "@id": "mdgr:statement/guide%2Fandroid-build.align-agp-sdk-gradle%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/android-build.align-agp-sdk-gradle/8/1",
+      "label": "- Documentation updated 2026-12-22 · [Android API 37.2](https://developer.android.com/build/releases/about-agp?hl=en) · Documentation — Google lists Android Gradle Plugin 9.4.0 as the minimum for this API level.\n- Index updated 2026-12-17 · [Android Gradle Plugin 9.7.0-alpha01](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Alpha\n- Index updated 2026-12-17 · [Android Gradle Plugin 9.6.0-rc01](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Release candidate\n- Index updated 2026-12-17 · [Android Gradle Plugin 9.5.3](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Stable — AGP 9.5 requires Gradle 9.6.0 or later. [Details](https://developer.android.com/build/releases/about-agp?hl=en)",
+      "statedIn": "mdgr:guide/android-build.align-agp-sdk-gradle"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fandroid-build.emulator-cold-boot%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/android-build.emulator-cold-boot/2/1",
@@ -4555,6 +4576,13 @@
       "statedIn": "mdgr:guide/android-build.emulator-cold-boot"
     },
     {
+      "@id": "mdgr:statement/guide%2Fandroid-build.emulator-cold-boot%2F10%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/android-build.emulator-cold-boot/10/1",
+      "label": "- 2026-11-19 · [Android Emulator 37.3.10](https://developer.android.com/studio/releases/emulator?hl=en) · Stable",
+      "statedIn": "mdgr:guide/android-build.emulator-cold-boot"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fandroid-build.opengl-es-host-memory%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/android-build.opengl-es-host-memory/2/1",
@@ -4580,6 +4608,13 @@
       "@type": "mdg:Statement",
       "key": "guide/android-build.opengl-es-host-memory/5/2",
       "label": "The note covers OpenGL ES resource cleanup on guest exit.",
+      "statedIn": "mdgr:guide/android-build.opengl-es-host-memory"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fandroid-build.opengl-es-host-memory%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/android-build.opengl-es-host-memory/8/1",
+      "label": "- 2026-11-19 · [Android Emulator 37.3.10](https://developer.android.com/studio/releases/emulator?hl=en) · Stable",
       "statedIn": "mdgr:guide/android-build.opengl-es-host-memory"
     },
     {
@@ -4611,6 +4646,13 @@
       "statedIn": "mdgr:guide/android-jetpack.stable-artifact-set"
     },
     {
+      "@id": "mdgr:statement/guide%2Fandroid-jetpack.stable-artifact-set%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/android-jetpack.stable-artifact-set/8/1",
+      "label": "- 2026-11-18 · [AndroidX AppFunctions 1.0.0](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable",
+      "statedIn": "mdgr:guide/android-jetpack.stable-artifact-set"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fandroid-platform.cross-profile-loopback%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/android-platform.cross-profile-loopback/2/1",
@@ -4636,6 +4678,13 @@
       "@type": "mdg:Statement",
       "key": "guide/android-platform.cross-profile-loopback/5/1",
       "label": "This entry covers the Android operating-system behavior described in the release notes.",
+      "statedIn": "mdgr:guide/android-platform.cross-profile-loopback"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fandroid-platform.cross-profile-loopback%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/android-platform.cross-profile-loopback/8/1",
+      "label": "- Documentation updated 2026-12-22 · [Android 17 QPR2 API 37.2](https://developer.android.com/about/versions/17/qpr2/release-notes?hl=en) · Documentation — Apps can no longer keep their processes alive by repeatedly broadcasting to themselves.\n- 2026-12-16 · [Android 17 QPR3 Beta 6](https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en) · Preview",
       "statedIn": "mdgr:guide/android-platform.cross-profile-loopback"
     },
     {
@@ -4699,6 +4748,13 @@
       "@type": "mdg:Statement",
       "key": "guide/android.adapt-large-screen-orientation/3/5",
       "label": "These observations cover foreground activity configuration. [Window matrix](adapt-large-screen-orientation-verification.md)",
+      "statedIn": "mdgr:guide/android.adapt-large-screen-orientation"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fandroid.adapt-large-screen-orientation%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/android.adapt-large-screen-orientation/5/1",
+      "label": "- Documentation updated 2026-12-22 · [Android 17 QPR2 API 37.2](https://developer.android.com/about/versions/17/qpr2/release-notes?hl=en) · Documentation — Apps can no longer keep their processes alive by repeatedly broadcasting to themselves.\n- 2026-12-16 · [Android 17 QPR3 Beta 6](https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en) · Preview",
       "statedIn": "mdgr:guide/android.adapt-large-screen-orientation"
     },
     {
@@ -4786,6 +4842,13 @@
       "statedIn": "mdgr:guide/android.compose-flexbox"
     },
     {
+      "@id": "mdgr:statement/guide%2Fandroid.compose-flexbox%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/android.compose-flexbox/6/1",
+      "label": "- 2026-12-02 · [Compose Foundation 1.13.1](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable",
+      "statedIn": "mdgr:guide/android.compose-flexbox"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fandroid.contacts-picker%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/android.contacts-picker/2/1",
@@ -4842,6 +4905,13 @@
       "statedIn": "mdgr:guide/android.contacts-picker"
     },
     {
+      "@id": "mdgr:statement/guide%2Fandroid.contacts-picker%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/android.contacts-picker/5/1",
+      "label": "- Documentation updated 2026-12-22 · [Android 17 QPR2 API 37.2](https://developer.android.com/about/versions/17/qpr2/release-notes?hl=en) · Documentation — Apps can no longer keep their processes alive by repeatedly broadcasting to themselves.\n- 2026-12-16 · [Android 17 QPR3 Beta 6](https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en) · Preview",
+      "statedIn": "mdgr:guide/android.contacts-picker"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fandroid.workmanager-min-sdk%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/android.workmanager-min-sdk/2/1",
@@ -4884,6 +4954,13 @@
       "statedIn": "mdgr:guide/android.workmanager-min-sdk"
     },
     {
+      "@id": "mdgr:statement/guide%2Fandroid.workmanager-min-sdk%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/android.workmanager-min-sdk/5/1",
+      "label": "- 2026-09-23 · [WorkManager 2.12.0](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable",
+      "statedIn": "mdgr:guide/android.workmanager-min-sdk"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fbuild-release.goreleaser-zstd-settings%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/build-release.goreleaser-zstd-settings/2/1",
@@ -4909,6 +4986,13 @@
       "@type": "mdg:Statement",
       "key": "guide/build-release.goreleaser-zstd-settings/5/2",
       "label": "It supplies no compression or throughput benchmark.",
+      "statedIn": "mdgr:guide/build-release.goreleaser-zstd-settings"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fbuild-release.goreleaser-zstd-settings%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/build-release.goreleaser-zstd-settings/8/1",
+      "label": "- 2026-12-22 · [GoReleaser 2.20.7](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.7) · Stable",
       "statedIn": "mdgr:guide/build-release.goreleaser-zstd-settings"
     },
     {
@@ -4982,6 +5066,13 @@
       "statedIn": "mdgr:guide/build-release.shared-build-test-presets"
     },
     {
+      "@id": "mdgr:statement/guide%2Fbuild-release.shared-build-test-presets%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/build-release.shared-build-test-presets/6/1",
+      "label": "- 2026-12-18 · [CMake 4.5.2](https://github.com/Kitware/CMake/releases/tag/v4.5.2) · Stable",
+      "statedIn": "mdgr:guide/build-release.shared-build-test-presets"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fci.expired-artifact-visibility%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/ci.expired-artifact-visibility/2/1",
@@ -5007,6 +5098,13 @@
       "@type": "mdg:Statement",
       "key": "guide/ci.expired-artifact-visibility/5/2",
       "label": "The announcement leaves retention settings and billing policy as before.",
+      "statedIn": "mdgr:guide/ci.expired-artifact-visibility"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fci.expired-artifact-visibility%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/ci.expired-artifact-visibility/8/1",
+      "label": "- 2026-12-18 · [GitHub Actions](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/) · Announcement — GitHub Apps now trust Actions workflows as credentials.",
       "statedIn": "mdgr:guide/ci.expired-artifact-visibility"
     },
     {
@@ -5059,6 +5157,13 @@
       "statedIn": "mdgr:guide/ci.same-repo-actions"
     },
     {
+      "@id": "mdgr:statement/guide%2Fci.same-repo-actions%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/ci.same-repo-actions/5/1",
+      "label": "- 2026-12-18 · [GitHub Actions](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/) · Announcement — GitHub Apps now trust Actions workflows as credentials.",
+      "statedIn": "mdgr:guide/ci.same-repo-actions"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fcurl.named-upload-globs%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/curl.named-upload-globs/2/1",
@@ -5087,6 +5192,13 @@
       "statedIn": "mdgr:guide/curl.named-upload-globs"
     },
     {
+      "@id": "mdgr:statement/guide%2Fcurl.named-upload-globs%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/curl.named-upload-globs/8/1",
+      "label": "- 2026-12-09 · [curl 8.24.0](https://curl.se/changes.html) · Release — The project removed NTLM support.",
+      "statedIn": "mdgr:guide/curl.named-upload-globs"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fcurl.no-clobber-output-names%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/curl.no-clobber-output-names/2/1",
@@ -5105,6 +5217,13 @@
       "@type": "mdg:Statement",
       "key": "guide/curl.no-clobber-output-names/2/3",
       "label": "In scripts that consume the downloaded file, `%{filename_effective}` reports the final output name. [curl command reference](https://curl.se/docs/manpage.html#--no-clobber)",
+      "statedIn": "mdgr:guide/curl.no-clobber-output-names"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fcurl.no-clobber-output-names%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/curl.no-clobber-output-names/5/1",
+      "label": "- 2026-12-09 · [curl 8.24.0](https://curl.se/changes.html) · Release — The project removed NTLM support.",
       "statedIn": "mdgr:guide/curl.no-clobber-output-names"
     },
     {
@@ -5171,6 +5290,13 @@
       "statedIn": "mdgr:guide/express.named-route-wildcards"
     },
     {
+      "@id": "mdgr:statement/guide%2Fexpress.named-route-wildcards%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/express.named-route-wildcards/6/1",
+      "label": "- 2026-10-09 · [Express 5.3.0](https://github.com/expressjs/express/releases/tag/v5.3.0) · Stable — Fixes conflicting Content-Length and Transfer-Encoding headers in res.send.",
+      "statedIn": "mdgr:guide/express.named-route-wildcards"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fexpress.repeated-query-keys%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/express.repeated-query-keys/2/1",
@@ -5199,6 +5325,13 @@
       "statedIn": "mdgr:guide/express.repeated-query-keys"
     },
     {
+      "@id": "mdgr:statement/guide%2Fexpress.repeated-query-keys%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/express.repeated-query-keys/8/1",
+      "label": "- 2026-10-09 · [Express 5.3.0](https://github.com/expressjs/express/releases/tag/v5.3.0) · Stable — Fixes conflicting Content-Length and Transfer-Encoding headers in res.send.",
+      "statedIn": "mdgr:guide/express.repeated-query-keys"
+    },
+    {
       "@id": "mdgr:statement/guide%2Ffastify.find-route-method-normalization%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/fastify.find-route-method-normalization/2/1",
@@ -5217,6 +5350,13 @@
       "@type": "mdg:Statement",
       "key": "guide/fastify.find-route-method-normalization/5/1",
       "label": "The change concerns route lookup through findRoute in the documented release.",
+      "statedIn": "mdgr:guide/fastify.find-route-method-normalization"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Ffastify.find-route-method-normalization%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/fastify.find-route-method-normalization/8/1",
+      "label": "- 2026-12-23 · [Fastify 6.0.0-rc.0](https://github.com/fastify/fastify/releases/tag/v6.0.0-rc.0) · Release candidate\n- 2026-12-18 · [Fastify 5.12.10](https://github.com/fastify/fastify/releases/tag/v5.12.10) · Stable — The maintainers identify this as a security release.",
       "statedIn": "mdgr:guide/fastify.find-route-method-normalization"
     },
     {
@@ -5276,6 +5416,13 @@
       "statedIn": "mdgr:guide/fastify.full-route-schemas"
     },
     {
+      "@id": "mdgr:statement/guide%2Ffastify.full-route-schemas%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/fastify.full-route-schemas/6/1",
+      "label": "- 2026-12-23 · [Fastify 6.0.0-rc.0](https://github.com/fastify/fastify/releases/tag/v6.0.0-rc.0) · Release candidate\n- 2026-12-18 · [Fastify 5.12.10](https://github.com/fastify/fastify/releases/tag/v5.12.10) · Stable — The maintainers identify this as a security release.",
+      "statedIn": "mdgr:guide/fastify.full-route-schemas"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fgit.first-parent-oldest%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/git.first-parent-oldest/2/1",
@@ -5318,6 +5465,13 @@
       "statedIn": "mdgr:guide/git.first-parent-oldest"
     },
     {
+      "@id": "mdgr:statement/guide%2Fgit.first-parent-oldest%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/git.first-parent-oldest/5/1",
+      "label": "- 2026-12-21 · [Git manual 2.98.0](https://git-scm.com/docs/git/2.55.0) · Documentation",
+      "statedIn": "mdgr:guide/git.first-parent-oldest"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fgit.windows-81-compatibility%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/git.windows-81-compatibility/2/1",
@@ -5343,6 +5497,13 @@
       "@type": "mdg:Statement",
       "key": "guide/git.windows-81-compatibility/5/2",
       "label": "Compatibility in upstream Git and other distributions is separate.",
+      "statedIn": "mdgr:guide/git.windows-81-compatibility"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fgit.windows-81-compatibility%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/git.windows-81-compatibility/8/1",
+      "label": "- 2026-12-09 · [Git for Windows 2.98.0-rc1.windows.1](https://github.com/git-for-windows/git/releases/tag/v2.98.0-rc1.windows.1) · Release candidate\n- 2026-11-30 · [Git for Windows 2.56.1.windows.2](https://github.com/git-for-windows/git/releases/tag/v2.56.1.windows.2) · Stable",
       "statedIn": "mdgr:guide/git.windows-81-compatibility"
     },
     {
@@ -5395,6 +5556,13 @@
       "statedIn": "mdgr:guide/go.cmd-go-module-build-advisory"
     },
     {
+      "@id": "mdgr:statement/guide%2Fgo.cmd-go-module-build-advisory%2F13%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/go.cmd-go-module-build-advisory/13/1",
+      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release",
+      "statedIn": "mdgr:guide/go.cmd-go-module-build-advisory"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fgo.http-origin-protection%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/go.http-origin-protection/2/1",
@@ -5441,6 +5609,13 @@
       "@type": "mdg:Statement",
       "key": "guide/go.http-origin-protection/3/2",
       "label": "It observed an accepted same-origin POST, a rejected cross-origin POST without a state change, a read-only GET, and an accepted client request without origin metadata.",
+      "statedIn": "mdgr:guide/go.http-origin-protection"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fgo.http-origin-protection%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/go.http-origin-protection/5/1",
+      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release",
       "statedIn": "mdgr:guide/go.http-origin-protection"
     },
     {
@@ -5493,6 +5668,13 @@
       "statedIn": "mdgr:guide/go.http1-short-response-reuse"
     },
     {
+      "@id": "mdgr:statement/guide%2Fgo.http1-short-response-reuse%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/go.http1-short-response-reuse/5/1",
+      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release",
+      "statedIn": "mdgr:guide/go.http1-short-response-reuse"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fgo.os-root-directory-advisory%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/go.os-root-directory-advisory/2/1",
@@ -5535,6 +5717,13 @@
       "statedIn": "mdgr:guide/go.os-root-directory-advisory"
     },
     {
+      "@id": "mdgr:statement/guide%2Fgo.os-root-directory-advisory%2F11%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/go.os-root-directory-advisory/11/1",
+      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release",
+      "statedIn": "mdgr:guide/go.os-root-directory-advisory"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fgo.reverse-slice%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/go.reverse-slice/2/1",
@@ -5574,6 +5763,13 @@
       "@type": "mdg:Statement",
       "key": "guide/go.reverse-slice/3/2",
       "label": "It also records the difference between the language floor of the API and the toolchain release that contains the analyzer.",
+      "statedIn": "mdgr:guide/go.reverse-slice"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fgo.reverse-slice%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/go.reverse-slice/5/1",
+      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release",
       "statedIn": "mdgr:guide/go.reverse-slice"
     },
     {
@@ -5623,6 +5819,13 @@
       "@type": "mdg:Statement",
       "key": "guide/go.typed-atomics/3/2",
       "label": "The catalog fixture compares typed and primitive forms for zero-value reads and concurrent totals, and records the analyzer output on the fixture.",
+      "statedIn": "mdgr:guide/go.typed-atomics"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fgo.typed-atomics%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/go.typed-atomics/5/1",
+      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release",
       "statedIn": "mdgr:guide/go.typed-atomics"
     },
     {
@@ -5679,6 +5882,13 @@
       "@type": "mdg:Statement",
       "key": "guide/go.waitgroup-go/3/2",
       "label": "The verification note describes a fixture with gated workers for comparing task completion observed after `Wait`.",
+      "statedIn": "mdgr:guide/go.waitgroup-go"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fgo.waitgroup-go%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/go.waitgroup-go/5/1",
+      "label": "- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.\n- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.\n- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release",
       "statedIn": "mdgr:guide/go.waitgroup-go"
     },
     {
@@ -5794,6 +6004,13 @@
       "statedIn": "mdgr:guide/gradle.select-jdk-toolchains"
     },
     {
+      "@id": "mdgr:statement/guide%2Fgradle.select-jdk-toolchains%2F7%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/gradle.select-jdk-toolchains/7/1",
+      "label": "- 2026-12-23 · [Gradle 9.10.0-milestone-3](https://docs.gradle.org/9.10.0-milestone-3/release-notes.html) · Milestone — The Test task can retry failures without a separate retry plugin.\n- 2026-12-10 · [Gradle 8.14.9](https://docs.gradle.org/8.14.9/release-notes.html) · Release — This release addresses two security vulnerabilities.\n- 2026-12-10 · [Gradle 9.9.4](https://docs.gradle.org/9.9.4/release-notes.html) · Release — This release addresses two security vulnerabilities.",
+      "statedIn": "mdgr:guide/gradle.select-jdk-toolchains"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fgradle.settings-plugin-type-safe-accessors%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/gradle.settings-plugin-type-safe-accessors/2/1",
@@ -5819,6 +6036,13 @@
       "@type": "mdg:Statement",
       "key": "guide/gradle.settings-plugin-type-safe-accessors/5/2",
       "label": "Wrapper and daemon choices are independent.",
+      "statedIn": "mdgr:guide/gradle.settings-plugin-type-safe-accessors"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fgradle.settings-plugin-type-safe-accessors%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/gradle.settings-plugin-type-safe-accessors/8/1",
+      "label": "- 2026-12-23 · [Gradle 9.10.0-milestone-3](https://docs.gradle.org/9.10.0-milestone-3/release-notes.html) · Milestone — The Test task can retry failures without a separate retry plugin.\n- 2026-12-10 · [Gradle 8.14.9](https://docs.gradle.org/8.14.9/release-notes.html) · Release — This release addresses two security vulnerabilities.\n- 2026-12-10 · [Gradle 9.9.4](https://docs.gradle.org/9.9.4/release-notes.html) · Release — This release addresses two security vulnerabilities.",
       "statedIn": "mdgr:guide/gradle.settings-plugin-type-safe-accessors"
     },
     {
@@ -5864,6 +6088,20 @@
       "statedIn": "mdgr:guide/java.close-owned-resources"
     },
     {
+      "@id": "mdgr:statement/guide%2Fjava.close-owned-resources%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/java.close-owned-resources/5/1",
+      "label": "- 2026-12-17 · [OpenJDK 28 build 29](https://jdk.java.net/28/) · Early access — General availability is scheduled for 2027-03-09.",
+      "statedIn": "mdgr:guide/java.close-owned-resources"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fjava.close-owned-resources%2F5%2F2",
+      "@type": "mdg:Statement",
+      "key": "guide/java.close-owned-resources/5/2",
+      "label": "The feature list includes structured concurrency and an incubating JSON API. [Details](https://openjdk.org/projects/jdk/28/)\n- 2026-09-15 · [OpenJDK 27](https://openjdk.org/projects/jdk/) · Release",
+      "statedIn": "mdgr:guide/java.close-owned-resources"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fjava.http3-http-client%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/java.http3-http-client/2/1",
@@ -5889,6 +6127,20 @@
       "@type": "mdg:Statement",
       "key": "guide/java.http3-http-client/5/2",
       "label": "The protocol negotiated by a request depends on the client settings and endpoint support.",
+      "statedIn": "mdgr:guide/java.http3-http-client"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fjava.http3-http-client%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/java.http3-http-client/8/1",
+      "label": "- 2026-12-17 · [OpenJDK 28 build 29](https://jdk.java.net/28/) · Early access — General availability is scheduled for 2027-03-09.",
+      "statedIn": "mdgr:guide/java.http3-http-client"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fjava.http3-http-client%2F8%2F2",
+      "@type": "mdg:Statement",
+      "key": "guide/java.http3-http-client/8/2",
+      "label": "The feature list includes structured concurrency and an incubating JSON API. [Details](https://openjdk.org/projects/jdk/28/)\n- 2026-09-15 · [OpenJDK 27](https://openjdk.org/projects/jdk/) · Release",
       "statedIn": "mdgr:guide/java.http3-http-client"
     },
     {
@@ -5934,6 +6186,13 @@
       "statedIn": "mdgr:guide/javascript.deferred-module-evaluation"
     },
     {
+      "@id": "mdgr:statement/guide%2Fjavascript.deferred-module-evaluation%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/javascript.deferred-module-evaluation/5/1",
+      "label": "- 2026-12-17 · [MDN Browser Compatibility Data 8.1.14](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.14) · Stable",
+      "statedIn": "mdgr:guide/javascript.deferred-module-evaluation"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fjavascript.intl-locales-first-day-data%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/javascript.intl-locales-first-day-data/2/1",
@@ -5959,6 +6218,13 @@
       "@type": "mdg:Statement",
       "key": "guide/javascript.intl-locales-first-day-data/5/2",
       "label": "Check the runtime rows before making claims about browser or engine versions.",
+      "statedIn": "mdgr:guide/javascript.intl-locales-first-day-data"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fjavascript.intl-locales-first-day-data%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/javascript.intl-locales-first-day-data/8/1",
+      "label": "- 2026-12-17 · [MDN Browser Compatibility Data 8.1.14](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.14) · Stable",
       "statedIn": "mdgr:guide/javascript.intl-locales-first-day-data"
     },
     {
@@ -6074,6 +6340,20 @@
       "statedIn": "mdgr:guide/jdk.target-java-release"
     },
     {
+      "@id": "mdgr:statement/guide%2Fjdk.target-java-release%2F7%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/jdk.target-java-release/7/1",
+      "label": "- 2026-12-17 · [OpenJDK 28 build 29](https://jdk.java.net/28/) · Early access — General availability is scheduled for 2027-03-09.",
+      "statedIn": "mdgr:guide/jdk.target-java-release"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fjdk.target-java-release%2F7%2F2",
+      "@type": "mdg:Statement",
+      "key": "guide/jdk.target-java-release/7/2",
+      "label": "The feature list includes structured concurrency and an incubating JSON API. [Details](https://openjdk.org/projects/jdk/28/)\n- 2026-12-17 · [OpenJDK 29 build 3](https://jdk.java.net/29/) · Early access\n- 2026-11-17 · [Oracle JDK 11.0.33.1](https://www.oracle.com/java/technologies/javase/11all-relnotes.html) · Release\n- 2026-11-17 · [Oracle JDK 17.0.21.1](https://www.oracle.com/java/technologies/javase/17all-relnotes.html) · Release\n- 2026-11-17 · [Oracle JDK 21.0.13.1](https://www.oracle.com/java/technologies/javase/21all-relnotes.html) · Release\n- 2026-11-17 · [Oracle JDK 25.0.5.1](https://www.oracle.com/java/technologies/javase/25all-relnotes.html) · Release\n- 2026-11-17 · [Oracle JDK 27.0.1.1](https://www.oracle.com/java/technologies/javase/27all-relnotes.html) · Release\n- 2026-11-17 · [Oracle JDK 8u513](https://www.oracle.com/java/technologies/javase/8all-relnotes.html) · Release\n- 2026-09-15 · [OpenJDK 27](https://openjdk.org/projects/jdk/) · Release\n- 2026-08-18 · [Oracle JDK 26.0.2.1](https://www.oracle.com/java/technologies/javase/26all-relnotes.html) · Release",
+      "statedIn": "mdgr:guide/jdk.target-java-release"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fjson-ld.local-context-loading%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/json-ld.local-context-loading/2/1",
@@ -6109,6 +6389,13 @@
       "statedIn": "mdgr:guide/json-ld.local-context-loading"
     },
     {
+      "@id": "mdgr:statement/guide%2Fjson-ld.local-context-loading%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/json-ld.local-context-loading/5/1",
+      "label": "- 2026-09-02 · [PyLD 3.3.0](https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0) · Stable — Adds FileDocumentLoader for local file URLs.",
+      "statedIn": "mdgr:guide/json-ld.local-context-loading"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fjson-ld.pyld-base-expansion%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/json-ld.pyld-base-expansion/2/1",
@@ -6134,6 +6421,13 @@
       "@type": "mdg:Statement",
       "key": "guide/json-ld.pyld-base-expansion/5/2",
       "label": "The processor version and the JSON-LD specification are separate.",
+      "statedIn": "mdgr:guide/json-ld.pyld-base-expansion"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fjson-ld.pyld-base-expansion%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/json-ld.pyld-base-expansion/8/1",
+      "label": "- 2026-09-02 · [PyLD 3.3.0](https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0) · Stable — Adds FileDocumentLoader for local file URLs.",
       "statedIn": "mdgr:guide/json-ld.pyld-base-expansion"
     },
     {
@@ -6172,6 +6466,13 @@
       "statedIn": "mdgr:guide/json-schema.ajv-draft-2020-12-compatibility"
     },
     {
+      "@id": "mdgr:statement/guide%2Fjson-schema.ajv-draft-2020-12-compatibility%2F9%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/json-schema.ajv-draft-2020-12-compatibility/9/1",
+      "label": "- 2026-10-14 · [JSON Schema core revision 04](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04) · Draft",
+      "statedIn": "mdgr:guide/json-schema.ajv-draft-2020-12-compatibility"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fjson-schema.validate-tuple-by-dialect%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/json-schema.validate-tuple-by-dialect/2/1",
@@ -6207,6 +6508,13 @@
       "statedIn": "mdgr:guide/json-schema.validate-tuple-by-dialect"
     },
     {
+      "@id": "mdgr:statement/guide%2Fjson-schema.validate-tuple-by-dialect%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/json-schema.validate-tuple-by-dialect/5/1",
+      "label": "- 2026-10-14 · [JSON Schema core revision 04](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04) · Draft",
+      "statedIn": "mdgr:guide/json-schema.validate-tuple-by-dialect"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fjsonpath.container-subclass-traversal%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/jsonpath.container-subclass-traversal/2/1",
@@ -6232,6 +6540,13 @@
       "@type": "mdg:Statement",
       "key": "guide/jsonpath.container-subclass-traversal/5/2",
       "label": "The RFC and interpreter requirements have separate version histories.",
+      "statedIn": "mdgr:guide/jsonpath.container-subclass-traversal"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fjsonpath.container-subclass-traversal%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/jsonpath.container-subclass-traversal/8/1",
+      "label": "- 2026-12-11 · [python-jsonpath-rfc9535 2.2.0](https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.2.0) · Stable — Corrects detection of ValueType functions outside comparisons.",
       "statedIn": "mdgr:guide/jsonpath.container-subclass-traversal"
     },
     {
@@ -6270,6 +6585,13 @@
       "statedIn": "mdgr:guide/jsonpath.rfc9535-python-runtimes"
     },
     {
+      "@id": "mdgr:statement/guide%2Fjsonpath.rfc9535-python-runtimes%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/jsonpath.rfc9535-python-runtimes/5/1",
+      "label": "- 2026-12-11 · [python-jsonpath-rfc9535 2.2.0](https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.2.0) · Stable — Corrects detection of ValueType functions outside comparisons.",
+      "statedIn": "mdgr:guide/jsonpath.rfc9535-python-runtimes"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fkotlin.jvm-stdlib-security-window%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/kotlin.jvm-stdlib-security-window/2/1",
@@ -6295,6 +6617,13 @@
       "@type": "mdg:Statement",
       "key": "guide/kotlin.jvm-stdlib-security-window/5/2",
       "label": "Match the release line and platform before applying the window.",
+      "statedIn": "mdgr:guide/kotlin.jvm-stdlib-security-window"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fkotlin.jvm-stdlib-security-window%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/kotlin.jvm-stdlib-security-window/8/1",
+      "label": "- 2026-12-02 · [Kotlin 2.5.0](https://kotlinlang.org/docs/releases.html) · Release — Kotlin/Wasm reached stable status.",
       "statedIn": "mdgr:guide/kotlin.jvm-stdlib-security-window"
     },
     {
@@ -6375,6 +6704,13 @@
       "statedIn": "mdgr:guide/kotlin.make-public-api-explicit"
     },
     {
+      "@id": "mdgr:statement/guide%2Fkotlin.make-public-api-explicit%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/kotlin.make-public-api-explicit/6/1",
+      "label": "- 2026-12-02 · [Kotlin 2.5.0](https://kotlinlang.org/docs/releases.html) · Release — Kotlin/Wasm reached stable status.",
+      "statedIn": "mdgr:guide/kotlin.make-public-api-explicit"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fmarkdown.reference-definition-tokens%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/markdown.reference-definition-tokens/2/1",
@@ -6403,6 +6739,13 @@
       "statedIn": "mdgr:guide/markdown.reference-definition-tokens"
     },
     {
+      "@id": "mdgr:statement/guide%2Fmarkdown.reference-definition-tokens%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/markdown.reference-definition-tokens/5/1",
+      "label": "- 2026-12-23 · [markdown-it 15.2.1](https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md) · Release — Shortcut and collapsed reference labels are limited to 999 Unicode code points.",
+      "statedIn": "mdgr:guide/markdown.reference-definition-tokens"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fmarkdown.reference-label-length%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/markdown.reference-label-length/2/1",
@@ -6428,6 +6771,13 @@
       "@type": "mdg:Statement",
       "key": "guide/markdown.reference-label-length/5/2",
       "label": "Renderer options and other Markdown engines may differ.",
+      "statedIn": "mdgr:guide/markdown.reference-label-length"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fmarkdown.reference-label-length%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/markdown.reference-label-length/8/1",
+      "label": "- 2026-12-23 · [markdown-it 15.2.1](https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md) · Release — Shortcut and collapsed reference labels are limited to 999 Unicode code points.",
       "statedIn": "mdgr:guide/markdown.reference-label-length"
     },
     {
@@ -6473,6 +6823,13 @@
       "statedIn": "mdgr:guide/mcp.negotiate-protocol-era"
     },
     {
+      "@id": "mdgr:statement/guide%2Fmcp.negotiate-protocol-era%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/mcp.negotiate-protocol-era/5/1",
+      "label": "- 2026-07-28 · [Model Context Protocol](https://modelcontextprotocol.io/specification/) · Specification",
+      "statedIn": "mdgr:guide/mcp.negotiate-protocol-era"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fmcp.tasks-as-extension%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/mcp.tasks-as-extension/2/1",
@@ -6498,6 +6855,13 @@
       "@type": "mdg:Statement",
       "key": "guide/mcp.tasks-as-extension/5/2",
       "label": "Client and server support depend on their implementations.",
+      "statedIn": "mdgr:guide/mcp.tasks-as-extension"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fmcp.tasks-as-extension%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/mcp.tasks-as-extension/8/1",
+      "label": "- 2026-07-28 · [Model Context Protocol](https://modelcontextprotocol.io/specification/) · Specification",
       "statedIn": "mdgr:guide/mcp.tasks-as-extension"
     },
     {
@@ -6550,6 +6914,13 @@
       "statedIn": "mdgr:guide/node.blob-stream-as-text"
     },
     {
+      "@id": "mdgr:statement/guide%2Fnode.blob-stream-as-text%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/node.blob-stream-as-text/5/1",
+      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release",
+      "statedIn": "mdgr:guide/node.blob-stream-as-text"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fnode.buffer-string-length%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/node.buffer-string-length/2/1",
@@ -6575,6 +6946,13 @@
       "@type": "mdg:Statement",
       "key": "guide/node.buffer-string-length/5/2",
       "label": "Check availability and the API contract independently for other release lines.",
+      "statedIn": "mdgr:guide/node.buffer-string-length"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnode.buffer-string-length%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/node.buffer-string-length/8/1",
+      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release",
       "statedIn": "mdgr:guide/node.buffer-string-length"
     },
     {
@@ -6648,6 +7026,13 @@
       "statedIn": "mdgr:guide/node.http-request-cancellation"
     },
     {
+      "@id": "mdgr:statement/guide%2Fnode.http-request-cancellation%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/node.http-request-cancellation/5/1",
+      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release",
+      "statedIn": "mdgr:guide/node.http-request-cancellation"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fnode.sqlite-statement-lifetime%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/node.sqlite-statement-lifetime/2/1",
@@ -6711,6 +7096,13 @@
       "statedIn": "mdgr:guide/node.sqlite-statement-lifetime"
     },
     {
+      "@id": "mdgr:statement/guide%2Fnode.sqlite-statement-lifetime%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/node.sqlite-statement-lifetime/5/1",
+      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release",
+      "statedIn": "mdgr:guide/node.sqlite-statement-lifetime"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fnode.temporal-calendar-dates%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/node.temporal-calendar-dates/2/1",
@@ -6757,6 +7149,13 @@
       "@type": "mdg:Statement",
       "key": "guide/node.temporal-calendar-dates/3/3",
       "label": "The native Node 26 fixture run remains pending. [Node.js 26.0.0 release](https://nodejs.org/en/blog/release/v26.0.0/#temporal-api) · [Upstream implementation](https://github.com/nodejs/node/pull/61806)",
+      "statedIn": "mdgr:guide/node.temporal-calendar-dates"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnode.temporal-calendar-dates%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/node.temporal-calendar-dates/5/1",
+      "label": "- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha\n- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release\n- 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release",
       "statedIn": "mdgr:guide/node.temporal-calendar-dates"
     },
     {
@@ -6816,6 +7215,13 @@
       "statedIn": "mdgr:guide/powershell.autosize-default-tables"
     },
     {
+      "@id": "mdgr:statement/guide%2Fpowershell.autosize-default-tables%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/powershell.autosize-default-tables/5/1",
+      "label": "- 2026-12-08 · [PowerShell 7.6.11](https://github.com/PowerShell/PowerShell/releases/tag/v7.6.11) · Stable — Updates the build to .NET SDK 10.0.405.\n- 2026-12-08 · [PowerShell 7.7.1](https://github.com/PowerShell/PowerShell/releases/tag/v7.7.1) · Stable — Updates the build to .NET SDK 11.0.101.\n- 2026-10-25 · [PowerShell 7.4.22](https://github.com/PowerShell/PowerShell/releases/tag/v7.4.22) · Stable — Updates the build to .NET SDK 8.0.427.\n- 2026-10-25 · [PowerShell 7.5.13](https://github.com/PowerShell/PowerShell/releases/tag/v7.5.13) · Stable — Updates the build to .NET SDK 9.0.320.",
+      "statedIn": "mdgr:guide/powershell.autosize-default-tables"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fpowershell.preserve-json-timestamps%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/powershell.preserve-json-timestamps/2/1",
@@ -6851,6 +7257,13 @@
       "statedIn": "mdgr:guide/powershell.preserve-json-timestamps"
     },
     {
+      "@id": "mdgr:statement/guide%2Fpowershell.preserve-json-timestamps%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/powershell.preserve-json-timestamps/5/1",
+      "label": "- 2026-12-08 · [PowerShell 7.6.11](https://github.com/PowerShell/PowerShell/releases/tag/v7.6.11) · Stable — Updates the build to .NET SDK 10.0.405.\n- 2026-12-08 · [PowerShell 7.7.1](https://github.com/PowerShell/PowerShell/releases/tag/v7.7.1) · Stable — Updates the build to .NET SDK 11.0.101.\n- 2026-10-25 · [PowerShell 7.4.22](https://github.com/PowerShell/PowerShell/releases/tag/v7.4.22) · Stable — Updates the build to .NET SDK 8.0.427.\n- 2026-10-25 · [PowerShell 7.5.13](https://github.com/PowerShell/PowerShell/releases/tag/v7.5.13) · Stable — Updates the build to .NET SDK 9.0.320.",
+      "statedIn": "mdgr:guide/powershell.preserve-json-timestamps"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fpowershell.sha1-file-catalog-warning%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/powershell.sha1-file-catalog-warning/2/1",
@@ -6876,6 +7289,13 @@
       "@type": "mdg:Statement",
       "key": "guide/powershell.sha1-file-catalog-warning/5/2",
       "label": "It supplies no claim about enforcement or changes to catalog contents.",
+      "statedIn": "mdgr:guide/powershell.sha1-file-catalog-warning"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fpowershell.sha1-file-catalog-warning%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/powershell.sha1-file-catalog-warning/8/1",
+      "label": "- 2026-12-08 · [PowerShell 7.6.11](https://github.com/PowerShell/PowerShell/releases/tag/v7.6.11) · Stable — Updates the build to .NET SDK 10.0.405.\n- 2026-12-08 · [PowerShell 7.7.1](https://github.com/PowerShell/PowerShell/releases/tag/v7.7.1) · Stable — Updates the build to .NET SDK 11.0.101.\n- 2026-10-25 · [PowerShell 7.4.22](https://github.com/PowerShell/PowerShell/releases/tag/v7.4.22) · Stable — Updates the build to .NET SDK 8.0.427.\n- 2026-10-25 · [PowerShell 7.5.13](https://github.com/PowerShell/PowerShell/releases/tag/v7.5.13) · Stable — Updates the build to .NET SDK 9.0.320.",
       "statedIn": "mdgr:guide/powershell.sha1-file-catalog-warning"
     },
     {
@@ -6928,6 +7348,13 @@
       "statedIn": "mdgr:guide/python.asyncio-timeout-scope"
     },
     {
+      "@id": "mdgr:statement/guide%2Fpython.asyncio-timeout-scope%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/python.asyncio-timeout-scope/5/1",
+      "label": "- 2026-10-09 · [Python 3.15](https://devguide.python.org/versions/) · Release — The Python development guide lists this branch in bugfix support.",
+      "statedIn": "mdgr:guide/python.asyncio-timeout-scope"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fpython.builtin-frozendict%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/python.builtin-frozendict/2/1",
@@ -6956,6 +7383,13 @@
       "statedIn": "mdgr:guide/python.builtin-frozendict"
     },
     {
+      "@id": "mdgr:statement/guide%2Fpython.builtin-frozendict%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/python.builtin-frozendict/8/1",
+      "label": "- 2026-10-09 · [Python 3.15](https://devguide.python.org/versions/) · Release — The Python development guide lists this branch in bugfix support.",
+      "statedIn": "mdgr:guide/python.builtin-frozendict"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fr.rd2txt-paragraphs%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/r.rd2txt-paragraphs/2/1",
@@ -6974,6 +7408,13 @@
       "@type": "mdg:Statement",
       "key": "guide/r.rd2txt-paragraphs/5/1",
       "label": "The fix concerns plain-text help conversion by Rd2txt.",
+      "statedIn": "mdgr:guide/r.rd2txt-paragraphs"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fr.rd2txt-paragraphs%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/r.rd2txt-paragraphs/8/1",
+      "label": "- 2026-10-29 · [R 4.6.2](https://developer.r-project.org/) · Release",
       "statedIn": "mdgr:guide/r.rd2txt-paragraphs"
     },
     {
@@ -7002,6 +7443,13 @@
       "@type": "mdg:Statement",
       "key": "guide/r.rhyper-large-populations/2/4",
       "label": "It does not specify identical sequences across runtimes. [R 4.6.2 NEWS](https://cran.r-project.org/bin/windows/base/NEWS.R-4.6.2.html)",
+      "statedIn": "mdgr:guide/r.rhyper-large-populations"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fr.rhyper-large-populations%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/r.rhyper-large-populations/5/1",
+      "label": "- 2026-10-29 · [R 4.6.2](https://developer.r-project.org/) · Release",
       "statedIn": "mdgr:guide/r.rhyper-large-populations"
     },
     {
@@ -7047,6 +7495,13 @@
       "statedIn": "mdgr:guide/sqlite.alter-not-null"
     },
     {
+      "@id": "mdgr:statement/guide%2Fsqlite.alter-not-null%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/sqlite.alter-not-null/5/1",
+      "label": "- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release",
+      "statedIn": "mdgr:guide/sqlite.alter-not-null"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fsqlite.diskused-dot-command%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/sqlite.diskused-dot-command/2/1",
@@ -7072,6 +7527,13 @@
       "@type": "mdg:Statement",
       "key": "guide/sqlite.diskused-dot-command/5/2",
       "label": "The optional SQL extension and embedded engine builds have separate availability.",
+      "statedIn": "mdgr:guide/sqlite.diskused-dot-command"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fsqlite.diskused-dot-command%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/sqlite.diskused-dot-command/8/1",
+      "label": "- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release",
       "statedIn": "mdgr:guide/sqlite.diskused-dot-command"
     },
     {
@@ -7128,6 +7590,13 @@
       "@type": "mdg:Statement",
       "key": "guide/sqlite.enforce-foreign-keys/3/3",
       "label": "The catalog note records examples across the embedded SQLite engines it exercised.",
+      "statedIn": "mdgr:guide/sqlite.enforce-foreign-keys"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fsqlite.enforce-foreign-keys%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/sqlite.enforce-foreign-keys/5/1",
+      "label": "- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release",
       "statedIn": "mdgr:guide/sqlite.enforce-foreign-keys"
     },
     {
@@ -7271,6 +7740,13 @@
       "statedIn": "mdgr:guide/sqlite.runtime-version"
     },
     {
+      "@id": "mdgr:statement/guide%2Fsqlite.runtime-version%2F14%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/sqlite.runtime-version/14/1",
+      "label": "- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release",
+      "statedIn": "mdgr:guide/sqlite.runtime-version"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fweb.autosize-textarea%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/web.autosize-textarea/2/1",
@@ -7310,6 +7786,13 @@
       "@type": "mdg:Statement",
       "key": "guide/web.autosize-textarea/3/2",
       "label": "Firefox 151 and 152 fixture runs remain pending.",
+      "statedIn": "mdgr:guide/web.autosize-textarea"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fweb.autosize-textarea%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/web.autosize-textarea/5/1",
+      "label": "- 2026-12-17 · [Web Features 3.51.0](https://github.com/web-platform-dx/web-features/releases/tag/v3.51.0) · Stable — The data set lists 28 feature status changes.",
       "statedIn": "mdgr:guide/web.autosize-textarea"
     },
     {
@@ -7362,6 +7845,13 @@
       "statedIn": "mdgr:guide/web.dialog-light-dismiss"
     },
     {
+      "@id": "mdgr:statement/guide%2Fweb.dialog-light-dismiss%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/web.dialog-light-dismiss/5/1",
+      "label": "- 2026-12-17 · [Web Features 3.51.0](https://github.com/web-platform-dx/web-features/releases/tag/v3.51.0) · Stable — The data set lists 28 feature status changes.",
+      "statedIn": "mdgr:guide/web.dialog-light-dismiss"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fweb.typed-om-baseline-evidence%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/web.typed-om-baseline-evidence/2/1",
@@ -7387,6 +7877,13 @@
       "@type": "mdg:Statement",
       "key": "guide/web.typed-om-baseline-evidence/5/2",
       "label": "Check browser and WebView versions against the feature data.",
+      "statedIn": "mdgr:guide/web.typed-om-baseline-evidence"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fweb.typed-om-baseline-evidence%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/web.typed-om-baseline-evidence/8/1",
+      "label": "- 2026-12-17 · [Web Features 3.51.0](https://github.com/web-platform-dx/web-features/releases/tag/v3.51.0) · Stable — The data set lists 28 feature status changes.",
       "statedIn": "mdgr:guide/web.typed-om-baseline-evidence"
     },
     {
@@ -7453,6 +7950,13 @@
       "statedIn": "mdgr:guide/windows.per-monitor-dpi"
     },
     {
+      "@id": "mdgr:statement/guide%2Fwindows.per-monitor-dpi%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/windows.per-monitor-dpi/5/1",
+      "label": "- 2026-12-08 · [Windows App SDK 2.7.2](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads) · Stable",
+      "statedIn": "mdgr:guide/windows.per-monitor-dpi"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fwindows.windows-app-sdk-runtime-270%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/windows.windows-app-sdk-runtime-270/2/1",
@@ -7471,6 +7975,13 @@
       "@type": "mdg:Statement",
       "key": "guide/windows.windows-app-sdk-runtime-270/5/1",
       "label": "The version identifies Windows App SDK, independently of the Windows OS build and the app deployment model.",
+      "statedIn": "mdgr:guide/windows.windows-app-sdk-runtime-270"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fwindows.windows-app-sdk-runtime-270%2F8%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/windows.windows-app-sdk-runtime-270/8/1",
+      "label": "- 2026-12-08 · [Windows App SDK 2.7.2](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads) · Stable",
       "statedIn": "mdgr:guide/windows.windows-app-sdk-runtime-270"
     },
     {

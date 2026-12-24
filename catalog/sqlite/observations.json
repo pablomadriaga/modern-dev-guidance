@@ -1,83 +1,15 @@
 {
   "technology": "sqlite",
-  "as_of": "2026-12-23",
-  "from": "2026-04-23",
-  "available": 20,
-  "total": 20,
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
+  "available": 16,
+  "total": 16,
   "sources": [
-    {
-      "url": "https://api.github.com/repos/sqlite/sqlite/commits?sha=branch-3.44&since=2026-11-13T00:00:00Z&until=2026-11-13T23:59:59Z&per_page=100",
-      "available": true,
-      "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "06f1965beed22099cb30d692c6d92039c6522cbf812e825a338ad03f0821fe38",
-        "records": 1,
-        "releases": [
-          {
-            "version": "3.44.7",
-            "published_on": "2026-11-13",
-            "sha256": "06f1965beed22099cb30d692c6d92039c6522cbf812e825a338ad03f0821fe38",
-            "channel": "unspecified"
-          }
-        ]
-      }
-    },
-    {
-      "url": "https://api.github.com/repos/sqlite/sqlite/commits?sha=branch-3.50&since=2026-11-13T00:00:00Z&until=2026-11-13T23:59:59Z&per_page=100",
-      "available": true,
-      "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "083fefa12286453d8c2f85e8ebb223e7b4df976f6b0f1a3b8a767a07722baa9d",
-        "records": 1,
-        "releases": [
-          {
-            "version": "3.50.8",
-            "published_on": "2026-11-13",
-            "sha256": "083fefa12286453d8c2f85e8ebb223e7b4df976f6b0f1a3b8a767a07722baa9d",
-            "channel": "unspecified"
-          }
-        ]
-      }
-    },
-    {
-      "url": "https://api.github.com/repos/sqlite/sqlite/commits?sha=branch-3.53&since=2026-11-13T00:00:00Z&until=2026-11-13T23:59:59Z&per_page=100",
-      "available": true,
-      "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "77dfcd6c84dbc39b59994f891caf1965f3939b770c7138dd2bbc00f4b2706f84",
-        "records": 1,
-        "releases": [
-          {
-            "version": "3.53.6",
-            "published_on": "2026-11-13",
-            "sha256": "77dfcd6c84dbc39b59994f891caf1965f3939b770c7138dd2bbc00f4b2706f84",
-            "channel": "unspecified"
-          }
-        ]
-      }
-    },
-    {
-      "url": "https://api.github.com/repos/sqlite/sqlite/commits?sha=branch-3.53&since=2026-12-04T00:00:00Z&until=2026-12-04T23:59:59Z&per_page=100",
-      "available": true,
-      "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "94770a2e0e4808dbda4f53462a0b7b39dc27f1e699beb1c5fa71dbcf02dca165",
-        "records": 1,
-        "releases": [
-          {
-            "version": "3.53.7",
-            "published_on": "2026-12-04",
-            "sha256": "94770a2e0e4808dbda4f53462a0b7b39dc27f1e699beb1c5fa71dbcf02dca165",
-            "channel": "unspecified"
-          }
-        ]
-      }
-    },
     {
       "url": "https://docs.python.org/3.14/library/sqlite3.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "c514d8e243edd6a8c4165403427cbddc61365a95ea5637d45a16190d468d884b",
         "records": 1
       }
@@ -86,8 +18,8 @@
       "url": "https://github.com/python/cpython/blob/v3.14.10/PCbuild/readme.txt",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "d4651c4800c35c010a87e752871dbc57e529bcdddc51f603b5622f371e1815a3",
+        "observed_on": "2026-12-24",
+        "sha256": "0c1821a1e2f7b38ac420432528e796a151ac178606b8f8e157596c3c16c4f5c4",
         "records": 1
       }
     },
@@ -95,8 +27,8 @@
       "url": "https://github.com/sqlite/sqlite/tags",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "28e26bca5be51c441f3eae81d8614a988ad8ff28edf270b8036654e8158e0c4a",
+        "observed_on": "2026-12-24",
+        "sha256": "96895cf47aaae13d8c2035388902204510307409455bd3d4e2e13f71a0934fc0",
         "records": 1
       }
     },
@@ -104,7 +36,7 @@
       "url": "https://nodejs.org/download/release/v24.23.0/docs/api/sqlite.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "78bae364299330bf5f9da6dbe610c38ccbac4e8ee51cab71d189881de0e6e47a",
         "records": 1
       }
@@ -113,7 +45,7 @@
       "url": "https://nodejs.org/en/blog/release/v22.23.5",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "7bad250119dd76f56d4cafc890c94725a7b43850d9ff48505e3749d7396a1bda",
         "records": 1
       }
@@ -122,7 +54,7 @@
       "url": "https://sqlite.org/changes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "ecce366ef119cac778438a4d7b99b9acf75497ad5a49d2d62d97d5a7db280514",
         "records": 7,
         "releases": [
@@ -175,7 +107,7 @@
       "url": "https://sqlite.org/chronology.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "149bf3c28f0849b2671b8a2fee12a921d210032808d6b3df2d836434febcef4e",
         "records": 11,
         "releases": [
@@ -252,7 +184,7 @@
       "url": "https://sqlite.org/cves.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "984b20d0b60d8816610e505712e5d1dd4621154c331ccde1dc08012ae63a6621",
         "records": 1
       }
@@ -261,7 +193,7 @@
       "url": "https://sqlite.org/foreignkeys.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "acdedf4aef253922babccacf3d636174c978842b685f98805499995ba91d3e3f",
         "records": 1
       }
@@ -270,7 +202,7 @@
       "url": "https://sqlite.org/lang_corefunc.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "e82b925f1e950b734c7ad00f425da5c529ef92a19fd0677fd2d539a857156509",
         "records": 1
       }
@@ -279,7 +211,7 @@
       "url": "https://sqlite.org/releaselog/3_53_0.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "fd0be97599200172c17f98cf651de8003dedb3ef30f995700ac2c2b9a0a08255",
         "records": 1
       }
@@ -288,7 +220,7 @@
       "url": "https://sqlite.org/releaselog/3_54_0.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "4d165141db6131282bdca42ed9092008585b09d0e553420e13dbd12b98d3c4ed",
         "records": 1
       }
@@ -297,7 +229,7 @@
       "url": "https://sqlite.org/releaselog/3_54_1.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "69bf98f8cb8730c88b01414cdc4436fb3c65443dae405957b40efab9976f1e12",
         "records": 1
       }
@@ -306,7 +238,7 @@
       "url": "https://sqlite.org/releaselog/3_6_19.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "6f75d932206e2233ff8cfabc884e9919177f73374e0f01fa666d9c092e111858",
         "records": 1
       }
@@ -315,7 +247,7 @@
       "url": "https://www.sqlite.org/lang_altertable.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "deb6861b7727d2d2a0bb149788579a8b7eb442bcc58d075bc92422ee2d77f370",
         "records": 1
       }
@@ -324,10 +256,44 @@
       "url": "https://www.sqlite.org/releaselog/3_53_0.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "fd0be97599200172c17f98cf651de8003dedb3ef30f995700ac2c2b9a0a08255",
         "records": 1
       }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "SQLite",
+      "version": "3.55.0",
+      "channel": "Release",
+      "url": "https://sqlite.org/chronology.html",
+      "day": "2026-12-07",
+      "guide": "sqlite.alter-not-null"
+    },
+    {
+      "product": "SQLite",
+      "version": "3.55.0",
+      "channel": "Release",
+      "url": "https://sqlite.org/chronology.html",
+      "day": "2026-12-07",
+      "guide": "sqlite.diskused-dot-command"
+    },
+    {
+      "product": "SQLite",
+      "version": "3.55.0",
+      "channel": "Release",
+      "url": "https://sqlite.org/chronology.html",
+      "day": "2026-12-07",
+      "guide": "sqlite.enforce-foreign-keys"
+    },
+    {
+      "product": "SQLite",
+      "version": "3.55.0",
+      "channel": "Release",
+      "url": "https://sqlite.org/chronology.html",
+      "day": "2026-12-07",
+      "guide": "sqlite.runtime-version"
     }
   ]
 }

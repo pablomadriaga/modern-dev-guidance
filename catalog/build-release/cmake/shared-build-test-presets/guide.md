@@ -6,6 +6,10 @@ Configure presets arrived with schema 1 in **CMake 3.19**. Schema 2, introduced 
 
 In the Windows fixture with CMake 4.3.2 and Ninja, explicit commands and the schema 2 presets produced identical file bytes and both passed CTest. The 3.20 boundary comes from the release notes.
 
+## Official updates
+
+- 2026-12-18 · [CMake 4.5.2](https://github.com/Kitware/CMake/releases/tag/v4.5.2) · Stable
+
 ## Explore this guide
 
 [What changed](shared-build-test-presets-changes.md) · [Official sources](shared-build-test-presets-sources.md) · [Tests and pending checks](shared-build-test-presets-verification.md) · [History](shared-build-test-presets-history.md)

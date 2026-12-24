@@ -1,7 +1,7 @@
 {
   "technology": "jdk",
-  "as_of": "2026-12-23",
-  "from": "2026-04-23",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
   "available": 16,
   "total": 16,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://developer.android.com/build/releases/agp-9-2-0-release-notes?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "d8a1ef5122561e3e0d1ff9b23ac76e5223f8f65c8ba01904d8215837236a681c",
+        "observed_on": "2026-12-24",
+        "sha256": "530dc51af4476ddf7bbe510aeac3c44d7d6cb49406c746d8eead563adfad3a95",
         "records": 1
       }
     },
@@ -18,7 +18,7 @@
       "url": "https://docs.gradle.org/current/userguide/compatibility.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "891c0da421de6813a8136a53b01c2d28a93c2388f1f564a2585eb4ab05a690c7",
         "records": 1
       }
@@ -27,7 +27,7 @@
       "url": "https://docs.gradle.org/current/userguide/toolchains.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "fa1b364755d8d82fecf5663a3896c268e8d02f3360a631f373163c1d6de284a0",
         "records": 1
       }
@@ -36,7 +36,7 @@
       "url": "https://docs.oracle.com/en/java/javase/27/docs/specs/man/javac.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "a45eeeafcbed6ce3b71a6ca1e26a8180fba57e60a630267a09e735f1564cfd6c",
         "records": 1
       }
@@ -45,8 +45,8 @@
       "url": "https://openjdk.org/jeps/247",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "2435c9935873b9d99977692eb7b6440d52d01cc0590ca257aa5534a200e4fe8a",
+        "observed_on": "2026-12-24",
+        "sha256": "b5823c1bb640e1a23cf6dd317955307e84d46fb53da82ec3224fec1f47d60509",
         "records": 1
       }
     },
@@ -54,14 +54,14 @@
       "url": "https://openjdk.org/projects/jdk/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "a72392b0631356e3b1c482ada485965ffeb04f989da5934d6295d9eddb751d21",
+        "observed_on": "2026-12-24",
+        "sha256": "4b2c490de76023f93ecb9ca3bb3c555e0b284807cf636855a4262b1aa1de1c6a",
         "records": 1,
         "releases": [
           {
             "version": "27",
             "published_on": "2026-09-15",
-            "sha256": "a72392b0631356e3b1c482ada485965ffeb04f989da5934d6295d9eddb751d21",
+            "sha256": "4b2c490de76023f93ecb9ca3bb3c555e0b284807cf636855a4262b1aa1de1c6a",
             "channel": "unspecified"
           }
         ]
@@ -71,8 +71,8 @@
       "url": "https://openjdk.org/projects/jdk9/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "515f69776d0f62ed2d32e9db6db2bceec814c6b70e3648134f6a1558ab73f461",
+        "observed_on": "2026-12-24",
+        "sha256": "9162d35fa3d3c6f83e2396d614c29aafbfc773b4ff2cbc8d086f1b6e941f98ef",
         "records": 1
       }
     },
@@ -80,7 +80,7 @@
       "url": "https://www.oracle.com/java/technologies/java-se-support-roadmap.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "20165b51fb4c6ef6d1300c9ae25447b8ad7731c232e7e2143fdd8402f4ff05ae",
         "records": 1
       }
@@ -89,7 +89,7 @@
       "url": "https://www.oracle.com/java/technologies/javase/11all-relnotes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "931d733fdb194954b71a57b6a0017e6ed77bedfe71ae9292e863e17bf898f4bf",
         "records": 6,
         "releases": [
@@ -136,7 +136,7 @@
       "url": "https://www.oracle.com/java/technologies/javase/17all-relnotes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "0124fd9b0fa4aff8deaa307295aa12ccf8509529bfb7cbb9efaa82ce2caa553e",
         "records": 6,
         "releases": [
@@ -183,44 +183,44 @@
       "url": "https://www.oracle.com/java/technologies/javase/21all-relnotes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "30f9723d7505368c45039d2de29f291d7557fe8041e7b55cf254944ad8cbc37a",
+        "observed_on": "2026-12-24",
+        "sha256": "c15d93fa0540fe101c3e20062e9fe2ef6bebd89b95f18484f6999f3cc6edfb4f",
         "records": 6,
         "releases": [
           {
             "version": "21.0.13.1",
             "published_on": "2026-11-17",
-            "sha256": "30f9723d7505368c45039d2de29f291d7557fe8041e7b55cf254944ad8cbc37a",
+            "sha256": "c15d93fa0540fe101c3e20062e9fe2ef6bebd89b95f18484f6999f3cc6edfb4f",
             "channel": "unspecified"
           },
           {
             "version": "21.0.13.0.3",
             "published_on": "2026-10-24",
-            "sha256": "30f9723d7505368c45039d2de29f291d7557fe8041e7b55cf254944ad8cbc37a",
+            "sha256": "c15d93fa0540fe101c3e20062e9fe2ef6bebd89b95f18484f6999f3cc6edfb4f",
             "channel": "unspecified"
           },
           {
             "version": "21.0.13.0.2",
             "published_on": "2026-10-21",
-            "sha256": "30f9723d7505368c45039d2de29f291d7557fe8041e7b55cf254944ad8cbc37a",
+            "sha256": "c15d93fa0540fe101c3e20062e9fe2ef6bebd89b95f18484f6999f3cc6edfb4f",
             "channel": "unspecified"
           },
           {
             "version": "21.0.13",
             "published_on": "2026-10-20",
-            "sha256": "30f9723d7505368c45039d2de29f291d7557fe8041e7b55cf254944ad8cbc37a",
+            "sha256": "c15d93fa0540fe101c3e20062e9fe2ef6bebd89b95f18484f6999f3cc6edfb4f",
             "channel": "unspecified"
           },
           {
             "version": "21.0.12.1",
             "published_on": "2026-08-18",
-            "sha256": "30f9723d7505368c45039d2de29f291d7557fe8041e7b55cf254944ad8cbc37a",
+            "sha256": "c15d93fa0540fe101c3e20062e9fe2ef6bebd89b95f18484f6999f3cc6edfb4f",
             "channel": "unspecified"
           },
           {
             "version": "21.0.12",
             "published_on": "2026-07-21",
-            "sha256": "30f9723d7505368c45039d2de29f291d7557fe8041e7b55cf254944ad8cbc37a",
+            "sha256": "c15d93fa0540fe101c3e20062e9fe2ef6bebd89b95f18484f6999f3cc6edfb4f",
             "channel": "unspecified"
           }
         ]
@@ -230,7 +230,7 @@
       "url": "https://www.oracle.com/java/technologies/javase/25all-relnotes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
         "records": 6,
         "releases": [
@@ -277,7 +277,7 @@
       "url": "https://www.oracle.com/java/technologies/javase/26all-relnotes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "1cefdaf5950bfaa2a2b98662cdd40611002513603362f59e59f0bfae2677a4ba",
         "records": 2,
         "releases": [
@@ -300,7 +300,7 @@
       "url": "https://www.oracle.com/java/technologies/javase/27all-relnotes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "e206ac7c342a31b84134dcdb859cce68c2f8530e30c62210d2b657e0516c7b49",
         "records": 4,
         "releases": [
@@ -335,7 +335,7 @@
       "url": "https://www.oracle.com/java/technologies/javase/8all-relnotes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "4d3c9872d1077e7c0c51f777541c55f862a8959b4938321a61b06826203831c3",
         "records": 6,
         "releases": [
@@ -370,7 +370,7 @@
       "url": "https://www.oracle.com/java/technologies/javase/jdk-relnotes-index.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "917812dfb8a83ee61db80945cfebd005847ebbfdb19c262bdad1dae1aba93b06",
         "records": 1
       }
@@ -381,6 +381,90 @@
       "id": "java-toolchain-and-daemon",
       "guide": "jdk.target-java-release",
       "paragraph": "Check the wrapper before changing `JAVA_HOME`. Gradle 8.4 can select a Java 21 toolchain while the daemon stays on a compatible earlier JVM. Running Gradle itself on Java 21 requires Gradle 8.5 or later. For Java 27, both roles require Gradle 9.8.0 or later. Check the compiler selected for the task separately from the daemon JVM. [Gradle project](https://docs.gradle.org/current/userguide/compatibility.html)"
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "OpenJDK 28 build",
+      "version": "29",
+      "day": "2026-12-17",
+      "channel": "Early access",
+      "url": "https://jdk.java.net/28/",
+      "detail": "General availability is scheduled for 2027-03-09. The feature list includes structured concurrency and an incubating JSON API.",
+      "detailUrl": "https://openjdk.org/projects/jdk/28/",
+      "guide": "jdk.target-java-release"
+    },
+    {
+      "product": "OpenJDK 29 build",
+      "version": "3",
+      "day": "2026-12-17",
+      "channel": "Early access",
+      "url": "https://jdk.java.net/29/",
+      "guide": "jdk.target-java-release"
+    },
+    {
+      "product": "Oracle JDK",
+      "version": "11.0.33.1",
+      "channel": "Release",
+      "url": "https://www.oracle.com/java/technologies/javase/11all-relnotes.html",
+      "day": "2026-11-17",
+      "guide": "jdk.target-java-release"
+    },
+    {
+      "product": "Oracle JDK",
+      "version": "17.0.21.1",
+      "channel": "Release",
+      "url": "https://www.oracle.com/java/technologies/javase/17all-relnotes.html",
+      "day": "2026-11-17",
+      "guide": "jdk.target-java-release"
+    },
+    {
+      "product": "Oracle JDK",
+      "version": "21.0.13.1",
+      "channel": "Release",
+      "url": "https://www.oracle.com/java/technologies/javase/21all-relnotes.html",
+      "day": "2026-11-17",
+      "guide": "jdk.target-java-release"
+    },
+    {
+      "product": "Oracle JDK",
+      "version": "25.0.5.1",
+      "channel": "Release",
+      "url": "https://www.oracle.com/java/technologies/javase/25all-relnotes.html",
+      "day": "2026-11-17",
+      "guide": "jdk.target-java-release"
+    },
+    {
+      "product": "Oracle JDK",
+      "version": "27.0.1.1",
+      "channel": "Release",
+      "url": "https://www.oracle.com/java/technologies/javase/27all-relnotes.html",
+      "day": "2026-11-17",
+      "guide": "jdk.target-java-release"
+    },
+    {
+      "product": "Oracle JDK",
+      "version": "8u513",
+      "channel": "Release",
+      "url": "https://www.oracle.com/java/technologies/javase/8all-relnotes.html",
+      "day": "2026-11-17",
+      "guide": "jdk.target-java-release"
+    },
+    {
+      "product": "OpenJDK",
+      "version": "27",
+      "channel": "Release",
+      "url": "https://openjdk.org/projects/jdk/",
+      "day": "2026-09-15",
+      "guide": "jdk.target-java-release"
+    },
+    {
+      "product": "Oracle JDK",
+      "version": "26.0.2.1",
+      "channel": "Release",
+      "url": "https://www.oracle.com/java/technologies/javase/26all-relnotes.html",
+      "day": "2026-08-18",
+      "guide": "jdk.target-java-release"
     }
   ]
 }

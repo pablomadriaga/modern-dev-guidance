@@ -4,6 +4,10 @@ WorkManager **2.12.0** raises the library minimum to Android **API 24**. The And
 
 On Windows, the standalone fixture and an existing app copy both accepted **2.11.2 with API 23** and **2.12.0 with API 24**. The merger rejected **2.12.0 with API 23**. The [manifest merger results](workmanager-min-sdk-verification.md) record the observed combinations and the cases still open on a device.
 
+## Official updates
+
+- 2026-09-23 · [WorkManager 2.12.0](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable
+
 ## Explore this guide
 
 [What changed](workmanager-min-sdk-changes.md) · [Official sources](workmanager-min-sdk-sources.md) · [Tests and pending checks](workmanager-min-sdk-verification.md) · [History](workmanager-min-sdk-history.md)

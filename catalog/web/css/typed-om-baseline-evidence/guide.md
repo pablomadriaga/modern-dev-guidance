@@ -10,6 +10,10 @@ The version identifies the compatibility dataset. Check browser and WebView vers
 
 [Official source](https://github.com/web-platform-dx/web-features/releases/tag/v3.48.0)
 
+## Official updates
+
+- 2026-12-17 · [Web Features 3.51.0](https://github.com/web-platform-dx/web-features/releases/tag/v3.51.0) · Stable — The data set lists 28 feature status changes.
+
 ## Explore this guide
 
 [Changes](typed-om-baseline-evidence-changes.md) · [Official sources](typed-om-baseline-evidence-sources.md) · [Verification](typed-om-baseline-evidence-verification.md) · [History](typed-om-baseline-evidence-history.md)

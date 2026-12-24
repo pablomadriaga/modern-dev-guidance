@@ -4,6 +4,12 @@ Go **1.25.0** added `http.NewCrossOriginProtection().Handler`. The standard hand
 
 On Windows amd64, the catalog fixture passed on Go **1.26.11** and **1.27.0**. It observed an accepted same-origin POST, a rejected cross-origin POST without a state change, a read-only GET, and an accepted client request without origin metadata.
 
+## Official updates
+
+- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.
+- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.
+- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release
+
 ## Explore this guide
 
 [What changed](http-origin-protection-changes.md) · [Official sources](http-origin-protection-sources.md) · [Tests and pending checks](http-origin-protection-verification.md) · [History](http-origin-protection-history.md)

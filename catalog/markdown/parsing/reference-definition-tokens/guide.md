@@ -4,6 +4,10 @@ A definition such as `[manual]: https://example.org/manual` supplies the destina
 
 [Official source](https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md#L54)
 
+## Official updates
+
+- 2026-12-23 · [markdown-it 15.2.1](https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md) · Release — Shortcut and collapsed reference labels are limited to 999 Unicode code points.
+
 ## Explore this guide
 
 [Changes](reference-definition-tokens-changes.md) · [Official sources](reference-definition-tokens-sources.md) · [Verification](reference-definition-tokens-verification.md) · [History](reference-definition-tokens-history.md)

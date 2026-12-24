@@ -6,6 +6,11 @@ Fastify **5.0.0** was released on September 17, 2024 and requires **Node.js 20 o
 
 The catalog fixture uses `inject` with Fastify 4 or 5 to exercise a valid query, a default field value, a rejected empty string and the fields serialized in a response. [Fixture](../../../../examples/fastify/full-route-schemas/verify.mjs)
 
+## Official updates
+
+- 2026-12-23 · [Fastify 6.0.0-rc.0](https://github.com/fastify/fastify/releases/tag/v6.0.0-rc.0) · Release candidate
+- 2026-12-18 · [Fastify 5.12.10](https://github.com/fastify/fastify/releases/tag/v5.12.10) · Stable — The maintainers identify this as a security release.
+
 ## Explore this guide
 
 [What changed](full-route-schemas-changes.md) · [Official sources](full-route-schemas-sources.md) · [Tests and pending checks](full-route-schemas-verification.md) · [History](full-route-schemas-history.md)

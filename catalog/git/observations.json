@@ -1,158 +1,15 @@
 {
   "technology": "git",
-  "as_of": "2026-12-23",
-  "from": "2026-04-23",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
   "available": 6,
   "total": 6,
   "sources": [
     {
-      "url": "https://api.github.com/repos/git-for-windows/git/releases?per_page=30",
-      "available": true,
-      "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-        "records": 22,
-        "releases": [
-          {
-            "version": "2.98.0-rc1.windows.1",
-            "published_on": "2026-12-09",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "preview"
-          },
-          {
-            "version": "2.98.0-rc0.windows.1",
-            "published_on": "2026-12-03",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "preview"
-          },
-          {
-            "version": "2.56.1.windows.2",
-            "published_on": "2026-11-30",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "stable"
-          },
-          {
-            "version": "2.56.1.windows.1",
-            "published_on": "2026-11-10",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "stable"
-          },
-          {
-            "version": "2.56.0.windows.4",
-            "published_on": "2026-10-26",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "stable"
-          },
-          {
-            "version": "2.56.0.windows.3",
-            "published_on": "2026-10-22",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "stable"
-          },
-          {
-            "version": "2.56.0.windows.2",
-            "published_on": "2026-10-05",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "stable"
-          },
-          {
-            "version": "2.56.0.windows.1",
-            "published_on": "2026-09-28",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "stable"
-          },
-          {
-            "version": "2.56.0-rc2.windows.1",
-            "published_on": "2026-09-22",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "preview"
-          },
-          {
-            "version": "2.56.0-rc1.windows.1",
-            "published_on": "2026-09-17",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "preview"
-          },
-          {
-            "version": "2.56.0-rc0.windows.1",
-            "published_on": "2026-09-14",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "preview"
-          },
-          {
-            "version": "2.55.0.windows.5",
-            "published_on": "2026-08-20",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "stable"
-          },
-          {
-            "version": "2.53.0.windows.4",
-            "published_on": "2026-08-11",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "preview"
-          },
-          {
-            "version": "2.54.0.windows.3",
-            "published_on": "2026-08-11",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "preview"
-          },
-          {
-            "version": "2.55.0.windows.4",
-            "published_on": "2026-08-11",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "stable"
-          },
-          {
-            "version": "2.54.0.windows.2",
-            "published_on": "2026-07-14",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "preview"
-          },
-          {
-            "version": "2.55.0.windows.3",
-            "published_on": "2026-07-14",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "stable"
-          },
-          {
-            "version": "2.55.0.windows.2",
-            "published_on": "2026-07-02",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "stable"
-          },
-          {
-            "version": "2.55.0.windows.1",
-            "published_on": "2026-06-29",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "stable"
-          },
-          {
-            "version": "2.55.0-rc2.windows.1",
-            "published_on": "2026-06-24",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "preview"
-          },
-          {
-            "version": "2.55.0-rc1.windows.1",
-            "published_on": "2026-06-18",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "preview"
-          },
-          {
-            "version": "2.55.0-rc0.windows.1",
-            "published_on": "2026-06-12",
-            "sha256": "08f6cb792c47a51fa6203cf35398a9a0e03aba3697a841fb8c95439517b1bc75",
-            "channel": "preview"
-          }
-        ]
-      }
-    },
-    {
       "url": "https://git-scm.com/docs/git-rev-list/2.55.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "48d1ead6aca98f8b68fdb868d6f6968b5a2b18b7b8b298c387cf65d6a6d7a165",
         "records": 1
       }
@@ -161,17 +18,160 @@
       "url": "https://git-scm.com/docs/git/2.55.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "8224c64bb8ef6fe6aa9fd67b6cf8cea21a5f008504c4503afe8fe305c52576fd",
         "records": 1
+      }
+    },
+    {
+      "url": "https://github.com/git-for-windows/git/releases",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+        "records": 22,
+        "releases": [
+          {
+            "version": "2.98.0-rc1.windows.1",
+            "published_on": "2026-12-09",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "preview"
+          },
+          {
+            "version": "2.98.0-rc0.windows.1",
+            "published_on": "2026-12-03",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "preview"
+          },
+          {
+            "version": "2.56.1.windows.2",
+            "published_on": "2026-11-30",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "stable"
+          },
+          {
+            "version": "2.56.1.windows.1",
+            "published_on": "2026-11-10",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "stable"
+          },
+          {
+            "version": "2.56.0.windows.4",
+            "published_on": "2026-10-26",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "stable"
+          },
+          {
+            "version": "2.56.0.windows.3",
+            "published_on": "2026-10-22",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "stable"
+          },
+          {
+            "version": "2.56.0.windows.2",
+            "published_on": "2026-10-05",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "stable"
+          },
+          {
+            "version": "2.56.0.windows.1",
+            "published_on": "2026-09-28",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "stable"
+          },
+          {
+            "version": "2.56.0-rc2.windows.1",
+            "published_on": "2026-09-22",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "preview"
+          },
+          {
+            "version": "2.56.0-rc1.windows.1",
+            "published_on": "2026-09-17",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "preview"
+          },
+          {
+            "version": "2.56.0-rc0.windows.1",
+            "published_on": "2026-09-14",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "preview"
+          },
+          {
+            "version": "2.55.0.windows.5",
+            "published_on": "2026-08-20",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "stable"
+          },
+          {
+            "version": "2.53.0.windows.4",
+            "published_on": "2026-08-11",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "preview"
+          },
+          {
+            "version": "2.54.0.windows.3",
+            "published_on": "2026-08-11",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "preview"
+          },
+          {
+            "version": "2.55.0.windows.4",
+            "published_on": "2026-08-11",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "stable"
+          },
+          {
+            "version": "2.54.0.windows.2",
+            "published_on": "2026-07-14",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "preview"
+          },
+          {
+            "version": "2.55.0.windows.3",
+            "published_on": "2026-07-14",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "stable"
+          },
+          {
+            "version": "2.55.0.windows.2",
+            "published_on": "2026-07-02",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "stable"
+          },
+          {
+            "version": "2.55.0.windows.1",
+            "published_on": "2026-06-29",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "stable"
+          },
+          {
+            "version": "2.55.0-rc2.windows.1",
+            "published_on": "2026-06-24",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "preview"
+          },
+          {
+            "version": "2.55.0-rc1.windows.1",
+            "published_on": "2026-06-18",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "preview"
+          },
+          {
+            "version": "2.55.0-rc0.windows.1",
+            "published_on": "2026-06-12",
+            "sha256": "04fa17e51f9d7cbe64cb5a9353886bd3d5b09dbd5f17b4f2c5352fdc4f05de54",
+            "channel": "preview"
+          }
+        ]
       }
     },
     {
       "url": "https://github.com/git-for-windows/git/releases/tag/v2.56.0.windows.1",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "c25663fa60d6d5ccf374753a8024aff44a4098342d0325d812c417cc7c04c9bf",
+        "observed_on": "2026-12-24",
+        "sha256": "222377cbb45cbc9ebe0fb7601bee12633cb8ca986d2b4ff77228924c0c1b2ca5",
         "records": 1
       }
     },
@@ -179,8 +179,8 @@
       "url": "https://github.com/git/git/blob/v2.55.0/Documentation/RelNotes/2.55.0.adoc",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "3277fe6aded3d09bb7532405a980aa77c82507c37de6e87fd4273e469ad1ac0c",
+        "observed_on": "2026-12-24",
+        "sha256": "4606acf5aca6ba093c89e1464423f027d7164f95f8f5fc07623785dd713365d6",
         "records": 1
       }
     },
@@ -188,10 +188,36 @@
       "url": "https://github.com/git/git/tree/master/Documentation/RelNotes",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "b97be9869780347d7876987d4fe93a38db1e0985edf0e166fd8e07181401260b",
+        "observed_on": "2026-12-24",
+        "sha256": "dbb529d5c92902b775365c3d7a114e7d2582ca274f70918b1c0acc050e9942d4",
         "records": 12
       }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "Git manual",
+      "version": "2.98.0",
+      "day": "2026-12-21",
+      "channel": "Documentation",
+      "url": "https://git-scm.com/docs/git/2.55.0",
+      "guide": "git.first-parent-oldest"
+    },
+    {
+      "product": "Git for Windows",
+      "version": "2.98.0-rc1.windows.1",
+      "channel": "Release candidate",
+      "url": "https://github.com/git-for-windows/git/releases/tag/v2.98.0-rc1.windows.1",
+      "day": "2026-12-09",
+      "guide": "git.windows-81-compatibility"
+    },
+    {
+      "product": "Git for Windows",
+      "version": "2.56.1.windows.2",
+      "channel": "Stable",
+      "url": "https://github.com/git-for-windows/git/releases/tag/v2.56.1.windows.2",
+      "day": "2026-11-30",
+      "guide": "git.windows-81-compatibility"
     }
   ]
 }

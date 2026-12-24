@@ -1,7 +1,7 @@
 {
   "technology": "android-build",
-  "as_of": "2026-12-23",
-  "from": "2026-04-23",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
   "available": 14,
   "total": 14,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://android-developers.googleblog.com/2025/12/android-16-qpr2-is-released.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "be2a537de35c60fd2ab076079cde839fe10f44cfe2010df2a45983dba5d6d4ac",
+        "observed_on": "2026-12-24",
+        "sha256": "272f64e0125659d478bfec8c6d32e8d65cfa1ac532bee93a563c203871a31a38",
         "records": 1
       }
     },
@@ -18,8 +18,8 @@
       "url": "https://developer.android.com/about/versions/16/qpr2/setup-sdk?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "2661cbf452832bb6221c0dad9ef4baed1dd365ffa66b44a1148f2ceb5f716f0a",
+        "observed_on": "2026-12-24",
+        "sha256": "1325e5040006b40db6cd1cb3e4c7096bd4c470044fb28a09d52feb3251b98b66",
         "records": 1
       }
     },
@@ -27,8 +27,8 @@
       "url": "https://developer.android.com/build/jdks?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "70ea57c6bb3f566674af14a002311c39bc1c12f80471a369bc7686a06a4b9906",
+        "observed_on": "2026-12-24",
+        "sha256": "ef0027103bb2a1b2892b445f85f57d5bca877e6f466c65d90382b23ab7eb8404",
         "records": 1
       }
     },
@@ -36,8 +36,8 @@
       "url": "https://developer.android.com/build/releases/about-agp?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "2106f12c1f345ffe052b07abdc78913ea472090b3f50ed122ed0dc48f42cbcc1",
+        "observed_on": "2026-12-24",
+        "sha256": "71c037b401f552a27a80c3df053996930381fe65cc7e2eda6ee517ce2cbd950d",
         "records": 1
       }
     },
@@ -45,8 +45,8 @@
       "url": "https://developer.android.com/build/releases/agp-8-13-0-release-notes?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "c0ce206cb4f9ef15ead9e2f259280b716cb07c3dd3a3b93c74ace53c3b68921d",
+        "observed_on": "2026-12-24",
+        "sha256": "ea7d7e9dfb2686aba8b6d1a3fb203037b4ea161482be785424c539e8acbf53c8",
         "records": 1
       }
     },
@@ -54,8 +54,8 @@
       "url": "https://developer.android.com/build/releases/agp-9-2-0-release-notes?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "d8a1ef5122561e3e0d1ff9b23ac76e5223f8f65c8ba01904d8215837236a681c",
+        "observed_on": "2026-12-24",
+        "sha256": "530dc51af4476ddf7bbe510aeac3c44d7d6cb49406c746d8eead563adfad3a95",
         "records": 1
       }
     },
@@ -63,8 +63,8 @@
       "url": "https://developer.android.com/guide/topics/manifest/uses-sdk-element?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "4281cc6885ba27f0ad7c844ecb777291a1b6b1a3258f99c32e3ae7f4ecbc0090",
+        "observed_on": "2026-12-24",
+        "sha256": "90dab22989b908294026cd87a32bace6a362fe47425a8646355cf2184cb1b0a4",
         "records": 1
       }
     },
@@ -72,17 +72,17 @@
       "url": "https://developer.android.com/studio/releases/emulator?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "d50d25dbf256b4e5558dffb34a89b7d61325b97bea3c9e0df6b7d20657742987",
-        "records": 124
+        "observed_on": "2026-12-24",
+        "sha256": "5be2d59ba9c57abfe4c39da546c4c5f7fd5486eb4a3cce278ebe1c753516a8cc",
+        "records": 123
       }
     },
     {
       "url": "https://developer.android.com/studio/run/emulator-commandline?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "aed63022cacc8696f58465ec184c3e3778d00b93214e2adbc4845d00e97f91fd",
+        "observed_on": "2026-12-24",
+        "sha256": "22d0019ff4654c218bc28d150c5df839b30cc333dfcd97c02e496bb9c6ba58fb",
         "records": 20
       }
     },
@@ -90,8 +90,8 @@
       "url": "https://developer.android.com/studio/run/emulator-snapshots?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "c59f74796c73fcabd2d9e74d39bd264cc6ab5747abb85000d576d72e2966b912",
+        "observed_on": "2026-12-24",
+        "sha256": "ce88f687da423c22fc6bb5ccb65d6056982dffc730feef3c9565b85a64de8f0a",
         "records": 9
       }
     },
@@ -99,7 +99,7 @@
       "url": "https://docs.gradle.org/current/userguide/compatibility.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "891c0da421de6813a8136a53b01c2d28a93c2388f1f564a2585eb4ab05a690c7",
         "records": 1
       }
@@ -108,7 +108,7 @@
       "url": "https://gradle.org/releases/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "47aa9ba925541cedfd8a297e5ce5ed8e7bb470d0a5609eb5d7dc1621257bfb68",
         "records": 1
       }
@@ -117,7 +117,7 @@
       "url": "https://kotlinlang.org/docs/gradle-configure-project.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "04493ae916d35ce5d5ab5181e40024067a37dd9ffbfab2fd0be4b041bb61fe0a",
         "records": 1
       }
@@ -126,7 +126,7 @@
       "url": "https://kotlinlang.org/docs/releases.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "a76abf3156e8c8f632de0c2ca299835bb9a223145a643a961c95166cd06f5580",
         "records": 9
       }
@@ -147,6 +147,63 @@
       "id": "kotlin-plugin-window",
       "guide": "android-build.align-agp-sdk-gradle",
       "paragraph": "When moving to Kotlin Gradle plugin 2.5.0, compare the wrapper and Android plugin separately. Kotlin lists Gradle 8.14–9.8.1 and Android Gradle Plugin 8.8.2–9.4.1 as fully supported ranges. Check the Android plugin’s own Gradle minimum before choosing a pair within those ranges. [JetBrains](https://kotlinlang.org/docs/gradle-configure-project.html)"
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "Android API",
+      "version": "37.2",
+      "day": "2026-12-22",
+      "channel": "Documentation",
+      "url": "https://developer.android.com/build/releases/about-agp?hl=en",
+      "stamp": "Documentation updated",
+      "detail": "Google lists Android Gradle Plugin 9.4.0 as the minimum for this API level.",
+      "guide": "android-build.align-agp-sdk-gradle"
+    },
+    {
+      "product": "Android Gradle Plugin",
+      "version": "9.7.0-alpha01",
+      "day": "2026-12-17",
+      "channel": "Alpha",
+      "url": "https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml",
+      "stamp": "Index updated",
+      "guide": "android-build.align-agp-sdk-gradle"
+    },
+    {
+      "product": "Android Gradle Plugin",
+      "version": "9.6.0-rc01",
+      "day": "2026-12-17",
+      "channel": "Release candidate",
+      "url": "https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml",
+      "stamp": "Index updated",
+      "guide": "android-build.align-agp-sdk-gradle"
+    },
+    {
+      "product": "Android Gradle Plugin",
+      "version": "9.5.3",
+      "day": "2026-12-17",
+      "channel": "Stable",
+      "url": "https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml",
+      "stamp": "Index updated",
+      "detail": "AGP 9.5 requires Gradle 9.6.0 or later.",
+      "detailUrl": "https://developer.android.com/build/releases/about-agp?hl=en",
+      "guide": "android-build.align-agp-sdk-gradle"
+    },
+    {
+      "product": "Android Emulator",
+      "version": "37.3.10",
+      "day": "2026-11-19",
+      "channel": "Stable",
+      "url": "https://developer.android.com/studio/releases/emulator?hl=en",
+      "guide": "android-build.emulator-cold-boot"
+    },
+    {
+      "product": "Android Emulator",
+      "version": "37.3.10",
+      "day": "2026-11-19",
+      "channel": "Stable",
+      "url": "https://developer.android.com/studio/releases/emulator?hl=en",
+      "guide": "android-build.opengl-es-host-memory"
     }
   ]
 }

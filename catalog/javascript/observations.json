@@ -1,98 +1,15 @@
 {
   "technology": "javascript",
-  "as_of": "2026-12-23",
-  "from": "2026-04-23",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
   "available": 5,
   "total": 5,
   "sources": [
     {
-      "url": "https://api.github.com/repos/mdn/browser-compat-data/releases?per_page=30",
-      "available": true,
-      "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
-        "records": 12,
-        "releases": [
-          {
-            "version": "8.1.14",
-            "published_on": "2026-12-17",
-            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
-            "channel": "stable"
-          },
-          {
-            "version": "8.1.12",
-            "published_on": "2026-12-03",
-            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
-            "channel": "stable"
-          },
-          {
-            "version": "8.1.11",
-            "published_on": "2026-11-26",
-            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
-            "channel": "stable"
-          },
-          {
-            "version": "8.1.5",
-            "published_on": "2026-10-08",
-            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
-            "channel": "stable"
-          },
-          {
-            "version": "8.1.2",
-            "published_on": "2026-09-17",
-            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
-            "channel": "stable"
-          },
-          {
-            "version": "8.1.1",
-            "published_on": "2026-09-10",
-            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
-            "channel": "stable"
-          },
-          {
-            "version": "8.0.13",
-            "published_on": "2026-08-27",
-            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
-            "channel": "stable"
-          },
-          {
-            "version": "8.0.12",
-            "published_on": "2026-08-20",
-            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
-            "channel": "stable"
-          },
-          {
-            "version": "8.0.7",
-            "published_on": "2026-07-17",
-            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
-            "channel": "stable"
-          },
-          {
-            "version": "8.0.6",
-            "published_on": "2026-07-10",
-            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
-            "channel": "stable"
-          },
-          {
-            "version": "8.0.2",
-            "published_on": "2026-06-05",
-            "sha256": "1b2d2bdc2aede86f5e229d8fa847e2f064499c50f13d385ddf1f4fd4fe1b2bac",
-            "channel": "stable"
-          },
-          {
-            "version": "7.3.15",
-            "published_on": "2026-05-08",
-            "sha256": "760361ff46946fab810234ccd0d159a134b6bce67f795f6f00a92124ad7214e7",
-            "channel": "stable"
-          }
-        ]
-      }
-    },
-    {
       "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import/defer",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "3e99ba7a2ee30adb8d65ba30a771337e99e20b0cfc58f93e057ba142564172e9",
         "records": 1
       }
@@ -101,17 +18,100 @@
       "url": "https://ecma-international.org/publications-and-standards/standards/ecma-262/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "25030caf47241babc13760bf8a2b754df89737e059cbda5aaf3dd54881f91946",
+        "observed_on": "2026-12-24",
+        "sha256": "6cac8d10a0f3a322811aee06031ac4dd317f7da8b17e18afc5a2f37bda2b3682",
         "records": 1
+      }
+    },
+    {
+      "url": "https://github.com/mdn/browser-compat-data/releases",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "43008ed57b4098053cdedb50648a94e994df2d481aa6c0f21f154f725cee4287",
+        "records": 12,
+        "releases": [
+          {
+            "version": "8.1.14",
+            "published_on": "2026-12-17",
+            "sha256": "43008ed57b4098053cdedb50648a94e994df2d481aa6c0f21f154f725cee4287",
+            "channel": "stable"
+          },
+          {
+            "version": "8.1.12",
+            "published_on": "2026-12-03",
+            "sha256": "43008ed57b4098053cdedb50648a94e994df2d481aa6c0f21f154f725cee4287",
+            "channel": "stable"
+          },
+          {
+            "version": "8.1.11",
+            "published_on": "2026-11-26",
+            "sha256": "43008ed57b4098053cdedb50648a94e994df2d481aa6c0f21f154f725cee4287",
+            "channel": "stable"
+          },
+          {
+            "version": "8.1.5",
+            "published_on": "2026-10-08",
+            "sha256": "43008ed57b4098053cdedb50648a94e994df2d481aa6c0f21f154f725cee4287",
+            "channel": "stable"
+          },
+          {
+            "version": "8.1.2",
+            "published_on": "2026-09-17",
+            "sha256": "43008ed57b4098053cdedb50648a94e994df2d481aa6c0f21f154f725cee4287",
+            "channel": "stable"
+          },
+          {
+            "version": "8.1.1",
+            "published_on": "2026-09-10",
+            "sha256": "43008ed57b4098053cdedb50648a94e994df2d481aa6c0f21f154f725cee4287",
+            "channel": "stable"
+          },
+          {
+            "version": "8.0.13",
+            "published_on": "2026-08-27",
+            "sha256": "43008ed57b4098053cdedb50648a94e994df2d481aa6c0f21f154f725cee4287",
+            "channel": "stable"
+          },
+          {
+            "version": "8.0.12",
+            "published_on": "2026-08-20",
+            "sha256": "43008ed57b4098053cdedb50648a94e994df2d481aa6c0f21f154f725cee4287",
+            "channel": "stable"
+          },
+          {
+            "version": "8.0.7",
+            "published_on": "2026-07-17",
+            "sha256": "43008ed57b4098053cdedb50648a94e994df2d481aa6c0f21f154f725cee4287",
+            "channel": "stable"
+          },
+          {
+            "version": "8.0.6",
+            "published_on": "2026-07-10",
+            "sha256": "43008ed57b4098053cdedb50648a94e994df2d481aa6c0f21f154f725cee4287",
+            "channel": "stable"
+          },
+          {
+            "version": "8.0.2",
+            "published_on": "2026-06-05",
+            "sha256": "43008ed57b4098053cdedb50648a94e994df2d481aa6c0f21f154f725cee4287",
+            "channel": "stable"
+          },
+          {
+            "version": "7.3.15",
+            "published_on": "2026-05-08",
+            "sha256": "43008ed57b4098053cdedb50648a94e994df2d481aa6c0f21f154f725cee4287",
+            "channel": "stable"
+          }
+        ]
       }
     },
     {
       "url": "https://github.com/mdn/browser-compat-data/releases/tag/v8.1.1",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "6301625e78cf140923f263a4383dfc199fdace1903c3da196496040fb75167a0",
+        "observed_on": "2026-12-24",
+        "sha256": "c8df36475be3fd3fa8b3c61c4f85d7f808b37cf90e563cf026104f6b7572e12c",
         "records": 1
       }
     },
@@ -119,10 +119,28 @@
       "url": "https://github.com/mdn/browser-compat-data/releases/tag/v8.1.11",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "c6f86e0332b3ed2f45e9ebb615f690ea2623d0ae6fac849ed2fbee276a0ddfd9",
+        "observed_on": "2026-12-24",
+        "sha256": "92f54514fb55a39a686a26caad2520bdbc9c79488adeeef4496115ab21dc4dcd",
         "records": 1
       }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "MDN Browser Compatibility Data",
+      "version": "8.1.14",
+      "channel": "Stable",
+      "url": "https://github.com/mdn/browser-compat-data/releases/tag/v8.1.14",
+      "day": "2026-12-17",
+      "guide": "javascript.deferred-module-evaluation"
+    },
+    {
+      "product": "MDN Browser Compatibility Data",
+      "version": "8.1.14",
+      "channel": "Stable",
+      "url": "https://github.com/mdn/browser-compat-data/releases/tag/v8.1.14",
+      "day": "2026-12-17",
+      "guide": "javascript.intl-locales-first-day-data"
     }
   ]
 }

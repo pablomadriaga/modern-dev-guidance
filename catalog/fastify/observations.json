@@ -1,15 +1,51 @@
 {
   "technology": "fastify",
-  "as_of": "2026-12-23",
-  "from": "2026-04-23",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
   "available": 7,
   "total": 7,
   "sources": [
     {
-      "url": "https://api.github.com/repos/fastify/fastify/releases?per_page=30",
+      "url": "https://fastify.dev/contributors/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
+        "sha256": "0e9f2968293abe7c6ce3b3c49445cce52f10238b2a2a037ecbc09bdbfb6fa2cf",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://fastify.dev/docs/latest/Guides/Migration-Guide-V5/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "3ac2e02cfe6c7f8164315ab5e4715990d7b573f7bcf8ddfdd117c41f8e90e4bd",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://fastify.dev/docs/latest/Reference/LTS/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "9e4dc6cef36ec0ecd78a459932ec5080b1b7dbe90fa943150d239e57d99b8a5a",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://fastify.dev/docs/latest/Reference/Validation-and-Serialization/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "67dd6a317d41ce9c33926303049171f308e106a4b2e37cf06ea49ffb5c119f13",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://github.com/fastify/fastify/releases",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
         "sha256": "1ec4af31f18726291d6ebc00d0d98d12cb8d438108154b732e1718b66e0343f5",
         "records": 25,
         "releases": [
@@ -167,47 +203,11 @@
       }
     },
     {
-      "url": "https://fastify.dev/contributors/",
-      "available": true,
-      "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "0e9f2968293abe7c6ce3b3c49445cce52f10238b2a2a037ecbc09bdbfb6fa2cf",
-        "records": 1
-      }
-    },
-    {
-      "url": "https://fastify.dev/docs/latest/Guides/Migration-Guide-V5/",
-      "available": true,
-      "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "3ac2e02cfe6c7f8164315ab5e4715990d7b573f7bcf8ddfdd117c41f8e90e4bd",
-        "records": 1
-      }
-    },
-    {
-      "url": "https://fastify.dev/docs/latest/Reference/LTS/",
-      "available": true,
-      "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "9e4dc6cef36ec0ecd78a459932ec5080b1b7dbe90fa943150d239e57d99b8a5a",
-        "records": 1
-      }
-    },
-    {
-      "url": "https://fastify.dev/docs/latest/Reference/Validation-and-Serialization/",
-      "available": true,
-      "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "67dd6a317d41ce9c33926303049171f308e106a4b2e37cf06ea49ffb5c119f13",
-        "records": 1
-      }
-    },
-    {
       "url": "https://github.com/fastify/fastify/releases/tag/v5.11.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "23763ccec43f1cdb043d60679abdf5fea41b136f307c994df182222d55ea7831",
+        "observed_on": "2026-12-24",
+        "sha256": "cccc79072ca850fb081c1321376bcccfd6b6d5a14ce676716a177923f4408564",
         "records": 1
       }
     },
@@ -215,10 +215,46 @@
       "url": "https://openjsf.org/blog/fastifys-growth-and-success",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "a15f86cb5e6bbec6f2920907d101dcd99d38d09565d774686073ee91906a67bb",
+        "observed_on": "2026-12-24",
+        "sha256": "b2266afe62f3489903a09b2940a26acf0deaa510ca80cc4d2cc4dff608ed3667",
         "records": 1
       }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "Fastify",
+      "version": "6.0.0-rc.0",
+      "channel": "Release candidate",
+      "url": "https://github.com/fastify/fastify/releases/tag/v6.0.0-rc.0",
+      "day": "2026-12-23",
+      "guide": "fastify.find-route-method-normalization"
+    },
+    {
+      "product": "Fastify",
+      "version": "5.12.10",
+      "channel": "Stable",
+      "url": "https://github.com/fastify/fastify/releases/tag/v5.12.10",
+      "day": "2026-12-18",
+      "detail": "The maintainers identify this as a security release.",
+      "guide": "fastify.find-route-method-normalization"
+    },
+    {
+      "product": "Fastify",
+      "version": "6.0.0-rc.0",
+      "channel": "Release candidate",
+      "url": "https://github.com/fastify/fastify/releases/tag/v6.0.0-rc.0",
+      "day": "2026-12-23",
+      "guide": "fastify.full-route-schemas"
+    },
+    {
+      "product": "Fastify",
+      "version": "5.12.10",
+      "channel": "Stable",
+      "url": "https://github.com/fastify/fastify/releases/tag/v5.12.10",
+      "day": "2026-12-18",
+      "detail": "The maintainers identify this as a security release.",
+      "guide": "fastify.full-route-schemas"
     }
   ]
 }

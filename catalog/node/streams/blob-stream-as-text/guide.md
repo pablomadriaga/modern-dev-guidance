@@ -4,6 +4,13 @@
 
 The catalog fixture splits a multibyte character across chunks and includes invalid bytes. The decoding paths produce UTF-8 text with replacement characters for invalid sequences in their default modes. Chunk counts are observations specific to the run.
 
+## Official updates
+
+- 2026-12-23 · [Node.js 27.0.0-alpha.0.5.0](https://nodejs.org/dist/index.json) · Alpha
+- 2026-12-17 · [Node.js 26.15.1](https://nodejs.org/dist/index.json) · Release
+- 2026-12-07 · [Node.js 22.24.0](https://nodejs.org/dist/index.json) · Release
+- 2026-12-07 · [Node.js 24.24.0](https://nodejs.org/dist/index.json) · Release
+
 ## Explore this guide
 
 [What changed](blob-stream-as-text-changes.md) · [Official sources](blob-stream-as-text-sources.md) · [Tests and pending checks](blob-stream-as-text-verification.md) · [History](blob-stream-as-text-history.md)

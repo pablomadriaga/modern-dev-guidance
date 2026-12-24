@@ -10,6 +10,11 @@ This is a Java HTTP Client capability. The protocol negotiated by a request depe
 
 [Official source](https://www.oracle.com/java/technologies/javase/26-relnote-issues.html)
 
+## Official updates
+
+- 2026-12-17 · [OpenJDK 28 build 29](https://jdk.java.net/28/) · Early access — General availability is scheduled for 2027-03-09. The feature list includes structured concurrency and an incubating JSON API. [Details](https://openjdk.org/projects/jdk/28/)
+- 2026-09-15 · [OpenJDK 27](https://openjdk.org/projects/jdk/) · Release
+
 ## Explore this guide
 
 [Changes](http3-http-client-changes.md) · [Official sources](http3-http-client-sources.md) · [Verification](http3-http-client-verification.md) · [History](http3-http-client-history.md)

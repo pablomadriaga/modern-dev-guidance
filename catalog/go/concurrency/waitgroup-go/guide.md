@@ -4,6 +4,12 @@ Go **1.25** introduced `WaitGroup.Go`. The method starts a goroutine, adds the t
 
 Go **1.27** renamed the existing `go fix` analyzer from `waitgroup` to `waitgroupgo`. The verification note describes a fixture with gated workers for comparing task completion observed after `Wait`.
 
+## Official updates
+
+- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.
+- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.
+- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release
+
 ## Explore this guide
 
 [Changes](waitgroup-go-changes.md) · [Official sources](waitgroup-go-sources.md) · [Verification](waitgroup-go-verification.md) · [History](waitgroup-go-history.md)

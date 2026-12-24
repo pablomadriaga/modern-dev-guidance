@@ -10,6 +10,10 @@ The version identifies Windows App SDK, independently of the Windows OS build an
 
 [Official source](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads#windows-app-sdk-20)
 
+## Official updates
+
+- 2026-12-08 · [Windows App SDK 2.7.2](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads) · Stable
+
 ## Explore this guide
 
 [Changes](windows-app-sdk-runtime-270-changes.md) · [Official sources](windows-app-sdk-runtime-270-sources.md) · [Verification](windows-app-sdk-runtime-270-verification.md) · [History](windows-app-sdk-runtime-270-history.md)

@@ -4,6 +4,10 @@
 
 [Official source](https://developer.r-project.org/)
 
+## Official updates
+
+- 2026-10-29 · [R 4.6.2](https://developer.r-project.org/) · Release
+
 ## Explore this guide
 
 [Changes](rhyper-large-populations-changes.md) · [Official sources](rhyper-large-populations-sources.md) · [Verification](rhyper-large-populations-verification.md) · [History](rhyper-large-populations-history.md)

@@ -39,6 +39,10 @@ Compare the reported engine with the minimum for the feature and rerun the relev
 
 [Official source](https://sqlite.org/releaselog/3_54_1.html)
 
+## Official updates
+
+- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release
+
 ## Explore this guide
 
 [Changes](runtime-version-changes.md) · [Official sources](runtime-version-sources.md) · [Verification](runtime-version-verification.md) · [History](runtime-version-history.md)

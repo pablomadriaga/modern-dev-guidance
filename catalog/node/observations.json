@@ -1,7 +1,7 @@
 {
   "technology": "node",
-  "as_of": "2026-12-23",
-  "from": "2026-04-23",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
   "available": 26,
   "total": 26,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://github.com/nodejs/node",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "ce8d9d469e84f1205be84f7f30b6cb8b051b3416eb48e0e68aa52659929b7532",
+        "observed_on": "2026-12-24",
+        "sha256": "0d8366a589205f13e74a5aa55f726504a2d8bec1ed9353d8f2c8f6c440ae7008",
         "records": 1
       }
     },
@@ -18,8 +18,8 @@
       "url": "https://github.com/nodejs/node/blob/v24.22.3/doc/api/sqlite.md",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "6a945f49ea0869dfe92ea116c01ac749d8f6fa5b7f35be990a3d439e654e719b",
+        "observed_on": "2026-12-24",
+        "sha256": "e0b772bf6edcf5b5b612de8ce6f489dbc331d8420f0fa03ec4ed2c83f3b22428",
         "records": 1
       }
     },
@@ -27,8 +27,8 @@
       "url": "https://github.com/nodejs/node/pull/61806",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "e4e012f1328a787f60506e5868b247f41429c4f72dc280d3a4b6ac6d805a3550",
+        "observed_on": "2026-12-24",
+        "sha256": "cd74774c0e99d4426075a573e5574d4d9dd4b0b0467aa797de17e80a65b66e65",
         "records": 1
       }
     },
@@ -36,8 +36,8 @@
       "url": "https://github.com/nodejs/node/pull/62541",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "f2f4b46502ae50f0f0e846cea2e615e2d2917488eba43ed91f8e08e3d86bf263",
+        "observed_on": "2026-12-24",
+        "sha256": "2d9f9cbf543af0548e248f4a1e4b0aeff15a4688e2e110559aaca25af3efd295",
         "records": 1
       }
     },
@@ -45,8 +45,8 @@
       "url": "https://github.com/nodejs/node/pull/64232",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "66a4829bc070d3856dc54b4eabe707c43a2c65beb947afaf9fd2dfe196738827",
+        "observed_on": "2026-12-24",
+        "sha256": "50abfe32a00fc46c11a2f9ecd70a755ca0f8584cc3bc911db101b4997ac24dd1",
         "records": 1
       }
     },
@@ -54,8 +54,8 @@
       "url": "https://github.com/nodejs/node/pull/64392",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "e02655a53304af7643a7b899d3db26808c71fcc2db4023340bd1dc7528d5709a",
+        "observed_on": "2026-12-24",
+        "sha256": "1473aeb653cd742c255e259692daf642981e0c614fc971582a605494bc3271fc",
         "records": 1
       }
     },
@@ -63,8 +63,8 @@
       "url": "https://github.com/nodejs/Release/blob/main/schedule.json",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "34355917b58312682b901cf83b54c9ea577a10bcfe4a0623a2486f5c53aa0fd5",
+        "observed_on": "2026-12-24",
+        "sha256": "6d46ac0326b3b20b4fb3cc8cbb60dd9b8e84d26923f8562369c8ea70a4e504aa",
         "records": 1
       }
     },
@@ -72,7 +72,7 @@
       "url": "https://nodejs.org/dist/index.json",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "1cb388ed8747d68b094a291799f390ca6549e495c1e7b9c16f2e4466cae7eefc",
         "records": 52,
         "releases": [
@@ -395,7 +395,7 @@
       "url": "https://nodejs.org/download/release/v24.19.0/docs/api/buffer.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "178fb7c3afe38dd8a2cf119a9a768e92c3bf3eba5d78e48cd75954e14ddd79d8",
         "records": 1
       }
@@ -404,7 +404,7 @@
       "url": "https://nodejs.org/download/release/v24.20.0/docs/api/http.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "16f184bdf88478ee5ec0fd90448046b22bc91b6fdda91c893b1c6c4345a296ff",
         "records": 1
       }
@@ -413,7 +413,7 @@
       "url": "https://nodejs.org/download/release/v26.12.0/docs/api/sqlite.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "f84062002ea406aa1f3f502c4c8b2791891236d626fdae472ece91751a617ae8",
         "records": 1
       }
@@ -422,7 +422,7 @@
       "url": "https://nodejs.org/download/release/v26.13.1/docs/api/http.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "014bcd1817bd31cae31b12f42791d8094d222f1bc562da3ad448382bee90eaee",
         "records": 1
       }
@@ -431,7 +431,7 @@
       "url": "https://nodejs.org/download/release/v26.7.0/docs/api/all.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "0fd4fe9e3310ab8c7012a922ee001332e373c713fcf7f24f22f58ffbabc5242b",
         "records": 1
       }
@@ -440,7 +440,7 @@
       "url": "https://nodejs.org/en/about/governance",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "a2e3ced52c5c6389f515420a2561cfc59fac6568fed3d44c0961c7b1f944085b",
         "records": 1
       }
@@ -449,7 +449,7 @@
       "url": "https://nodejs.org/en/blog/release/v24.16.0/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "f3c5caaa69351457dc7a98e588701d635e15cfe6df2b6ea6d551b0055e8a240d",
         "records": 1
       }
@@ -458,7 +458,7 @@
       "url": "https://nodejs.org/en/blog/release/v24.19.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "64d7ad23dcc934a1cd25ae1bb383d107d5263ac3ae5f13d7125721a4ab4fe3a8",
         "records": 1
       }
@@ -467,7 +467,7 @@
       "url": "https://nodejs.org/en/blog/release/v24.20.0/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "610e9880a13bb0a74acc4e8320f5f8b97b369772a5bc69d2d7ce8c9bbfaccb77",
         "records": 1
       }
@@ -476,7 +476,7 @@
       "url": "https://nodejs.org/en/blog/release/v24.22.0/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "2c8f18b5d5f26586d7bdd46fc152cde46aafd5b4cef105beeaa06f6b74010162",
         "records": 1
       }
@@ -485,7 +485,7 @@
       "url": "https://nodejs.org/en/blog/release/v24.23.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "d2d0f38ae365317356c178e4cdfe7158e1bf44babcbefee323e1e8cc8546b642",
         "records": 1
       }
@@ -494,8 +494,8 @@
       "url": "https://nodejs.org/en/blog/release/v26.0.0/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "00c069477142818063601ee683c4904c8351e1dc7a365bf1e6aa360536a17e78",
+        "observed_on": "2026-12-24",
+        "sha256": "2eb68ce2aade51deb065c9e31da3728d776e026726bf129d7ba05a6b62184581",
         "records": 1
       }
     },
@@ -503,7 +503,7 @@
       "url": "https://nodejs.org/en/blog/release/v26.1.0/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "4c62546d8e4bcf2f7b48c3630f0becc87290a3c88df67487335f4ace93c004eb",
         "records": 1
       }
@@ -512,8 +512,8 @@
       "url": "https://nodejs.org/en/blog/release/v26.5.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "70d8914cc9c6eaa74739f6c1d8deaa8708e953298b6c21acd1a496dcb8c41b62",
+        "observed_on": "2026-12-24",
+        "sha256": "04827817e66b7f55af2c6df15552570d04d844cc4240a4f74e0cf9b07913411f",
         "records": 1
       }
     },
@@ -521,7 +521,7 @@
       "url": "https://nodejs.org/en/blog/release/v26.7.0/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "3b1b290b340c83a1a79b5f6c2a5a59b69759faa910941d3d47f5c025f2b9e366",
         "records": 1
       }
@@ -530,7 +530,7 @@
       "url": "https://nodejs.org/en/blog/release/v26.8.0/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "17bafe0d489c353cf9c4d0a4801b7eea176c5ef9b46d1f93e850e968ad17e9e8",
         "records": 1
       }
@@ -539,7 +539,7 @@
       "url": "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "08f09e1be07fdcd5be6e34310a25524ed59f0d3e8ce505bde8b8d33ca7b83094",
         "records": 1
       }
@@ -548,10 +548,172 @@
       "url": "https://tc39.es/proposal-temporal/docs/plaindate.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "0d625774ba06c3e586cecc812efd254f557d745aec06217dc77cecd9803dd4ef",
         "records": 1
       }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "Node.js",
+      "version": "27.0.0-alpha.0.5.0",
+      "channel": "Alpha",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-23",
+      "guide": "node.blob-stream-as-text"
+    },
+    {
+      "product": "Node.js",
+      "version": "26.15.1",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-17",
+      "guide": "node.blob-stream-as-text"
+    },
+    {
+      "product": "Node.js",
+      "version": "22.24.0",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-07",
+      "guide": "node.blob-stream-as-text"
+    },
+    {
+      "product": "Node.js",
+      "version": "24.24.0",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-07",
+      "guide": "node.blob-stream-as-text"
+    },
+    {
+      "product": "Node.js",
+      "version": "27.0.0-alpha.0.5.0",
+      "channel": "Alpha",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-23",
+      "guide": "node.buffer-string-length"
+    },
+    {
+      "product": "Node.js",
+      "version": "26.15.1",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-17",
+      "guide": "node.buffer-string-length"
+    },
+    {
+      "product": "Node.js",
+      "version": "22.24.0",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-07",
+      "guide": "node.buffer-string-length"
+    },
+    {
+      "product": "Node.js",
+      "version": "24.24.0",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-07",
+      "guide": "node.buffer-string-length"
+    },
+    {
+      "product": "Node.js",
+      "version": "27.0.0-alpha.0.5.0",
+      "channel": "Alpha",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-23",
+      "guide": "node.http-request-cancellation"
+    },
+    {
+      "product": "Node.js",
+      "version": "26.15.1",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-17",
+      "guide": "node.http-request-cancellation"
+    },
+    {
+      "product": "Node.js",
+      "version": "22.24.0",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-07",
+      "guide": "node.http-request-cancellation"
+    },
+    {
+      "product": "Node.js",
+      "version": "24.24.0",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-07",
+      "guide": "node.http-request-cancellation"
+    },
+    {
+      "product": "Node.js",
+      "version": "27.0.0-alpha.0.5.0",
+      "channel": "Alpha",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-23",
+      "guide": "node.sqlite-statement-lifetime"
+    },
+    {
+      "product": "Node.js",
+      "version": "26.15.1",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-17",
+      "guide": "node.sqlite-statement-lifetime"
+    },
+    {
+      "product": "Node.js",
+      "version": "22.24.0",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-07",
+      "guide": "node.sqlite-statement-lifetime"
+    },
+    {
+      "product": "Node.js",
+      "version": "24.24.0",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-07",
+      "guide": "node.sqlite-statement-lifetime"
+    },
+    {
+      "product": "Node.js",
+      "version": "27.0.0-alpha.0.5.0",
+      "channel": "Alpha",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-23",
+      "guide": "node.temporal-calendar-dates"
+    },
+    {
+      "product": "Node.js",
+      "version": "26.15.1",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-17",
+      "guide": "node.temporal-calendar-dates"
+    },
+    {
+      "product": "Node.js",
+      "version": "22.24.0",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-07",
+      "guide": "node.temporal-calendar-dates"
+    },
+    {
+      "product": "Node.js",
+      "version": "24.24.0",
+      "channel": "Release",
+      "url": "https://nodejs.org/dist/index.json",
+      "day": "2026-12-07",
+      "guide": "node.temporal-calendar-dates"
     }
   ]
 }

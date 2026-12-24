@@ -10,6 +10,10 @@ The dot-command belongs to the sqlite3 shell. The optional SQL extension and emb
 
 [Official source](https://sqlite.org/releaselog/3_54_0.html)
 
+## Official updates
+
+- 2026-12-07 · [SQLite 3.55.0](https://sqlite.org/chronology.html) · Release
+
 ## Explore this guide
 
 [Changes](diskused-dot-command-changes.md) · [Official sources](diskused-dot-command-sources.md) · [Verification](diskused-dot-command-verification.md) · [History](diskused-dot-command-history.md)

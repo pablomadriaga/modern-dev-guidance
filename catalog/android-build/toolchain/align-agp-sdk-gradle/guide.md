@@ -10,6 +10,13 @@ For Android Gradle Plugin 9.2, check three constraints together. The wrapper mus
 
 When moving to Kotlin Gradle plugin 2.5.0, compare the wrapper and Android plugin separately. Kotlin lists Gradle 8.14–9.8.1 and Android Gradle Plugin 8.8.2–9.4.1 as fully supported ranges. Check the Android plugin’s own Gradle minimum before choosing a pair within those ranges. [JetBrains](https://kotlinlang.org/docs/gradle-configure-project.html)
 
+## Official updates
+
+- Documentation updated 2026-12-22 · [Android API 37.2](https://developer.android.com/build/releases/about-agp?hl=en) · Documentation — Google lists Android Gradle Plugin 9.4.0 as the minimum for this API level.
+- Index updated 2026-12-17 · [Android Gradle Plugin 9.7.0-alpha01](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Alpha
+- Index updated 2026-12-17 · [Android Gradle Plugin 9.6.0-rc01](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Release candidate
+- Index updated 2026-12-17 · [Android Gradle Plugin 9.5.3](https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/maven-metadata.xml) · Stable — AGP 9.5 requires Gradle 9.6.0 or later. [Details](https://developer.android.com/build/releases/about-agp?hl=en)
+
 ## Explore this guide
 
 [What changed](align-agp-sdk-gradle-changes.md) · [Official sources](align-agp-sdk-gradle-sources.md) · [Tests and pending checks](align-agp-sdk-gradle-verification.md) · [History](align-agp-sdk-gradle-history.md)

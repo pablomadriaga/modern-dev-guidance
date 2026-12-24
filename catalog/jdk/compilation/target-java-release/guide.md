@@ -8,6 +8,19 @@ In Gradle the JVM running the build, the compiler selected by a Java toolchain a
 
 Check the wrapper before changing `JAVA_HOME`. Gradle 8.4 can select a Java 21 toolchain while the daemon stays on a compatible earlier JVM. Running Gradle itself on Java 21 requires Gradle 8.5 or later. For Java 27, both roles require Gradle 9.8.0 or later. Check the compiler selected for the task separately from the daemon JVM. [Gradle project](https://docs.gradle.org/current/userguide/compatibility.html)
 
+## Official updates
+
+- 2026-12-17 · [OpenJDK 28 build 29](https://jdk.java.net/28/) · Early access — General availability is scheduled for 2027-03-09. The feature list includes structured concurrency and an incubating JSON API. [Details](https://openjdk.org/projects/jdk/28/)
+- 2026-12-17 · [OpenJDK 29 build 3](https://jdk.java.net/29/) · Early access
+- 2026-11-17 · [Oracle JDK 11.0.33.1](https://www.oracle.com/java/technologies/javase/11all-relnotes.html) · Release
+- 2026-11-17 · [Oracle JDK 17.0.21.1](https://www.oracle.com/java/technologies/javase/17all-relnotes.html) · Release
+- 2026-11-17 · [Oracle JDK 21.0.13.1](https://www.oracle.com/java/technologies/javase/21all-relnotes.html) · Release
+- 2026-11-17 · [Oracle JDK 25.0.5.1](https://www.oracle.com/java/technologies/javase/25all-relnotes.html) · Release
+- 2026-11-17 · [Oracle JDK 27.0.1.1](https://www.oracle.com/java/technologies/javase/27all-relnotes.html) · Release
+- 2026-11-17 · [Oracle JDK 8u513](https://www.oracle.com/java/technologies/javase/8all-relnotes.html) · Release
+- 2026-09-15 · [OpenJDK 27](https://openjdk.org/projects/jdk/) · Release
+- 2026-08-18 · [Oracle JDK 26.0.2.1](https://www.oracle.com/java/technologies/javase/26all-relnotes.html) · Release
+
 ## Explore this guide
 
 [What changed](target-java-release-changes.md) · [Official sources](target-java-release-sources.md) · [Tests and pending checks](target-java-release-verification.md) · [History](target-java-release-history.md)

@@ -1,45 +1,16 @@
 {
   "technology": "express",
-  "as_of": "2026-12-23",
-  "from": "2026-04-23",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
   "available": 6,
   "total": 6,
   "sources": [
     {
-      "url": "https://api.github.com/repos/expressjs/express/releases?per_page=30",
-      "available": true,
-      "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "29c91e3a643f830697f92011ff6cb215a290d69574f17e1383cdc24f140f1daf",
-        "records": 3,
-        "releases": [
-          {
-            "version": "5.3.0",
-            "published_on": "2026-10-09",
-            "sha256": "29c91e3a643f830697f92011ff6cb215a290d69574f17e1383cdc24f140f1daf",
-            "channel": "stable"
-          },
-          {
-            "version": "4.22.3",
-            "published_on": "2026-09-14",
-            "sha256": "29c91e3a643f830697f92011ff6cb215a290d69574f17e1383cdc24f140f1daf",
-            "channel": "stable"
-          },
-          {
-            "version": "4.22.2",
-            "published_on": "2026-05-11",
-            "sha256": "29c91e3a643f830697f92011ff6cb215a290d69574f17e1383cdc24f140f1daf",
-            "channel": "stable"
-          }
-        ]
-      }
-    },
-    {
       "url": "https://expressjs.com/en/blog/2025-03-31-v5-1-latest-release/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "6d7ec2ffe454a92edefcfdc5ab119db02487e42bcc71798354492521e2f7f7c6",
+        "observed_on": "2026-12-24",
+        "sha256": "af17f4907f992838065c31d4b080df01f7038c398365a7772b8cfc9f77f37942",
         "records": 1
       }
     },
@@ -47,7 +18,7 @@
       "url": "https://expressjs.com/en/guide/migrating-5/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "c7d6a36f00dac500a79303162651e63d7997dccab33e51fb1ed11d3b2db0db84",
         "records": 1
       }
@@ -56,7 +27,7 @@
       "url": "https://expressjs.com/en/resources/community/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "b5e41ccf453856f0258746f8b30d76878fad7f8df8fefaa25cc6494f42bcabcd",
         "records": 1
       }
@@ -65,19 +36,68 @@
       "url": "https://expressjs.com/en/support/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "1938d6fbe50d4320d049db2e61af3b245ba534b2dc9197ec9dad2cee8a08c7e8",
         "records": 1
+      }
+    },
+    {
+      "url": "https://github.com/expressjs/express/releases",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "972f5b9f1f1d996f292e3e5670308289e3e50c7dca177eb2644fe4a63f0443a1",
+        "records": 3,
+        "releases": [
+          {
+            "version": "5.3.0",
+            "published_on": "2026-10-09",
+            "sha256": "972f5b9f1f1d996f292e3e5670308289e3e50c7dca177eb2644fe4a63f0443a1",
+            "channel": "stable"
+          },
+          {
+            "version": "4.22.3",
+            "published_on": "2026-09-14",
+            "sha256": "972f5b9f1f1d996f292e3e5670308289e3e50c7dca177eb2644fe4a63f0443a1",
+            "channel": "stable"
+          },
+          {
+            "version": "4.22.2",
+            "published_on": "2026-05-11",
+            "sha256": "972f5b9f1f1d996f292e3e5670308289e3e50c7dca177eb2644fe4a63f0443a1",
+            "channel": "stable"
+          }
+        ]
       }
     },
     {
       "url": "https://github.com/expressjs/express/releases/tag/v4.22.2",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "3ceb32f71f3ef562f0682e14fb1eaeb315d07d365112f4b2dc4c80a4703e4ebf",
+        "observed_on": "2026-12-24",
+        "sha256": "1aae36a8e4844d64c15f5ee1a830a9af700863c47f09a64993b4f6467919225b",
         "records": 1
       }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "Express",
+      "version": "5.3.0",
+      "channel": "Stable",
+      "url": "https://github.com/expressjs/express/releases/tag/v5.3.0",
+      "day": "2026-10-09",
+      "detail": "Fixes conflicting Content-Length and Transfer-Encoding headers in res.send.",
+      "guide": "express.named-route-wildcards"
+    },
+    {
+      "product": "Express",
+      "version": "5.3.0",
+      "channel": "Stable",
+      "url": "https://github.com/expressjs/express/releases/tag/v5.3.0",
+      "day": "2026-10-09",
+      "detail": "Fixes conflicting Content-Length and Transfer-Encoding headers in res.send.",
+      "guide": "express.repeated-query-keys"
     }
   ]
 }

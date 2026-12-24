@@ -4,6 +4,10 @@ Draft 2020-12 uses `prefixItems` for positions in a tuple, and `items` for the r
 
 [Official source](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04)
 
+## Official updates
+
+- 2026-10-14 · [JSON Schema core revision 04](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04) · Draft
+
 ## Explore this guide
 
 [Changes](validate-tuple-by-dialect-changes.md) · [Official sources](validate-tuple-by-dialect-sources.md) · [Verification](validate-tuple-by-dialect-verification.md) · [History](validate-tuple-by-dialect-history.md)

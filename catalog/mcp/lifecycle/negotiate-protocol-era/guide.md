@@ -4,6 +4,10 @@ MCP revision **2026-07-28** carries protocol version, identity, and capability m
 
 The **2025-11-25** lifecycle uses `initialize` and `notifications/initialized` for connection setup. Protocol revision, SDK package version, and transport coverage are distinct. The linked notes identify the official binding and the catalog's open verification cases.
 
+## Official updates
+
+- 2026-07-28 · [Model Context Protocol](https://modelcontextprotocol.io/specification/) · Specification
+
 ## Explore this guide
 
 [What changed](negotiate-protocol-era-changes.md) · [Official sources](negotiate-protocol-era-sources.md) · [Tests and pending checks](negotiate-protocol-era-verification.md) · [History](negotiate-protocol-era-history.md)

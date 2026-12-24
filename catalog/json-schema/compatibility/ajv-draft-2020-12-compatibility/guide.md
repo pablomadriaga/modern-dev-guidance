@@ -12,6 +12,10 @@ The archived run reports 1056 passes, 27 failures, 236 errors and 0 skipped resu
 
 [Official source](https://bowtie.report/draft2020-12.json)
 
+## Official updates
+
+- 2026-10-14 · [JSON Schema core revision 04](https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04) · Draft
+
 ## Explore this guide
 
 [Changes](ajv-draft-2020-12-compatibility-changes.md) · [Official sources](ajv-draft-2020-12-compatibility-sources.md) · [Verification](ajv-draft-2020-12-compatibility-verification.md) · [History](ajv-draft-2020-12-compatibility-history.md)

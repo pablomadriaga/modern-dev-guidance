@@ -1,7 +1,7 @@
 {
   "technology": "java",
-  "as_of": "2026-12-23",
-  "from": "2026-04-23",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
   "available": 8,
   "total": 8,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://docs.oracle.com/en/java/javase/13/language/try-resources.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "bba1d0b6e169d0702761e8ab11d7d97376da5f5ada2521409780bde787deb37d",
         "records": 1
       }
@@ -18,7 +18,7 @@
       "url": "https://docs.oracle.com/en/java/javase/27/docs/specs/man/javac.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "a45eeeafcbed6ce3b71a6ca1e26a8180fba57e60a630267a09e735f1564cfd6c",
         "records": 1
       }
@@ -27,7 +27,7 @@
       "url": "https://docs.oracle.com/javase/specs/jls/se9/html/jls-14.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "153ad056df7d4b03336f99baaf7f24bc81e34be32062bcf79436302c1ef387dd",
         "records": 1
       }
@@ -36,8 +36,8 @@
       "url": "https://github.com/openjdk/jdk/tags",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "ffbf32b14f98533c08aea9aefb35e013684567819a20655b75423d8cd4d99210",
+        "observed_on": "2026-12-24",
+        "sha256": "ae3b9cf8b7cbc8f6d9fe168d1b636c99fb9d674ff627110db1bbbfcd2b4bc223",
         "records": 12
       }
     },
@@ -45,7 +45,7 @@
       "url": "https://mreinhold.org/blog/jdk7-ga",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "d44e743308b0fd2daf960b55f5aacc1d6033dbf9aa386a2f160008d4fbd71a58",
         "records": 1
       }
@@ -54,7 +54,7 @@
       "url": "https://www.oracle.com/java/technologies/java-se-support-roadmap.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "20165b51fb4c6ef6d1300c9ae25447b8ad7731c232e7e2143fdd8402f4ff05ae",
         "records": 1
       }
@@ -63,7 +63,7 @@
       "url": "https://www.oracle.com/java/technologies/javase/26-relnote-issues.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "b5cd52983f293ad43290c98683092e50421702a7e10c1cfa1e826135ad41ee42",
         "records": 1
       }
@@ -72,10 +72,48 @@
       "url": "https://www.oracle.com/technical-resources/articles/java/trywithresources.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "a5e39e3d1e374eddde5723f1f705dd5165d60f1961c335d269071f4d23dca1c4",
         "records": 1
       }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "OpenJDK 28 build",
+      "version": "29",
+      "day": "2026-12-17",
+      "channel": "Early access",
+      "url": "https://jdk.java.net/28/",
+      "detail": "General availability is scheduled for 2027-03-09. The feature list includes structured concurrency and an incubating JSON API.",
+      "detailUrl": "https://openjdk.org/projects/jdk/28/",
+      "guide": "java.close-owned-resources"
+    },
+    {
+      "product": "OpenJDK",
+      "version": "27",
+      "channel": "Release",
+      "url": "https://openjdk.org/projects/jdk/",
+      "day": "2026-09-15",
+      "guide": "java.close-owned-resources"
+    },
+    {
+      "product": "OpenJDK 28 build",
+      "version": "29",
+      "day": "2026-12-17",
+      "channel": "Early access",
+      "url": "https://jdk.java.net/28/",
+      "detail": "General availability is scheduled for 2027-03-09. The feature list includes structured concurrency and an incubating JSON API.",
+      "detailUrl": "https://openjdk.org/projects/jdk/28/",
+      "guide": "java.http3-http-client"
+    },
+    {
+      "product": "OpenJDK",
+      "version": "27",
+      "channel": "Release",
+      "url": "https://openjdk.org/projects/jdk/",
+      "day": "2026-09-15",
+      "guide": "java.http3-http-client"
     }
   ]
 }

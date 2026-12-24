@@ -4,6 +4,11 @@ The Android contact picker introduced at **API 37** uses `ContactsPickerSessionC
 
 The catalog fixture compiled the guarded session picker with SDK 37.0 and the field-specific picker with SDK 36.1. The session class was unavailable under SDK 36.1. Device selection and cancellation observations remain open.
 
+## Official updates
+
+- Documentation updated 2026-12-22 · [Android 17 QPR2 API 37.2](https://developer.android.com/about/versions/17/qpr2/release-notes?hl=en) · Documentation — Apps can no longer keep their processes alive by repeatedly broadcasting to themselves.
+- 2026-12-16 · [Android 17 QPR3 Beta 6](https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en) · Preview
+
 ## Explore this guide
 
 [What changed](contacts-picker-changes.md) · [Official sources](contacts-picker-sources.md) · [Tests and pending checks](contacts-picker-verification.md) · [History](contacts-picker-history.md)

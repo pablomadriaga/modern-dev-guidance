@@ -10,6 +10,10 @@ The version describes the AndroidX artifacts. Platform availability and Android 
 
 [Official source](https://developer.android.com/jetpack/androidx/releases/appfunctions?hl=en#1.0.0)
 
+## Official updates
+
+- 2026-11-18 · [AndroidX AppFunctions 1.0.0](https://developer.android.com/jetpack/androidx/versions/stable-channel?hl=en) · Stable
+
 ## Explore this guide
 
 [Changes](stable-artifact-set-changes.md) · [Official sources](stable-artifact-set-sources.md) · [Verification](stable-artifact-set-verification.md) · [History](stable-artifact-set-history.md)

@@ -4,6 +4,10 @@
 
 [Official source](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.1)
 
+## Official updates
+
+- 2026-12-17 · [MDN Browser Compatibility Data 8.1.14](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.14) · Stable
+
 ## Explore this guide
 
 [Changes](deferred-module-evaluation-changes.md) · [Official sources](deferred-module-evaluation-sources.md) · [Verification](deferred-module-evaluation-verification.md) · [History](deferred-module-evaluation-history.md)

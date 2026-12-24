@@ -24,6 +24,12 @@ The original announcement listed `1.24.12`. The official Go release log ties the
 
 [Official source](https://go.dev/doc/devel/release#go1.25.6)
 
+## Official updates
+
+- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.
+- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.
+- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release
+
 ## Explore this guide
 
 [Changes](cmd-go-module-build-advisory-changes.md) · [Official sources](cmd-go-module-build-advisory-sources.md) · [Verification](cmd-go-module-build-advisory-verification.md) · [History](cmd-go-module-build-advisory-history.md)

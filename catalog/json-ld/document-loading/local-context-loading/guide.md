@@ -4,6 +4,10 @@ JSON-LD expansion can need an external context. The processor's document loader 
 
 [Official source](https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0)
 
+## Official updates
+
+- 2026-09-02 · [PyLD 3.3.0](https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0) · Stable — Adds FileDocumentLoader for local file URLs.
+
 ## Explore this guide
 
 [Changes](local-context-loading-changes.md) · [Official sources](local-context-loading-sources.md) · [Verification](local-context-loading-verification.md) · [History](local-context-loading-history.md)

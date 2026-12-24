@@ -4,6 +4,10 @@ With `--no-clobber --output report.txt`, an existing `report.txt` keeps its cont
 
 [Official source](https://curl.se/changes.html)
 
+## Official updates
+
+- 2026-12-09 · [curl 8.24.0](https://curl.se/changes.html) · Release — The project removed NTLM support.
+
 ## Explore this guide
 
 [Changes](no-clobber-output-names-changes.md) · [Official sources](no-clobber-output-names-sources.md) · [Verification](no-clobber-output-names-verification.md) · [History](no-clobber-output-names-history.md)

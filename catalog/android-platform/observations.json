@@ -1,7 +1,7 @@
 {
   "technology": "android-platform",
-  "as_of": "2026-12-23",
-  "from": "2026-04-23",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
   "available": 11,
   "total": 11,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://developer.android.com/about/versions/16/behavior-changes-16?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "30514698faf1a170e804441578019832b4d3e094bbe9a7810c9e56a690534b57",
+        "observed_on": "2026-12-24",
+        "sha256": "dedc5369e966b09a96d0e50c130c8a04197690fde3496788f3e396891cb9ff4c",
         "records": 1
       }
     },
@@ -18,8 +18,8 @@
       "url": "https://developer.android.com/about/versions/17/behavior-changes-17?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "a04a742af8f6110be224bcd761e3142b9c2e4d11e3230bf826bb22fbe16a845e",
+        "observed_on": "2026-12-24",
+        "sha256": "410364f991cda7f0ccbe142393a5e0b23c28843414bc932cf2058a2695ca71aa",
         "records": 33
       }
     },
@@ -27,8 +27,8 @@
       "url": "https://developer.android.com/about/versions/17/changes/ff-restrictions-ignored?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "f5c5aa575b9d34e9037576e6b5910bd0bbefcfc32f9aa731dd0c860a96b94297",
+        "observed_on": "2026-12-24",
+        "sha256": "fbad7603b7cc82abf524798cdf016ce31b4ff643918d42efb7a571e5d845fcad",
         "records": 1
       }
     },
@@ -36,8 +36,8 @@
       "url": "https://developer.android.com/about/versions/17/features/contact-picker?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "4563d4633e65fc1152d44cccdc301c4e27f31a9efbbf808700a6a578d1678c25",
+        "observed_on": "2026-12-24",
+        "sha256": "78001eb8143a10afe59bb0791ab79e961cd036171b73e6cfb44f984911f297cc",
         "records": 1
       }
     },
@@ -45,8 +45,8 @@
       "url": "https://developer.android.com/about/versions/17/release-notes?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "af6a09a17a648465ef6f43bc7098fdef1a9930f837586bc42363d409af65397f",
+        "observed_on": "2026-12-24",
+        "sha256": "efd982d514d3e9b0b36a1837d8468885bf12764d79d89909caf23a1bb50405fd",
         "records": 36
       }
     },
@@ -54,8 +54,8 @@
       "url": "https://developer.android.com/blog/posts/android-17-is-here?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "f633669af32eb2e86751c7a7f0d8185bd0e5528c2b226d377f2002d53cee5621",
+        "observed_on": "2026-12-24",
+        "sha256": "76ac963aad93b1d046417a3e105e49aa13b1025ced6b55e7eb4b73bb2ff8355a",
         "records": 1
       }
     },
@@ -63,8 +63,8 @@
       "url": "https://developer.android.com/build/releases/about-agp?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "2106f12c1f345ffe052b07abdc78913ea472090b3f50ed122ed0dc48f42cbcc1",
+        "observed_on": "2026-12-24",
+        "sha256": "71c037b401f552a27a80c3df053996930381fe65cc7e2eda6ee517ce2cbd950d",
         "records": 1
       }
     },
@@ -72,8 +72,8 @@
       "url": "https://developer.android.com/build/releases/agp-9-2-0-release-notes?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "d8a1ef5122561e3e0d1ff9b23ac76e5223f8f65c8ba01904d8215837236a681c",
+        "observed_on": "2026-12-24",
+        "sha256": "530dc51af4476ddf7bbe510aeac3c44d7d6cb49406c746d8eead563adfad3a95",
         "records": 1
       }
     },
@@ -81,8 +81,8 @@
       "url": "https://developer.android.com/guide/components/intents-common?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "7a822a9dfcbd8d94490c292c75cca5a1bf922eb644f35a4f6b9dbe5c03e1eb87",
+        "observed_on": "2026-12-24",
+        "sha256": "792827b05b7027e8ffb9d2f4d1e6ab3a261420fece20d2cdbe022f398b901e65",
         "records": 1
       }
     },
@@ -90,8 +90,8 @@
       "url": "https://developer.android.com/reference/android/provider/ContactsPickerSessionContract?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "fba746479644884b669a4ba819e56a3ba628f50d83673bdbacf223003a314c79",
+        "observed_on": "2026-12-24",
+        "sha256": "2d5e84e415cbfc45fba9dd26454d3fc94975204534e90bbf0c2c94a883ac0a9b",
         "records": 1
       }
     },
@@ -99,10 +99,66 @@
       "url": "https://source.android.com/docs/security/bulletin/asb-overview",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "636914b32309117bb3f0feee0a1f1ecb151fec6bf126b2f260ee179dc3b92fe1",
+        "observed_on": "2026-12-24",
+        "sha256": "e89b2dd0c7cc9cc017e263443c199b8d248a489a134afdb0fe1898e6974b0265",
         "records": 1
       }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "Android 17 QPR2 API",
+      "version": "37.2",
+      "day": "2026-12-22",
+      "channel": "Documentation",
+      "url": "https://developer.android.com/about/versions/17/qpr2/release-notes?hl=en",
+      "stamp": "Documentation updated",
+      "detail": "Apps can no longer keep their processes alive by repeatedly broadcasting to themselves.",
+      "guide": "android-platform.cross-profile-loopback"
+    },
+    {
+      "product": "Android 17 QPR3 Beta",
+      "version": "6",
+      "day": "2026-12-16",
+      "channel": "Preview",
+      "url": "https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en",
+      "guide": "android-platform.cross-profile-loopback"
+    },
+    {
+      "product": "Android 17 QPR2 API",
+      "version": "37.2",
+      "day": "2026-12-22",
+      "channel": "Documentation",
+      "url": "https://developer.android.com/about/versions/17/qpr2/release-notes?hl=en",
+      "stamp": "Documentation updated",
+      "detail": "Apps can no longer keep their processes alive by repeatedly broadcasting to themselves.",
+      "guide": "android.adapt-large-screen-orientation"
+    },
+    {
+      "product": "Android 17 QPR3 Beta",
+      "version": "6",
+      "day": "2026-12-16",
+      "channel": "Preview",
+      "url": "https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en",
+      "guide": "android.adapt-large-screen-orientation"
+    },
+    {
+      "product": "Android 17 QPR2 API",
+      "version": "37.2",
+      "day": "2026-12-22",
+      "channel": "Documentation",
+      "url": "https://developer.android.com/about/versions/17/qpr2/release-notes?hl=en",
+      "stamp": "Documentation updated",
+      "detail": "Apps can no longer keep their processes alive by repeatedly broadcasting to themselves.",
+      "guide": "android.contacts-picker"
+    },
+    {
+      "product": "Android 17 QPR3 Beta",
+      "version": "6",
+      "day": "2026-12-16",
+      "channel": "Preview",
+      "url": "https://developer.android.com/about/versions/17/qpr3/release-notes?hl=en",
+      "guide": "android.contacts-picker"
     }
   ]
 }

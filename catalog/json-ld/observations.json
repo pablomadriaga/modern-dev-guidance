@@ -1,15 +1,24 @@
 {
   "technology": "json-ld",
-  "as_of": "2026-12-23",
-  "from": "2026-04-23",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
   "available": 5,
   "total": 5,
   "sources": [
     {
-      "url": "https://api.github.com/repos/digitalbazaar/pyld/releases?per_page=30",
+      "url": "https://github.com/digitalbazaar/pyld/blob/v3.3.0/CHANGELOG.md",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
+        "sha256": "260f93fd9df23c4963cd2bc0e377feb82d821cbe27b9fa4b8b15f83a2d48fb8e",
+        "records": 1
+      }
+    },
+    {
+      "url": "https://github.com/digitalbazaar/pyld/releases",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
         "sha256": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
         "records": 4,
         "releases": [
@@ -41,20 +50,11 @@
       }
     },
     {
-      "url": "https://github.com/digitalbazaar/pyld/blob/v3.3.0/CHANGELOG.md",
-      "available": true,
-      "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "d1cc7fc08b39d0c1987ebddfe61d45e6475bc26f8872dad1794cdf658f894a74",
-        "records": 1
-      }
-    },
-    {
       "url": "https://github.com/digitalbazaar/pyld/releases/tag/v3.1.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "3998bbd41edf935381eee60d9ad962e3c7030ebf3f33b216f5f08c077fcc7dbd",
+        "observed_on": "2026-12-24",
+        "sha256": "3161a4ab07ff8c1a76ceb2c6044e89387f004814b38fe1443c362f7f8c53cf8f",
         "records": 1
       }
     },
@@ -62,8 +62,8 @@
       "url": "https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "c5be2c3c07510b9dbdecfa496e695c62581967b34dba2446085c8f773e7ca22b",
+        "observed_on": "2026-12-24",
+        "sha256": "3af67d54df9e6f1dfaf4ed36b5be5ccae6b1c1152edb5fda24eb43c859744d48",
         "records": 1
       }
     },
@@ -71,10 +71,30 @@
       "url": "https://www.w3.org/TR/json-ld11-api/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "380ddb64232c701a8ff969e22646451e20fe66d264e34a5bc4c5b018e8c77f55",
         "records": 1
       }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "PyLD",
+      "version": "3.3.0",
+      "channel": "Stable",
+      "url": "https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0",
+      "day": "2026-09-02",
+      "detail": "Adds FileDocumentLoader for local file URLs.",
+      "guide": "json-ld.local-context-loading"
+    },
+    {
+      "product": "PyLD",
+      "version": "3.3.0",
+      "channel": "Stable",
+      "url": "https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0",
+      "day": "2026-09-02",
+      "detail": "Adds FileDocumentLoader for local file URLs.",
+      "guide": "json-ld.pyld-base-expansion"
     }
   ]
 }

@@ -20,6 +20,12 @@ The documented impact concerns file metadata when listing directories under a Ro
 
 [Official source](https://go.dev/doc/devel/release#go1.26.1)
 
+## Official updates
+
+- 2026-12-08 · [Go 1.26.12](https://go.dev/doc/devel/release#go1.26.12) · Release — Includes security fixes.
+- 2026-12-08 · [Go 1.27.5](https://go.dev/doc/devel/release#go1.27.5) · Release — Includes security fixes.
+- 2026-08-19 · [Go 1.25.14](https://go.dev/doc/devel/release#go1.25.14) · Release
+
 ## Explore this guide
 
 [Changes](os-root-directory-advisory-changes.md) · [Official sources](os-root-directory-advisory-sources.md) · [Verification](os-root-directory-advisory-verification.md) · [History](os-root-directory-advisory-history.md)

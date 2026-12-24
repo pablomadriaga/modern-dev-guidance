@@ -10,6 +10,10 @@ The revision and extension capability are separate checks. Client and server sup
 
 [Official source](https://modelcontextprotocol.io/specification/2026-07-28/changelog#major-changes)
 
+## Official updates
+
+- 2026-07-28 · [Model Context Protocol](https://modelcontextprotocol.io/specification/) · Specification
+
 ## Explore this guide
 
 [Changes](tasks-as-extension-changes.md) · [Official sources](tasks-as-extension-sources.md) · [Verification](tasks-as-extension-verification.md) · [History](tasks-as-extension-history.md)

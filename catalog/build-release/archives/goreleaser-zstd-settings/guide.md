@@ -10,6 +10,10 @@ The release note concerns GoReleaser archive settings for zstd. It supplies no c
 
 [Official source](https://github.com/goreleaser/goreleaser/releases/tag/v2.19.0)
 
+## Official updates
+
+- 2026-12-22 · [GoReleaser 2.20.7](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.7) · Stable
+
 ## Explore this guide
 
 [Changes](goreleaser-zstd-settings-changes.md) · [Official sources](goreleaser-zstd-settings-sources.md) · [Verification](goreleaser-zstd-settings-verification.md) · [History](goreleaser-zstd-settings-history.md)

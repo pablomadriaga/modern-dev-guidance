@@ -6,6 +6,10 @@ Express 5.0.0 first shipped in September 2024 and requires **Node.js 18 or later
 
 The catalog's loopback fixture exercises an explicit route, the root, and a nested path. The Express 5 case also exercises a wildcard without braces. [Fixture](../../../../examples/express/named-route-wildcards/verify.mjs)
 
+## Official updates
+
+- 2026-10-09 · [Express 5.3.0](https://github.com/expressjs/express/releases/tag/v5.3.0) · Stable — Fixes conflicting Content-Length and Transfer-Encoding headers in res.send.
+
 ## Explore this guide
 
 [What changed](named-route-wildcards-changes.md) · [Official sources](named-route-wildcards-sources.md) · [Tests and pending checks](named-route-wildcards-verification.md) · [History](named-route-wildcards-history.md)

@@ -1,7 +1,7 @@
 {
   "technology": "markdown",
-  "as_of": "2026-12-23",
-  "from": "2026-04-23",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
   "available": 3,
   "total": 3,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://github.com/markdown-it/markdown-it/blob/15.0.0/CHANGELOG.md",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
-        "sha256": "1ad382e20960b5abb24707107728af852b866e68956199ec0ede7687e35b61b9",
+        "observed_on": "2026-12-24",
+        "sha256": "0e800fdbe501c473983452088e1467b6ecd7db7dea60749c1c40afbe7cfcc1ff",
         "records": 1
       }
     },
@@ -18,7 +18,7 @@
       "url": "https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "2e196c44adebad3e38f860187bf93304eec3c53d79655bf62942ad331fe57533",
         "records": 62
       }
@@ -27,10 +27,30 @@
       "url": "https://spec.commonmark.org/0.31.2/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "sha256": "c85f56cc2101f761cc94215c677cd2c7c1ecca9c47be016479fdfe718af60f0d",
         "records": 1
       }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "markdown-it",
+      "version": "15.2.1",
+      "day": "2026-12-23",
+      "channel": "Release",
+      "url": "https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md",
+      "detail": "Shortcut and collapsed reference labels are limited to 999 Unicode code points.",
+      "guide": "markdown.reference-definition-tokens"
+    },
+    {
+      "product": "markdown-it",
+      "version": "15.2.1",
+      "day": "2026-12-23",
+      "channel": "Release",
+      "url": "https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md",
+      "detail": "Shortcut and collapsed reference labels are limited to 999 Unicode code points.",
+      "guide": "markdown.reference-label-length"
     }
   ]
 }
