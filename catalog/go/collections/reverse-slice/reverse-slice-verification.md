@@ -1,4 +1,4 @@
-# Verification · Reverse slice traversal with slices.Backward
+# Documentary evidence · Reverse slice traversal with slices.Backward
 
 These records support the [guide](guide.md) and its [recorded changes](reverse-slice-changes.md).
 

@@ -16,6 +16,6 @@ The note applies to the Express 4 release and the repeated-key parsing case. Que
 
 ## Explore this guide
 
-[Changes](repeated-query-keys-changes.md) · [Official sources](repeated-query-keys-sources.md) · [Verification](repeated-query-keys-verification.md) · [History](repeated-query-keys-history.md)
+[Changes](repeated-query-keys-changes.md) · [Official sources](repeated-query-keys-sources.md) · [Documentary evidence](repeated-query-keys-verification.md) · [History](repeated-query-keys-history.md)
 
 [Browse this area](../README.md)

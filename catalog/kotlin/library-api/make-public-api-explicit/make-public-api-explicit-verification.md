@@ -1,4 +1,4 @@
-# Verification · Kotlin explicit API mode
+# Documentary evidence · Kotlin explicit API mode
 
 ## Evidence coverage
 

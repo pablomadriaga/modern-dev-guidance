@@ -1,4 +1,4 @@
-# Verification · Foreign-key enforcement across SQLite connections
+# Documentary evidence · Foreign-key enforcement across SQLite connections
 
 These records support the [guide](guide.md) and its [recorded changes](enforce-foreign-keys-changes.md).
 

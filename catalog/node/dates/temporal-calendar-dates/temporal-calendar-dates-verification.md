@@ -1,4 +1,4 @@
-# Verification · Temporal.PlainDate in Node.js
+# Documentary evidence · Temporal.PlainDate in Node.js
 
 These records support the [guide](guide.md) and its [recorded changes](temporal-calendar-dates-changes.md).
 

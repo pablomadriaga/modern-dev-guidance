@@ -1,4 +1,4 @@
-# Evidence for C++ dialect and exceptions on ESP32
+# Documentary evidence · C++ dialect and exceptions on ESP32
 
 ## Documentation review · 2026-12-24
 

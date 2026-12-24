@@ -1,4 +1,4 @@
-# Evidence for CMake project files for ESP-IDF 6.1.1
+# Documentary evidence · CMake project files for ESP-IDF 6.1.1
 
 ## Documentation review · 2026-12-24
 

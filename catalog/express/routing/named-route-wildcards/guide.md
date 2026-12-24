@@ -12,7 +12,7 @@ The catalog's loopback fixture exercises an explicit route, the root, and a nest
 
 ## Explore this guide
 
-[What changed](named-route-wildcards-changes.md) · [Official sources](named-route-wildcards-sources.md) · [Tests and pending checks](named-route-wildcards-verification.md) · [History](named-route-wildcards-history.md)
+[What changed](named-route-wildcards-changes.md) · [Official sources](named-route-wildcards-sources.md) · [Documentary evidence](named-route-wildcards-verification.md) · [History](named-route-wildcards-history.md)
 
 ### Related guides
 

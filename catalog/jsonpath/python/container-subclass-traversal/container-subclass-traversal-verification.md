@@ -1,8 +1,8 @@
-# Verification
+# Documentary evidence
 
 The archived response and the matched block identify this [official source](https://github.com/jg-rp/python-jsonpath-rfc9535/releases/tag/v2.0.2). See the [change record](container-subclass-traversal-changes.md) and [capture metadata](container-subclass-traversal-sources.md).
 
-## How to verify
+## Reproduction notes
 
 Compare the results of a fixed JSONPath expression for ordinary containers and equivalent dict and list subclasses.
 

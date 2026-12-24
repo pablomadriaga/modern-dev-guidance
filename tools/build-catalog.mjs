@@ -3,7 +3,7 @@ import { copyFileSync, existsSync, lstatSync, mkdirSync, readFileSync, realpathS
 import { isAbsolute, join, posix, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
-import { catalogGuidePaths } from '../lib/catalog-layout.mjs';
+import { catalogGuidePaths, evidenceLabel } from '../lib/catalog-layout.mjs';
 import { relationshipStatus } from '../lib/knowledge-graph.mjs';
 
 const root = realpathSync(fileURLToPath(new URL('../', import.meta.url)));
@@ -106,6 +106,14 @@ function readGuides() {
     check(typeof guide.id === 'string' && guide.id.includes('.') && guide.id.slice(guide.id.indexOf('.') + 1) === name,
       `Guide directory ${name} must match the task in ${guide.id}`);
     const markdown = readFileSync(join(folder, 'guide.md'), 'utf8').replace(/\r\n/g, '\n');
+    const evidenceFile = name + '-verification.md';
+    const navigation = markdown.split('\n## Explore this guide\n')[1] ?? '';
+    const evidenceLinks = [...navigation.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].filter(m => m[2] === evidenceFile);
+    check(evidenceLinks.length === 1 && evidenceLinks[0][1] === evidenceLabel,
+      `${guide.id}: expected [${evidenceLabel}](${evidenceFile}) in Explore this guide`);
+    const title = readFileSync(join(folder, evidenceFile), 'utf8').split(/\r?\n/, 1)[0];
+    check(title === '# ' + evidenceLabel || title.startsWith('# ' + evidenceLabel + ' · '),
+      `${guide.id}: expected a ${evidenceLabel} heading in ${evidenceFile}`);
     const body = markdown.replace(/\n+## Explore this guide\n[\s\S]*$/, '\n');
     check(body.startsWith('# '), `${guide.id}: guide.md needs a title`);
     const document = 'references/' + path + '/guide.md';

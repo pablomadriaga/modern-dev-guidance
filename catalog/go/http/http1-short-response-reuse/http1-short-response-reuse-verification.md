@@ -1,4 +1,4 @@
-# Verification · Partial reads and Go HTTP/1 connection reuse
+# Documentary evidence · Partial reads and Go HTTP/1 connection reuse
 
 These records support the [guide](guide.md) and its [recorded changes](http1-short-response-reuse-changes.md).
 

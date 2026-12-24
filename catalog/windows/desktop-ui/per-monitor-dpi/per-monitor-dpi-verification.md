@@ -1,4 +1,4 @@
-# Verification · Win32 Per-Monitor V2 DPI awareness
+# Documentary evidence · Win32 Per-Monitor V2 DPI awareness
 
 ## Evidence coverage
 

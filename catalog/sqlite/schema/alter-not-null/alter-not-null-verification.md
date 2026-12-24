@@ -1,4 +1,4 @@
-# Verification · ALTER COLUMN SET NOT NULL in SQLite
+# Documentary evidence · ALTER COLUMN SET NOT NULL in SQLite
 
 These records support the [guide](guide.md) and its [recorded changes](alter-not-null-changes.md).
 

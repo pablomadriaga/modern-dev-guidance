@@ -16,6 +16,6 @@ This is behavior of the Python implementation. The RFC and interpreter requireme
 
 ## Explore this guide
 
-[Changes](container-subclass-traversal-changes.md) · [Official sources](container-subclass-traversal-sources.md) · [Verification](container-subclass-traversal-verification.md) · [History](container-subclass-traversal-history.md)
+[Changes](container-subclass-traversal-changes.md) · [Official sources](container-subclass-traversal-sources.md) · [Documentary evidence](container-subclass-traversal-verification.md) · [History](container-subclass-traversal-history.md)
 
 [Browse this area](../README.md)

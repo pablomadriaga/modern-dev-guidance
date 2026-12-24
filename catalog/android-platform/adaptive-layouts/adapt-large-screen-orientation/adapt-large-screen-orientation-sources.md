@@ -9,4 +9,4 @@
 
 The Android 17 rule says the smallest display width is greater than 600 dp. Its exceptions exclude screens smaller than `sw600dp`, and the Android 16 notes describe target 37 as applying from 600 dp. The observed project used `sw320dp` and `sw800dp`. Treat exactly 600 dp as an open device check. [Android 16 behavior changes](https://developer.android.com/about/versions/16/behavior-changes-16) · [Android 17 window policy](https://developer.android.com/about/versions/17/changes/ff-restrictions-ignored)
 
-[Guide](guide.md) · [Recorded changes](adapt-large-screen-orientation-changes.md) · [Observed checks](adapt-large-screen-orientation-verification.md) · [Source registry](../../../sources.json)
+[Guide](guide.md) · [Recorded changes](adapt-large-screen-orientation-changes.md) · [Documentary evidence](adapt-large-screen-orientation-verification.md) · [Source registry](../../../sources.json)

@@ -16,6 +16,6 @@ For Android Gradle Plugin 9.2, check three constraints together. The wrapper mus
 
 ## Explore this guide
 
-[What changed](select-jdk-toolchains-changes.md) · [Official sources](select-jdk-toolchains-sources.md) · [Tests and pending checks](select-jdk-toolchains-verification.md) · [History](select-jdk-toolchains-history.md)
+[What changed](select-jdk-toolchains-changes.md) · [Official sources](select-jdk-toolchains-sources.md) · [Documentary evidence](select-jdk-toolchains-verification.md) · [History](select-jdk-toolchains-history.md)
 
 [Browse related tasks in this area](../README.md)

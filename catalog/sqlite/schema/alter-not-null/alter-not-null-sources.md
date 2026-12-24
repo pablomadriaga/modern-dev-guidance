@@ -8,4 +8,4 @@
 | Version and support context | [Published change summaries · SQLite project](https://sqlite.org/changes.html) |
 | Version and support context | [Vendor advisory scope and published fixed versions · SQLite project](https://sqlite.org/cves.html) |
 
-[Guide](guide.md) · [Recorded changes](alter-not-null-changes.md) · [Observed checks and open cases](alter-not-null-verification.md) · [Source registry](../../../sources.json)
+[Guide](guide.md) · [Recorded changes](alter-not-null-changes.md) · [Documentary evidence](alter-not-null-verification.md) · [Source registry](../../../sources.json)

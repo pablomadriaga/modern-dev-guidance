@@ -10,4 +10,4 @@ These are the dated changes that inform the [guide](guide.md). The dates mark wh
 
 **2026-10-13** — PowerShell 7.6 LTS gained the default-formatting option. [7.6.7 LTS release](https://github.com/PowerShell/PowerShell/releases/tag/v7.6.7) · [Backport and formatter behavior](https://github.com/PowerShell/PowerShell/pull/28096)
 
-See the [source notes](autosize-default-tables-sources.md), [verification](autosize-default-tables-verification.md) and [history](autosize-default-tables-history.md). [Change registry](../../../events.json)
+See the [source notes](autosize-default-tables-sources.md), [Documentary evidence](autosize-default-tables-verification.md) and [history](autosize-default-tables-history.md). [Change registry](../../../events.json)

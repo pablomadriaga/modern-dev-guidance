@@ -12,7 +12,7 @@ On Windows amd64, the catalog fixture partially reads a **2 KiB** response befor
 
 ## Explore this guide
 
-[What changed](http1-short-response-reuse-changes.md) · [Official sources](http1-short-response-reuse-sources.md) · [Tests and pending checks](http1-short-response-reuse-verification.md) · [History](http1-short-response-reuse-history.md)
+[What changed](http1-short-response-reuse-changes.md) · [Official sources](http1-short-response-reuse-sources.md) · [Documentary evidence](http1-short-response-reuse-verification.md) · [History](http1-short-response-reuse-history.md)
 
 ### Related guides
 

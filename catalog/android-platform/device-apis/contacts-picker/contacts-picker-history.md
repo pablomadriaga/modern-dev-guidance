@@ -6,6 +6,6 @@
 
 All recorded changes for this guide are recent at the 2026-11-29 cutoff.
 
-See details in the [recorded changes](contacts-picker-changes.md). The catalog uses an inclusive eight-month window. The [guide](guide.md), [sources](contacts-picker-sources.md) and [verification](contacts-picker-verification.md) keep their paths as the events move into the historical view.
+See details in the [recorded changes](contacts-picker-changes.md). The catalog uses an inclusive eight-month window. The [guide](guide.md), [sources](contacts-picker-sources.md) and [Documentary evidence](contacts-picker-verification.md) keep their paths as the events move into the historical view.
 
 [How the catalog calculates its window](../../../../README.md#build-the-catalog)

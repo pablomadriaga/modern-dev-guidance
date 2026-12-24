@@ -1,4 +1,4 @@
-# Verification · Java toolchains in Gradle JVM builds
+# Documentary evidence · Java toolchains in Gradle JVM builds
 
 ## Evidence coverage
 

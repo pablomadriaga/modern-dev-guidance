@@ -10,6 +10,6 @@
 
 ## Explore this guide
 
-[Changes](rhyper-large-populations-changes.md) · [Official sources](rhyper-large-populations-sources.md) · [Verification](rhyper-large-populations-verification.md) · [History](rhyper-large-populations-history.md)
+[Changes](rhyper-large-populations-changes.md) · [Official sources](rhyper-large-populations-sources.md) · [Documentary evidence](rhyper-large-populations-verification.md) · [History](rhyper-large-populations-history.md)
 
 [Browse this area](../README.md)

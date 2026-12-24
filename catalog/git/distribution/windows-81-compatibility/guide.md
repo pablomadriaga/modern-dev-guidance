@@ -17,6 +17,6 @@ The version identifies Git for Windows. Compatibility in upstream Git and other 
 
 ## Explore this guide
 
-[Changes](windows-81-compatibility-changes.md) · [Official sources](windows-81-compatibility-sources.md) · [Verification](windows-81-compatibility-verification.md) · [History](windows-81-compatibility-history.md)
+[Changes](windows-81-compatibility-changes.md) · [Official sources](windows-81-compatibility-sources.md) · [Documentary evidence](windows-81-compatibility-verification.md) · [History](windows-81-compatibility-history.md)
 
 [Browse this area](../README.md)

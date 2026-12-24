@@ -10,6 +10,6 @@ JSON-LD expansion can need an external context. The processor's document loader 
 
 ## Explore this guide
 
-[Changes](local-context-loading-changes.md) · [Official sources](local-context-loading-sources.md) · [Verification](local-context-loading-verification.md) · [History](local-context-loading-history.md)
+[Changes](local-context-loading-changes.md) · [Official sources](local-context-loading-sources.md) · [Documentary evidence](local-context-loading-verification.md) · [History](local-context-loading-history.md)
 
 [Browse this area](../README.md)

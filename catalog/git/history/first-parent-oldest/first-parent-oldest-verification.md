@@ -1,4 +1,4 @@
-# Verification · Oldest entries in first-parent Git history
+# Documentary evidence · Oldest entries in first-parent Git history
 
 These records support the [guide](guide.md) and its [recorded changes](first-parent-oldest-changes.md).
 

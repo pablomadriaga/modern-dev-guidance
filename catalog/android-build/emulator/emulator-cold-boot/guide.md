@@ -25,6 +25,6 @@ Four fresh AOSP ATD API 37 runs with WHPX reached `sys.boot_completed=1`. The me
 
 ## Explore this guide
 
-[What changed](emulator-cold-boot-changes.md) · [Official sources](emulator-cold-boot-sources.md) · [Benchmark and pending checks](emulator-cold-boot-verification.md) · [History](emulator-cold-boot-history.md)
+[What changed](emulator-cold-boot-changes.md) · [Official sources](emulator-cold-boot-sources.md) · [Documentary evidence](emulator-cold-boot-verification.md) · [History](emulator-cold-boot-history.md)
 
 [Browse related Emulator tasks](../README.md) · [Android 17 orientation test on an AVD](../../../android-platform/adaptive-layouts/adapt-large-screen-orientation/guide.md)

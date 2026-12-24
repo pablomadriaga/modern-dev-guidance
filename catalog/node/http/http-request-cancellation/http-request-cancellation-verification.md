@@ -1,4 +1,4 @@
-# Verification · Node HTTP request signals and client disconnects
+# Documentary evidence · Node HTTP request signals and client disconnects
 
 These records support the [guide](guide.md) and its [recorded changes](http-request-cancellation-changes.md).
 

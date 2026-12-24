@@ -13,7 +13,7 @@ On Windows x64 in PowerShell **7.7.0**, the fixture observed the implicit proces
 
 ## Explore this guide
 
-[What changed](autosize-default-tables-changes.md) · [Official sources](autosize-default-tables-sources.md) · [Tests and pending checks](autosize-default-tables-verification.md) · [History](autosize-default-tables-history.md)
+[What changed](autosize-default-tables-changes.md) · [Official sources](autosize-default-tables-sources.md) · [Documentary evidence](autosize-default-tables-verification.md) · [History](autosize-default-tables-history.md)
 
 ### Related guides
 

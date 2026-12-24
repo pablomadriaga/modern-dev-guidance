@@ -16,6 +16,6 @@ The fix concerns plain-text help conversion by Rd2txt.
 
 ## Explore this guide
 
-[Changes](rd2txt-paragraphs-changes.md) · [Official sources](rd2txt-paragraphs-sources.md) · [Verification](rd2txt-paragraphs-verification.md) · [History](rd2txt-paragraphs-history.md)
+[Changes](rd2txt-paragraphs-changes.md) · [Official sources](rd2txt-paragraphs-sources.md) · [Documentary evidence](rd2txt-paragraphs-verification.md) · [History](rd2txt-paragraphs-history.md)
 
 [Browse this area](../README.md)

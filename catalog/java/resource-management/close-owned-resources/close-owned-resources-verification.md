@@ -1,4 +1,4 @@
-# Verification · Java try-with-resources and close exceptions
+# Documentary evidence · Java try-with-resources and close exceptions
 
 ## Evidence coverage
 

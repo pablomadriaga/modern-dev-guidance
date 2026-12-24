@@ -154,7 +154,7 @@ function evidenceList(records) {
 }
 
 function renderEvidence(records) {
-  const section = detailSection('Recorded evidence', 'decision-evidence');
+  const section = detailSection('Documentary evidence', 'decision-evidence');
   const list = evidenceList(records);
   if (records.length) section.append(list);
   else section.append(element('p', 'The catalog has no recorded evidence for this guide.'));
@@ -238,7 +238,7 @@ function renderEvidenceGraph(decision, activeId, onSelect) {
   ];
   const displays = new Map(nodes.map((node) => [node.id, addNode(chain, node)]));
   const branch = element('div', undefined, 'graph-branch');
-  const heading = element('h4', 'Evidence for the guide');
+  const heading = element('h4', 'Documentary evidence');
   heading.id = 'graph-evidence-heading';
   const evidence = element('ul', undefined, 'graph-proof-list');
   evidence.setAttribute('aria-labelledby', heading.id);

@@ -16,6 +16,6 @@ The default limit is 16 MB.
 
 ## Explore this guide
 
-[Changes](release-6-1-1-changes.md) · [Official sources](release-6-1-1-sources.md) · [Verification](release-6-1-1-verification.md) · [History](release-6-1-1-history.md)
+[Changes](release-6-1-1-changes.md) · [Official sources](release-6-1-1-sources.md) · [Documentary evidence](release-6-1-1-verification.md) · [History](release-6-1-1-history.md)
 
 [Browse this area](../README.md)

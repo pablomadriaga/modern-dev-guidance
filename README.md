@@ -27,7 +27,7 @@ For example, the [Blob guide](catalog/node/streams/blob-stream-as-text/guide.md)
 
 ## What the download contains
 
-The skill includes its instructions, nine method documents and the license. It checks the [live catalog tree](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/TREE.md), follows relevant sources and looks beyond the catalog. If the agent can only see a link or an error, it tries another way to read the file. When asked about a test, it checks the linked verification record. Without network access it works with project evidence and identifies what remains unverified. The [catalog](catalog/README.md) is also available in a repository checkout.
+The skill includes its instructions, nine method documents and the license. It checks the [live catalog tree](https://github.com/pablomadriaga/modern-dev-guidance/blob/main/catalog/TREE.md), follows relevant sources and looks beyond the catalog. If the agent can only see a link or an error, it tries another way to read the file. When asked about a test, it reads the guide's **Documentary evidence** section. Without network access it works with project evidence and identifies what remains unverified. The [catalog](catalog/README.md) is also available in a repository checkout.
 
 ## About the author
 
@@ -154,7 +154,7 @@ Replace the Android and browser placeholders with quoted local paths. Android al
 
 The Android selector still needs device tests on API 36 and 37. Firefox 151 and 152, further runtime cells, and source triage also remain open. The catalog marks those gaps alongside the observed results.
 
-The [release history](docs/catalog-sources.md) links to the guides introduced in each update and their recorded verification commands. Use the guide's evidence to choose a fixture that matches the toolchain you have.
+The [release history](docs/catalog-sources.md) links to the guides introduced in each update and their recorded commands. Use the guide's evidence to choose a fixture that matches the toolchain you have.
 
 ## License and attribution
 

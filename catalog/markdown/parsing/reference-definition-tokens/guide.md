@@ -10,6 +10,6 @@ A definition such as `[manual]: https://example.org/manual` supplies the destina
 
 ## Explore this guide
 
-[Changes](reference-definition-tokens-changes.md) · [Official sources](reference-definition-tokens-sources.md) · [Verification](reference-definition-tokens-verification.md) · [History](reference-definition-tokens-history.md)
+[Changes](reference-definition-tokens-changes.md) · [Official sources](reference-definition-tokens-sources.md) · [Documentary evidence](reference-definition-tokens-verification.md) · [History](reference-definition-tokens-history.md)
 
 [Browse this area](../README.md)

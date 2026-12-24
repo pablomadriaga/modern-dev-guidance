@@ -10,7 +10,7 @@ The catalog references the Chrome team's form-sizing example and runs a fixture 
 
 ## Explore this guide
 
-[What changed](autosize-textarea-changes.md) · [Official sources](autosize-textarea-sources.md) · [Tests and pending checks](autosize-textarea-verification.md) · [History](autosize-textarea-history.md)
+[What changed](autosize-textarea-changes.md) · [Official sources](autosize-textarea-sources.md) · [Documentary evidence](autosize-textarea-verification.md) · [History](autosize-textarea-history.md)
 
 ### Related guides
 

@@ -10,7 +10,7 @@ With enforcement enabled, an orphan insert violates the foreign-key constraint. 
 
 ## Explore this guide
 
-[What changed](enforce-foreign-keys-changes.md) · [Official sources](enforce-foreign-keys-sources.md) · [Tests and pending checks](enforce-foreign-keys-verification.md) · [History](enforce-foreign-keys-history.md)
+[What changed](enforce-foreign-keys-changes.md) · [Official sources](enforce-foreign-keys-sources.md) · [Documentary evidence](enforce-foreign-keys-verification.md) · [History](enforce-foreign-keys-history.md)
 
 ### Related guides
 

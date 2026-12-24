@@ -6,4 +6,4 @@
 | 3.11.0 introduction · Guide context | [Scoped timeout, cancellation and wait_for behavior by version · CPython core developers](https://docs.python.org/3.12/library/asyncio-task.html#timeouts) |
 | Version and support context | [Branch phases, release schedules and release managers · CPython core developers](https://devguide.python.org/versions/) |
 
-[Guide](guide.md) · [Recorded changes](asyncio-timeout-scope-changes.md) · [Observed checks and open cases](asyncio-timeout-scope-verification.md) · [Source registry](../../../sources.json)
+[Guide](guide.md) · [Recorded changes](asyncio-timeout-scope-changes.md) · [Documentary evidence](asyncio-timeout-scope-verification.md) · [Source registry](../../../sources.json)

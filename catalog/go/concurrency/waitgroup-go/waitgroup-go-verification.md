@@ -1,4 +1,4 @@
-# Verification
+# Documentary evidence
 
 Gate and release workers in both forms and compare output after Wait. Compile the fallback with the project's actual minimum toolchain. Separately inspect the analyzer's diff before applying it.
 

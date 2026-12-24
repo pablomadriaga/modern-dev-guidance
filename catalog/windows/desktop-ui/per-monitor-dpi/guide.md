@@ -10,6 +10,6 @@ An ordered manifest value such as `PerMonitorV2, system` models the modes suppor
 
 ## Explore this guide
 
-[What changed](per-monitor-dpi-changes.md) · [Official sources](per-monitor-dpi-sources.md) · [Tests and pending checks](per-monitor-dpi-verification.md) · [History](per-monitor-dpi-history.md)
+[What changed](per-monitor-dpi-changes.md) · [Official sources](per-monitor-dpi-sources.md) · [Documentary evidence](per-monitor-dpi-verification.md) · [History](per-monitor-dpi-history.md)
 
 [Browse related tasks in this area](../README.md)

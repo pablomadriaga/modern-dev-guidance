@@ -1,4 +1,4 @@
-# Verification · Blob.textStream() and streaming UTF-8 decoding
+# Documentary evidence · Blob.textStream() and streaming UTF-8 decoding
 
 These records support the [guide](guide.md) and its [recorded changes](blob-stream-as-text-changes.md).
 

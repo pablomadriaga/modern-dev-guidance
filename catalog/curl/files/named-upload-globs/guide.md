@@ -16,6 +16,6 @@ The release note concerns curl file-transfer globbing. Confirm the configured CL
 
 ## Explore this guide
 
-[Changes](named-upload-globs-changes.md) · [Official sources](named-upload-globs-sources.md) · [Verification](named-upload-globs-verification.md) · [History](named-upload-globs-history.md)
+[Changes](named-upload-globs-changes.md) · [Official sources](named-upload-globs-sources.md) · [Documentary evidence](named-upload-globs-verification.md) · [History](named-upload-globs-history.md)
 
 [Browse this area](../README.md)

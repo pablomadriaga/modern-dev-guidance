@@ -11,7 +11,7 @@ On an Android 17 emulator at `sw800dp`, the target 36 APK with a portrait lock a
 
 ## Explore this guide
 
-[What changed](adapt-large-screen-orientation-changes.md) · [Official sources](adapt-large-screen-orientation-sources.md) · [Observed checks and open cases](adapt-large-screen-orientation-verification.md) · [Change history](adapt-large-screen-orientation-history.md)
+[What changed](adapt-large-screen-orientation-changes.md) · [Official sources](adapt-large-screen-orientation-sources.md) · [Documentary evidence](adapt-large-screen-orientation-verification.md) · [Change history](adapt-large-screen-orientation-history.md)
 
 ### Related guides
 

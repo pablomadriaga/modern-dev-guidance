@@ -16,6 +16,6 @@ The version identifies the compatibility dataset. Check the runtime rows before 
 
 ## Explore this guide
 
-[Changes](intl-locales-first-day-data-changes.md) · [Official sources](intl-locales-first-day-data-sources.md) · [Verification](intl-locales-first-day-data-verification.md) · [History](intl-locales-first-day-data-history.md)
+[Changes](intl-locales-first-day-data-changes.md) · [Official sources](intl-locales-first-day-data-sources.md) · [Documentary evidence](intl-locales-first-day-data-verification.md) · [History](intl-locales-first-day-data-history.md)
 
 [Browse this area](../README.md)

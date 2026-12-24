@@ -1,8 +1,8 @@
-# Verification
+# Documentary evidence
 
 The archived response and the matched block identify this [official source](https://www.python.org/downloads/release/python-3150/). See the [change record](builtin-frozendict-changes.md) and [capture metadata](builtin-frozendict-sources.md).
 
-## How to verify
+## Reproduction notes
 
 Check the interpreter implementation, version and built-in namespace, then compare behavior with the PEP.
 

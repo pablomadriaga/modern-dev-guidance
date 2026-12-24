@@ -1,4 +1,4 @@
-# Evidence for C dialect and standard library on ESP32
+# Documentary evidence · C dialect and standard library on ESP32
 
 ## Documentation review · 2026-12-24
 

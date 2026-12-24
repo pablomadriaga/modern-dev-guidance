@@ -1,4 +1,4 @@
-# Verification · Commit-relative action references in GitHub Actions
+# Documentary evidence · Commit-relative action references in GitHub Actions
 
 These records support the [guide](guide.md) and its [recorded changes](same-repo-actions-changes.md).
 

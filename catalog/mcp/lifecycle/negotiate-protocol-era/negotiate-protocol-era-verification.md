@@ -1,4 +1,4 @@
-# Verification · Request-scoped and handshake-based MCP lifecycles
+# Documentary evidence · Request-scoped and handshake-based MCP lifecycles
 
 ## Evidence coverage
 

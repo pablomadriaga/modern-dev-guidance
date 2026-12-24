@@ -10,6 +10,6 @@
 
 ## Explore this guide
 
-[Changes](deferred-module-evaluation-changes.md) · [Official sources](deferred-module-evaluation-sources.md) · [Verification](deferred-module-evaluation-verification.md) · [History](deferred-module-evaluation-history.md)
+[Changes](deferred-module-evaluation-changes.md) · [Official sources](deferred-module-evaluation-sources.md) · [Documentary evidence](deferred-module-evaluation-verification.md) · [History](deferred-module-evaluation-history.md)
 
 [Browse this area](../README.md)

@@ -18,6 +18,6 @@ The archived run reports 1056 passes, 27 failures, 236 errors and 0 skipped resu
 
 ## Explore this guide
 
-[Changes](ajv-draft-2020-12-compatibility-changes.md) · [Official sources](ajv-draft-2020-12-compatibility-sources.md) · [Verification](ajv-draft-2020-12-compatibility-verification.md) · [History](ajv-draft-2020-12-compatibility-history.md)
+[Changes](ajv-draft-2020-12-compatibility-changes.md) · [Official sources](ajv-draft-2020-12-compatibility-sources.md) · [Documentary evidence](ajv-draft-2020-12-compatibility-verification.md) · [History](ajv-draft-2020-12-compatibility-history.md)
 
 [Browse this area](../README.md)

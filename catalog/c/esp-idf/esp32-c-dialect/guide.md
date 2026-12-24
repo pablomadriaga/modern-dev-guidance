@@ -16,6 +16,6 @@ WG14 records the adoption of C23 as ISO/IEC 9899 in 2024.
 
 ## Explore this guide
 
-[Changes](esp32-c-dialect-changes.md) · [Official sources](esp32-c-dialect-sources.md) · [Verification](esp32-c-dialect-verification.md) · [History](esp32-c-dialect-history.md)
+[Changes](esp32-c-dialect-changes.md) · [Official sources](esp32-c-dialect-sources.md) · [Documentary evidence](esp32-c-dialect-verification.md) · [History](esp32-c-dialect-history.md)
 
 [Browse this area](../README.md)

@@ -19,6 +19,6 @@ The release note records a warning in the file catalog workflow. It supplies no 
 
 ## Explore this guide
 
-[Changes](sha1-file-catalog-warning-changes.md) · [Official sources](sha1-file-catalog-warning-sources.md) · [Verification](sha1-file-catalog-warning-verification.md) · [History](sha1-file-catalog-warning-history.md)
+[Changes](sha1-file-catalog-warning-changes.md) · [Official sources](sha1-file-catalog-warning-sources.md) · [Documentary evidence](sha1-file-catalog-warning-verification.md) · [History](sha1-file-catalog-warning-history.md)
 
 [Browse this area](../README.md)

@@ -85,7 +85,7 @@ export function installGraphView(knowledge, technologies, onOpenGuide, loadImpac
       item.append(element('small', index.technology(guide).label), guideLink(guide));
       if (row.relation === 'fixture') {
         const records = element('details');
-        records.append(element('summary', 'Verification records'));
+        records.append(element('summary', 'Documentary evidence'));
         for (const record of index.fixtureEvidence(guide, resource)) {
           records.append(element('p', record.status === 'passed' ? 'Observed' : 'Pending'),
             element('p', record.description));

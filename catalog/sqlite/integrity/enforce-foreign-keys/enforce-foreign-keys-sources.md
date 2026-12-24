@@ -8,4 +8,4 @@
 | Version and support context | [Published change summaries · SQLite project](https://sqlite.org/changes.html) |
 | Version and support context | [Vendor advisory scope and published fixed versions · SQLite project](https://sqlite.org/cves.html) |
 
-[Guide](guide.md) · [Recorded changes](enforce-foreign-keys-changes.md) · [Observed checks and open cases](enforce-foreign-keys-verification.md) · [Source registry](../../../sources.json)
+[Guide](guide.md) · [Recorded changes](enforce-foreign-keys-changes.md) · [Documentary evidence](enforce-foreign-keys-verification.md) · [Source registry](../../../sources.json)

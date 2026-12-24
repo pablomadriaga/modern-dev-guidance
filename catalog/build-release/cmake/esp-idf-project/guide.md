@@ -17,6 +17,6 @@ The next two lines load project.cmake from IDF_PATH/tools/cmake for component di
 
 ## Explore this guide
 
-[Changes](esp-idf-project-changes.md) · [Official sources](esp-idf-project-sources.md) · [Verification](esp-idf-project-verification.md) · [History](esp-idf-project-history.md)
+[Changes](esp-idf-project-changes.md) · [Official sources](esp-idf-project-sources.md) · [Documentary evidence](esp-idf-project-verification.md) · [History](esp-idf-project-history.md)
 
 [Browse this area](../README.md)

@@ -10,7 +10,7 @@ Python **3.11** introduced `asyncio.timeout()`. An `async with asyncio.timeout(t
 
 ## Explore this guide
 
-[What changed](asyncio-timeout-scope-changes.md) · [Official sources](asyncio-timeout-scope-sources.md) · [Tests and pending checks](asyncio-timeout-scope-verification.md) · [History](asyncio-timeout-scope-history.md)
+[What changed](asyncio-timeout-scope-changes.md) · [Official sources](asyncio-timeout-scope-sources.md) · [Documentary evidence](asyncio-timeout-scope-verification.md) · [History](asyncio-timeout-scope-history.md)
 
 ### Related guides
 

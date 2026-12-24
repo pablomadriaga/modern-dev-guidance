@@ -14,4 +14,4 @@ These are the dated changes that inform the [guide](guide.md). The dates mark wh
 
 **2026-09-22** — Chrome changed dialog light dismiss so secondary clicks and touchscreen scrolling gestures do not close it. [Chrome 154 changes to light dismiss with pointer and touch input](https://developer.chrome.com/release-notes/154)
 
-See the [source notes](dialog-light-dismiss-sources.md), [verification](dialog-light-dismiss-verification.md) and [history](dialog-light-dismiss-history.md). [Change registry](../../../events.json)
+See the [source notes](dialog-light-dismiss-sources.md), [Documentary evidence](dialog-light-dismiss-verification.md) and [history](dialog-light-dismiss-history.md). [Change registry](../../../events.json)

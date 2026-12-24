@@ -6,6 +6,6 @@
 
 All recorded changes for this guide are recent at the 2026-11-29 cutoff.
 
-See details in the [recorded changes](first-parent-oldest-changes.md). The catalog uses an inclusive eight-month window. The [guide](guide.md), [sources](first-parent-oldest-sources.md) and [verification](first-parent-oldest-verification.md) keep their paths as the events move into the historical view.
+See details in the [recorded changes](first-parent-oldest-changes.md). The catalog uses an inclusive eight-month window. The [guide](guide.md), [sources](first-parent-oldest-sources.md) and [Documentary evidence](first-parent-oldest-verification.md) keep their paths as the events move into the historical view.
 
 [How the catalog calculates its window](../../../../README.md#build-the-catalog)

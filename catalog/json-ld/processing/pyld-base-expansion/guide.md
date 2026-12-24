@@ -16,6 +16,6 @@ The release concerns the PyLD processor. The processor version and the JSON-LD s
 
 ## Explore this guide
 
-[Changes](pyld-base-expansion-changes.md) · [Official sources](pyld-base-expansion-sources.md) · [Verification](pyld-base-expansion-verification.md) · [History](pyld-base-expansion-history.md)
+[Changes](pyld-base-expansion-changes.md) · [Official sources](pyld-base-expansion-sources.md) · [Documentary evidence](pyld-base-expansion-verification.md) · [History](pyld-base-expansion-history.md)
 
 [Browse this area](../README.md)

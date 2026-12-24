@@ -16,6 +16,6 @@ The version identifies Windows App SDK, independently of the Windows OS build an
 
 ## Explore this guide
 
-[Changes](windows-app-sdk-runtime-270-changes.md) · [Official sources](windows-app-sdk-runtime-270-sources.md) · [Verification](windows-app-sdk-runtime-270-verification.md) · [History](windows-app-sdk-runtime-270-history.md)
+[Changes](windows-app-sdk-runtime-270-changes.md) · [Official sources](windows-app-sdk-runtime-270-sources.md) · [Documentary evidence](windows-app-sdk-runtime-270-verification.md) · [History](windows-app-sdk-runtime-270-history.md)
 
 [Browse this area](../README.md)

@@ -13,7 +13,7 @@ Node **26.0.0** enables Temporal by default. In the catalog fixture, Node **24.1
 
 ## Explore this guide
 
-[What changed](temporal-calendar-dates-changes.md) · [Official sources](temporal-calendar-dates-sources.md) · [Tests and pending checks](temporal-calendar-dates-verification.md) · [History](temporal-calendar-dates-history.md)
+[What changed](temporal-calendar-dates-changes.md) · [Official sources](temporal-calendar-dates-sources.md) · [Documentary evidence](temporal-calendar-dates-verification.md) · [History](temporal-calendar-dates-history.md)
 
 ### Related guides
 

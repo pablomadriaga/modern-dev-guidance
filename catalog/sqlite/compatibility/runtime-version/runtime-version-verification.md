@@ -1,8 +1,8 @@
-# Verification
+# Documentary evidence
 
 The archived response and the matched block identify this [official source](https://sqlite.org/releaselog/3_54_1.html). See the [change record](runtime-version-changes.md) and [capture metadata](runtime-version-sources.md).
 
-## How to verify
+## Reproduction notes
 
 On 2026-12-02, Windows x64 returned these engine versions from in-memory connections:
 | Executable | SQLite |

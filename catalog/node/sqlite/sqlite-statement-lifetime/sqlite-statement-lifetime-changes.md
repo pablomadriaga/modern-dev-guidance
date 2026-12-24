@@ -10,4 +10,4 @@ These are the dated changes that inform the [guide](guide.md). The dates mark wh
 
 **2026-10-14** — Node 24 LTS gained the StatementSync finalization methods. [24.22.0 LTS release notes backporting statement finalization](https://nodejs.org/en/blog/release/v24.22.0/) · [Node 24 SQLite API status and StatementSync finalization contract](https://github.com/nodejs/node/blob/v24.22.3/doc/api/sqlite.md#statementclose) · [StatementSync close and disposal implementation with public review](https://github.com/nodejs/node/pull/64232)
 
-See the [source notes](sqlite-statement-lifetime-sources.md), [verification](sqlite-statement-lifetime-verification.md) and [history](sqlite-statement-lifetime-history.md). [Change registry](../../../events.json)
+See the [source notes](sqlite-statement-lifetime-sources.md), [Documentary evidence](sqlite-statement-lifetime-verification.md) and [history](sqlite-statement-lifetime-history.md). [Change registry](../../../events.json)

@@ -11,7 +11,7 @@ The catalog fixture compiled the guarded session picker with SDK 37.0 and the fi
 
 ## Explore this guide
 
-[What changed](contacts-picker-changes.md) · [Official sources](contacts-picker-sources.md) · [Tests and pending checks](contacts-picker-verification.md) · [History](contacts-picker-history.md)
+[What changed](contacts-picker-changes.md) · [Official sources](contacts-picker-sources.md) · [Documentary evidence](contacts-picker-verification.md) · [History](contacts-picker-history.md)
 
 ### Related guides
 

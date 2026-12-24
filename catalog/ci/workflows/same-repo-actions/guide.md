@@ -10,7 +10,7 @@ Inside a reusable workflow, the reference follows the reusable workflow's reposi
 
 ## Explore this guide
 
-[What changed](same-repo-actions-changes.md) · [Official sources](same-repo-actions-sources.md) · [Tests and pending checks](same-repo-actions-verification.md) · [History](same-repo-actions-history.md)
+[What changed](same-repo-actions-changes.md) · [Official sources](same-repo-actions-sources.md) · [Documentary evidence](same-repo-actions-verification.md) · [History](same-repo-actions-history.md)
 
 ### Related guides
 

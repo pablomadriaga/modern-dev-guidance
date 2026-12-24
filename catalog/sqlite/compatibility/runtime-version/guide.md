@@ -45,6 +45,6 @@ Compare the reported engine with the minimum for the feature and rerun the relev
 
 ## Explore this guide
 
-[Changes](runtime-version-changes.md) · [Official sources](runtime-version-sources.md) · [Verification](runtime-version-verification.md) · [History](runtime-version-history.md)
+[Changes](runtime-version-changes.md) · [Official sources](runtime-version-sources.md) · [Documentary evidence](runtime-version-verification.md) · [History](runtime-version-history.md)
 
 [Browse this area](../README.md)

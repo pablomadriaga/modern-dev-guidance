@@ -10,6 +10,6 @@ JSONPath is the query syntax defined by RFC 9535. For example, `$.items[*].name`
 
 ## Explore this guide
 
-[Changes](rfc9535-python-runtimes-changes.md) · [Official sources](rfc9535-python-runtimes-sources.md) · [Verification](rfc9535-python-runtimes-verification.md) · [History](rfc9535-python-runtimes-history.md)
+[Changes](rfc9535-python-runtimes-changes.md) · [Official sources](rfc9535-python-runtimes-sources.md) · [Documentary evidence](rfc9535-python-runtimes-verification.md) · [History](rfc9535-python-runtimes-history.md)
 
 [Browse this area](../README.md)

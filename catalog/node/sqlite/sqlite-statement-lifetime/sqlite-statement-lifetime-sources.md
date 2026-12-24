@@ -11,4 +11,4 @@
 | Version and support context | [Release notices and distribution inventory · Node.js project](https://nodejs.org/dist/index.json) |
 | Version and support context | [November 2026 security releases and corrected branches · Node.js project](https://nodejs.org/en/blog/vulnerability/november-2026-security-releases/) |
 
-[Guide](guide.md) · [Recorded changes](sqlite-statement-lifetime-changes.md) · [Observed checks and open cases](sqlite-statement-lifetime-verification.md) · [Source registry](../../../sources.json)
+[Guide](guide.md) · [Recorded changes](sqlite-statement-lifetime-changes.md) · [Documentary evidence](sqlite-statement-lifetime-verification.md) · [Source registry](../../../sources.json)

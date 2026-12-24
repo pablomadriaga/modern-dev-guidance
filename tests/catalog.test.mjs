@@ -30,6 +30,19 @@ function readIndex(directory, output = 'dist') {
   return JSON.parse(readFileSync(join(directory, output, 'catalog.json'), 'utf8'));
 }
 
+test('guide navigation and its evidence note use the same public title', t=>{
+  const dir = copyProject(t);
+  const folder = join(dir, 'catalog/go/collections/reverse-slice');
+  const guide = join(folder, 'guide.md');
+  const note = join(folder, 'reverse-slice-verification.md');
+  const original = readFileSync(guide, 'utf8');
+  writeFileSync(guide, original.replace('[Documentary evidence]', '[Verification]'));
+  assert.match(build(dir).stderr, /expected \[Documentary evidence\]/);
+  writeFileSync(guide, original);
+  writeFileSync(note, readFileSync(note, 'utf8').replace(/^# Documentary evidence/, '# Verification'));
+  assert.match(build(dir).stderr, /expected a Documentary evidence heading/);
+});
+
 test('only an enumerated, complete and distinct publication list can have an empty backlog', t=>{
   const dir=copyProject(t);
   const file=join(dir,'catalog/coverage.json');
@@ -84,6 +97,8 @@ test('generates all source guides and reproducible bytes without Git metadata or
     const navigation = markdown.split('## Explore this guide\n')[1];
     assert(navigation, `${id}: missing Markdown navigation`);
     for (const note of notes) assert(navigation.includes(`(${note})`), `${id}: missing link to ${note}`);
+    assert(navigation.includes(`[Documentary evidence](${slug}-verification.md)`), id);
+    assert.match(readFileSync(join(path, notes[2]), 'utf8'), /^# Documentary evidence(?: · [^\r\n]+)?\r?\n/, id);
     assert(!body.includes('## Explore this guide'));
   }
   assert(index.guides.every(({ body, event_ids }) => body.startsWith('# ') && event_ids.length > 0));

@@ -23,6 +23,6 @@ Check the wrapper before changing `JAVA_HOME`. Gradle 8.4 can select a Java 21 t
 
 ## Explore this guide
 
-[What changed](target-java-release-changes.md) · [Official sources](target-java-release-sources.md) · [Tests and pending checks](target-java-release-verification.md) · [History](target-java-release-history.md)
+[What changed](target-java-release-changes.md) · [Official sources](target-java-release-sources.md) · [Documentary evidence](target-java-release-verification.md) · [History](target-java-release-history.md)
 
 [Browse related tasks in this area](../README.md)

@@ -13,7 +13,7 @@ The catalog fixture uses `inject` with Fastify 4 or 5 to exercise a valid query,
 
 ## Explore this guide
 
-[What changed](full-route-schemas-changes.md) · [Official sources](full-route-schemas-sources.md) · [Tests and pending checks](full-route-schemas-verification.md) · [History](full-route-schemas-history.md)
+[What changed](full-route-schemas-changes.md) · [Official sources](full-route-schemas-sources.md) · [Documentary evidence](full-route-schemas-verification.md) · [History](full-route-schemas-history.md)
 
 ### Related guides
 

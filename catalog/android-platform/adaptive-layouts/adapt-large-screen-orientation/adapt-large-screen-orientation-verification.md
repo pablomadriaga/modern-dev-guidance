@@ -1,4 +1,4 @@
-# Verification · Orientation and resize policy on large Android 17 displays
+# Documentary evidence · Orientation and resize policy on large Android 17 displays
 
 ## Observed on 2026-11-30 in the Android lab app
 

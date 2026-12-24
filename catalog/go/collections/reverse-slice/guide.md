@@ -12,7 +12,7 @@ The catalog fixture compares a reverse index loop with the iterator for ordering
 
 ## Explore this guide
 
-[What changed](reverse-slice-changes.md) · [Official sources](reverse-slice-sources.md) · [Tests and pending checks](reverse-slice-verification.md) · [History](reverse-slice-history.md)
+[What changed](reverse-slice-changes.md) · [Official sources](reverse-slice-sources.md) · [Documentary evidence](reverse-slice-verification.md) · [History](reverse-slice-history.md)
 
 ### Related guides
 

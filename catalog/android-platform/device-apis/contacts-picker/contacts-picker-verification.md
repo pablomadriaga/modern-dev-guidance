@@ -1,4 +1,4 @@
-# Verification · Android contact picker sessions
+# Documentary evidence · Android contact picker sessions
 
 These records support the [guide](guide.md) and its [recorded changes](contacts-picker-changes.md).
 

@@ -1,4 +1,4 @@
-# WorkManager manifest merger tests
+# Documentary evidence · WorkManager manifest merger tests
 
 On November 27, 2026, the Windows run used Gradle 9.6.0, Android Gradle Plugin 9.5.3, JDK 21 and Android SDK 37.0. The existing app copy and the standalone fixture produced the same three results.
 

@@ -1,4 +1,4 @@
-# Verification · Typed atomic counters in Go
+# Documentary evidence · Typed atomic counters in Go
 
 These records support the [guide](guide.md) and its [recorded changes](typed-atomics-changes.md).
 

@@ -16,6 +16,6 @@ This is a schema validation change for boolean setters in the v1 shape. Runtime 
 
 ## Explore this guide
 
-[Changes](boolean-config-types-changes.md) · [Official sources](boolean-config-types-sources.md) · [Verification](boolean-config-types-verification.md) · [History](boolean-config-types-history.md)
+[Changes](boolean-config-types-changes.md) · [Official sources](boolean-config-types-sources.md) · [Documentary evidence](boolean-config-types-verification.md) · [History](boolean-config-types-history.md)
 
 [Browse this area](../README.md)

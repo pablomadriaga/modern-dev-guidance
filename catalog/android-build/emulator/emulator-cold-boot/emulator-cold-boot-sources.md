@@ -8,4 +8,4 @@
 
 Google documents that snapshots depend on the image, the AVD settings and the emulator. Its 37.3.10 notes describe specific fixes with narrower scope than a general compatibility promise for existing snapshots. [Snapshot validity](https://developer.android.com/studio/run/emulator-snapshots)
 
-[Guide](guide.md) · [Recorded changes](emulator-cold-boot-changes.md) · [Observed checks](emulator-cold-boot-verification.md) · [Source registry](../../../sources.json)
+[Guide](guide.md) · [Recorded changes](emulator-cold-boot-changes.md) · [Documentary evidence](emulator-cold-boot-verification.md) · [Source registry](../../../sources.json)

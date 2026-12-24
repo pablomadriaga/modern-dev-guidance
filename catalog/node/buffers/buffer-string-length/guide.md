@@ -19,6 +19,6 @@ This records the API in the Node 24 line. Check availability and the API contrac
 
 ## Explore this guide
 
-[Changes](buffer-string-length-changes.md) · [Official sources](buffer-string-length-sources.md) · [Verification](buffer-string-length-verification.md) · [History](buffer-string-length-history.md)
+[Changes](buffer-string-length-changes.md) · [Official sources](buffer-string-length-sources.md) · [Documentary evidence](buffer-string-length-verification.md) · [History](buffer-string-length-history.md)
 
 [Browse this area](../README.md)

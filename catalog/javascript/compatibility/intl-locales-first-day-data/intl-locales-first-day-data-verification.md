@@ -1,8 +1,8 @@
-# Verification
+# Documentary evidence
 
 The archived response and the matched block identify this [official source](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.11). See the [change record](intl-locales-first-day-data-changes.md) and [capture metadata](intl-locales-first-day-data-sources.md).
 
-## How to verify
+## Reproduction notes
 
 Inspect the component entry in the pinned dataset and check support for the target engines.
 

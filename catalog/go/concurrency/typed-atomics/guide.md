@@ -12,7 +12,7 @@ Go **1.27** added the `atomictypes` analyzer. The catalog fixture compares typed
 
 ## Explore this guide
 
-[What changed](typed-atomics-changes.md) · [Official sources](typed-atomics-sources.md) · [Tests and pending checks](typed-atomics-verification.md) · [History](typed-atomics-history.md)
+[What changed](typed-atomics-changes.md) · [Official sources](typed-atomics-sources.md) · [Documentary evidence](typed-atomics-verification.md) · [History](typed-atomics-history.md)
 
 ### Related guides
 

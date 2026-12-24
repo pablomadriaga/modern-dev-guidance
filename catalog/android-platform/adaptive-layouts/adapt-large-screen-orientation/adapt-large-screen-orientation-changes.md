@@ -6,4 +6,4 @@ On 2026-06-16 Android 17 reached stable. At target 37 the temporary Android 16 c
 
 The Android 17 source describes the change at a smallest display width greater than 600 dp. The catalog has no observation at exactly 600 dp. The original discovery capture located the change in the target-behavior notes under `large-screen-ignore-constraints`. [Official sources and boundary wording](adapt-large-screen-orientation-sources.md)
 
-[Guide](guide.md) · [Observed checks](adapt-large-screen-orientation-verification.md) · [History](adapt-large-screen-orientation-history.md) · [Change registry](../../../events.json)
+[Guide](guide.md) · [Documentary evidence](adapt-large-screen-orientation-verification.md) · [History](adapt-large-screen-orientation-history.md) · [Change registry](../../../events.json)

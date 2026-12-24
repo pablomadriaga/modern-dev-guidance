@@ -17,6 +17,6 @@ The change concerns route lookup through findRoute in the documented release.
 
 ## Explore this guide
 
-[Changes](find-route-method-normalization-changes.md) · [Official sources](find-route-method-normalization-sources.md) · [Verification](find-route-method-normalization-verification.md) · [History](find-route-method-normalization-history.md)
+[Changes](find-route-method-normalization-changes.md) · [Official sources](find-route-method-normalization-sources.md) · [Documentary evidence](find-route-method-normalization-verification.md) · [History](find-route-method-normalization-history.md)
 
 [Browse this area](../README.md)

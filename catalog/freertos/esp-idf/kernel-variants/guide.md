@@ -17,6 +17,6 @@ On ESP32, CONFIG_FREERTOS_SMP selects the alternative Amazon SMP FreeRTOS implem
 
 ## Explore this guide
 
-[Changes](kernel-variants-changes.md) · [Official sources](kernel-variants-sources.md) · [Verification](kernel-variants-verification.md) · [History](kernel-variants-history.md)
+[Changes](kernel-variants-changes.md) · [Official sources](kernel-variants-sources.md) · [Documentary evidence](kernel-variants-verification.md) · [History](kernel-variants-history.md)
 
 [Browse this area](../README.md)

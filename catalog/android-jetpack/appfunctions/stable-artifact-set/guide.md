@@ -16,6 +16,6 @@ The version describes the AndroidX artifacts. Platform availability and Android 
 
 ## Explore this guide
 
-[Changes](stable-artifact-set-changes.md) · [Official sources](stable-artifact-set-sources.md) · [Verification](stable-artifact-set-verification.md) · [History](stable-artifact-set-history.md)
+[Changes](stable-artifact-set-changes.md) · [Official sources](stable-artifact-set-sources.md) · [Documentary evidence](stable-artifact-set-verification.md) · [History](stable-artifact-set-history.md)
 
 [Browse this area](../README.md)

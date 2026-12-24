@@ -1,8 +1,8 @@
-# Verification
+# Documentary evidence
 
 The archived response and the matched block identify this [official source](https://docs.gradle.org/9.5.0/release-notes.html). See the [change record](settings-plugin-type-safe-accessors-changes.md) and [capture metadata](settings-plugin-type-safe-accessors-sources.md).
 
-## How to verify
+## Reproduction notes
 
 Check the wrapper version and compile a minimal precompiled Kotlin settings plugin that uses a generated accessor.
 

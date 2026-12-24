@@ -28,6 +28,6 @@ The documented impact concerns file metadata when listing directories under a Ro
 
 ## Explore this guide
 
-[Changes](os-root-directory-advisory-changes.md) · [Official sources](os-root-directory-advisory-sources.md) · [Verification](os-root-directory-advisory-verification.md) · [History](os-root-directory-advisory-history.md)
+[Changes](os-root-directory-advisory-changes.md) · [Official sources](os-root-directory-advisory-sources.md) · [Documentary evidence](os-root-directory-advisory-verification.md) · [History](os-root-directory-advisory-history.md)
 
 [Browse this area](../README.md)

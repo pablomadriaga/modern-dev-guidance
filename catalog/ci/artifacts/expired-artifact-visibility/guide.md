@@ -16,6 +16,6 @@ The change concerns visibility of expired artifacts. The announcement leaves ret
 
 ## Explore this guide
 
-[Changes](expired-artifact-visibility-changes.md) · [Official sources](expired-artifact-visibility-sources.md) · [Verification](expired-artifact-visibility-verification.md) · [History](expired-artifact-visibility-history.md)
+[Changes](expired-artifact-visibility-changes.md) · [Official sources](expired-artifact-visibility-sources.md) · [Documentary evidence](expired-artifact-visibility-verification.md) · [History](expired-artifact-visibility-history.md)
 
 [Browse this area](../README.md)

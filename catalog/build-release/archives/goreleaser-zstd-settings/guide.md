@@ -16,6 +16,6 @@ The release note concerns GoReleaser archive settings for zstd. It supplies no c
 
 ## Explore this guide
 
-[Changes](goreleaser-zstd-settings-changes.md) · [Official sources](goreleaser-zstd-settings-sources.md) · [Verification](goreleaser-zstd-settings-verification.md) · [History](goreleaser-zstd-settings-history.md)
+[Changes](goreleaser-zstd-settings-changes.md) · [Official sources](goreleaser-zstd-settings-sources.md) · [Documentary evidence](goreleaser-zstd-settings-verification.md) · [History](goreleaser-zstd-settings-history.md)
 
 [Browse this area](../README.md)

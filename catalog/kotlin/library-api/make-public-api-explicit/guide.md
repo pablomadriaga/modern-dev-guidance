@@ -12,6 +12,6 @@ When moving to Kotlin Gradle plugin 2.5.0, compare the wrapper and Android plugi
 
 ## Explore this guide
 
-[What changed](make-public-api-explicit-changes.md) · [Official sources](make-public-api-explicit-sources.md) · [Tests and pending checks](make-public-api-explicit-verification.md) · [History](make-public-api-explicit-history.md)
+[What changed](make-public-api-explicit-changes.md) · [Official sources](make-public-api-explicit-sources.md) · [Documentary evidence](make-public-api-explicit-verification.md) · [History](make-public-api-explicit-history.md)
 
 [Browse related tasks in this area](../README.md)

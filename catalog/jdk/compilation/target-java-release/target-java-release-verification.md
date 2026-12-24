@@ -1,4 +1,4 @@
-# Recorded compiler check
+# Documentary evidence · Recorded compiler check
 
 Windows, OpenJDK 21.0.10+-14961533-b1163.108 bundled with Android Studio, 2026-12-12. From the example root with an empty output directory named `out`, compile [TargetApi.java](../../../../examples/jdk/release/TargetApi.java) twice.
 

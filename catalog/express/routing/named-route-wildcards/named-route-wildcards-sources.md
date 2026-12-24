@@ -8,4 +8,4 @@
 | Version and support context | [Official framework version support and minimum Node.js versions · Express project](https://expressjs.com/en/support/) |
 | Guide context | [Public Express Technical Committee membership and community governance · Express project](https://expressjs.com/en/resources/community/) |
 
-[Guide](guide.md) · [Recorded changes](named-route-wildcards-changes.md) · [Observed checks and open cases](named-route-wildcards-verification.md) · [Source registry](../../../sources.json)
+[Guide](guide.md) · [Recorded changes](named-route-wildcards-changes.md) · [Documentary evidence](named-route-wildcards-verification.md) · [Source registry](../../../sources.json)

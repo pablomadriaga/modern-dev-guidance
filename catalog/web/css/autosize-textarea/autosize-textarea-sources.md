@@ -8,4 +8,4 @@
 | Guide context | [Referenced recipe for sizing form controls · GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance/blob/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/skills/modern-web-guidance/guides/forms/form-fields-automatically-fit-contents.md) |
 | Guide context | [Referenced Playwright grader for sizing form controls · GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src/blob/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0/guides/forms/form-fields-automatically-fit-contents/grader.ts) |
 
-[Guide](guide.md) · [Recorded changes](autosize-textarea-changes.md) · [Observed checks and open cases](autosize-textarea-verification.md) · [Source registry](../../../sources.json)
+[Guide](guide.md) · [Recorded changes](autosize-textarea-changes.md) · [Documentary evidence](autosize-textarea-verification.md) · [Source registry](../../../sources.json)

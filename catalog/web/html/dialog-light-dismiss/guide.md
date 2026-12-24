@@ -10,7 +10,7 @@ The Windows x64 fixture on Chrome **158** observed native and fallback behavior.
 
 ## Explore this guide
 
-[What changed](dialog-light-dismiss-changes.md) · [Official sources](dialog-light-dismiss-sources.md) · [Tests and pending checks](dialog-light-dismiss-verification.md) · [History](dialog-light-dismiss-history.md)
+[What changed](dialog-light-dismiss-changes.md) · [Official sources](dialog-light-dismiss-sources.md) · [Documentary evidence](dialog-light-dismiss-verification.md) · [History](dialog-light-dismiss-history.md)
 
 ### Related guides
 

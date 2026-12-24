@@ -19,6 +19,6 @@ When moving to Kotlin Gradle plugin 2.5.0, compare the wrapper and Android plugi
 
 ## Explore this guide
 
-[What changed](align-agp-sdk-gradle-changes.md) · [Official sources](align-agp-sdk-gradle-sources.md) · [Tests and pending checks](align-agp-sdk-gradle-verification.md) · [History](align-agp-sdk-gradle-history.md)
+[What changed](align-agp-sdk-gradle-changes.md) · [Official sources](align-agp-sdk-gradle-sources.md) · [Documentary evidence](align-agp-sdk-gradle-verification.md) · [History](align-agp-sdk-gradle-history.md)
 
 [Browse related tasks in this area](../README.md)

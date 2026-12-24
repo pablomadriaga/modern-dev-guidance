@@ -18,6 +18,6 @@ The feature is documented for precompiled Kotlin settings convention plugins. Wr
 
 ## Explore this guide
 
-[Changes](settings-plugin-type-safe-accessors-changes.md) · [Official sources](settings-plugin-type-safe-accessors-sources.md) · [Verification](settings-plugin-type-safe-accessors-verification.md) · [History](settings-plugin-type-safe-accessors-history.md)
+[Changes](settings-plugin-type-safe-accessors-changes.md) · [Official sources](settings-plugin-type-safe-accessors-sources.md) · [Documentary evidence](settings-plugin-type-safe-accessors-verification.md) · [History](settings-plugin-type-safe-accessors-history.md)
 
 [Browse this area](../README.md)

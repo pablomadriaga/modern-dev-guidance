@@ -12,7 +12,7 @@ With Gradle 9.6.0, JDK 21, SDK 37.1, and Robolectric 4.18.1 simulating API 37, t
 
 ## Explore this guide
 
-[What changed in Foundation Layout 1.13.0](compose-flexbox-changes.md) · [Official sources and what they establish](compose-flexbox-sources.md) · [the Android lab app results and reproduction](compose-flexbox-verification.md) · [Release history](compose-flexbox-history.md)
+[What changed in Foundation Layout 1.13.0](compose-flexbox-changes.md) · [Official sources and what they establish](compose-flexbox-sources.md) · [Documentary evidence](compose-flexbox-verification.md) · [Release history](compose-flexbox-history.md)
 
 ### Related guides
 

@@ -1,6 +1,6 @@
 # Technical documentation by technology
 
-Browse by technology, area, or task. Each guide records the documented behavior, version requirements, dated changes, and official sources. The linked verification notes identify the environments and cases exercised by the catalog.
+Browse by technology, area, or task. Each guide records the documented behavior, version requirements, dated changes, and official sources. The **Documentary evidence** link opens the supporting record. Where earlier observations exist, the record preserves their original scope and environment.
 
 Technology relationships record dated vendor statements or checks in the named environment. A chain of links cannot certify a combination. Verify compatibility in the target project.
 

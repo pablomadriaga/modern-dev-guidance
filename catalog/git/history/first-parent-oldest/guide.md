@@ -10,7 +10,7 @@ The catalog fixture builds a temporary history with a side merge. It compares th
 
 ## Explore this guide
 
-[What changed](first-parent-oldest-changes.md) · [Official sources](first-parent-oldest-sources.md) · [Tests and pending checks](first-parent-oldest-verification.md) · [History](first-parent-oldest-history.md)
+[What changed](first-parent-oldest-changes.md) · [Official sources](first-parent-oldest-sources.md) · [Documentary evidence](first-parent-oldest-verification.md) · [History](first-parent-oldest-history.md)
 
 ### Related guides
 

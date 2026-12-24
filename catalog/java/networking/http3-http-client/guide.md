@@ -17,6 +17,6 @@ This is a Java HTTP Client capability. The protocol negotiated by a request depe
 
 ## Explore this guide
 
-[Changes](http3-http-client-changes.md) · [Official sources](http3-http-client-sources.md) · [Verification](http3-http-client-verification.md) · [History](http3-http-client-history.md)
+[Changes](http3-http-client-changes.md) · [Official sources](http3-http-client-sources.md) · [Documentary evidence](http3-http-client-verification.md) · [History](http3-http-client-history.md)
 
 [Browse this area](../README.md)

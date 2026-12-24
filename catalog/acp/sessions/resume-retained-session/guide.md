@@ -12,6 +12,6 @@ Keep transcript rollback separate from reconnecting. The ACP Rust crate 1.25.0 r
 
 ## Explore this guide
 
-[What changed](resume-retained-session-changes.md) · [Official sources](resume-retained-session-sources.md) · [Tests and pending checks](resume-retained-session-verification.md) · [History](resume-retained-session-history.md)
+[What changed](resume-retained-session-changes.md) · [Official sources](resume-retained-session-sources.md) · [Documentary evidence](resume-retained-session-verification.md) · [History](resume-retained-session-history.md)
 
 [Browse related tasks in this area](../README.md)

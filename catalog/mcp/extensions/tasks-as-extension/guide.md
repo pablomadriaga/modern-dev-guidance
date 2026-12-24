@@ -16,6 +16,6 @@ The revision and extension capability are separate checks. Client and server sup
 
 ## Explore this guide
 
-[Changes](tasks-as-extension-changes.md) · [Official sources](tasks-as-extension-sources.md) · [Verification](tasks-as-extension-verification.md) · [History](tasks-as-extension-history.md)
+[Changes](tasks-as-extension-changes.md) · [Official sources](tasks-as-extension-sources.md) · [Documentary evidence](tasks-as-extension-verification.md) · [History](tasks-as-extension-history.md)
 
 [Browse this area](../README.md)

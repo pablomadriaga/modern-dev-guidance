@@ -13,7 +13,7 @@ The in-memory fixture ran on Node **24.19.0** and **24.22.3**. With the close AP
 
 ## Explore this guide
 
-[What changed](sqlite-statement-lifetime-changes.md) · [Official sources](sqlite-statement-lifetime-sources.md) · [Tests and pending checks](sqlite-statement-lifetime-verification.md) · [History](sqlite-statement-lifetime-history.md)
+[What changed](sqlite-statement-lifetime-changes.md) · [Official sources](sqlite-statement-lifetime-sources.md) · [Documentary evidence](sqlite-statement-lifetime-verification.md) · [History](sqlite-statement-lifetime-history.md)
 
 ### Related guides
 

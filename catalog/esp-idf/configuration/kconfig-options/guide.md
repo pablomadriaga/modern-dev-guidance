@@ -17,6 +17,6 @@ For example, selecting ENABLE_FOO produces CONFIG_ENABLE_FOO in both files.
 
 ## Explore this guide
 
-[Changes](kconfig-options-changes.md) · [Official sources](kconfig-options-sources.md) · [Verification](kconfig-options-verification.md) · [History](kconfig-options-history.md)
+[Changes](kconfig-options-changes.md) · [Official sources](kconfig-options-sources.md) · [Documentary evidence](kconfig-options-verification.md) · [History](kconfig-options-history.md)
 
 [Browse this area](../README.md)

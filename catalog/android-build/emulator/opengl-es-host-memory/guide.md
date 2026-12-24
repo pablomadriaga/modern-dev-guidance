@@ -16,6 +16,6 @@ The version is the host Emulator package. The note covers OpenGL ES resource cle
 
 ## Explore this guide
 
-[Changes](opengl-es-host-memory-changes.md) · [Official sources](opengl-es-host-memory-sources.md) · [Verification](opengl-es-host-memory-verification.md) · [History](opengl-es-host-memory-history.md)
+[Changes](opengl-es-host-memory-changes.md) · [Official sources](opengl-es-host-memory-sources.md) · [Documentary evidence](opengl-es-host-memory-verification.md) · [History](opengl-es-host-memory-history.md)
 
 [Browse this area](../README.md)

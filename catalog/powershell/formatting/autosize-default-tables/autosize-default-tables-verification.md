@@ -1,4 +1,4 @@
-# Verification · Implicit table autosizing in PowerShell
+# Documentary evidence · Implicit table autosizing in PowerShell
 
 These records support the [guide](guide.md) and its [recorded changes](autosize-default-tables-changes.md).
 

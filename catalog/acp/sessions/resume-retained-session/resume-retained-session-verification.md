@@ -1,4 +1,4 @@
-# Verification · ACP session resume and history replay
+# Documentary evidence · ACP session resume and history replay
 
 ## Evidence coverage
 

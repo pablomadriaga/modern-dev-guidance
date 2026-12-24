@@ -10,7 +10,7 @@ On Windows, the standalone fixture and an existing app copy both accepted **2.11
 
 ## Explore this guide
 
-[What changed](workmanager-min-sdk-changes.md) · [Official sources](workmanager-min-sdk-sources.md) · [Tests and pending checks](workmanager-min-sdk-verification.md) · [History](workmanager-min-sdk-history.md)
+[What changed](workmanager-min-sdk-changes.md) · [Official sources](workmanager-min-sdk-sources.md) · [Documentary evidence](workmanager-min-sdk-verification.md) · [History](workmanager-min-sdk-history.md)
 
 ### Related guides
 

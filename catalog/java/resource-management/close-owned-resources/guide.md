@@ -11,6 +11,6 @@ Resources close in the reverse order of acquisition, including when a later acqu
 
 ## Explore this guide
 
-[What changed](close-owned-resources-changes.md) · [Official sources](close-owned-resources-sources.md) · [Tests and pending checks](close-owned-resources-verification.md) · [History](close-owned-resources-history.md)
+[What changed](close-owned-resources-changes.md) · [Official sources](close-owned-resources-sources.md) · [Documentary evidence](close-owned-resources-verification.md) · [History](close-owned-resources-history.md)
 
 [Browse related tasks in this area](../README.md)

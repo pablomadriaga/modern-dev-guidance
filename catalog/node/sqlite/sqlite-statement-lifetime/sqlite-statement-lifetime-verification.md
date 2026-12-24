@@ -1,4 +1,4 @@
-# Verification · StatementSync closure and disposal in Node SQLite
+# Documentary evidence · StatementSync closure and disposal in Node SQLite
 
 These records support the [guide](guide.md) and its [recorded changes](sqlite-statement-lifetime-changes.md).
 

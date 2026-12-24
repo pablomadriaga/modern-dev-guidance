@@ -16,6 +16,6 @@ The version identifies the compatibility dataset. Check browser and WebView vers
 
 ## Explore this guide
 
-[Changes](typed-om-baseline-evidence-changes.md) · [Official sources](typed-om-baseline-evidence-sources.md) · [Verification](typed-om-baseline-evidence-verification.md) · [History](typed-om-baseline-evidence-history.md)
+[Changes](typed-om-baseline-evidence-changes.md) · [Official sources](typed-om-baseline-evidence-sources.md) · [Documentary evidence](typed-om-baseline-evidence-verification.md) · [History](typed-om-baseline-evidence-history.md)
 
 [Browse this area](../README.md)

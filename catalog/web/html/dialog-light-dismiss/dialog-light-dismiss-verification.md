@@ -1,4 +1,4 @@
-# Verification · Native modal dialog light dismissal
+# Documentary evidence · Native modal dialog light dismissal
 
 These records support the [guide](guide.md) and its [recorded changes](dialog-light-dismiss-changes.md).
 

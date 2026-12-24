@@ -16,6 +16,6 @@ The confirmed version refers to the CPython release. Availability from other Pyt
 
 ## Explore this guide
 
-[Changes](builtin-frozendict-changes.md) · [Official sources](builtin-frozendict-sources.md) · [Verification](builtin-frozendict-verification.md) · [History](builtin-frozendict-history.md)
+[Changes](builtin-frozendict-changes.md) · [Official sources](builtin-frozendict-sources.md) · [Documentary evidence](builtin-frozendict-verification.md) · [History](builtin-frozendict-history.md)
 
 [Browse this area](../README.md)

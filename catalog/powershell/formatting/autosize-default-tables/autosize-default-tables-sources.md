@@ -11,4 +11,4 @@
 | Version and support context | [Security Update Guide for PowerShell packages and Windows products · Microsoft Security Response Center](https://msrc.microsoft.com/update-guide) |
 | Version and support context | [November 2026 CVRF product and fixed-build data · Microsoft Security Response Center](https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Nov) |
 
-[Guide](guide.md) · [Recorded changes](autosize-default-tables-changes.md) · [Observed checks and open cases](autosize-default-tables-verification.md) · [Source registry](../../../sources.json)
+[Guide](guide.md) · [Recorded changes](autosize-default-tables-changes.md) · [Documentary evidence](autosize-default-tables-verification.md) · [Source registry](../../../sources.json)

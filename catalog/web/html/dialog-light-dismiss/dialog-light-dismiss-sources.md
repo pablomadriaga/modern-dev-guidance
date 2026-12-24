@@ -8,4 +8,4 @@
 | Chrome 154 behavior correction · Version and support context | [Chrome 154 changes to light dismiss with pointer and touch input · Chrome team](https://developer.chrome.com/release-notes/154) |
 | Guide context | [Native modal dialog behavior and close policy · Chrome team](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-components/dialog) |
 
-[Guide](guide.md) · [Recorded changes](dialog-light-dismiss-changes.md) · [Observed checks and open cases](dialog-light-dismiss-verification.md) · [Source registry](../../../sources.json)
+[Guide](guide.md) · [Recorded changes](dialog-light-dismiss-changes.md) · [Documentary evidence](dialog-light-dismiss-verification.md) · [Source registry](../../../sources.json)

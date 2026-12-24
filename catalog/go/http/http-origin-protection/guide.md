@@ -12,7 +12,7 @@ On Windows amd64, the catalog fixture passed on Go **1.26.11** and **1.27.0**. I
 
 ## Explore this guide
 
-[What changed](http-origin-protection-changes.md) · [Official sources](http-origin-protection-sources.md) · [Tests and pending checks](http-origin-protection-verification.md) · [History](http-origin-protection-history.md)
+[What changed](http-origin-protection-changes.md) · [Official sources](http-origin-protection-sources.md) · [Documentary evidence](http-origin-protection-verification.md) · [History](http-origin-protection-history.md)
 
 ### Related guides
 

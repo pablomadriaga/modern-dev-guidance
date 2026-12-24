@@ -1,4 +1,4 @@
-# Verification · ConvertFrom-Json date parsing in PowerShell
+# Documentary evidence · ConvertFrom-Json date parsing in PowerShell
 
 These records support the [guide](guide.md) and its [recorded changes](preserve-json-timestamps-changes.md).
 

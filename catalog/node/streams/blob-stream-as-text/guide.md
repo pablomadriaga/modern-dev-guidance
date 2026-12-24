@@ -13,7 +13,7 @@ The catalog fixture splits a multibyte character across chunks and includes inva
 
 ## Explore this guide
 
-[What changed](blob-stream-as-text-changes.md) · [Official sources](blob-stream-as-text-sources.md) · [Tests and pending checks](blob-stream-as-text-verification.md) · [History](blob-stream-as-text-history.md)
+[What changed](blob-stream-as-text-changes.md) · [Official sources](blob-stream-as-text-sources.md) · [Documentary evidence](blob-stream-as-text-verification.md) · [History](blob-stream-as-text-history.md)
 
 ### Related guides
 

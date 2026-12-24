@@ -16,7 +16,9 @@ Open a guide in the repository to reach its changes, official sources, tests, hi
 
 Calendar rollover changes the Recent and Historical views. Keep the note paths fixed. In history notes, the view column describes the stated cutoff and the last column gives the first cutoff when a change falls outside the window. A change to a guide's documentation or recorded results updates its linked notes from the same event, source, and evidence records. [FlexBox history](../catalog/android-jetpack/compose/compose-flexbox/compose-flexbox-history.md) · [WorkManager history](../catalog/android-jetpack/background-work/workmanager-min-sdk/workmanager-min-sdk-history.md)
 
-Each task folder contains `guide.md`, `guide.json` and four notes named `<task>-changes.md`, `<task>-sources.md`, `<task>-verification.md` and `<task>-history.md`. Place their links and the related guides in `Explore this guide` at the end of `guide.md`. The build indexes the preceding guide prose so the title of a related guide does not become a search term for the current guide.
+Each task folder contains `guide.md`, `guide.json` and four notes named `<task>-changes.md`, `<task>-sources.md`, `<task>-verification.md` and `<task>-history.md`. Place their links and the related guides in `Explore this guide` at the end of `guide.md`. Use `[Documentary evidence](<task>-verification.md)` for the evidence link and `# Documentary evidence` for its note heading. The heading may include the task after a middle dot. Keep the filename stable for existing links.
+
+The build indexes the preceding guide prose so the title of a related guide does not become a search term for the current guide.
 
 ## Data exchange and meaning
 
@@ -39,7 +41,7 @@ The ontology declares two property chains. A source that documents a guide's cha
 | Pick a relationship | Select the property used to join guides to resources. | `VALUES ?relation` restricts the graph pattern. |
 | Filter by technology | Keep guides in the chosen technology before counting. | Bind `?technology` to a SKOS concept IRI before grouping. |
 | Find what is shared | Group by resource and keep groups with at least two guides. | Group by resource and filter with `HAVING (COUNT(DISTINCT ?guide) > 1)`. |
-| Inspect and navigate | Open the selected resource and follow its guide links, with individual evidence for test files. | The query returns guide IRIs. Follow `hasEvidence` and `evidenceFixture` for each verification record. |
+| Inspect and navigate | Open the selected resource and follow its guide links, with individual evidence for test files. | The query returns guide IRIs. Follow `hasEvidence` and `evidenceFixture` for each evidence record. |
 
 The snapshot has two Go guides that share `examples/go/http-modernization/http_test.go`. One verifies cross-origin request protection and the other checks connection reuse. The graph shows both commands and results under their respective guides.
 

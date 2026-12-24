@@ -1,4 +1,4 @@
-# Verification · Android Emulator cold boot and snapshot controls
+# Documentary evidence · Android Emulator cold boot and snapshot controls
 
 ## Observed on 2026-12-01
 

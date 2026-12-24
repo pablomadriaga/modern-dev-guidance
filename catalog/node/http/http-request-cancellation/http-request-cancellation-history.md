@@ -9,6 +9,6 @@
 
 All recorded changes for this guide are recent at the 2026-11-29 cutoff.
 
-See details in the [recorded changes](http-request-cancellation-changes.md). The catalog uses an inclusive eight-month window. The [guide](guide.md), [sources](http-request-cancellation-sources.md) and [verification](http-request-cancellation-verification.md) keep their paths as the events move into the historical view.
+See details in the [recorded changes](http-request-cancellation-changes.md). The catalog uses an inclusive eight-month window. The [guide](guide.md), [sources](http-request-cancellation-sources.md) and [Documentary evidence](http-request-cancellation-verification.md) keep their paths as the events move into the historical view.
 
 [How the catalog calculates its window](../../../../README.md#build-the-catalog)

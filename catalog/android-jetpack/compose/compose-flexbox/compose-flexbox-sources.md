@@ -7,4 +7,4 @@
 | [Android FlexBox guide](https://developer.android.com/develop/adaptive-apps/guides/flexbox) | Layout behavior and use cases for wrapping. |
 | [FlexBoxConfigScope](https://developer.android.com/reference/kotlin/androidx/compose/foundation/layout/FlexBoxConfigScope) | The configuration API, including `maxItemsInEachLine`. |
 
-The [recorded changes](compose-flexbox-changes.md) summarize the versioned API changes. The [verification note](compose-flexbox-verification.md) shows the behavior we actually observed. [Compose FlexBox guide](guide.md) · [Source registry](../../../sources.json)
+The [recorded changes](compose-flexbox-changes.md) summarize the versioned API changes. The [Documentary evidence](compose-flexbox-verification.md) shows the behavior we actually observed. [Compose FlexBox guide](guide.md) · [Source registry](../../../sources.json)

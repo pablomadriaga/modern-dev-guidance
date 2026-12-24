@@ -16,6 +16,6 @@ The policy covers the JVM standard library. Match the release line and platform 
 
 ## Explore this guide
 
-[Changes](jvm-stdlib-security-window-changes.md) · [Official sources](jvm-stdlib-security-window-sources.md) · [Verification](jvm-stdlib-security-window-verification.md) · [History](jvm-stdlib-security-window-history.md)
+[Changes](jvm-stdlib-security-window-changes.md) · [Official sources](jvm-stdlib-security-window-sources.md) · [Documentary evidence](jvm-stdlib-security-window-verification.md) · [History](jvm-stdlib-security-window-history.md)
 
 [Browse this area](../README.md)

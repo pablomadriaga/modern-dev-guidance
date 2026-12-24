@@ -1,4 +1,4 @@
-# Evidence for What changed in ESP-IDF 6.1.1
+# Documentary evidence · What changed in ESP-IDF 6.1.1
 
 ## Documentation review · 2026-12-24
 

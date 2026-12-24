@@ -1,4 +1,4 @@
-# Evidence for Kconfig option visibility and generated names
+# Documentary evidence · Kconfig option visibility and generated names
 
 ## Documentation review · 2026-12-24
 

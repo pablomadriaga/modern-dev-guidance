@@ -17,6 +17,6 @@ This entry covers the Android operating-system behavior described in the release
 
 ## Explore this guide
 
-[Changes](cross-profile-loopback-changes.md) · [Official sources](cross-profile-loopback-sources.md) · [Verification](cross-profile-loopback-verification.md) · [History](cross-profile-loopback-history.md)
+[Changes](cross-profile-loopback-changes.md) · [Official sources](cross-profile-loopback-sources.md) · [Documentary evidence](cross-profile-loopback-verification.md) · [History](cross-profile-loopback-history.md)
 
 [Browse this area](../README.md)

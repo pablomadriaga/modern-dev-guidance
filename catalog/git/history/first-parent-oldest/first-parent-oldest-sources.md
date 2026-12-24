@@ -6,4 +6,4 @@
 | 2.55.0 introduction · Version and support context · Guide context | [Versioned rev-list commit limiting and output ordering · Git project](https://git-scm.com/docs/git-rev-list/2.55.0) |
 | 2.55.0 introduction · Version and support context | [Published Git manual version dates · Git project](https://git-scm.com/docs/git/2.55.0) |
 
-[Guide](guide.md) · [Recorded changes](first-parent-oldest-changes.md) · [Observed checks and open cases](first-parent-oldest-verification.md) · [Source registry](../../../sources.json)
+[Guide](guide.md) · [Recorded changes](first-parent-oldest-changes.md) · [Documentary evidence](first-parent-oldest-verification.md) · [Source registry](../../../sources.json)

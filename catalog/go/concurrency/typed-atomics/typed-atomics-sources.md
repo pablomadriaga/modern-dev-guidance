@@ -9,4 +9,4 @@
 | 1.27 detector availability · Detector | [Modernize analyzers and scope of slicesbackward · Go project](https://pkg.go.dev/golang.org/x/tools/go/analysis/passes/modernize) |
 | Version and support context | [Official Go vulnerability database and advisory API · Go project](https://go.dev/doc/security/vuln/database) |
 
-[Guide](guide.md) · [Recorded changes](typed-atomics-changes.md) · [Observed checks and open cases](typed-atomics-verification.md) · [Source registry](../../../sources.json)
+[Guide](guide.md) · [Recorded changes](typed-atomics-changes.md) · [Documentary evidence](typed-atomics-verification.md) · [Source registry](../../../sources.json)

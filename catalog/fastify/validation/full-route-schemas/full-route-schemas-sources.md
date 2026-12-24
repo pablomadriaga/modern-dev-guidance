@@ -8,4 +8,4 @@
 | Guide context | [Official maintainers and active contributor listings based on public project work · Fastify project](https://fastify.dev/contributors/) |
 | Guide context | [Default and custom request validation and response serialization compilers · Fastify project](https://fastify.dev/docs/latest/Reference/Validation-and-Serialization/) |
 
-[Guide](guide.md) · [Recorded changes](full-route-schemas-changes.md) · [Observed checks and open cases](full-route-schemas-verification.md) · [Source registry](../../../sources.json)
+[Guide](guide.md) · [Recorded changes](full-route-schemas-changes.md) · [Documentary evidence](full-route-schemas-verification.md) · [Source registry](../../../sources.json)

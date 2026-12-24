@@ -1,8 +1,8 @@
-# Verification
+# Documentary evidence
 
 The archived response and the matched block identify this [official source](https://github.com/goreleaser/goreleaser/releases/tag/v2.19.0). See the [change record](goreleaser-zstd-settings-changes.md) and [capture metadata](goreleaser-zstd-settings-sources.md).
 
-## How to verify
+## Reproduction notes
 
 Check the installed GoReleaser release and validate the archive output and extraction with the chosen settings.
 

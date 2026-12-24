@@ -16,6 +16,6 @@ C++ exceptions default to off and can be enabled with CONFIG_COMPILER_CXX_EXCEPT
 
 ## Explore this guide
 
-[Changes](esp32-cpp-dialect-changes.md) · [Official sources](esp32-cpp-dialect-sources.md) · [Verification](esp32-cpp-dialect-verification.md) · [History](esp32-cpp-dialect-history.md)
+[Changes](esp32-cpp-dialect-changes.md) · [Official sources](esp32-cpp-dialect-sources.md) · [Documentary evidence](esp32-cpp-dialect-verification.md) · [History](esp32-cpp-dialect-history.md)
 
 [Browse this area](../README.md)

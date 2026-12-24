@@ -10,6 +10,6 @@ With `--no-clobber --output report.txt`, an existing `report.txt` keeps its cont
 
 ## Explore this guide
 
-[Changes](no-clobber-output-names-changes.md) · [Official sources](no-clobber-output-names-sources.md) · [Verification](no-clobber-output-names-verification.md) · [History](no-clobber-output-names-history.md)
+[Changes](no-clobber-output-names-changes.md) · [Official sources](no-clobber-output-names-sources.md) · [Documentary evidence](no-clobber-output-names-verification.md) · [History](no-clobber-output-names-history.md)
 
 [Browse this area](../README.md)

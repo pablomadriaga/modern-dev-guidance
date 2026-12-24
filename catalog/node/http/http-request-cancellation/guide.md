@@ -13,7 +13,7 @@ In the Windows x64 loopback fixture on Node **24.20.0**, ordinary body completio
 
 ## Explore this guide
 
-[What changed](http-request-cancellation-changes.md) · [Official sources](http-request-cancellation-sources.md) · [Tests and pending checks](http-request-cancellation-verification.md) · [History](http-request-cancellation-history.md)
+[What changed](http-request-cancellation-changes.md) · [Official sources](http-request-cancellation-sources.md) · [Documentary evidence](http-request-cancellation-verification.md) · [History](http-request-cancellation-history.md)
 
 ### Related guides
 

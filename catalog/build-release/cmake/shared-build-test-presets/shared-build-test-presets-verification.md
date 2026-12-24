@@ -1,4 +1,4 @@
-# Verification · CMake configure, build, and test presets
+# Documentary evidence · CMake configure, build, and test presets
 
 ## Observed behavior
 

@@ -32,6 +32,6 @@ The original announcement listed `1.24.12`. The official Go release log ties the
 
 ## Explore this guide
 
-[Changes](cmd-go-module-build-advisory-changes.md) · [Official sources](cmd-go-module-build-advisory-sources.md) · [Verification](cmd-go-module-build-advisory-verification.md) · [History](cmd-go-module-build-advisory-history.md)
+[Changes](cmd-go-module-build-advisory-changes.md) · [Official sources](cmd-go-module-build-advisory-sources.md) · [Documentary evidence](cmd-go-module-build-advisory-verification.md) · [History](cmd-go-module-build-advisory-history.md)
 
 [Browse this area](../README.md)

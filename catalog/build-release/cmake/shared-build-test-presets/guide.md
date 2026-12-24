@@ -12,6 +12,6 @@ In the Windows fixture with CMake 4.3.2 and Ninja, explicit commands and the sch
 
 ## Explore this guide
 
-[What changed](shared-build-test-presets-changes.md) · [Official sources](shared-build-test-presets-sources.md) · [Tests and pending checks](shared-build-test-presets-verification.md) · [History](shared-build-test-presets-history.md)
+[What changed](shared-build-test-presets-changes.md) · [Official sources](shared-build-test-presets-sources.md) · [Documentary evidence](shared-build-test-presets-verification.md) · [History](shared-build-test-presets-history.md)
 
 [Browse related tasks in this area](../README.md)

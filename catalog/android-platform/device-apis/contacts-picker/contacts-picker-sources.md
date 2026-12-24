@@ -8,4 +8,4 @@
 | Version and support context | [AGP, API level, Gradle and Android Studio compatibility · Android team](https://developer.android.com/build/releases/about-agp) |
 | Version and support context | [AGP 9.2 release and compatibility notes · Android team](https://developer.android.com/build/releases/agp-9-2-0-release-notes) |
 
-[Guide](guide.md) · [Recorded changes](contacts-picker-changes.md) · [Observed checks and open cases](contacts-picker-verification.md) · [Source registry](../../../sources.json)
+[Guide](guide.md) · [Recorded changes](contacts-picker-changes.md) · [Documentary evidence](contacts-picker-verification.md) · [Source registry](../../../sources.json)

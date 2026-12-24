@@ -16,6 +16,6 @@ The entry covers reference definitions in this renderer. Renderer options and ot
 
 ## Explore this guide
 
-[Changes](reference-label-length-changes.md) · [Official sources](reference-label-length-sources.md) · [Verification](reference-label-length-verification.md) · [History](reference-label-length-history.md)
+[Changes](reference-label-length-changes.md) · [Official sources](reference-label-length-sources.md) · [Documentary evidence](reference-label-length-verification.md) · [History](reference-label-length-history.md)
 
 [Browse this area](../README.md)

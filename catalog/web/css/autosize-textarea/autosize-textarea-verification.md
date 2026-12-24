@@ -1,4 +1,4 @@
-# Verification · Textarea sizing with CSS field-sizing
+# Documentary evidence · Textarea sizing with CSS field-sizing
 
 These records support the [guide](guide.md) and its [recorded changes](autosize-textarea-changes.md).
 

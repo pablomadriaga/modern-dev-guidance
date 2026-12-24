@@ -1,4 +1,4 @@
-# Verification · asyncio.timeout() and deadlines across multiple awaits
+# Documentary evidence · asyncio.timeout() and deadlines across multiple awaits
 
 These records support the [guide](guide.md) and its [recorded changes](asyncio-timeout-scope-changes.md).
 

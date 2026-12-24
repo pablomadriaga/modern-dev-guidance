@@ -1,4 +1,4 @@
-# Verification · CrossOriginProtection in Go HTTP servers
+# Documentary evidence · CrossOriginProtection in Go HTTP servers
 
 These records support the [guide](guide.md) and its [recorded changes](http-origin-protection-changes.md).
 

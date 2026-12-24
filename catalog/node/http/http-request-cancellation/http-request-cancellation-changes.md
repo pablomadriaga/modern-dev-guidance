@@ -18,4 +18,4 @@ These are the dated changes that inform the [guide](guide.md). The dates mark wh
 
 **2026-08-26** — Node 24 LTS received the normal-closure signal correction. [24.20.0 LTS release notes backporting the HTTP signal correction](https://nodejs.org/en/blog/release/v24.20.0/) · [Node 24 HTTP IncomingMessage signal history and cancellation contract](https://nodejs.org/download/release/v24.20.0/docs/api/http.html#messagesignal) · [Normal-close signal correction, regression case and public review](https://github.com/nodejs/node/pull/64392)
 
-See the [source notes](http-request-cancellation-sources.md), [verification](http-request-cancellation-verification.md) and [history](http-request-cancellation-history.md). [Change registry](../../../events.json)
+See the [source notes](http-request-cancellation-sources.md), [Documentary evidence](http-request-cancellation-verification.md) and [history](http-request-cancellation-history.md). [Change registry](../../../events.json)
