@@ -122,6 +122,16 @@
 - [Plugins and DSL](gradle/plugins/README.md)
   - [Type-safe accessors for Gradle settings plugins](gradle/plugins/settings-plugin-type-safe-accessors/guide.md)
 
+## [I²C](i2c/README.md)
+
+- [ESP-IDF on ESP32](i2c/esp-idf/README.md)
+  - [I²C bus lines and controller roles on ESP32](i2c/esp-idf/bus-controllers/guide.md)
+
+## [I²S](i2s/README.md)
+
+- [ESP-IDF on ESP32](i2s/esp-idf/README.md)
+  - [I²S audio signals on ESP32](i2s/esp-idf/audio-signals/guide.md)
+
 ## [Java](java/README.md)
 
 - [Resource lifetime and ownership](java/resource-management/README.md)
@@ -196,6 +206,21 @@
 - [Calendar dates and time](node/dates/README.md)
   - [Temporal.PlainDate in Node.js](node/dates/temporal-calendar-dates/guide.md)
 
+## [NVS](nvs/README.md)
+
+- [ESP-IDF on ESP32](nvs/esp-idf/README.md)
+  - [NVS keys, namespaces and commits on ESP32](nvs/esp-idf/flash-storage/guide.md)
+
+## [OpenAI GPT-Live](openai-live/README.md)
+
+- [Live API sessions](openai-live/sessions/README.md)
+  - [GPT-Live voice conversations and video over WebRTC](openai-live/sessions/voice-and-video/guide.md)
+
+## [Opus](opus/README.md)
+
+- [Interactive audio](opus/audio/README.md)
+  - [Opus audio and the libopus implementation](opus/audio/codec-and-library/guide.md)
+
 ## [PowerShell](powershell/README.md)
 
 - [Formatting and the object pipeline](powershell/formatting/README.md)
@@ -230,6 +255,11 @@
 - [Runtime compatibility](sqlite/compatibility/README.md)
   - [Check the SQLite engine version in Python and Node.js](sqlite/compatibility/runtime-version/guide.md)
 
+## [TLS](tls/README.md)
+
+- [ESP-IDF on ESP32](tls/esp-idf/README.md)
+  - [TLS and ESP-TLS connection modes on ESP32](tls/esp-idf/connections/guide.md)
+
 ## [Web platform](web/README.md)
 
 - [CSS layout and styling](web/css/README.md)
@@ -237,6 +267,11 @@
   - [Baseline evidence for CSS Typed OM](web/css/typed-om-baseline-evidence/guide.md)
 - [HTML interaction and dialogs](web/html/README.md)
   - [Native modal dialog light dismissal](web/html/dialog-light-dismiss/guide.md)
+
+## [WebRTC](webrtc/README.md)
+
+- [Browser communication](webrtc/browser/README.md)
+  - [WebRTC media, application data and audio codecs](webrtc/browser/media-and-data/guide.md)
 
 ## [Windows](windows/README.md)
 

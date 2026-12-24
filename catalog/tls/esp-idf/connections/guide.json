@@ -1,0 +1,24 @@
+{
+  "alternatives": [],
+  "id": "tls.connections",
+  "technology": "tls",
+  "task": "TLS and ESP-TLS connection modes on ESP32",
+  "aliases": [
+    "TLS",
+    "Transport Layer Security",
+    "TLS 1.3",
+    "RFC 8446",
+    "ESP-TLS",
+    "esp_tls_cfg_t",
+    "ESP32"
+  ],
+  "event_ids": [
+    "tls.connections.documented"
+  ],
+  "support_id": "tls.connections.support",
+  "source_ids": [
+    "esp-idf-tls",
+    "tls-13"
+  ],
+  "status": "documented"
+}

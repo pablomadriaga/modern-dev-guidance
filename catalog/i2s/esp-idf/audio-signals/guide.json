@@ -1,0 +1,24 @@
+{
+  "alternatives": [],
+  "id": "i2s.audio-signals",
+  "technology": "i2s",
+  "task": "I²S audio signals on ESP32",
+  "aliases": [
+    "I²S",
+    "I2S",
+    "Inter-IC Sound",
+    "BCLK",
+    "WS",
+    "DIN",
+    "DOUT",
+    "ESP32"
+  ],
+  "event_ids": [
+    "i2s.audio-signals.documented"
+  ],
+  "support_id": "i2s.audio-signals.support",
+  "source_ids": [
+    "esp-idf-i2s"
+  ],
+  "status": "documented"
+}

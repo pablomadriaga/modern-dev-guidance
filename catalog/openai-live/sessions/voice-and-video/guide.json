@@ -1,0 +1,24 @@
+{
+  "alternatives": [],
+  "id": "openai-live.voice-and-video",
+  "technology": "openai-live",
+  "task": "GPT-Live voice conversations and video over WebRTC",
+  "aliases": [
+    "OpenAI Live",
+    "GPT-Live",
+    "GPT-Live-1.2",
+    "Live API",
+    "gpt-live-1.2",
+    "WebRTC",
+    "full duplex"
+  ],
+  "event_ids": [
+    "openai-live.voice-and-video.documented"
+  ],
+  "support_id": "openai-live.voice-and-video.support",
+  "source_ids": [
+    "openai-live",
+    "openai-live-changelog"
+  ],
+  "status": "documented"
+}

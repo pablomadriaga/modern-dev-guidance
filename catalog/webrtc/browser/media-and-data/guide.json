@@ -1,0 +1,24 @@
+{
+  "alternatives": [],
+  "id": "webrtc.media-and-data",
+  "technology": "webrtc",
+  "task": "WebRTC media, application data and audio codecs",
+  "aliases": [
+    "WebRTC",
+    "RTCPeerConnection",
+    "MediaStreamTrack",
+    "Opus",
+    "RFC 7874",
+    "Web Real-Time Communication"
+  ],
+  "event_ids": [
+    "webrtc.media-and-data.documented"
+  ],
+  "support_id": "webrtc.media-and-data.support",
+  "source_ids": [
+    "webrtc-w3c",
+    "webrtc-audio",
+    "openai-live-changelog"
+  ],
+  "status": "documented"
+}

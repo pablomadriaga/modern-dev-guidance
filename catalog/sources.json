@@ -248,5 +248,17 @@
   {"id":"kconfig-releases","url":"https://github.com/espressif/esp-idf-kconfig/releases","owner":"Espressif Systems","scope":"Espressif Kconfig tools, released independently of ESP-IDF"},
   {"id":"esp-idf-releases","url":"https://github.com/espressif/esp-idf/releases","owner":"Espressif Systems","scope":"ESP-IDF releases across maintained branches"},
   {"id":"c-wg14","url":"https://www.open-std.org/jtc1/sc22/wg14/","owner":"ISO/IEC JTC1/SC22/WG14","scope":"C language standard and WG14 documents"},
-  {"id":"cpp-wg21","url":"https://www.open-std.org/jtc1/sc22/wg21/","owner":"ISO/IEC JTC1/SC22/WG21","scope":"C++ standards committee papers and mailings"}
+  {"id":"cpp-wg21","url":"https://www.open-std.org/jtc1/sc22/wg21/","owner":"ISO/IEC JTC1/SC22/WG21","scope":"C++ standards committee papers and mailings"},
+  {"id":"webrtc-w3c","url":"https://www.w3.org/TR/webrtc/","owner":"W3C","scope":"WebRTC browser APIs and RTCPeerConnection"},
+  {"id":"webrtc-audio","url":"https://www.rfc-editor.org/rfc/rfc7874.html","owner":"IETF","scope":"RFC 7874 · Audio codecs required for WebRTC endpoints"},
+  {"id":"opus-rfc","url":"https://www.rfc-editor.org/rfc/rfc6716.html","owner":"IETF","scope":"RFC 6716 · Interactive speech and audio"},
+  {"id":"opus-downloads","url":"https://www.opus-codec.org/downloads/","owner":"Xiph.Org Foundation","scope":"Xiph.Org · Stable libopus source releases"},
+  {"id":"openai-live","url":"https://developers.openai.com/api/docs/guides/live","owner":"OpenAI","scope":"GPT-Live · Voice conversations and WebRTC video"},
+  {"id":"openai-live-changelog","url":"https://developers.openai.com/api/docs/changelog","owner":"OpenAI","scope":"OpenAI API changelog · GPT-Live sessions"},
+  {"id":"tls-13","url":"https://www.rfc-editor.org/rfc/rfc8446.html","owner":"IETF","scope":"RFC 8446 · TLS 1.3"},
+  {"id":"esp-idf-i2s","url":"https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2s.html","owner":"Espressif Systems","scope":"ESP-IDF 6.1.1 · ESP32 I2S signals and peripherals"},
+  {"id":"esp-idf-i2c","url":"https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2c.html","owner":"Espressif Systems","scope":"ESP-IDF 6.1.1 · ESP32 I2C bus and controllers"},
+  {"id":"esp-idf-tls","url":"https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/protocols/esp_tls.html","owner":"Espressif Systems","scope":"ESP-IDF 6.1.1 · ESP-TLS connection functions on ESP32"},
+  {"id":"esp-idf-nvs","url":"https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/storage/nvs_flash.html","owner":"Espressif Systems","scope":"ESP-IDF 6.1.1 · Flash storage and namespaces on ESP32"},
+  {"id":"opus-dred","url":"https://datatracker.ietf.org/doc/draft-ietf-mlcodec-opus-dred/","owner":"IETF","scope":"IETF · Opus deep audio redundancy draft and revision history"}
 ]

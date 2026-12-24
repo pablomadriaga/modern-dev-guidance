@@ -28,139 +28,139 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+        "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
         "records": 22,
         "releases": [
           {
             "version": "2.98.0-rc1.windows.1",
             "published_on": "2026-12-09",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "preview"
           },
           {
             "version": "2.98.0-rc0.windows.1",
             "published_on": "2026-12-03",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "preview"
           },
           {
             "version": "2.56.1.windows.2",
             "published_on": "2026-11-30",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "stable"
           },
           {
             "version": "2.56.1.windows.1",
             "published_on": "2026-11-10",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "stable"
           },
           {
             "version": "2.56.0.windows.4",
             "published_on": "2026-10-26",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "stable"
           },
           {
             "version": "2.56.0.windows.3",
             "published_on": "2026-10-22",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "stable"
           },
           {
             "version": "2.56.0.windows.2",
             "published_on": "2026-10-05",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "stable"
           },
           {
             "version": "2.56.0.windows.1",
             "published_on": "2026-09-28",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "stable"
           },
           {
             "version": "2.56.0-rc2.windows.1",
             "published_on": "2026-09-22",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "preview"
           },
           {
             "version": "2.56.0-rc1.windows.1",
             "published_on": "2026-09-17",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "preview"
           },
           {
             "version": "2.56.0-rc0.windows.1",
             "published_on": "2026-09-14",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "preview"
           },
           {
             "version": "2.55.0.windows.5",
             "published_on": "2026-08-20",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "stable"
           },
           {
             "version": "2.53.0.windows.4",
             "published_on": "2026-08-11",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "preview"
           },
           {
             "version": "2.54.0.windows.3",
             "published_on": "2026-08-11",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "preview"
           },
           {
             "version": "2.55.0.windows.4",
             "published_on": "2026-08-11",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "stable"
           },
           {
             "version": "2.54.0.windows.2",
             "published_on": "2026-07-14",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "preview"
           },
           {
             "version": "2.55.0.windows.3",
             "published_on": "2026-07-14",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "stable"
           },
           {
             "version": "2.55.0.windows.2",
             "published_on": "2026-07-02",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "stable"
           },
           {
             "version": "2.55.0.windows.1",
             "published_on": "2026-06-29",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "stable"
           },
           {
             "version": "2.55.0-rc2.windows.1",
             "published_on": "2026-06-24",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "preview"
           },
           {
             "version": "2.55.0-rc1.windows.1",
             "published_on": "2026-06-18",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "preview"
           },
           {
             "version": "2.55.0-rc0.windows.1",
             "published_on": "2026-06-12",
-            "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+            "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
             "channel": "preview"
           }
         ]
@@ -189,7 +189,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "f18c555a1ddf5eb6b1a20ec3e20c00e5fd1a29922ef39eadc65bb76023a18c75",
+        "sha256": "4b2d128c4845c8b288b48929cc2799d3fb7c397d4271845f880d3ba923561b37",
         "records": 12
       }
     }

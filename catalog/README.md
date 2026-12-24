@@ -51,3 +51,17 @@ Technology relationships record dated vendor statements or checks in the named e
 - [ESP-IDF](esp-idf/README.md). What changed in ESP-IDF 6.1.1 · Kconfig option visibility and generated names.
 
 - [FreeRTOS](freertos/README.md). FreeRTOS kernel variants in ESP-IDF 6.1.1.
+
+- [WebRTC](webrtc/README.md). WebRTC media, application data and audio codecs.
+
+- [Opus](opus/README.md). Opus audio and the libopus implementation.
+
+- [OpenAI GPT-Live](openai-live/README.md). GPT-Live voice conversations and video over WebRTC.
+
+- [I²S](i2s/README.md). I²S audio signals on ESP32.
+
+- [I²C](i2c/README.md). I²C bus lines and controller roles on ESP32.
+
+- [TLS](tls/README.md). TLS and ESP-TLS connection modes on ESP32.
+
+- [NVS](nvs/README.md). NVS keys, namespaces and commits on ESP32.

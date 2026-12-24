@@ -1,0 +1,30 @@
+{
+  "technology": "nvs",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
+  "available": 1,
+  "total": 1,
+  "sources": [
+    {
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/storage/nvs_flash.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "8b3d041d4442e30e36403b1afb203b71a750a1bb04641947e72619f8867fd315",
+        "records": 41
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "NVS in ESP-IDF",
+      "version": "6.1.1",
+      "day": "2026-11-16",
+      "channel": "Documentation",
+      "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+      "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/storage/nvs_flash.html",
+      "detail": "On ESP32, nvs_commit() makes pending values persistent after a write.",
+      "guide": "nvs.flash-storage"
+    }
+  ]
+}

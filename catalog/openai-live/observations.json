@@ -1,0 +1,38 @@
+{
+  "technology": "openai-live",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
+  "available": 2,
+  "total": 2,
+  "sources": [
+    {
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "e9b9ffe88c3908d43892e0def3165eb81bb5313b89f2ac666add1eae236632a7",
+        "records": 56
+      }
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/live",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "7c4939fbd97076462a1117bfbdf3c346bfe75f1159fca22b2fc4d80abf5bcebe",
+        "records": 10
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "OpenAI GPT-Live",
+      "version": "1.2",
+      "channel": "Release",
+      "day": "2026-12-18",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "detail": "Callers can share live video during a voice session when the WebRTC offer includes video.",
+      "guide": "openai-live.voice-and-video"
+    }
+  ]
+}

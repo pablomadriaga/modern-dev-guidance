@@ -1,0 +1,22 @@
+{
+  "alternatives": [],
+  "id": "nvs.flash-storage",
+  "technology": "nvs",
+  "task": "NVS keys, namespaces and commits on ESP32",
+  "aliases": [
+    "NVS",
+    "Non-Volatile Storage",
+    "nvs_open",
+    "nvs_commit",
+    "ESP32",
+    "NVS flash"
+  ],
+  "event_ids": [
+    "nvs.flash-storage.documented"
+  ],
+  "support_id": "nvs.flash-storage.support",
+  "source_ids": [
+    "esp-idf-nvs"
+  ],
+  "status": "documented"
+}

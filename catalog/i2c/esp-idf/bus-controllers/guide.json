@@ -1,0 +1,22 @@
+{
+  "alternatives": [],
+  "id": "i2c.bus-controllers",
+  "technology": "i2c",
+  "task": "I²C bus lines and controller roles on ESP32",
+  "aliases": [
+    "I²C",
+    "I2C",
+    "Inter-Integrated Circuit",
+    "SDA",
+    "SCL",
+    "ESP32"
+  ],
+  "event_ids": [
+    "i2c.bus-controllers.documented"
+  ],
+  "support_id": "i2c.bus-controllers.support",
+  "source_ids": [
+    "esp-idf-i2c"
+  ],
+  "status": "documented"
+}

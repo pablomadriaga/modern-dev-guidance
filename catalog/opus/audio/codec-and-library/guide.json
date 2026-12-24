@@ -1,0 +1,25 @@
+{
+  "alternatives": [],
+  "id": "opus.codec-and-library",
+  "technology": "opus",
+  "task": "Opus audio and the libopus implementation",
+  "aliases": [
+    "Opus",
+    "libopus",
+    "RFC 6716",
+    "RFC 7874",
+    "WebRTC",
+    "DRED"
+  ],
+  "event_ids": [
+    "opus.codec-and-library.documented"
+  ],
+  "support_id": "opus.codec-and-library.support",
+  "source_ids": [
+    "opus-rfc",
+    "opus-downloads",
+    "opus-dred",
+    "webrtc-audio"
+  ],
+  "status": "documented"
+}

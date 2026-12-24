@@ -1,0 +1,39 @@
+{
+  "technology": "tls",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
+  "available": 2,
+  "total": 2,
+  "sources": [
+    {
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/protocols/esp_tls.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "57ba8ad515ed5a183cd87c80ec4d7f29bc5ae6d5da73c552ee024220c85df76c",
+        "records": 30
+      }
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "370ed8c0e6da22c8b8f4ad0230b6c12e6ec8ae807eca034220070828f25684fb",
+        "records": 1
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "ESP-TLS in ESP-IDF",
+      "version": "6.1.1",
+      "day": "2026-11-16",
+      "channel": "Documentation",
+      "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+      "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/protocols/esp_tls.html",
+      "detail": "ESP-TLS exposes separate calls for opening blocking and non-blocking connections on ESP32.",
+      "guide": "tls.connections"
+    }
+  ]
+}

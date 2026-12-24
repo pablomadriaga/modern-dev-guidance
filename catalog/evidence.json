@@ -1056,5 +1056,87 @@
       "esp-idf.target": "esp32"
     },
     "result": "The default ESP-IDF FreeRTOS implementation in ESP-IDF 6.1.1 for ESP32 is based on Vanilla FreeRTOS 10.5.1 with changes for symmetric multiprocessing (SMP)."
+  },
+  {
+    "id": "webrtc.media-and-data.source",
+    "guide_id": "webrtc.media-and-data",
+    "kind": "source",
+    "observed_on": "2026-12-24",
+    "status": "passed",
+    "environment": {
+      "webrtc.recommendation": "2025-03-13"
+    },
+    "result": "WebRTC exposes browser APIs for exchanging media and application data with another browser or device."
+  },
+  {
+    "id": "opus.codec-and-library.source",
+    "guide_id": "opus.codec-and-library",
+    "kind": "source",
+    "observed_on": "2026-12-24",
+    "status": "passed",
+    "environment": {
+      "opus.specification": "RFC 6716",
+      "libopus.version": "1.6.1"
+    },
+    "result": "RFC 6716 defines Opus for interactive speech and audio, including voice calls and videoconferencing."
+  },
+  {
+    "id": "openai-live.voice-and-video.source",
+    "guide_id": "openai-live.voice-and-video",
+    "kind": "source",
+    "observed_on": "2026-12-24",
+    "status": "passed",
+    "environment": {
+      "openai-live.model": "gpt-live-1.2"
+    },
+    "result": "GPT-Live can listen while speaking and continue a conversation while a backend agent works."
+  },
+  {
+    "id": "i2s.audio-signals.source",
+    "guide_id": "i2s.audio-signals",
+    "kind": "source",
+    "observed_on": "2026-12-24",
+    "status": "passed",
+    "environment": {
+      "esp-idf.version": "6.1.1",
+      "esp-idf.target": "esp32"
+    },
+    "result": "ESP32 has two I²S peripherals that can receive and transmit audio samples."
+  },
+  {
+    "id": "i2c.bus-controllers.source",
+    "guide_id": "i2c.bus-controllers",
+    "kind": "source",
+    "observed_on": "2026-12-24",
+    "status": "passed",
+    "environment": {
+      "esp-idf.version": "6.1.1",
+      "esp-idf.target": "esp32"
+    },
+    "result": "ESP32 has two I²C controllers, each of which can operate as a master or a slave."
+  },
+  {
+    "id": "tls.connections.source",
+    "guide_id": "tls.connections",
+    "kind": "source",
+    "observed_on": "2026-12-24",
+    "status": "passed",
+    "environment": {
+      "esp-idf.version": "6.1.1",
+      "esp-idf.target": "esp32"
+    },
+    "result": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async()."
+  },
+  {
+    "id": "nvs.flash-storage.source",
+    "guide_id": "nvs.flash-storage",
+    "kind": "source",
+    "observed_on": "2026-12-24",
+    "status": "passed",
+    "environment": {
+      "esp-idf.version": "6.1.1",
+      "esp-idf.target": "esp32"
+    },
+    "result": "The NVS library stores key-value pairs in flash memory."
   }
 ]

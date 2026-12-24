@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "catalog_version": "0.1.0-alpha.31",
+  "catalog_version": "0.1.0-alpha.32",
   "source_as_of": "2026-12-24",
   "as_of": "2026-12-24",
   "window": {
@@ -77,7 +77,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "19afab55490cf519338a214c3749b6533f16d2ed6e795dfe7307f755a0ce497e",
+              "sha256": "d72b4885570bd8273b6d19a84899553529379186668bd3e48bf52701060e5b56",
               "records": 248
             }
           },
@@ -86,277 +86,277 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+              "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
               "records": 104,
               "releases": [
                 {
                   "version": "1.26.1",
                   "published_on": "2026-12-22",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.26.0",
                   "published_on": "2026-12-16",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.25.0",
                   "published_on": "2026-12-11",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.24.0",
                   "published_on": "2026-12-09",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.23.0",
                   "published_on": "2026-12-07",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.23.1",
                   "published_on": "2026-12-07",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.22.0",
                   "published_on": "2026-11-23",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.21.0",
                   "published_on": "2026-11-21",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.21.1",
                   "published_on": "2026-11-21",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.21.2",
                   "published_on": "2026-11-21",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.20.0",
                   "published_on": "2026-11-20",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.19.0",
                   "published_on": "2026-11-18",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.18.0",
                   "published_on": "2026-11-14",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.17.0",
                   "published_on": "2026-11-10",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.16.0",
                   "published_on": "2026-11-09",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.15.1",
                   "published_on": "2026-11-02",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.15.0",
                   "published_on": "2026-11-01",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.14.0",
                   "published_on": "2026-10-30",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.13.0",
                   "published_on": "2026-10-27",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.12.0",
                   "published_on": "2026-10-16",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.11.0",
                   "published_on": "2026-10-09",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.10.2",
                   "published_on": "2026-10-01",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.10.0",
                   "published_on": "2026-09-30",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.10.1",
                   "published_on": "2026-09-30",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.9.0",
                   "published_on": "2026-09-18",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.9.1",
                   "published_on": "2026-09-18",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.8.0",
                   "published_on": "2026-09-17",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.7.0",
                   "published_on": "2026-08-20",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.6.0",
                   "published_on": "2026-07-21",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.5.0",
                   "published_on": "2026-07-20",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.3.0",
                   "published_on": "2026-07-06",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.4.0",
                   "published_on": "2026-07-06",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.2.0",
                   "published_on": "2026-06-29",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.0.0",
                   "published_on": "2026-06-24",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "1.1.0",
                   "published_on": "2026-06-24",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.8",
                   "published_on": "2026-06-18",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "0.14.0",
                   "published_on": "2026-06-18",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.7",
                   "published_on": "2026-06-16",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.6",
                   "published_on": "2026-06-05",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.5",
                   "published_on": "2026-06-01",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.4",
                   "published_on": "2026-05-27",
-                  "sha256": "c2bca9026b66826ed4dfc47bfad05be9a1711e9b4310cc86e0ba927d5347a39f",
+                  "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.3",
                   "published_on": "2026-05-22",
-                  "sha256": "8864c8bb1ecf7604fbeb4aeed7d5bb1f9e8e605a9d715063e72b8f71f0dffa9f",
+                  "sha256": "105c4c824bebccfbcd979d4a3ecdf794e340f5379e02b2a4a57f778ba936a987",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.2",
                   "published_on": "2026-05-17",
-                  "sha256": "8864c8bb1ecf7604fbeb4aeed7d5bb1f9e8e605a9d715063e72b8f71f0dffa9f",
+                  "sha256": "105c4c824bebccfbcd979d4a3ecdf794e340f5379e02b2a4a57f778ba936a987",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.1",
                   "published_on": "2026-05-16",
-                  "sha256": "8864c8bb1ecf7604fbeb4aeed7d5bb1f9e8e605a9d715063e72b8f71f0dffa9f",
+                  "sha256": "105c4c824bebccfbcd979d4a3ecdf794e340f5379e02b2a4a57f778ba936a987",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.0",
                   "published_on": "2026-05-12",
-                  "sha256": "8864c8bb1ecf7604fbeb4aeed7d5bb1f9e8e605a9d715063e72b8f71f0dffa9f",
+                  "sha256": "105c4c824bebccfbcd979d4a3ecdf794e340f5379e02b2a4a57f778ba936a987",
                   "channel": "stable"
                 }
               ]
@@ -480,7 +480,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "c09d58042da7da80732b58c1b71330df4964310a9515ba827ed5b9c292f2ee65",
+              "sha256": "f0dc45e59f91b8458cf96a03524464cb861bc737e826149922ac88ca9f0eadcb",
               "records": 1
             }
           },
@@ -498,7 +498,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "5859e4ce5fd427e3e89062a817adef6fd2021a3ce7774a03be92e1fb437e890d",
+              "sha256": "7a4dd48a66aa8d621aa985674a2f639e1cc0ed4633f738d2916ea7ba46912015",
               "records": 1
             }
           },
@@ -516,7 +516,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "927fc6dc42ee505adf392d18d6314d07b5a287c400e3d96ab389f5eb12f80430",
+              "sha256": "71b73d7d798a85af88db36dad303b14b3f7e7c44c353caf035650517e362ca52",
               "records": 123
             }
           },
@@ -525,7 +525,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "afde5ee964abecb62d3082d1fd624b92796b3ab04fe045eae15acda5d3e9ee9a",
+              "sha256": "2cee3ba72aff49d9456e15e256f1a2f5e59ed52a471ecf2807dd9e2e7f141f3b",
               "records": 20
             }
           },
@@ -534,7 +534,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "6639cc8865e91518107fdd91b9858905aa3283f229a8333055e757e40eaf7ca8",
+              "sha256": "e2d2b95bf261845433bc791765b4522b8e26aeaad4aa55e4f1eacd04394ba103",
               "records": 9
             }
           },
@@ -718,7 +718,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "6db09c7600d1a49a3eaa55927c23a4f5d0c1168bc76488149711bb9de5cc2399",
+              "sha256": "4b9fb31bf471cf2a210ef01ce897ae7d7abf193be4103e85216c68122b328b8b",
               "records": 1
             }
           },
@@ -745,7 +745,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "addafbf3a4aab1712d07a2e2b2e958bb1af96ad0de4cfdb208d7f5ce7a9c0c8d",
+              "sha256": "9c1bda3f14ae68a941540f93f4482375c01692fff7251403359e25f558420a94",
               "records": 254
             }
           },
@@ -839,7 +839,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "33179723b16b75b0c741c530cf2996555946b2bd0c8d616fdc1bc8c29e2b82f0",
+              "sha256": "325092820bc17024d87553f8bf8c3d0cd70f01ee48a4a4f312674088f573f268",
               "records": 33
             }
           },
@@ -866,7 +866,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "80d09c15a17e5a152d43b8238831d6a3e4064b5b17307f6fa6de55dbc1df0a57",
+              "sha256": "3155f433ee10ca1223ce4d437784a18e6229fee493f197e0903f338caac7b7d9",
               "records": 36
             }
           },
@@ -884,7 +884,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "c09d58042da7da80732b58c1b71330df4964310a9515ba827ed5b9c292f2ee65",
+              "sha256": "f0dc45e59f91b8458cf96a03524464cb861bc737e826149922ac88ca9f0eadcb",
               "records": 1
             }
           },
@@ -893,7 +893,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "5859e4ce5fd427e3e89062a817adef6fd2021a3ce7774a03be92e1fb437e890d",
+              "sha256": "7a4dd48a66aa8d621aa985674a2f639e1cc0ed4633f738d2916ea7ba46912015",
               "records": 1
             }
           },
@@ -1063,7 +1063,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "40a2986b66a0169156094bbf7006faaa84e81a6484684df3b5aad82cd3f30598",
+              "sha256": "4116c2e12813cd8ec77d29f54b00529226525251977d8eefec2d8b5a3e5030e0",
               "records": 17
             }
           },
@@ -1072,133 +1072,133 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+              "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
               "records": 21,
               "releases": [
                 {
                   "version": "2.21.0-cf0a85938-nightly",
                   "published_on": "2026-12-24",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "preview"
                 },
                 {
                   "version": "2.21.0-e30a3e02f-nightly",
                   "published_on": "2026-12-23",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "preview"
                 },
                 {
                   "version": "2.20.7",
                   "published_on": "2026-12-22",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.21.0-241b44bb9-nightly",
                   "published_on": "2026-12-21",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "preview"
                 },
                 {
                   "version": "2.21.0-9e8a28993-nightly",
                   "published_on": "2026-12-20",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "preview"
                 },
                 {
                   "version": "2.21.0-438e5e7d2-nightly",
                   "published_on": "2026-12-19",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "preview"
                 },
                 {
                   "version": "2.20.6",
                   "published_on": "2026-12-10",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.5",
                   "published_on": "2026-12-06",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.4",
                   "published_on": "2026-12-04",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.3",
                   "published_on": "2026-11-20",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.2",
                   "published_on": "2026-11-12",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.1",
                   "published_on": "2026-11-11",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.0",
                   "published_on": "2026-11-04",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.19.0",
                   "published_on": "2026-10-22",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.18.3",
                   "published_on": "2026-10-09",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.18.2",
                   "published_on": "2026-09-17",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.18.1",
                   "published_on": "2026-09-05",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.18.0",
                   "published_on": "2026-08-24",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.17.1",
                   "published_on": "2026-07-26",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.17.0",
                   "published_on": "2026-07-04",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 },
                 {
                   "version": "2.16.0",
                   "published_on": "2026-05-24",
-                  "sha256": "2b72a0077bbb76b0555b44ba5f38afc37917a500fcdcc207cabe81842f39d5e5",
+                  "sha256": "3144c0d8896b3d1d7bde1b0ca3e0e50d2c72e801b6ebb84170ede94f3e6db377",
                   "channel": "stable"
                 }
               ]
@@ -1218,157 +1218,157 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+              "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
               "records": 25,
               "releases": [
                 {
                   "version": "4.5.2",
                   "published_on": "2026-12-18",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.2.9",
                   "published_on": "2026-12-16",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.3.7",
                   "published_on": "2026-12-16",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.6",
                   "published_on": "2026-12-16",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.5.1",
                   "published_on": "2026-11-19",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.5.0",
                   "published_on": "2026-11-12",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.5.0-rc3",
                   "published_on": "2026-11-04",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "preview"
                 },
                 {
                   "version": "4.5.0-rc2",
                   "published_on": "2026-10-28",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "preview"
                 },
                 {
                   "version": "4.3.6",
                   "published_on": "2026-10-27",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.5",
                   "published_on": "2026-10-27",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.5.0-rc1",
                   "published_on": "2026-10-15",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "preview"
                 },
                 {
                   "version": "4.4.4",
                   "published_on": "2026-10-02",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.2.8",
                   "published_on": "2026-09-04",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.3.5",
                   "published_on": "2026-09-04",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.3",
                   "published_on": "2026-08-25",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.2",
                   "published_on": "2026-07-31",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.1",
                   "published_on": "2026-07-28",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.0",
                   "published_on": "2026-07-09",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.0-rc3",
                   "published_on": "2026-06-29",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "preview"
                 },
                 {
                   "version": "4.2.7",
                   "published_on": "2026-06-17",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.3.4",
                   "published_on": "2026-06-17",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.0-rc2",
                   "published_on": "2026-06-17",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "preview"
                 },
                 {
                   "version": "4.4.0-rc1",
                   "published_on": "2026-06-11",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "preview"
                 },
                 {
                   "version": "4.2.6",
                   "published_on": "2026-05-21",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 },
                 {
                   "version": "4.3.3",
                   "published_on": "2026-05-21",
-                  "sha256": "5097806c7fd512ec620b3d6072ddcf2ff3b78689cbea753ddf6077c303549e58",
+                  "sha256": "68e9cbdf0a8041dfe5384637753bd39706fa3bfa85ddd03125f451bd1c489923",
                   "channel": "stable"
                 }
               ]
@@ -1461,7 +1461,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "40a2986b66a0169156094bbf7006faaa84e81a6484684df3b5aad82cd3f30598",
+              "sha256": "4116c2e12813cd8ec77d29f54b00529226525251977d8eefec2d8b5a3e5030e0",
               "records": 17
             }
           },
@@ -1516,7 +1516,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "cb855abd824d747aca7e5909ed9c19f70b970e8d563b9b1e031a1fd759e3f5f9",
+              "sha256": "fe193b8ede8239cd7f81546476d9b30b1d1108e1a022504f832d921f76e9b7ff",
               "records": 0
             }
           },
@@ -1561,7 +1561,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "f61be62134223af14897aafa1ee90cc0ddbf1d9ec25e19b4c25fb47b050704db",
+              "sha256": "5f22ffca85fa2cc23d993ce7c604a2ba0125c99a07447a504147c7f304338b55",
               "records": 401
             }
           },
@@ -1640,7 +1640,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "40a2986b66a0169156094bbf7006faaa84e81a6484684df3b5aad82cd3f30598",
+              "sha256": "4116c2e12813cd8ec77d29f54b00529226525251977d8eefec2d8b5a3e5030e0",
               "records": 17
             }
           },
@@ -1844,97 +1844,97 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+              "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
               "records": 15,
               "releases": [
                 {
                   "version": "5.5.7",
                   "published_on": "2026-12-16",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "stable"
                 },
                 {
                   "version": "6.2-beta1",
                   "published_on": "2026-12-08",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "preview"
                 },
                 {
                   "version": "5.4.5",
                   "published_on": "2026-11-27",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "stable"
                 },
                 {
                   "version": "6.1.1",
                   "published_on": "2026-11-16",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "stable"
                 },
                 {
                   "version": "5.5.6",
                   "published_on": "2026-10-16",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "stable"
                 },
                 {
                   "version": "5.3.6",
                   "published_on": "2026-09-15",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "stable"
                 },
                 {
                   "version": "5.2.8",
                   "published_on": "2026-09-11",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "stable"
                 },
                 {
                   "version": "6.0.3",
                   "published_on": "2026-09-02",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "stable"
                 },
                 {
                   "version": "6.1",
                   "published_on": "2026-08-27",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "stable"
                 },
                 {
                   "version": "6.1-rc1",
                   "published_on": "2026-08-18",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "preview"
                 },
                 {
                   "version": "5.5.5",
                   "published_on": "2026-07-17",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "stable"
                 },
                 {
                   "version": "6.0.2",
                   "published_on": "2026-06-29",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "stable"
                 },
                 {
                   "version": "6.1-beta1",
                   "published_on": "2026-06-29",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "preview"
                 },
                 {
                   "version": "5.2.7",
                   "published_on": "2026-05-19",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "stable"
                 },
                 {
                   "version": "6.0.1",
                   "published_on": "2026-04-27",
-                  "sha256": "08c4e3652deee1fb45a0e5ee2e0fb17258933ea70632e591a2555d9a5c7939ff",
+                  "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
                   "channel": "stable"
                 }
               ]
@@ -1945,7 +1945,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "40a2986b66a0169156094bbf7006faaa84e81a6484684df3b5aad82cd3f30598",
+              "sha256": "4116c2e12813cd8ec77d29f54b00529226525251977d8eefec2d8b5a3e5030e0",
               "records": 17
             }
           }
@@ -2335,7 +2335,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "9e68dd567d31e81f045694ec86ac9269d400ba7886c3888cb18dbde68b3033fb",
+              "sha256": "1ded52d9370fc1ca708c009e2f3226e50ce22b66da24cc483ef6684e36c3862d",
               "records": 1
             }
           }
@@ -2414,7 +2414,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "40a2986b66a0169156094bbf7006faaa84e81a6484684df3b5aad82cd3f30598",
+              "sha256": "4116c2e12813cd8ec77d29f54b00529226525251977d8eefec2d8b5a3e5030e0",
               "records": 17
             }
           },
@@ -2423,25 +2423,25 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "66bd48b9a353f0d0750406e60357346351b3b199aa9a69b1dc6e0d68a66a4f35",
+              "sha256": "117ea6495e901b9d549a3564fe870cd6406309f618c75490846e04abdce83ac1",
               "records": 3,
               "releases": [
                 {
                   "version": "11.3.3",
                   "published_on": "2026-10-30",
-                  "sha256": "66bd48b9a353f0d0750406e60357346351b3b199aa9a69b1dc6e0d68a66a4f35",
+                  "sha256": "117ea6495e901b9d549a3564fe870cd6406309f618c75490846e04abdce83ac1",
                   "channel": "stable"
                 },
                 {
                   "version": "11.3.2",
                   "published_on": "2026-10-16",
-                  "sha256": "66bd48b9a353f0d0750406e60357346351b3b199aa9a69b1dc6e0d68a66a4f35",
+                  "sha256": "117ea6495e901b9d549a3564fe870cd6406309f618c75490846e04abdce83ac1",
                   "channel": "stable"
                 },
                 {
                   "version": "11.3.1",
                   "published_on": "2026-08-21",
-                  "sha256": "66bd48b9a353f0d0750406e60357346351b3b199aa9a69b1dc6e0d68a66a4f35",
+                  "sha256": "117ea6495e901b9d549a3564fe870cd6406309f618c75490846e04abdce83ac1",
                   "channel": "stable"
                 }
               ]
@@ -2514,139 +2514,139 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+              "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
               "records": 22,
               "releases": [
                 {
                   "version": "2.98.0-rc1.windows.1",
                   "published_on": "2026-12-09",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "preview"
                 },
                 {
                   "version": "2.98.0-rc0.windows.1",
                   "published_on": "2026-12-03",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "preview"
                 },
                 {
                   "version": "2.56.1.windows.2",
                   "published_on": "2026-11-30",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.1.windows.1",
                   "published_on": "2026-11-10",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0.windows.4",
                   "published_on": "2026-10-26",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0.windows.3",
                   "published_on": "2026-10-22",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0.windows.2",
                   "published_on": "2026-10-05",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0.windows.1",
                   "published_on": "2026-09-28",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0-rc2.windows.1",
                   "published_on": "2026-09-22",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "preview"
                 },
                 {
                   "version": "2.56.0-rc1.windows.1",
                   "published_on": "2026-09-17",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "preview"
                 },
                 {
                   "version": "2.56.0-rc0.windows.1",
                   "published_on": "2026-09-14",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0.windows.5",
                   "published_on": "2026-08-20",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "stable"
                 },
                 {
                   "version": "2.53.0.windows.4",
                   "published_on": "2026-08-11",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "preview"
                 },
                 {
                   "version": "2.54.0.windows.3",
                   "published_on": "2026-08-11",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0.windows.4",
                   "published_on": "2026-08-11",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "stable"
                 },
                 {
                   "version": "2.54.0.windows.2",
                   "published_on": "2026-07-14",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0.windows.3",
                   "published_on": "2026-07-14",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "stable"
                 },
                 {
                   "version": "2.55.0.windows.2",
                   "published_on": "2026-07-02",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "stable"
                 },
                 {
                   "version": "2.55.0.windows.1",
                   "published_on": "2026-06-29",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "stable"
                 },
                 {
                   "version": "2.55.0-rc2.windows.1",
                   "published_on": "2026-06-24",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0-rc1.windows.1",
                   "published_on": "2026-06-18",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0-rc0.windows.1",
                   "published_on": "2026-06-12",
-                  "sha256": "df921dac08933ec66f42f35b423cf62178502dd2b174764e40eda172e59de02f",
+                  "sha256": "e8047f36a30d6d504613760e1a305915bef37ebfa52303842476f18afb63d722",
                   "channel": "preview"
                 }
               ]
@@ -2675,7 +2675,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "f18c555a1ddf5eb6b1a20ec3e20c00e5fd1a29922ef39eadc65bb76023a18c75",
+              "sha256": "4b2d128c4845c8b288b48929cc2799d3fb7c397d4271845f880d3ba923561b37",
               "records": 12
             }
           }
@@ -2981,7 +2981,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "561268300838b7c72c9de9b9448f3f4eda95170b4ff59519f658e43005b88e27",
+              "sha256": "1d44f2e2b9c346adeec0e0b64196839c1ad609da375e6b80031163fbb7beb292",
               "records": 1
             }
           },
@@ -2990,7 +2990,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "f188aaf82ac975fd8949353bbb5e8e32b5ad7047a90f937c9f903bb6af004ccd",
+              "sha256": "2598cf3a30dfa83174cd5e11f2d397df9f9a074fecf6cdc36d6a8e217cd47a07",
               "records": 1
             }
           },
@@ -3346,7 +3346,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "c09d58042da7da80732b58c1b71330df4964310a9515ba827ed5b9c292f2ee65",
+              "sha256": "f0dc45e59f91b8458cf96a03524464cb861bc737e826149922ac88ca9f0eadcb",
               "records": 1
             }
           },
@@ -3355,7 +3355,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "5859e4ce5fd427e3e89062a817adef6fd2021a3ce7774a03be92e1fb437e890d",
+              "sha256": "7a4dd48a66aa8d621aa985674a2f639e1cc0ed4633f738d2916ea7ba46912015",
               "records": 1
             }
           },
@@ -3901,6 +3901,90 @@
       }
     },
     {
+      "id": "i2c",
+      "name": "I²C",
+      "dimensions": [
+        "esp-idf.version",
+        "esp-idf.target"
+      ],
+      "source_ids": [
+        "esp-idf-i2c"
+      ],
+      "support_policy": "ESP32 has two I²C controllers, each of which can operate as a master or a slave.",
+      "observations": {
+        "technology": "i2c",
+        "as_of": "2026-12-24",
+        "from": "2026-04-24",
+        "available": 1,
+        "total": 1,
+        "sources": [
+          {
+            "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2c.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "a62e696727b2d75b349023188b1e4b7fcd4c993c71fada342be74452d4554b0c",
+              "records": 44
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "I2C in ESP-IDF",
+            "version": "6.1.1",
+            "day": "2026-11-16",
+            "channel": "Documentation",
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2c.html",
+            "detail": "Each of the two ESP32 I2C controllers can operate as a master or a slave.",
+            "guide": "i2c.bus-controllers"
+          }
+        ]
+      }
+    },
+    {
+      "id": "i2s",
+      "name": "I²S",
+      "dimensions": [
+        "esp-idf.version",
+        "esp-idf.target"
+      ],
+      "source_ids": [
+        "esp-idf-i2s"
+      ],
+      "support_policy": "ESP32 has two I²S peripherals that can receive and transmit audio samples.",
+      "observations": {
+        "technology": "i2s",
+        "as_of": "2026-12-24",
+        "from": "2026-04-24",
+        "available": 1,
+        "total": 1,
+        "sources": [
+          {
+            "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2s.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "1aba7131939e27ad8a460fe43e4726e111b462c058fbcbc3b771cce1c4152bf3",
+              "records": 59
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "I2S in ESP-IDF",
+            "version": "6.1.1",
+            "day": "2026-11-16",
+            "channel": "Documentation",
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2s.html",
+            "detail": "The ESP32 driver can receive and transmit samples through two I2S peripherals.",
+            "guide": "i2s.audio-signals"
+          }
+        ]
+      }
+    },
+    {
       "id": "java",
       "name": "Java",
       "dimensions": [
@@ -3957,7 +4041,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "4bbb1888f4da386a536ec2455b5a40b679b54a469cf58af45232724f920aac06",
+              "sha256": "eb66920be8f01a539dd680cfc00c576500869d133eb4d5c22dc1133ad54eb19b",
               "records": 12
             }
           },
@@ -4243,7 +4327,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "5859e4ce5fd427e3e89062a817adef6fd2021a3ce7774a03be92e1fb437e890d",
+              "sha256": "7a4dd48a66aa8d621aa985674a2f639e1cc0ed4633f738d2916ea7ba46912015",
               "records": 1
             }
           },
@@ -4464,43 +4548,43 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
+              "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
               "records": 6,
               "releases": [
                 {
                   "version": "25.0.5.1",
                   "published_on": "2026-11-17",
-                  "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
+                  "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
                   "channel": "unspecified"
                 },
                 {
                   "version": "25.0.5.0.3",
                   "published_on": "2026-10-24",
-                  "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
+                  "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
                   "channel": "unspecified"
                 },
                 {
                   "version": "25.0.5.0.2",
                   "published_on": "2026-10-21",
-                  "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
+                  "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
                   "channel": "unspecified"
                 },
                 {
                   "version": "25.0.5",
                   "published_on": "2026-10-20",
-                  "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
+                  "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
                   "channel": "unspecified"
                 },
                 {
                   "version": "25.0.4.1",
                   "published_on": "2026-08-18",
-                  "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
+                  "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
                   "channel": "unspecified"
                 },
                 {
                   "version": "25.0.4",
                   "published_on": "2026-07-21",
-                  "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
+                  "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
                   "channel": "unspecified"
                 }
               ]
@@ -5068,7 +5152,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "6db09c7600d1a49a3eaa55927c23a4f5d0c1168bc76488149711bb9de5cc2399",
+              "sha256": "4b9fb31bf471cf2a210ef01ce897ae7d7abf193be4103e85216c68122b328b8b",
               "records": 1
             }
           },
@@ -6126,6 +6210,167 @@
       }
     },
     {
+      "id": "nvs",
+      "name": "NVS",
+      "dimensions": [
+        "esp-idf.version",
+        "esp-idf.target"
+      ],
+      "source_ids": [
+        "esp-idf-nvs"
+      ],
+      "support_policy": "The NVS library stores key-value pairs in flash memory.",
+      "observations": {
+        "technology": "nvs",
+        "as_of": "2026-12-24",
+        "from": "2026-04-24",
+        "available": 1,
+        "total": 1,
+        "sources": [
+          {
+            "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/storage/nvs_flash.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "8b3d041d4442e30e36403b1afb203b71a750a1bb04641947e72619f8867fd315",
+              "records": 41
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "NVS in ESP-IDF",
+            "version": "6.1.1",
+            "day": "2026-11-16",
+            "channel": "Documentation",
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/storage/nvs_flash.html",
+            "detail": "On ESP32, nvs_commit() makes pending values persistent after a write.",
+            "guide": "nvs.flash-storage"
+          }
+        ]
+      }
+    },
+    {
+      "id": "openai-live",
+      "name": "OpenAI GPT-Live",
+      "dimensions": [
+        "openai-live.model"
+      ],
+      "source_ids": [
+        "openai-live",
+        "openai-live-changelog"
+      ],
+      "support_policy": "GPT-Live can listen while speaking and continue a conversation while a backend agent works.",
+      "observations": {
+        "technology": "openai-live",
+        "as_of": "2026-12-24",
+        "from": "2026-04-24",
+        "available": 2,
+        "total": 2,
+        "sources": [
+          {
+            "url": "https://developers.openai.com/api/docs/changelog",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "e9b9ffe88c3908d43892e0def3165eb81bb5313b89f2ac666add1eae236632a7",
+              "records": 56
+            }
+          },
+          {
+            "url": "https://developers.openai.com/api/docs/guides/live",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "7c4939fbd97076462a1117bfbdf3c346bfe75f1159fca22b2fc4d80abf5bcebe",
+              "records": 10
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "OpenAI GPT-Live",
+            "version": "1.2",
+            "channel": "Release",
+            "day": "2026-12-18",
+            "url": "https://developers.openai.com/api/docs/changelog",
+            "detail": "Callers can share live video during a voice session when the WebRTC offer includes video.",
+            "guide": "openai-live.voice-and-video"
+          }
+        ]
+      }
+    },
+    {
+      "id": "opus",
+      "name": "Opus",
+      "dimensions": [
+        "opus.specification",
+        "libopus.version"
+      ],
+      "source_ids": [
+        "opus-downloads",
+        "opus-dred"
+      ],
+      "support_policy": "RFC 6716 defines Opus for interactive speech and audio, including voice calls and videoconferencing.",
+      "observations": {
+        "technology": "opus",
+        "as_of": "2026-12-24",
+        "from": "2026-04-24",
+        "available": 4,
+        "total": 4,
+        "sources": [
+          {
+            "url": "https://datatracker.ietf.org/doc/draft-ietf-mlcodec-opus-dred/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "8a33020dadafa8cb6dbd0489359aeb198e713e4f53a3b884336b06b285ee4f77",
+              "records": 1
+            }
+          },
+          {
+            "url": "https://www.opus-codec.org/downloads/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "b38f67fb5d0477d51cc7af34facd98b05bac6926c06654933275ffff8414336e",
+              "records": 1
+            }
+          },
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc6716.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "c82a8f3977bf8320ed47c2f3b6376d32ba2b85600054d090c6f3e683f25ee245",
+              "records": 1
+            }
+          },
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc7874.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "eba203e936533f6dcbc44f214a2d21217d9a88cb3ccc0c2ab199fdfaff0b54c0",
+              "records": 1
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "Opus DRED",
+            "version": "07",
+            "channel": "Draft",
+            "day": "2026-08-04",
+            "url": "https://datatracker.ietf.org/doc/draft-ietf-mlcodec-opus-dred/",
+            "detail": "The IETF working group draft proposes carrying low-bitrate audio redundancy in the Opus bitstream.",
+            "guide": "opus.codec-and-library"
+          }
+        ]
+      }
+    },
+    {
       "id": "powershell",
       "name": "PowerShell",
       "dimensions": [
@@ -6188,199 +6433,199 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+              "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
               "records": 32,
               "releases": [
                 {
                   "version": "7.6.11",
                   "published_on": "2026-12-08",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.1",
                   "published_on": "2026-12-08",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.10",
                   "published_on": "2026-11-10",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0",
                   "published_on": "2026-11-10",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-rc.1",
                   "published_on": "2026-10-29",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.22",
                   "published_on": "2026-10-25",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.13",
                   "published_on": "2026-10-25",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.9",
                   "published_on": "2026-10-25",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.8",
                   "published_on": "2026-10-22",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.4.21",
                   "published_on": "2026-10-13",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.12",
                   "published_on": "2026-10-13",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.7",
                   "published_on": "2026-10-13",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.5",
                   "published_on": "2026-09-23",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.20",
                   "published_on": "2026-09-08",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.11",
                   "published_on": "2026-09-08",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.6",
                   "published_on": "2026-09-08",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.4",
                   "published_on": "2026-09-01",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.19",
                   "published_on": "2026-08-14",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.10",
                   "published_on": "2026-08-14",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.5",
                   "published_on": "2026-08-14",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.4.18",
                   "published_on": "2026-07-20",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.9",
                   "published_on": "2026-07-20",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.4",
                   "published_on": "2026-07-20",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.3",
                   "published_on": "2026-07-20",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.17",
                   "published_on": "2026-06-16",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.8",
                   "published_on": "2026-06-16",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.3",
                   "published_on": "2026-06-16",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.2",
                   "published_on": "2026-05-27",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.16",
                   "published_on": "2026-05-21",
-                  "sha256": "7496e2dbdc44ed6bae8282f6258dd5bd8161a9a9f7180b6731fd2c1db72c1623",
+                  "sha256": "8a1ee476041fd696a69b9d1b4469cba84e5f666bfd181fff2c8a96e9055a8454",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.7",
                   "published_on": "2026-05-21",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.2",
                   "published_on": "2026-05-21",
-                  "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+                  "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.1",
                   "published_on": "2026-04-28",
-                  "sha256": "7496e2dbdc44ed6bae8282f6258dd5bd8161a9a9f7180b6731fd2c1db72c1623",
+                  "sha256": "8a1ee476041fd696a69b9d1b4469cba84e5f666bfd181fff2c8a96e9055a8454",
                   "channel": "preview"
                 }
               ]
@@ -7060,6 +7305,57 @@
       }
     },
     {
+      "id": "tls",
+      "name": "TLS",
+      "dimensions": [
+        "esp-idf.version",
+        "esp-idf.target"
+      ],
+      "source_ids": [
+        "esp-idf-tls"
+      ],
+      "support_policy": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async().",
+      "observations": {
+        "technology": "tls",
+        "as_of": "2026-12-24",
+        "from": "2026-04-24",
+        "available": 2,
+        "total": 2,
+        "sources": [
+          {
+            "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/protocols/esp_tls.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "57ba8ad515ed5a183cd87c80ec4d7f29bc5ae6d5da73c552ee024220c85df76c",
+              "records": 30
+            }
+          },
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "370ed8c0e6da22c8b8f4ad0230b6c12e6ec8ae807eca034220070828f25684fb",
+              "records": 1
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "ESP-TLS in ESP-IDF",
+            "version": "6.1.1",
+            "day": "2026-11-16",
+            "channel": "Documentation",
+            "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+            "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/protocols/esp_tls.html",
+            "detail": "ESP-TLS exposes separate calls for opening blocking and non-blocking connections on ESP32.",
+            "guide": "tls.connections"
+          }
+        ]
+      }
+    },
+    {
       "id": "web",
       "name": "Web platform",
       "dimensions": [
@@ -7162,199 +7458,199 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+              "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
               "records": 34,
               "releases": [
                 {
                   "version": "3.51.0",
                   "published_on": "2026-12-17",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.50.0",
                   "published_on": "2026-12-10",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.49.0",
                   "published_on": "2026-12-03",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.48.0",
                   "published_on": "2026-11-26",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.47.0",
                   "published_on": "2026-11-19",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.46.0",
                   "published_on": "2026-11-12",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.45.0",
                   "published_on": "2026-11-02",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.44.0",
                   "published_on": "2026-10-22",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.43.0",
                   "published_on": "2026-10-15",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.42.0",
                   "published_on": "2026-10-09",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.41.0",
                   "published_on": "2026-10-08",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.40.1",
                   "published_on": "2026-10-01",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.40.0",
                   "published_on": "2026-09-24",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.39.0",
                   "published_on": "2026-09-17",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.38.0",
                   "published_on": "2026-09-10",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.37.0",
                   "published_on": "2026-09-03",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.36.0",
                   "published_on": "2026-08-27",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.35.1",
                   "published_on": "2026-08-21",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.35.0",
                   "published_on": "2026-08-17",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.34.3",
                   "published_on": "2026-08-03",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.34.2",
                   "published_on": "2026-07-24",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.34.1",
                   "published_on": "2026-07-20",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.34.0",
                   "published_on": "2026-07-15",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.33.0",
                   "published_on": "2026-07-06",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.32.0",
                   "published_on": "2026-06-25",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.31.0",
                   "published_on": "2026-06-19",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.30.0",
                   "published_on": "2026-06-05",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.29.0",
                   "published_on": "2026-05-22",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.28.0",
                   "published_on": "2026-05-18",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.27.0",
                   "published_on": "2026-05-08",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.26.0",
                   "published_on": "2026-05-01",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 },
                 {
                   "version": "3.25.0",
                   "published_on": "2026-04-28",
-                  "sha256": "9bd92499bc3961daf3b3ef99d3df67261055a3a093c028e3f1093d459806500b",
+                  "sha256": "b022ac94a07ee13cb8eb9b2ca81d68ea1c7485ac3e66b51779b2540f58b290d1",
                   "channel": "stable"
                 }
               ]
@@ -7433,6 +7729,65 @@
             "day": "2026-12-17",
             "detail": "The data set lists 28 feature status changes.",
             "guide": "web.typed-om-baseline-evidence"
+          }
+        ]
+      }
+    },
+    {
+      "id": "webrtc",
+      "name": "WebRTC",
+      "dimensions": [
+        "webrtc.recommendation"
+      ],
+      "source_ids": [
+        "webrtc-w3c",
+        "openai-live-changelog"
+      ],
+      "support_policy": "WebRTC exposes browser APIs for exchanging media and application data with another browser or device.",
+      "observations": {
+        "technology": "webrtc",
+        "as_of": "2026-12-24",
+        "from": "2026-04-24",
+        "available": 3,
+        "total": 3,
+        "sources": [
+          {
+            "url": "https://developers.openai.com/api/docs/changelog",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "e9b9ffe88c3908d43892e0def3165eb81bb5313b89f2ac666add1eae236632a7",
+              "records": 56
+            }
+          },
+          {
+            "url": "https://www.rfc-editor.org/rfc/rfc7874.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "eba203e936533f6dcbc44f214a2d21217d9a88cb3ccc0c2ab199fdfaff0b54c0",
+              "records": 1
+            }
+          },
+          {
+            "url": "https://www.w3.org/TR/webrtc/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-24",
+              "sha256": "2418882f073a871e2f0e8244cba317c51afeb87fd0a7ff67acebac953e02e8b1",
+              "records": 238
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "OpenAI GPT-Live",
+            "version": "1.2",
+            "channel": "Release",
+            "day": "2026-12-18",
+            "url": "https://developers.openai.com/api/docs/changelog",
+            "detail": "Callers can share live video during a voice session when the WebRTC offer includes video.",
+            "guide": "webrtc.media-and-data"
           }
         ]
       }
@@ -7534,7 +7889,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "fe8b6aca3ab5249ebbf34df910e395e1b2ca72b336f7cf108e77af56c50f5a0d",
+              "sha256": "34b6fdd8f40e5f2c2278fe2bac8c28d52066bcaafd8e95fed3749f370ce30217",
               "records": 13
             }
           },
@@ -7543,7 +7898,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-24",
-              "sha256": "66e59a0b682b1e308c2ed977d58f434542374669c282b7bf763968ee270d3457",
+              "sha256": "b22925cdd2d114e3bd3ec0115b5f656176e58f70e254de6ae6e1a3830006b50d",
               "records": 10
             }
           }
@@ -7947,16 +8302,40 @@
       "scope": "FreeRTOS implementations in ESP-IDF 6.1.1 for ESP32"
     },
     {
+      "id": "esp-idf-i2c",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2c.html",
+      "owner": "Espressif Systems",
+      "scope": "ESP-IDF 6.1.1 · ESP32 I2C bus and controllers"
+    },
+    {
+      "id": "esp-idf-i2s",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2s.html",
+      "owner": "Espressif Systems",
+      "scope": "ESP-IDF 6.1.1 · ESP32 I2S signals and peripherals"
+    },
+    {
       "id": "esp-idf-kconfig",
       "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/kconfig-reference.html",
       "owner": "Espressif Systems",
       "scope": "ESP-IDF 6.1.1 Kconfig options and generated names for ESP32"
     },
     {
+      "id": "esp-idf-nvs",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/storage/nvs_flash.html",
+      "owner": "Espressif Systems",
+      "scope": "ESP-IDF 6.1.1 · Flash storage and namespaces on ESP32"
+    },
+    {
       "id": "esp-idf-releases",
       "url": "https://github.com/espressif/esp-idf/releases",
       "owner": "Espressif Systems",
       "scope": "ESP-IDF releases across maintained branches"
+    },
+    {
+      "id": "esp-idf-tls",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/protocols/esp_tls.html",
+      "owner": "Espressif Systems",
+      "scope": "ESP-IDF 6.1.1 · ESP-TLS connection functions on ESP32"
     },
     {
       "id": "express.community",
@@ -8734,6 +9113,36 @@
       "url": "https://github.com/nodejs/node/pull/61806"
     },
     {
+      "id": "openai-live",
+      "url": "https://developers.openai.com/api/docs/guides/live",
+      "owner": "OpenAI",
+      "scope": "GPT-Live · Voice conversations and WebRTC video"
+    },
+    {
+      "id": "openai-live-changelog",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "owner": "OpenAI",
+      "scope": "OpenAI API changelog · GPT-Live sessions"
+    },
+    {
+      "id": "opus-downloads",
+      "url": "https://www.opus-codec.org/downloads/",
+      "owner": "Xiph.Org Foundation",
+      "scope": "Xiph.Org · Stable libopus source releases"
+    },
+    {
+      "id": "opus-dred",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-mlcodec-opus-dred/",
+      "owner": "IETF",
+      "scope": "IETF · Opus deep audio redundancy draft and revision history"
+    },
+    {
+      "id": "opus-rfc",
+      "url": "https://www.rfc-editor.org/rfc/rfc6716.html",
+      "owner": "IETF",
+      "scope": "RFC 6716 · Interactive speech and audio"
+    },
+    {
       "id": "ps.750",
       "owner": "Microsoft PowerShell team",
       "scope": "PowerShell 7.5 launch and stable release date",
@@ -8944,6 +9353,12 @@
       "url": "https://tc39.es/proposal-temporal/docs/plaindate.html"
     },
     {
+      "id": "tls-13",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+      "owner": "IETF",
+      "scope": "RFC 8446 · TLS 1.3"
+    },
+    {
       "id": "web.baseline-june",
       "owner": "Google Chrome team",
       "scope": "June 2026 Baseline transition and browser matrix",
@@ -9026,6 +9441,18 @@
       "owner": "github.com",
       "scope": "Baseline evidence for CSS Typed OM",
       "url": "https://github.com/web-platform-dx/web-features/releases/tag/v3.48.0"
+    },
+    {
+      "id": "webrtc-audio",
+      "url": "https://www.rfc-editor.org/rfc/rfc7874.html",
+      "owner": "IETF",
+      "scope": "RFC 7874 · Audio codecs required for WebRTC endpoints"
+    },
+    {
+      "id": "webrtc-w3c",
+      "url": "https://www.w3.org/TR/webrtc/",
+      "owner": "W3C",
+      "scope": "WebRTC browser APIs and RTCPeerConnection"
     },
     {
       "id": "windows.app-sdk",
@@ -9660,6 +10087,30 @@
       ]
     },
     {
+      "id": "i2c.bus-controllers.documented",
+      "technology": "i2c",
+      "kind": "documentation",
+      "date": "2026-11-16",
+      "found_on": "2026-12-24",
+      "version": "ESP-IDF 6.1.1",
+      "summary": "ESP32 has two I²C controllers, each of which can operate as a master or a slave.",
+      "source_ids": [
+        "esp-idf-i2c"
+      ]
+    },
+    {
+      "id": "i2s.audio-signals.documented",
+      "technology": "i2s",
+      "kind": "documentation",
+      "date": "2026-11-16",
+      "found_on": "2026-12-24",
+      "version": "ESP-IDF 6.1.1",
+      "summary": "ESP32 has two I²S peripherals that can receive and transmit audio samples.",
+      "source_ids": [
+        "esp-idf-i2s"
+      ]
+    },
+    {
       "id": "java.close-owned-resources.availability",
       "technology": "java",
       "kind": "available_on_target",
@@ -10011,6 +10462,42 @@
       ]
     },
     {
+      "id": "nvs.flash-storage.documented",
+      "technology": "nvs",
+      "kind": "documentation",
+      "date": "2026-11-16",
+      "found_on": "2026-12-24",
+      "version": "ESP-IDF 6.1.1",
+      "summary": "The NVS library stores key-value pairs in flash memory.",
+      "source_ids": [
+        "esp-idf-nvs"
+      ]
+    },
+    {
+      "id": "openai-live.voice-and-video.documented",
+      "technology": "openai-live",
+      "kind": "documentation",
+      "date": "2026-12-18",
+      "found_on": "2026-12-24",
+      "version": "GPT-Live-1.2",
+      "summary": "GPT-Live-1.2 accepts live camera input during a voice call when the WebRTC offer includes video.",
+      "source_ids": [
+        "openai-live-changelog"
+      ]
+    },
+    {
+      "id": "opus.codec-and-library.documented",
+      "technology": "opus",
+      "kind": "documentation",
+      "date": "2026-01-14",
+      "found_on": "2026-12-24",
+      "version": "libopus 1.6.1",
+      "summary": "Xiph.Org lists libopus 1.6.1 as a stable release with fixes for issues found after 1.6.",
+      "source_ids": [
+        "opus-downloads"
+      ]
+    },
+    {
       "id": "powershell.autosize.lts",
       "technology": "powershell",
       "kind": "backported",
@@ -10160,6 +10647,18 @@
       ]
     },
     {
+      "id": "tls.connections.documented",
+      "technology": "tls",
+      "kind": "documentation",
+      "date": "2026-11-16",
+      "found_on": "2026-12-24",
+      "version": "ESP-IDF 6.1.1",
+      "summary": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async().",
+      "source_ids": [
+        "esp-idf-tls"
+      ]
+    },
+    {
       "id": "web.dialog-closedby.chrome-134",
       "technology": "web",
       "kind": "introduced",
@@ -10219,6 +10718,18 @@
       "version": "3.48.0",
       "source_ids": [
         "web.typed-om-baseline-evidence.documented.official-source"
+      ]
+    },
+    {
+      "id": "webrtc.media-and-data.documented",
+      "technology": "webrtc",
+      "kind": "documentation",
+      "date": "2025-03-13",
+      "found_on": "2026-12-24",
+      "version": "W3C Recommendation 2025",
+      "summary": "WebRTC exposes browser APIs for exchanging media and application data with another browser or device.",
+      "source_ids": [
+        "webrtc-w3c"
       ]
     },
     {
@@ -10851,6 +11362,36 @@
       ]
     },
     {
+      "id": "i2c.bus-controllers.support",
+      "technology": "i2c",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "esp-idf-i2c"
+      ],
+      "versions": [
+        {
+          "line": "ESP-IDF 6.1.1",
+          "state": "documented",
+          "notes": "ESP32 has two I²C controllers, each of which can operate as a master or a slave."
+        }
+      ]
+    },
+    {
+      "id": "i2s.audio-signals.support",
+      "technology": "i2s",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "esp-idf-i2s"
+      ],
+      "versions": [
+        {
+          "line": "ESP-IDF 6.1.1",
+          "state": "documented",
+          "notes": "ESP32 has two I²S peripherals that can receive and transmit audio samples."
+        }
+      ]
+    },
+    {
       "id": "java.close-owned-resources.compatibility",
       "technology": "java",
       "as_of": "2026-11-29",
@@ -11195,6 +11736,51 @@
       ]
     },
     {
+      "id": "nvs.flash-storage.support",
+      "technology": "nvs",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "esp-idf-nvs"
+      ],
+      "versions": [
+        {
+          "line": "ESP-IDF 6.1.1",
+          "state": "documented",
+          "notes": "The NVS library stores key-value pairs in flash memory."
+        }
+      ]
+    },
+    {
+      "id": "openai-live.voice-and-video.support",
+      "technology": "openai-live",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "openai-live-changelog"
+      ],
+      "versions": [
+        {
+          "line": "GPT-Live-1.2",
+          "state": "documented",
+          "notes": "GPT-Live-1.2 accepts live camera input during a voice call when the WebRTC offer includes video."
+        }
+      ]
+    },
+    {
+      "id": "opus.codec-and-library.support",
+      "technology": "opus",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "opus-downloads"
+      ],
+      "versions": [
+        {
+          "line": "libopus 1.6.1",
+          "state": "documented",
+          "notes": "Xiph.Org lists libopus 1.6.1 as a stable release with fixes for issues found after 1.6."
+        }
+      ]
+    },
+    {
       "id": "powershell.sha1-file-catalog-warning.support",
       "technology": "powershell",
       "as_of": "2026-12-07",
@@ -11387,6 +11973,21 @@
       ]
     },
     {
+      "id": "tls.connections.support",
+      "technology": "tls",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "esp-idf-tls"
+      ],
+      "versions": [
+        {
+          "line": "ESP-IDF 6.1.1",
+          "state": "documented",
+          "notes": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async()."
+        }
+      ]
+    },
+    {
       "id": "web.dialog-light-dismiss-support",
       "technology": "web",
       "as_of": "2026-11-27",
@@ -11439,6 +12040,21 @@
           "line": "3.48.0",
           "state": "documented",
           "notes": "Compatibility dataset version 3.48.0"
+        }
+      ]
+    },
+    {
+      "id": "webrtc.media-and-data.support",
+      "technology": "webrtc",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "webrtc-w3c"
+      ],
+      "versions": [
+        {
+          "line": "W3C Recommendation 2025",
+          "state": "documented",
+          "notes": "WebRTC exposes browser APIs for exchanging media and application data with another browser or device."
         }
       ]
     },
@@ -11805,6 +12421,36 @@
       "remaining": "Enumerate stable releases from the official version feed and review notes, maintenance and compatibility changes by branch."
     },
     {
+      "id": "i2c.window",
+      "technology": "i2c",
+      "source_ids": [
+        "esp-idf-i2c"
+      ],
+      "from": "2026-04-24",
+      "through": "2026-12-24",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "ESP-IDF 6.1.1 · ESP32 I2C bus and controllers"
+      ],
+      "remaining": "Coverage is limited to ESP-IDF 6.1.1 · ESP32. Other releases and implementations are outside this sample."
+    },
+    {
+      "id": "i2s.window",
+      "technology": "i2s",
+      "source_ids": [
+        "esp-idf-i2s"
+      ],
+      "from": "2026-04-24",
+      "through": "2026-12-24",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "ESP-IDF 6.1.1 · ESP32 I2S signals and peripherals"
+      ],
+      "remaining": "Coverage is limited to ESP-IDF 6.1.1 · ESP32. Other releases and implementations are outside this sample."
+    },
+    {
       "id": "java.window",
       "technology": "java",
       "source_ids": [
@@ -11984,6 +12630,59 @@
       "remaining": "Selected release notes for Blob, HTTP cancellation, Temporal and SQLite statement lifetime. Enumerate the remaining supported-branch releases and reconcile artifact dates."
     },
     {
+      "id": "nvs.window",
+      "technology": "nvs",
+      "source_ids": [
+        "esp-idf-nvs"
+      ],
+      "from": "2026-04-24",
+      "through": "2026-12-24",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "ESP-IDF 6.1.1 · Flash storage and namespaces on ESP32"
+      ],
+      "remaining": "Coverage is limited to ESP-IDF 6.1.1 · ESP32. Other releases and implementations are outside this sample."
+    },
+    {
+      "id": "openai-live.window",
+      "technology": "openai-live",
+      "source_ids": [
+        "openai-live",
+        "openai-live-changelog"
+      ],
+      "from": "2026-04-24",
+      "through": "2026-12-24",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "GPT-Live · Voice conversations and WebRTC video",
+        "OpenAI API changelog · GPT-Live sessions"
+      ],
+      "remaining": "Coverage is limited to Live API sessions. Other releases and implementations are outside this sample."
+    },
+    {
+      "id": "opus.window",
+      "technology": "opus",
+      "source_ids": [
+        "opus-rfc",
+        "opus-downloads",
+        "opus-dred",
+        "webrtc-audio"
+      ],
+      "from": "2026-04-24",
+      "through": "2026-12-24",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "RFC 6716 · Interactive speech and audio",
+        "Xiph.Org · Stable libopus source releases",
+        "IETF · Opus deep audio redundancy draft and revision history",
+        "RFC 7874 · Audio codecs required for WebRTC endpoints"
+      ],
+      "remaining": "Coverage is limited to Interactive audio. Other releases and implementations are outside this sample."
+    },
+    {
       "id": "powershell.window",
       "technology": "powershell",
       "source_ids": [
@@ -12063,6 +12762,23 @@
       "remaining": "The count applies only to the chronology snapshot. Reconcile the November entries with changes and Fossil, then triage."
     },
     {
+      "id": "tls.window",
+      "technology": "tls",
+      "source_ids": [
+        "esp-idf-tls",
+        "tls-13"
+      ],
+      "from": "2026-04-24",
+      "through": "2026-12-24",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "ESP-IDF 6.1.1 · ESP-TLS connection functions on ESP32",
+        "RFC 8446 · TLS 1.3"
+      ],
+      "remaining": "Coverage is limited to ESP-IDF 6.1.1 · ESP32. Other releases and implementations are outside this sample."
+    },
+    {
       "id": "web.dialog-modernization-notes",
       "technology": "web",
       "source_ids": [
@@ -12105,6 +12821,25 @@
         "Chrome guide and grader pinned snapshots"
       ],
       "remaining": "Inventory the remaining Firefox Release notes and reconcile browser and WebView support."
+    },
+    {
+      "id": "webrtc.window",
+      "technology": "webrtc",
+      "source_ids": [
+        "webrtc-w3c",
+        "webrtc-audio",
+        "openai-live-changelog"
+      ],
+      "from": "2026-04-24",
+      "through": "2026-12-24",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "WebRTC browser APIs and RTCPeerConnection",
+        "RFC 7874 · Audio codecs required for WebRTC endpoints",
+        "OpenAI API changelog · GPT-Live sessions"
+      ],
+      "remaining": "Coverage is limited to Browser communication. Other releases and implementations are outside this sample."
     },
     {
       "id": "windows.window",
@@ -13045,6 +13780,30 @@
       }
     },
     {
+      "id": "i2c.bus-controllers.source",
+      "guide_id": "i2c.bus-controllers",
+      "kind": "source",
+      "observed_on": "2026-12-24",
+      "status": "passed",
+      "environment": {
+        "esp-idf.version": "6.1.1",
+        "esp-idf.target": "esp32"
+      },
+      "result": "ESP32 has two I²C controllers, each of which can operate as a master or a slave."
+    },
+    {
+      "id": "i2s.audio-signals.source",
+      "guide_id": "i2s.audio-signals",
+      "kind": "source",
+      "observed_on": "2026-12-24",
+      "status": "passed",
+      "environment": {
+        "esp-idf.version": "6.1.1",
+        "esp-idf.target": "esp32"
+      },
+      "result": "ESP32 has two I²S peripherals that can receive and transmit audio samples."
+    },
+    {
       "id": "java.close-owned-resources.behavior",
       "guide_id": "java.close-owned-resources",
       "kind": "behavior",
@@ -13533,6 +14292,41 @@
       "result": "Unflagged Node 26 and cross-time-zone runtime behavior were outside the snapshot."
     },
     {
+      "id": "nvs.flash-storage.source",
+      "guide_id": "nvs.flash-storage",
+      "kind": "source",
+      "observed_on": "2026-12-24",
+      "status": "passed",
+      "environment": {
+        "esp-idf.version": "6.1.1",
+        "esp-idf.target": "esp32"
+      },
+      "result": "The NVS library stores key-value pairs in flash memory."
+    },
+    {
+      "id": "openai-live.voice-and-video.source",
+      "guide_id": "openai-live.voice-and-video",
+      "kind": "source",
+      "observed_on": "2026-12-24",
+      "status": "passed",
+      "environment": {
+        "openai-live.model": "gpt-live-1.2"
+      },
+      "result": "GPT-Live can listen while speaking and continue a conversation while a backend agent works."
+    },
+    {
+      "id": "opus.codec-and-library.source",
+      "guide_id": "opus.codec-and-library",
+      "kind": "source",
+      "observed_on": "2026-12-24",
+      "status": "passed",
+      "environment": {
+        "opus.specification": "RFC 6716",
+        "libopus.version": "1.6.1"
+      },
+      "result": "RFC 6716 defines Opus for interactive speech and audio, including voice calls and videoconferencing."
+    },
+    {
       "id": "powershell.autosize.behavior",
       "guide_id": "powershell.autosize-default-tables",
       "kind": "behavior",
@@ -13796,6 +14590,18 @@
       }
     },
     {
+      "id": "tls.connections.source",
+      "guide_id": "tls.connections",
+      "kind": "source",
+      "observed_on": "2026-12-24",
+      "status": "passed",
+      "environment": {
+        "esp-idf.version": "6.1.1",
+        "esp-idf.target": "esp32"
+      },
+      "result": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async()."
+    },
+    {
       "id": "web.autosize.chromium",
       "guide_id": "web.autosize-textarea",
       "kind": "behavior",
@@ -13868,6 +14674,17 @@
         "source_sha256": "9cfbe2cad04f5016c5f2f089251c976507e7f919a29cfd9e26e19b58f8c55bef",
         "match_sha256": "f3a7e604fc1e04858d9d476a136ec6393a005e97cf2988fb48f114aa71f8d265"
       }
+    },
+    {
+      "id": "webrtc.media-and-data.source",
+      "guide_id": "webrtc.media-and-data",
+      "kind": "source",
+      "observed_on": "2026-12-24",
+      "status": "passed",
+      "environment": {
+        "webrtc.recommendation": "2025-03-13"
+      },
+      "result": "WebRTC exposes browser APIs for exchanging media and application data with another browser or device."
     },
     {
       "id": "windows.per-monitor-dpi.behavior",
@@ -14453,6 +15270,20 @@
       "body": "# Plugins and DSL\n\n## Find a task\n\n- [Type-safe accessors for Gradle settings plugins](settings-plugin-type-safe-accessors/guide.md)\n"
     },
     {
+      "technology": "i2c",
+      "id": "esp-idf",
+      "title": "ESP-IDF on ESP32",
+      "path": "catalog/i2c/esp-idf/README.md",
+      "body": "# ESP-IDF on ESP32\n\n## Guides\n\n- [I²C bus lines and controller roles on ESP32](bus-controllers/guide.md). ESP32 has two I²C controllers, each of which can operate as a master or a slave.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "i2s",
+      "id": "esp-idf",
+      "title": "ESP-IDF on ESP32",
+      "path": "catalog/i2s/esp-idf/README.md",
+      "body": "# ESP-IDF on ESP32\n\n## Guides\n\n- [I²S audio signals on ESP32](audio-signals/guide.md). ESP32 has two I²S peripherals that can receive and transmit audio samples.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
       "technology": "java",
       "id": "networking",
       "title": "Networking",
@@ -14607,6 +15438,27 @@
       "body": "# Streams and data encoding\n\n## Guides\n\n- [Blob.textStream() and streaming UTF-8 decoding](blob-stream-as-text/guide.md). `Blob.textStream()` emits decoded chunks. `json()` from `node:stream/consumers` instead resolves a complete parsed value after consuming its input stream. Writable stream backpressure is exposed through the return of `write()` and the `drain` event.\n\n[Browse the technology](../README.md)\n"
     },
     {
+      "technology": "nvs",
+      "id": "esp-idf",
+      "title": "ESP-IDF on ESP32",
+      "path": "catalog/nvs/esp-idf/README.md",
+      "body": "# ESP-IDF on ESP32\n\n## Guides\n\n- [NVS keys, namespaces and commits on ESP32](flash-storage/guide.md). The NVS library stores key-value pairs in flash memory.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "openai-live",
+      "id": "sessions",
+      "title": "Live API sessions",
+      "path": "catalog/openai-live/sessions/README.md",
+      "body": "# Live API sessions\n\n## Guides\n\n- [GPT-Live voice conversations and video over WebRTC](voice-and-video/guide.md). GPT-Live can listen while speaking and continue a conversation while a backend agent works.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "opus",
+      "id": "audio",
+      "title": "Interactive audio",
+      "path": "catalog/opus/audio/README.md",
+      "body": "# Interactive audio\n\n## Guides\n\n- [Opus audio and the libopus implementation](codec-and-library/guide.md). RFC 6716 defines Opus for interactive speech and audio, including voice calls and videoconferencing.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
       "technology": "powershell",
       "id": "file-integrity",
       "title": "File catalog integrity",
@@ -14684,6 +15536,13 @@
       "body": "# Schema and migrations\n\n## Guides\n\n- [ALTER COLUMN SET NOT NULL in SQLite](alter-not-null/guide.md). SQLite 3.53.0 introduced dedicated syntax for changing column nullability. Existing data must satisfy the constraint.\n\n[Browse the technology](../README.md)\n"
     },
     {
+      "technology": "tls",
+      "id": "esp-idf",
+      "title": "ESP-IDF on ESP32",
+      "path": "catalog/tls/esp-idf/README.md",
+      "body": "# ESP-IDF on ESP32\n\n## Guides\n\n- [TLS and ESP-TLS connection modes on ESP32](connections/guide.md). ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async().\n\n[Browse the technology](../README.md)\n"
+    },
+    {
       "technology": "web",
       "id": "css",
       "title": "CSS layout and styling",
@@ -14696,6 +15555,13 @@
       "title": "HTML interaction and dialogs",
       "path": "catalog/web/html/README.md",
       "body": "# HTML interaction and dialogs\n\n## Guides\n\n- [Native modal dialog light dismissal](dialog-light-dismiss/guide.md). `closedby` describes a dialog's dismissal policy. Browser releases and input modes have distinct behavior records.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "webrtc",
+      "id": "browser",
+      "title": "Browser communication",
+      "path": "catalog/webrtc/browser/README.md",
+      "body": "# Browser communication\n\n## Guides\n\n- [WebRTC media, application data and audio codecs](media-and-data/guide.md). WebRTC exposes browser APIs for exchanging media and application data with another browser or device.\n\n[Browse the technology](../README.md)\n"
     },
     {
       "technology": "windows",
@@ -17217,6 +18083,106 @@
       ]
     },
     {
+      "alternatives": [],
+      "id": "i2c.bus-controllers",
+      "technology": "i2c",
+      "task": "I²C bus lines and controller roles on ESP32",
+      "aliases": [
+        "I²C",
+        "I2C",
+        "Inter-Integrated Circuit",
+        "SDA",
+        "SCL",
+        "ESP32"
+      ],
+      "event_ids": [
+        "i2c.bus-controllers.documented"
+      ],
+      "support_id": "i2c.bus-controllers.support",
+      "source_ids": [
+        "esp-idf-i2c"
+      ],
+      "status": "documented",
+      "area": "esp-idf",
+      "area_title": "ESP-IDF on ESP32",
+      "source_path": "catalog/i2c/esp-idf/bus-controllers",
+      "body": "# I²C bus lines and controller roles on ESP32\n\n## ESP-IDF 6.1.1 · ESP32\n\nESP32 has two I²C controllers, each of which can operate as a master or a slave.\n\nMultiple devices share a synchronous, half-duplex bus.\n\nSDA carries data and SCL carries the clock signal.\n\nBoth lines are bidirectional and use open-drain outputs with pull-up resistors.\n\n[ESP-IDF 6.1.1 · ESP32 I2C bus and controllers](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2c.html)\n\n## Official updates\n\n- 2026-11-16 · [I2C in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — Each of the two ESP32 I2C controllers can operate as a master or a slave. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2c.html)\n",
+      "document": "references/catalog/i2c/esp-idf/bus-controllers/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/i2c/esp-idf/bus-controllers/bus-controllers-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/i2c/esp-idf/bus-controllers/bus-controllers-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/i2c/esp-idf/bus-controllers/bus-controllers-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/i2c/esp-idf/bus-controllers/bus-controllers-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/i2c/esp-idf/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
+      "id": "i2s.audio-signals",
+      "technology": "i2s",
+      "task": "I²S audio signals on ESP32",
+      "aliases": [
+        "I²S",
+        "I2S",
+        "Inter-IC Sound",
+        "BCLK",
+        "WS",
+        "DIN",
+        "DOUT",
+        "ESP32"
+      ],
+      "event_ids": [
+        "i2s.audio-signals.documented"
+      ],
+      "support_id": "i2s.audio-signals.support",
+      "source_ids": [
+        "esp-idf-i2s"
+      ],
+      "status": "documented",
+      "area": "esp-idf",
+      "area_title": "ESP-IDF on ESP32",
+      "source_path": "catalog/i2s/esp-idf/audio-signals",
+      "body": "# I²S audio signals on ESP32\n\n## ESP-IDF 6.1.1 · ESP32\n\nESP32 has two I²S peripherals that can receive and transmit audio samples.\n\nIn standard mode, BCLK clocks the bits, WS selects the slot and DIN and DOUT carry serial data.\n\nThe master clock line (MCLK) is optional, depending on the clock requirements of the I²S slave device.\n\n[ESP-IDF 6.1.1 · ESP32 I2S signals and peripherals](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2s.html)\n\n## Official updates\n\n- 2026-11-16 · [I2S in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — The ESP32 driver can receive and transmit samples through two I2S peripherals. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2s.html)\n",
+      "document": "references/catalog/i2s/esp-idf/audio-signals/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/i2s/esp-idf/audio-signals/audio-signals-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/i2s/esp-idf/audio-signals/audio-signals-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/i2s/esp-idf/audio-signals/audio-signals-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/i2s/esp-idf/audio-signals/audio-signals-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/i2s/esp-idf/README.md"
+        }
+      ]
+    },
+    {
       "id": "java.close-owned-resources",
       "technology": "java",
       "task": "Java try-with-resources and close exceptions",
@@ -18583,6 +19549,158 @@
       ]
     },
     {
+      "alternatives": [],
+      "id": "nvs.flash-storage",
+      "technology": "nvs",
+      "task": "NVS keys, namespaces and commits on ESP32",
+      "aliases": [
+        "NVS",
+        "Non-Volatile Storage",
+        "nvs_open",
+        "nvs_commit",
+        "ESP32",
+        "NVS flash"
+      ],
+      "event_ids": [
+        "nvs.flash-storage.documented"
+      ],
+      "support_id": "nvs.flash-storage.support",
+      "source_ids": [
+        "esp-idf-nvs"
+      ],
+      "status": "documented",
+      "area": "esp-idf",
+      "area_title": "ESP-IDF on ESP32",
+      "source_path": "catalog/nvs/esp-idf/flash-storage",
+      "body": "# NVS keys, namespaces and commits on ESP32\n\n## ESP-IDF 6.1.1 · ESP32\n\nThe NVS library stores key-value pairs in flash memory.\n\nA handle identifies a partition and a namespace, so different namespaces can use the same key.\n\nAfter a value is set, nvs_commit() ensures that pending changes reach non-volatile storage.\n\n[ESP-IDF 6.1.1 · Flash storage and namespaces on ESP32](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/storage/nvs_flash.html)\n\n## Official updates\n\n- 2026-11-16 · [NVS in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — On ESP32, nvs_commit() makes pending values persistent after a write. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/storage/nvs_flash.html)\n",
+      "document": "references/catalog/nvs/esp-idf/flash-storage/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/nvs/esp-idf/flash-storage/flash-storage-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/nvs/esp-idf/flash-storage/flash-storage-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/nvs/esp-idf/flash-storage/flash-storage-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/nvs/esp-idf/flash-storage/flash-storage-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/nvs/esp-idf/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
+      "id": "openai-live.voice-and-video",
+      "technology": "openai-live",
+      "task": "GPT-Live voice conversations and video over WebRTC",
+      "aliases": [
+        "OpenAI Live",
+        "GPT-Live",
+        "GPT-Live-1.2",
+        "Live API",
+        "gpt-live-1.2",
+        "WebRTC",
+        "full duplex"
+      ],
+      "event_ids": [
+        "openai-live.voice-and-video.documented"
+      ],
+      "support_id": "openai-live.voice-and-video.support",
+      "source_ids": [
+        "openai-live",
+        "openai-live-changelog"
+      ],
+      "status": "documented",
+      "area": "sessions",
+      "area_title": "Live API sessions",
+      "source_path": "catalog/openai-live/sessions/voice-and-video",
+      "body": "# GPT-Live voice conversations and video over WebRTC\n\n## Live API sessions\n\nGPT-Live can listen while speaking and continue a conversation while a backend agent works.\n\nThe OpenAI example sends microphone audio and video over one WebRTC connection.\n\nGPT-Live-1.2 accepts live camera input during a voice call when the WebRTC offer includes video.\n\n[GPT-Live · Voice conversations and WebRTC video](https://developers.openai.com/api/docs/guides/live)\n\n[OpenAI API changelog · GPT-Live sessions](https://developers.openai.com/api/docs/changelog)\n\n## Official updates\n\n- 2026-12-18 · [OpenAI GPT-Live 1.2](https://developers.openai.com/api/docs/changelog) · Release — Callers can share live video during a voice session when the WebRTC offer includes video.\n",
+      "document": "references/catalog/openai-live/sessions/voice-and-video/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/openai-live/sessions/voice-and-video/voice-and-video-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/openai-live/sessions/voice-and-video/voice-and-video-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/openai-live/sessions/voice-and-video/voice-and-video-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/openai-live/sessions/voice-and-video/voice-and-video-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/openai-live/sessions/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
+      "id": "opus.codec-and-library",
+      "technology": "opus",
+      "task": "Opus audio and the libopus implementation",
+      "aliases": [
+        "Opus",
+        "libopus",
+        "RFC 6716",
+        "RFC 7874",
+        "WebRTC",
+        "DRED"
+      ],
+      "event_ids": [
+        "opus.codec-and-library.documented"
+      ],
+      "support_id": "opus.codec-and-library.support",
+      "source_ids": [
+        "opus-rfc",
+        "opus-downloads",
+        "opus-dred",
+        "webrtc-audio"
+      ],
+      "status": "documented",
+      "area": "audio",
+      "area_title": "Interactive audio",
+      "source_path": "catalog/opus/audio/codec-and-library",
+      "body": "# Opus audio and the libopus implementation\n\n## Interactive audio\n\nRFC 6716 defines Opus for interactive speech and audio, including voice calls and videoconferencing.\n\nFor WebRTC endpoints, RFC 7874 requires Opus with the payload format defined by RFC 7587.\n\nXiph.Org lists libopus 1.6.1 as a stable release with fixes for issues found after 1.6.\n\n[RFC 6716 · Interactive speech and audio](https://www.rfc-editor.org/rfc/rfc6716.html)\n\n[RFC 7874 · Audio codecs required for WebRTC endpoints](https://www.rfc-editor.org/rfc/rfc7874.html)\n\n[Xiph.Org · Stable libopus source releases](https://www.opus-codec.org/downloads/)\n\n## Official updates\n\n- 2026-08-04 · [Opus DRED 07](https://datatracker.ietf.org/doc/draft-ietf-mlcodec-opus-dred/) · Draft — The IETF working group draft proposes carrying low-bitrate audio redundancy in the Opus bitstream.\n",
+      "document": "references/catalog/opus/audio/codec-and-library/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/opus/audio/codec-and-library/codec-and-library-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/opus/audio/codec-and-library/codec-and-library-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/opus/audio/codec-and-library/codec-and-library-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/opus/audio/codec-and-library/codec-and-library-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/opus/audio/README.md"
+        }
+      ]
+    },
+    {
       "id": "powershell.autosize-default-tables",
       "technology": "powershell",
       "task": "Implicit table autosizing in PowerShell",
@@ -19350,6 +20468,57 @@
       ]
     },
     {
+      "alternatives": [],
+      "id": "tls.connections",
+      "technology": "tls",
+      "task": "TLS and ESP-TLS connection modes on ESP32",
+      "aliases": [
+        "TLS",
+        "Transport Layer Security",
+        "TLS 1.3",
+        "RFC 8446",
+        "ESP-TLS",
+        "esp_tls_cfg_t",
+        "ESP32"
+      ],
+      "event_ids": [
+        "tls.connections.documented"
+      ],
+      "support_id": "tls.connections.support",
+      "source_ids": [
+        "esp-idf-tls",
+        "tls-13"
+      ],
+      "status": "documented",
+      "area": "esp-idf",
+      "area_title": "ESP-IDF on ESP32",
+      "source_path": "catalog/tls/esp-idf/connections",
+      "body": "# TLS and ESP-TLS connection modes on ESP32\n\n## ESP-IDF 6.1.1 · ESP32\n\nESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async().\n\nThe esp_tls_init() function initializes the connection handle and esp_tls_conn_destroy() frees the connection.\n\nESP-TLS uses esp_tls_cfg_t for connection settings such as SNI and ALPN negotiation.\n\nRFC 8446 defines version 1.3 of the Transport Layer Security protocol for client and server communication.\n\n[ESP-IDF 6.1.1 · ESP-TLS connection functions on ESP32](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/protocols/esp_tls.html)\n\n[RFC 8446 · TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446.html)\n\n## Official updates\n\n- 2026-11-16 · [ESP-TLS in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — ESP-TLS exposes separate calls for opening blocking and non-blocking connections on ESP32. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/protocols/esp_tls.html)\n",
+      "document": "references/catalog/tls/esp-idf/connections/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/tls/esp-idf/connections/connections-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/tls/esp-idf/connections/connections-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/tls/esp-idf/connections/connections-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/tls/esp-idf/connections/connections-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/tls/esp-idf/README.md"
+        }
+      ]
+    },
+    {
       "id": "web.autosize-textarea",
       "technology": "web",
       "task": "Textarea sizing with CSS field-sizing",
@@ -19597,6 +20766,57 @@
       ]
     },
     {
+      "alternatives": [],
+      "id": "webrtc.media-and-data",
+      "technology": "webrtc",
+      "task": "WebRTC media, application data and audio codecs",
+      "aliases": [
+        "WebRTC",
+        "RTCPeerConnection",
+        "MediaStreamTrack",
+        "Opus",
+        "RFC 7874",
+        "Web Real-Time Communication"
+      ],
+      "event_ids": [
+        "webrtc.media-and-data.documented"
+      ],
+      "support_id": "webrtc.media-and-data.support",
+      "source_ids": [
+        "webrtc-w3c",
+        "webrtc-audio",
+        "openai-live-changelog"
+      ],
+      "status": "documented",
+      "area": "browser",
+      "area_title": "Browser communication",
+      "source_path": "catalog/webrtc/browser/media-and-data",
+      "body": "# WebRTC media, application data and audio codecs\n\n## Browser communication\n\nWebRTC exposes browser APIs for exchanging media and application data with another browser or device.\n\nThe RTP media API extends RTCPeerConnection to send and receive MediaStreamTrack objects.\n\nRFC 7874 requires WebRTC endpoints to implement Opus, PCMA and PCMU.\n\n[WebRTC browser APIs and RTCPeerConnection](https://www.w3.org/TR/webrtc/)\n\n[RFC 7874 · Audio codecs required for WebRTC endpoints](https://www.rfc-editor.org/rfc/rfc7874.html)\n\n## Official updates\n\n- 2026-12-18 · [OpenAI GPT-Live 1.2](https://developers.openai.com/api/docs/changelog) · Release — Callers can share live video during a voice session when the WebRTC offer includes video.\n",
+      "document": "references/catalog/webrtc/browser/media-and-data/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/webrtc/browser/media-and-data/media-and-data-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/webrtc/browser/media-and-data/media-and-data-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/webrtc/browser/media-and-data/media-and-data-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/webrtc/browser/media-and-data/media-and-data-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/webrtc/browser/README.md"
+        }
+      ]
+    },
+    {
       "id": "windows.per-monitor-dpi",
       "technology": "windows",
       "task": "Win32 Per-Monitor V2 DPI awareness",
@@ -19693,6 +20913,7 @@
   ],
   "views": {
     "recent_event_ids": [
+      "openai-live.voice-and-video.documented",
       "json-schema.ajv-draft-2020-12-compatibility.documented",
       "node.buffer-string-length.documented",
       "javascript.intl-locales-first-day-data.documented",
@@ -19710,6 +20931,10 @@
       "esp-idf.kconfig-options.documented",
       "esp-idf.release-6-1-1.documented",
       "freertos.kernel-variants.documented",
+      "i2c.bus-controllers.documented",
+      "i2s.audio-signals.documented",
+      "nvs.flash-storage.documented",
+      "tls.connections.documented",
       "powershell.sha1-file-catalog-warning.documented",
       "r.rd2txt-paragraphs.documented",
       "r.rhyper-large-populations.documented",
@@ -19767,10 +20992,12 @@
       "go.os-root-directory-advisory.fix-1.26.1",
       "go.cmd-go-module-build-advisory.fix-1.24.13",
       "go.cmd-go-module-build-advisory.fix-1.25.6",
+      "opus.codec-and-library.documented",
       "android-build.align-agp-sdk-gradle.availability",
       "android.workmanager.min-sdk-23",
       "go.http-origin-protection.introduced",
       "web.dialog-closedby.firefox-141",
+      "webrtc.media-and-data.documented",
       "web.dialog-closedby.chrome-134",
       "powershell.json-datekind",
       "fastify.full-route-schemas.5-0",
@@ -19825,6 +21052,8 @@
       "go.waitgroup-go",
       "gradle.select-jdk-toolchains",
       "gradle.settings-plugin-type-safe-accessors",
+      "i2c.bus-controllers",
+      "i2s.audio-signals",
       "java.close-owned-resources",
       "java.http3-http-client",
       "javascript.deferred-module-evaluation",
@@ -19847,6 +21076,9 @@
       "node.http-request-cancellation",
       "node.sqlite-statement-lifetime",
       "node.temporal-calendar-dates",
+      "nvs.flash-storage",
+      "openai-live.voice-and-video",
+      "opus.codec-and-library",
       "powershell.autosize-default-tables",
       "powershell.preserve-json-timestamps",
       "powershell.sha1-file-catalog-warning",
@@ -19858,9 +21090,11 @@
       "sqlite.diskused-dot-command",
       "sqlite.enforce-foreign-keys",
       "sqlite.runtime-version",
+      "tls.connections",
       "web.autosize-textarea",
       "web.dialog-light-dismiss",
       "web.typed-om-baseline-evidence",
+      "webrtc.media-and-data",
       "windows.per-monitor-dpi",
       "windows.windows-app-sdk-runtime-270"
     ]

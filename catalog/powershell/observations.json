@@ -37,199 +37,199 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+        "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
         "records": 32,
         "releases": [
           {
             "version": "7.6.11",
             "published_on": "2026-12-08",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.7.1",
             "published_on": "2026-12-08",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.6.10",
             "published_on": "2026-11-10",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.7.0",
             "published_on": "2026-11-10",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.7.0-rc.1",
             "published_on": "2026-10-29",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "preview"
           },
           {
             "version": "7.4.22",
             "published_on": "2026-10-25",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.5.13",
             "published_on": "2026-10-25",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.6.9",
             "published_on": "2026-10-25",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.6.8",
             "published_on": "2026-10-22",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.4.21",
             "published_on": "2026-10-13",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.5.12",
             "published_on": "2026-10-13",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.6.7",
             "published_on": "2026-10-13",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.7.0-preview.5",
             "published_on": "2026-09-23",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "preview"
           },
           {
             "version": "7.4.20",
             "published_on": "2026-09-08",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.5.11",
             "published_on": "2026-09-08",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.6.6",
             "published_on": "2026-09-08",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.7.0-preview.4",
             "published_on": "2026-09-01",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "preview"
           },
           {
             "version": "7.4.19",
             "published_on": "2026-08-14",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.5.10",
             "published_on": "2026-08-14",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.6.5",
             "published_on": "2026-08-14",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.4.18",
             "published_on": "2026-07-20",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.5.9",
             "published_on": "2026-07-20",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.6.4",
             "published_on": "2026-07-20",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.7.0-preview.3",
             "published_on": "2026-07-20",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "preview"
           },
           {
             "version": "7.4.17",
             "published_on": "2026-06-16",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.5.8",
             "published_on": "2026-06-16",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.6.3",
             "published_on": "2026-06-16",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.7.0-preview.2",
             "published_on": "2026-05-27",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "preview"
           },
           {
             "version": "7.4.16",
             "published_on": "2026-05-21",
-            "sha256": "7496e2dbdc44ed6bae8282f6258dd5bd8161a9a9f7180b6731fd2c1db72c1623",
+            "sha256": "8a1ee476041fd696a69b9d1b4469cba84e5f666bfd181fff2c8a96e9055a8454",
             "channel": "stable"
           },
           {
             "version": "7.5.7",
             "published_on": "2026-05-21",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.6.2",
             "published_on": "2026-05-21",
-            "sha256": "b679ce01b39084ae975ad3ab7339e7527e4ff8d221900f6138da08bf92eb9051",
+            "sha256": "5331bafc9494fc839b7333f5d0f1cf5489496b0285f9d1291d23bf8beaf0f161",
             "channel": "stable"
           },
           {
             "version": "7.7.0-preview.1",
             "published_on": "2026-04-28",
-            "sha256": "7496e2dbdc44ed6bae8282f6258dd5bd8161a9a9f7180b6731fd2c1db72c1623",
+            "sha256": "8a1ee476041fd696a69b9d1b4469cba84e5f666bfd181fff2c8a96e9055a8454",
             "channel": "preview"
           }
         ]

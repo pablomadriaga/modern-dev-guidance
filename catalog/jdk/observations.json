@@ -10,7 +10,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "5859e4ce5fd427e3e89062a817adef6fd2021a3ce7774a03be92e1fb437e890d",
+        "sha256": "7a4dd48a66aa8d621aa985674a2f639e1cc0ed4633f738d2916ea7ba46912015",
         "records": 1
       }
     },
@@ -231,43 +231,43 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-24",
-        "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
+        "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
         "records": 6,
         "releases": [
           {
             "version": "25.0.5.1",
             "published_on": "2026-11-17",
-            "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
+            "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
             "channel": "unspecified"
           },
           {
             "version": "25.0.5.0.3",
             "published_on": "2026-10-24",
-            "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
+            "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
             "channel": "unspecified"
           },
           {
             "version": "25.0.5.0.2",
             "published_on": "2026-10-21",
-            "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
+            "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
             "channel": "unspecified"
           },
           {
             "version": "25.0.5",
             "published_on": "2026-10-20",
-            "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
+            "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
             "channel": "unspecified"
           },
           {
             "version": "25.0.4.1",
             "published_on": "2026-08-18",
-            "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
+            "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
             "channel": "unspecified"
           },
           {
             "version": "25.0.4",
             "published_on": "2026-07-21",
-            "sha256": "d76e12f20f16d75494e2d49589454f429051d16246d6f07b62fe8bb9ce169f78",
+            "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
             "channel": "unspecified"
           }
         ]

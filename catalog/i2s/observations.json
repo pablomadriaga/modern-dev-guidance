@@ -1,0 +1,30 @@
+{
+  "technology": "i2s",
+  "as_of": "2026-12-24",
+  "from": "2026-04-24",
+  "available": 1,
+  "total": 1,
+  "sources": [
+    {
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2s.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-24",
+        "sha256": "1aba7131939e27ad8a460fe43e4726e111b462c058fbcbc3b771cce1c4152bf3",
+        "records": 59
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "I2S in ESP-IDF",
+      "version": "6.1.1",
+      "day": "2026-11-16",
+      "channel": "Documentation",
+      "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
+      "detailUrl": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2s.html",
+      "detail": "The ESP32 driver can receive and transmit samples through two I2S peripherals.",
+      "guide": "i2s.audio-signals"
+    }
+  ]
+}
