@@ -152,7 +152,7 @@
       "@type": "mdg:Snapshot",
       "key": "catalog",
       "label": "Modern Dev Guidance",
-      "version": "0.1.0-alpha.33",
+      "version": "0.1.0-alpha.34",
       "date": "2026-12-26"
     },
     {
@@ -7668,7 +7668,14 @@
       "@id": "mdgr:statement/guide%2Fmcp.negotiate-protocol-era%2F5%2F1",
       "@type": "mdg:Statement",
       "key": "guide/mcp.negotiate-protocol-era/5/1",
-      "label": "- 2026-07-28 · [Model Context Protocol](https://modelcontextprotocol.io/specification/) · Specification — Removes protocol-level sessions and the Mcp-Session-Id header from Streamable HTTP. [Details](https://modelcontextprotocol.io/specification/2026-07-28/changelog)",
+      "label": "- 2026-07-28 · [Model Context Protocol](https://modelcontextprotocol.io/specification/) · Specification — Removes protocol-level sessions and the Mcp-Session-Id header from Streamable HTTP. [Details](https://modelcontextprotocol.io/specification/2026-07-28/changelog) A multi-round-trip request (MRTR) retry keeps the original Mcp-Method and Mcp-Name headers.",
+      "statedIn": "mdgr:guide/mcp.negotiate-protocol-era"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fmcp.negotiate-protocol-era%2F5%2F2",
+      "@type": "mdg:Statement",
+      "key": "guide/mcp.negotiate-protocol-era/5/2",
+      "label": "Only the inputResponses or requestState field in the request body identifies a retry. [Clarification](https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http)",
       "statedIn": "mdgr:guide/mcp.negotiate-protocol-era"
     },
     {

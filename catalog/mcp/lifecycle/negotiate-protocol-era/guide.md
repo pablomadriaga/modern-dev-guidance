@@ -6,7 +6,7 @@ The **2025-11-25** lifecycle uses `initialize` and `notifications/initialized` f
 
 ## Official updates
 
-- 2026-07-28 · [Model Context Protocol](https://modelcontextprotocol.io/specification/) · Specification — Removes protocol-level sessions and the Mcp-Session-Id header from Streamable HTTP. [Details](https://modelcontextprotocol.io/specification/2026-07-28/changelog)
+- 2026-07-28 · [Model Context Protocol](https://modelcontextprotocol.io/specification/) · Specification — Removes protocol-level sessions and the Mcp-Session-Id header from Streamable HTTP. [Details](https://modelcontextprotocol.io/specification/2026-07-28/changelog) A multi-round-trip request (MRTR) retry keeps the original Mcp-Method and Mcp-Name headers. Only the inputResponses or requestState field in the request body identifies a retry. [Clarification](https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http)
 
 ## Explore this guide
 
