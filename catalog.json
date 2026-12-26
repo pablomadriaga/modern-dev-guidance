@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "catalog_version": "0.1.0-alpha.34",
+  "catalog_version": "0.1.0-alpha.35",
   "source_as_of": "2026-12-26",
   "as_of": "2026-12-26",
   "window": {
@@ -77,7 +77,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "ecc158c3f2b02fc90269be002755448b1934e709ec655a3dd58b55a9fe909823",
+              "sha256": "7f49a3f5470f88eb4e827951797e25dfed0ead4049c4c31235679bd3e70860e3",
               "records": 248
             }
           },
@@ -86,277 +86,277 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+              "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
               "records": 104,
               "releases": [
                 {
                   "version": "1.26.1",
                   "published_on": "2026-12-22",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.26.0",
                   "published_on": "2026-12-16",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.25.0",
                   "published_on": "2026-12-11",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.24.0",
                   "published_on": "2026-12-09",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.23.0",
                   "published_on": "2026-12-07",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.23.1",
                   "published_on": "2026-12-07",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.22.0",
                   "published_on": "2026-11-23",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.21.0",
                   "published_on": "2026-11-21",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.21.1",
                   "published_on": "2026-11-21",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.21.2",
                   "published_on": "2026-11-21",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.20.0",
                   "published_on": "2026-11-20",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.19.0",
                   "published_on": "2026-11-18",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.18.0",
                   "published_on": "2026-11-14",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.17.0",
                   "published_on": "2026-11-10",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.16.0",
                   "published_on": "2026-11-09",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.15.1",
                   "published_on": "2026-11-02",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.15.0",
                   "published_on": "2026-11-01",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.14.0",
                   "published_on": "2026-10-30",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.13.0",
                   "published_on": "2026-10-27",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.12.0",
                   "published_on": "2026-10-16",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.11.0",
                   "published_on": "2026-10-09",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.10.2",
                   "published_on": "2026-10-01",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.10.0",
                   "published_on": "2026-09-30",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.10.1",
                   "published_on": "2026-09-30",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.9.0",
                   "published_on": "2026-09-18",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.9.1",
                   "published_on": "2026-09-18",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.8.0",
                   "published_on": "2026-09-17",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.7.0",
                   "published_on": "2026-08-20",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.6.0",
                   "published_on": "2026-07-21",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.5.0",
                   "published_on": "2026-07-20",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.3.0",
                   "published_on": "2026-07-06",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.4.0",
                   "published_on": "2026-07-06",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.2.0",
                   "published_on": "2026-06-29",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.0.0",
                   "published_on": "2026-06-24",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "1.1.0",
                   "published_on": "2026-06-24",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.8",
                   "published_on": "2026-06-18",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "0.14.0",
                   "published_on": "2026-06-18",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.7",
                   "published_on": "2026-06-16",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.6",
                   "published_on": "2026-06-05",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.5",
                   "published_on": "2026-06-01",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.4",
                   "published_on": "2026-05-27",
-                  "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.3",
                   "published_on": "2026-05-22",
-                  "sha256": "a7a7d055b6cb4d08602df0efe336704bfc10e95556aa383d4df3ff73ca8d2ec3",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.2",
                   "published_on": "2026-05-17",
-                  "sha256": "a7a7d055b6cb4d08602df0efe336704bfc10e95556aa383d4df3ff73ca8d2ec3",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.1",
                   "published_on": "2026-05-16",
-                  "sha256": "a7a7d055b6cb4d08602df0efe336704bfc10e95556aa383d4df3ff73ca8d2ec3",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 },
                 {
                   "version": "0.13.0",
                   "published_on": "2026-05-12",
-                  "sha256": "a7a7d055b6cb4d08602df0efe336704bfc10e95556aa383d4df3ff73ca8d2ec3",
+                  "sha256": "70f3b83b85d734b65281ee8533ea16569d807e4f4c441ee34ea0d34c8f3f6f3c",
                   "channel": "stable"
                 }
               ]
@@ -480,7 +480,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "e7bf609a308b770d20cc2424f30b0fd105ab0296be6501206a0d0fd9a761aa5d",
+              "sha256": "3f2b3c359b9cfab0bcabdc1f02a7ed537411dd2346063ce6e3d55ecd6a2300e8",
               "records": 1
             }
           },
@@ -498,7 +498,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "683cee8227e005f567965da2e002ecda8ced9ff2fb5c69dd30802736d6ad39cb",
+              "sha256": "adbae7979d8fff9ea0fba81e88d2061669dca2c8d91247f49583da1a239eb9d3",
               "records": 1
             }
           },
@@ -516,7 +516,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "eee7ed98e2e1c56c414bc0f59938ab8fec91ba1db8a9b444503185f7ae62b422",
+              "sha256": "0379c8ff6feecda84a410f0b14ee92c696d3b1b5c90a8d2bad911c125cd6d56f",
               "records": 123
             }
           },
@@ -525,7 +525,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "0941a99733f9d764770ac995245f3221228dac9c02254b5a1dfba9fbbfde3b53",
+              "sha256": "b2dfe573e09c23c0e2e03304894485fd3c83505f51ba54dd99f200a3156628b1",
               "records": 20
             }
           },
@@ -534,7 +534,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "db7b002f61c67c658d1adf8f89658c85faea1f2a942861a1ac995d7153d322f8",
+              "sha256": "10c4442ade33c011b3b980a50fac3c1cc4b7236f932d1d86125074dc0208628d",
               "records": 9
             }
           },
@@ -718,7 +718,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "e54c0f19c85e5bab8d1af4a4dac5c4f494aa85e71673e57e03996cba07b90f7b",
+              "sha256": "29d68d37a2643ff6de52600fb6dabc40f5395b785a2475977267d9b95de60138",
               "records": 1
             }
           },
@@ -745,7 +745,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "65b6d199ed46854dca60260abef276776cdbb2b05fc2a9a8af263b40624ae6a4",
+              "sha256": "29c39bc864b75dc486d656673ac885ffdb4e05003d79159f21870b20c80f197d",
               "records": 254
             }
           },
@@ -839,7 +839,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "3064afe7ab71f1fdbfa174390cfb0ca75d8917c68403a7060db8d1c54e9af90a",
+              "sha256": "0c2b24872816dcf718e1c45f8a7a40c74aa3bb39f72ca9274d74ac3583867952",
               "records": 33
             }
           },
@@ -866,7 +866,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "fbccd045cacbb18e2d23177ce78106c106709fc28bf802f622d6b91a7494e9cf",
+              "sha256": "7f33524975cf6161e857493482021c7f4d0106efd3b90c9daf0af030a103545c",
               "records": 36
             }
           },
@@ -884,7 +884,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "e7bf609a308b770d20cc2424f30b0fd105ab0296be6501206a0d0fd9a761aa5d",
+              "sha256": "3f2b3c359b9cfab0bcabdc1f02a7ed537411dd2346063ce6e3d55ecd6a2300e8",
               "records": 1
             }
           },
@@ -893,7 +893,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "683cee8227e005f567965da2e002ecda8ced9ff2fb5c69dd30802736d6ad39cb",
+              "sha256": "adbae7979d8fff9ea0fba81e88d2061669dca2c8d91247f49583da1a239eb9d3",
               "records": 1
             }
           },
@@ -1063,7 +1063,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "7690b1a5df88408b04af6758ea41e4276d78a5be69d2c740ec666216057cbc99",
+              "sha256": "5d1a5005ae276d424df145fca0e1b9a5b077739a01c802a319c2edc7e379c2f1",
               "records": 17
             }
           },
@@ -1072,133 +1072,133 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+              "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
               "records": 21,
               "releases": [
                 {
                   "version": "2.21.0-cf0a85938-nightly",
                   "published_on": "2026-12-24",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "preview"
                 },
                 {
                   "version": "2.21.0-e30a3e02f-nightly",
                   "published_on": "2026-12-23",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "preview"
                 },
                 {
                   "version": "2.20.7",
                   "published_on": "2026-12-22",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.21.0-241b44bb9-nightly",
                   "published_on": "2026-12-21",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "preview"
                 },
                 {
                   "version": "2.21.0-9e8a28993-nightly",
                   "published_on": "2026-12-20",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "preview"
                 },
                 {
                   "version": "2.21.0-438e5e7d2-nightly",
                   "published_on": "2026-12-19",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "preview"
                 },
                 {
                   "version": "2.20.6",
                   "published_on": "2026-12-10",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.5",
                   "published_on": "2026-12-06",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.4",
                   "published_on": "2026-12-04",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.3",
                   "published_on": "2026-11-20",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.2",
                   "published_on": "2026-11-12",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.1",
                   "published_on": "2026-11-11",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.20.0",
                   "published_on": "2026-11-04",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.19.0",
                   "published_on": "2026-10-22",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.18.3",
                   "published_on": "2026-10-09",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.18.2",
                   "published_on": "2026-09-17",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.18.1",
                   "published_on": "2026-09-05",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.18.0",
                   "published_on": "2026-08-24",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.17.1",
                   "published_on": "2026-07-26",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.17.0",
                   "published_on": "2026-07-04",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 },
                 {
                   "version": "2.16.0",
                   "published_on": "2026-05-24",
-                  "sha256": "3061a342cf0a0839bd994f60f9cc07abb5502f5db922b8502a27dee54ccc0c03",
+                  "sha256": "d74368cd71cfe6d26d57b89128612eabf3174c51a8c92c59693056c9c0d795ea",
                   "channel": "stable"
                 }
               ]
@@ -1218,157 +1218,157 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+              "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
               "records": 25,
               "releases": [
                 {
                   "version": "4.5.2",
                   "published_on": "2026-12-18",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.2.9",
                   "published_on": "2026-12-16",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.3.7",
                   "published_on": "2026-12-16",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.6",
                   "published_on": "2026-12-16",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.5.1",
                   "published_on": "2026-11-19",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.5.0",
                   "published_on": "2026-11-12",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.5.0-rc3",
                   "published_on": "2026-11-04",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "preview"
                 },
                 {
                   "version": "4.5.0-rc2",
                   "published_on": "2026-10-28",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "preview"
                 },
                 {
                   "version": "4.3.6",
                   "published_on": "2026-10-27",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.5",
                   "published_on": "2026-10-27",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.5.0-rc1",
                   "published_on": "2026-10-15",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "preview"
                 },
                 {
                   "version": "4.4.4",
                   "published_on": "2026-10-02",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.2.8",
                   "published_on": "2026-09-04",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.3.5",
                   "published_on": "2026-09-04",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.3",
                   "published_on": "2026-08-25",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.2",
                   "published_on": "2026-07-31",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.1",
                   "published_on": "2026-07-28",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.0",
                   "published_on": "2026-07-09",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.0-rc3",
                   "published_on": "2026-06-29",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "preview"
                 },
                 {
                   "version": "4.2.7",
                   "published_on": "2026-06-17",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.3.4",
                   "published_on": "2026-06-17",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.4.0-rc2",
                   "published_on": "2026-06-17",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "preview"
                 },
                 {
                   "version": "4.4.0-rc1",
                   "published_on": "2026-06-11",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "preview"
                 },
                 {
                   "version": "4.2.6",
                   "published_on": "2026-05-21",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 },
                 {
                   "version": "4.3.3",
                   "published_on": "2026-05-21",
-                  "sha256": "af3b3b5a1ce44b6242cf949fcee473fde8cbd3c0fb22074970c1937cb3aec0f3",
+                  "sha256": "19ed4219aa1a11115e05cc03845cf6f9e472a5a6a02e0a7b7b853b5710b80fb4",
                   "channel": "stable"
                 }
               ]
@@ -1461,7 +1461,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "7690b1a5df88408b04af6758ea41e4276d78a5be69d2c740ec666216057cbc99",
+              "sha256": "5d1a5005ae276d424df145fca0e1b9a5b077739a01c802a319c2edc7e379c2f1",
               "records": 17
             }
           },
@@ -1516,7 +1516,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "4e740828d9b7af79a767e937639f165bc4eb12146ef8b068ba10316369af103d",
+              "sha256": "14257b377388ccc39af817d8920aabb2316f4efea700fa624480844e3bd0d0ac",
               "records": 0
             }
           },
@@ -1561,7 +1561,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "1ccd2b9846a2d9caf9ecc8a844132cef3afd2bb041ee4f616f54b0ccb988aaa6",
+              "sha256": "6cae169ed28b25396494df290de38b084cd61e6bdefa5f13b24e9a49fc8afa66",
               "records": 401
             }
           },
@@ -1640,7 +1640,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "7690b1a5df88408b04af6758ea41e4276d78a5be69d2c740ec666216057cbc99",
+              "sha256": "5d1a5005ae276d424df145fca0e1b9a5b077739a01c802a319c2edc7e379c2f1",
               "records": 17
             }
           },
@@ -1773,67 +1773,67 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+              "sha256": "f8a8392028de9fd5d854a66c94516860657beb9c40a1a1751965310fcb7e26d2",
               "records": 10,
               "releases": [
                 {
                   "version": "2.6.0",
                   "published_on": "2026-11-30",
-                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "sha256": "f8a8392028de9fd5d854a66c94516860657beb9c40a1a1751965310fcb7e26d2",
                   "channel": "stable"
                 },
                 {
                   "version": "3.15.0",
                   "published_on": "2026-11-30",
-                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "sha256": "f8a8392028de9fd5d854a66c94516860657beb9c40a1a1751965310fcb7e26d2",
                   "channel": "stable"
                 },
                 {
                   "version": "3.14.0",
                   "published_on": "2026-10-12",
-                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "sha256": "f8a8392028de9fd5d854a66c94516860657beb9c40a1a1751965310fcb7e26d2",
                   "channel": "stable"
                 },
                 {
                   "version": "3.13.0",
                   "published_on": "2026-09-07",
-                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "sha256": "f8a8392028de9fd5d854a66c94516860657beb9c40a1a1751965310fcb7e26d2",
                   "channel": "stable"
                 },
                 {
                   "version": "3.12.0",
                   "published_on": "2026-07-20",
-                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "sha256": "f8a8392028de9fd5d854a66c94516860657beb9c40a1a1751965310fcb7e26d2",
                   "channel": "stable"
                 },
                 {
                   "version": "3.11.1",
                   "published_on": "2026-06-09",
-                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "sha256": "f8a8392028de9fd5d854a66c94516860657beb9c40a1a1751965310fcb7e26d2",
                   "channel": "stable"
                 },
                 {
                   "version": "3.11.0",
                   "published_on": "2026-05-25",
-                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "sha256": "f8a8392028de9fd5d854a66c94516860657beb9c40a1a1751965310fcb7e26d2",
                   "channel": "stable"
                 },
                 {
                   "version": "3.10.0",
                   "published_on": "2026-05-20",
-                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "sha256": "f8a8392028de9fd5d854a66c94516860657beb9c40a1a1751965310fcb7e26d2",
                   "channel": "stable"
                 },
                 {
                   "version": "3.9.0",
                   "published_on": "2026-05-19",
-                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "sha256": "f8a8392028de9fd5d854a66c94516860657beb9c40a1a1751965310fcb7e26d2",
                   "channel": "stable"
                 },
                 {
                   "version": "3.8.1",
                   "published_on": "2026-04-27",
-                  "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
+                  "sha256": "f8a8392028de9fd5d854a66c94516860657beb9c40a1a1751965310fcb7e26d2",
                   "channel": "stable"
                 }
               ]
@@ -1844,97 +1844,97 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+              "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
               "records": 15,
               "releases": [
                 {
                   "version": "5.5.7",
                   "published_on": "2026-12-16",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "stable"
                 },
                 {
                   "version": "6.2-beta1",
                   "published_on": "2026-12-08",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "preview"
                 },
                 {
                   "version": "5.4.5",
                   "published_on": "2026-11-27",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "stable"
                 },
                 {
                   "version": "6.1.1",
                   "published_on": "2026-11-16",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "stable"
                 },
                 {
                   "version": "5.5.6",
                   "published_on": "2026-10-16",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "stable"
                 },
                 {
                   "version": "5.3.6",
                   "published_on": "2026-09-15",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "stable"
                 },
                 {
                   "version": "5.2.8",
                   "published_on": "2026-09-11",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "stable"
                 },
                 {
                   "version": "6.0.3",
                   "published_on": "2026-09-02",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "stable"
                 },
                 {
                   "version": "6.1",
                   "published_on": "2026-08-27",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "stable"
                 },
                 {
                   "version": "6.1-rc1",
                   "published_on": "2026-08-18",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "preview"
                 },
                 {
                   "version": "5.5.5",
                   "published_on": "2026-07-17",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "stable"
                 },
                 {
                   "version": "6.0.2",
                   "published_on": "2026-06-29",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "stable"
                 },
                 {
                   "version": "6.1-beta1",
                   "published_on": "2026-06-29",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "preview"
                 },
                 {
                   "version": "5.2.7",
                   "published_on": "2026-05-19",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "stable"
                 },
                 {
                   "version": "6.0.1",
                   "published_on": "2026-04-27",
-                  "sha256": "45c9e9e014323a6a9164550a4be0378b7e5bf0f57a4cae515524d5e89d4be5ce",
+                  "sha256": "c18353ad6b3612fbdfcef38b5e0a7be57057324944d89e3bbd0c18a81dbf98da",
                   "channel": "stable"
                 }
               ]
@@ -1945,7 +1945,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "7690b1a5df88408b04af6758ea41e4276d78a5be69d2c740ec666216057cbc99",
+              "sha256": "5d1a5005ae276d424df145fca0e1b9a5b077739a01c802a319c2edc7e379c2f1",
               "records": 17
             }
           }
@@ -1978,6 +1978,87 @@
             "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
             "detail": "The HTTP server adds a configurable request body limit of 16 MB by default.",
             "guide": "esp-idf.release-6-1-1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "expo",
+      "name": "Expo",
+      "dimensions": [
+        "expo.sdk",
+        "react-native.version",
+        "react.version"
+      ],
+      "source_ids": [
+        "expo58",
+        "expo58-matrix",
+        "expo59",
+        "expo-changes"
+      ],
+      "support_policy": "Expo SDK 58 includes React Native 0.88.",
+      "observations": {
+        "technology": "expo",
+        "as_of": "2026-12-26",
+        "from": "2026-04-26",
+        "available": 4,
+        "total": 4,
+        "sources": [
+          {
+            "url": "https://docs.expo.dev/versions/v58.0.0/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "62580bef4fdb46ba1de912b681bf465ac618d74d2f8c728808bc1128b8a3d52c",
+              "records": 9
+            }
+          },
+          {
+            "url": "https://expo.dev/changelog",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "e83b06e4953ba96ccb46a53aa86ce5b380310663c3d31d4640927c4885ef6ae4",
+              "records": 2
+            }
+          },
+          {
+            "url": "https://expo.dev/changelog/sdk-58",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "a8052f4a649ada1138ec4d1db6faee171a120fbae0d55ba07b7e7bcf71dd5a85",
+              "records": 33
+            }
+          },
+          {
+            "url": "https://expo.dev/changelog/sdk-59-beta",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "e794c1bb6bc68f7202d63edd3c8e77fba28df52a23a10e92aacdbae92d1682ca",
+              "records": 29
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "Expo SDK",
+            "version": "59",
+            "channel": "Beta",
+            "day": "2026-12-16",
+            "url": "https://expo.dev/changelog/sdk-59-beta",
+            "detail": "The beta SDK includes React Native 0.89.1.",
+            "guide": "expo.react-native-target"
+          },
+          {
+            "product": "Expo SDK",
+            "version": "58",
+            "channel": "Stable",
+            "day": "2026-10-15",
+            "url": "https://expo.dev/changelog/sdk-58",
+            "detail": "The stable SDK includes React Native 0.88.",
+            "guide": "expo.react-native-target"
           }
         ]
       }
@@ -2045,25 +2126,25 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "972f5b9f1f1d996f292e3e5670308289e3e50c7dca177eb2644fe4a63f0443a1",
+              "sha256": "1afe8e913c3e1ca74648e3db3ffbb899a01ea871d88b119276418451e12d0bc8",
               "records": 3,
               "releases": [
                 {
                   "version": "5.3.0",
                   "published_on": "2026-10-09",
-                  "sha256": "972f5b9f1f1d996f292e3e5670308289e3e50c7dca177eb2644fe4a63f0443a1",
+                  "sha256": "1afe8e913c3e1ca74648e3db3ffbb899a01ea871d88b119276418451e12d0bc8",
                   "channel": "stable"
                 },
                 {
                   "version": "4.22.3",
                   "published_on": "2026-09-14",
-                  "sha256": "972f5b9f1f1d996f292e3e5670308289e3e50c7dca177eb2644fe4a63f0443a1",
+                  "sha256": "1afe8e913c3e1ca74648e3db3ffbb899a01ea871d88b119276418451e12d0bc8",
                   "channel": "stable"
                 },
                 {
                   "version": "4.22.2",
                   "published_on": "2026-05-11",
-                  "sha256": "972f5b9f1f1d996f292e3e5670308289e3e50c7dca177eb2644fe4a63f0443a1",
+                  "sha256": "1afe8e913c3e1ca74648e3db3ffbb899a01ea871d88b119276418451e12d0bc8",
                   "channel": "stable"
                 }
               ]
@@ -2165,157 +2246,157 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+              "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
               "records": 25,
               "releases": [
                 {
                   "version": "6.0.0-rc.0",
                   "published_on": "2026-12-23",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "preview"
                 },
                 {
                   "version": "5.12.10",
                   "published_on": "2026-12-18",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "5.12.9",
                   "published_on": "2026-12-11",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "6.0.0-alpha.7",
                   "published_on": "2026-12-11",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "preview"
                 },
                 {
                   "version": "5.12.8",
                   "published_on": "2026-11-02",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "6.0.0-alpha.6",
                   "published_on": "2026-11-02",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "preview"
                 },
                 {
                   "version": "6.0.0-alpha.5",
                   "published_on": "2026-10-16",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "preview"
                 },
                 {
                   "version": "5.12.6",
                   "published_on": "2026-10-13",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "5.12.7",
                   "published_on": "2026-10-13",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "6.0.0-alpha.4",
                   "published_on": "2026-09-17",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "preview"
                 },
                 {
                   "version": "5.12.5",
                   "published_on": "2026-09-16",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "5.12.4",
                   "published_on": "2026-09-11",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "5.12.2",
                   "published_on": "2026-09-04",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "6.0.0-alpha.3",
                   "published_on": "2026-09-04",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "preview"
                 },
                 {
                   "version": "6.0.0-alpha.2",
                   "published_on": "2026-08-19",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "preview"
                 },
                 {
                   "version": "5.12.1",
                   "published_on": "2026-08-18",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "5.12.0",
                   "published_on": "2026-08-13",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "6.0.0-alpha.1",
                   "published_on": "2026-08-13",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "preview"
                 },
                 {
                   "version": "6.0.0-alpha.0",
                   "published_on": "2026-08-11",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "preview"
                 },
                 {
                   "version": "5.11.3",
                   "published_on": "2026-08-08",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "5.11.1",
                   "published_on": "2026-08-03",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "5.11.2",
                   "published_on": "2026-08-03",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "5.11.0",
                   "published_on": "2026-07-30",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "5.10.0",
                   "published_on": "2026-07-05",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 },
                 {
                   "version": "5.9.0",
                   "published_on": "2026-06-28",
-                  "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
+                  "sha256": "1c1eee74e1505f83bd482af76d32f97a9db729501e38e1aaee0142aeb8a33852",
                   "channel": "stable"
                 }
               ]
@@ -2335,7 +2416,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "5ecd242d6c4407e42cff5601b974769d640f06a23ab69b11a32aa2993f801048",
+              "sha256": "4a500e599bf7e01f428559a92345296dfb443fe49db64e1d5f86913ea01c66f4",
               "records": 1
             }
           }
@@ -2414,7 +2495,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "7690b1a5df88408b04af6758ea41e4276d78a5be69d2c740ec666216057cbc99",
+              "sha256": "5d1a5005ae276d424df145fca0e1b9a5b077739a01c802a319c2edc7e379c2f1",
               "records": 17
             }
           },
@@ -2423,25 +2504,25 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "d60ced77e9fe3a6eb6d421248299a0d28bc86f32c4895fe1b2c3a77de81f999e",
+              "sha256": "d27e97938a3d18551fcd199d04b686c45c4d9df29dca522321b8aaf5317ed0b9",
               "records": 3,
               "releases": [
                 {
                   "version": "11.3.3",
                   "published_on": "2026-10-30",
-                  "sha256": "d60ced77e9fe3a6eb6d421248299a0d28bc86f32c4895fe1b2c3a77de81f999e",
+                  "sha256": "d27e97938a3d18551fcd199d04b686c45c4d9df29dca522321b8aaf5317ed0b9",
                   "channel": "stable"
                 },
                 {
                   "version": "11.3.2",
                   "published_on": "2026-10-16",
-                  "sha256": "d60ced77e9fe3a6eb6d421248299a0d28bc86f32c4895fe1b2c3a77de81f999e",
+                  "sha256": "d27e97938a3d18551fcd199d04b686c45c4d9df29dca522321b8aaf5317ed0b9",
                   "channel": "stable"
                 },
                 {
                   "version": "11.3.1",
                   "published_on": "2026-08-21",
-                  "sha256": "d60ced77e9fe3a6eb6d421248299a0d28bc86f32c4895fe1b2c3a77de81f999e",
+                  "sha256": "d27e97938a3d18551fcd199d04b686c45c4d9df29dca522321b8aaf5317ed0b9",
                   "channel": "stable"
                 }
               ]
@@ -2514,139 +2595,139 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+              "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
               "records": 22,
               "releases": [
                 {
                   "version": "2.98.0-rc1.windows.1",
                   "published_on": "2026-12-09",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "preview"
                 },
                 {
                   "version": "2.98.0-rc0.windows.1",
                   "published_on": "2026-12-03",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "preview"
                 },
                 {
                   "version": "2.56.1.windows.2",
                   "published_on": "2026-11-30",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.1.windows.1",
                   "published_on": "2026-11-10",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0.windows.4",
                   "published_on": "2026-10-26",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0.windows.3",
                   "published_on": "2026-10-22",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0.windows.2",
                   "published_on": "2026-10-05",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0.windows.1",
                   "published_on": "2026-09-28",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "stable"
                 },
                 {
                   "version": "2.56.0-rc2.windows.1",
                   "published_on": "2026-09-22",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "preview"
                 },
                 {
                   "version": "2.56.0-rc1.windows.1",
                   "published_on": "2026-09-17",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "preview"
                 },
                 {
                   "version": "2.56.0-rc0.windows.1",
                   "published_on": "2026-09-14",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0.windows.5",
                   "published_on": "2026-08-20",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "stable"
                 },
                 {
                   "version": "2.53.0.windows.4",
                   "published_on": "2026-08-11",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "preview"
                 },
                 {
                   "version": "2.54.0.windows.3",
                   "published_on": "2026-08-11",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0.windows.4",
                   "published_on": "2026-08-11",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "stable"
                 },
                 {
                   "version": "2.54.0.windows.2",
                   "published_on": "2026-07-14",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0.windows.3",
                   "published_on": "2026-07-14",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "stable"
                 },
                 {
                   "version": "2.55.0.windows.2",
                   "published_on": "2026-07-02",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "stable"
                 },
                 {
                   "version": "2.55.0.windows.1",
                   "published_on": "2026-06-29",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "stable"
                 },
                 {
                   "version": "2.55.0-rc2.windows.1",
                   "published_on": "2026-06-24",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0-rc1.windows.1",
                   "published_on": "2026-06-18",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "preview"
                 },
                 {
                   "version": "2.55.0-rc0.windows.1",
                   "published_on": "2026-06-12",
-                  "sha256": "2b1c24bb1022e10f198a16935202157bfda234d50ef12e74fcf5b37cc6bc1087",
+                  "sha256": "993ab09b900497dd9436a0d0519fa327d304594814163a88f492b681f374c4ee",
                   "channel": "preview"
                 }
               ]
@@ -2675,7 +2756,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "e3466e3c65390cf89fb776059f95bb6c13467959d9970ca8fcc696637a02fb3f",
+              "sha256": "a4b32605a766dff73a3bcbcff71925062cb8d52f6cce7bf3a9b2694630406123",
               "records": 12
             }
           }
@@ -2981,7 +3062,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "b17d45bf21be0b531f2985116975bef85c341728e1df1bbeca660b3bc0e4d967",
+              "sha256": "77314994267c93e9a8a7e1f72ac2c66911d2f8c17e7627ff112fb9a772cb0740",
               "records": 1
             }
           },
@@ -2990,7 +3071,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "2aa9a474fa24aa24eedffc5070ae1968adc43a801ce367455f955a0d8687cdfe",
+              "sha256": "3fce254c93c78e885d1cb75cf72da081664f93fd116b159a7949437993d59a3e",
               "records": 1
             }
           },
@@ -3324,15 +3405,6 @@
         "total": 30,
         "sources": [
           {
-            "url": "https://api.github.com/repos/gradle/gradle/security-advisories?per_page=100",
-            "available": true,
-            "last": {
-              "observed_on": "2026-12-26",
-              "sha256": "8a7fbe595ee9aa84ed44624f34e0511fee0f5942e69f9a3b4e87889e6a5340ce",
-              "records": 13
-            }
-          },
-          {
             "url": "https://blog.gradle.org/introducing-isolated-projects",
             "available": true,
             "last": {
@@ -3346,7 +3418,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "e7bf609a308b770d20cc2424f30b0fd105ab0296be6501206a0d0fd9a761aa5d",
+              "sha256": "3f2b3c359b9cfab0bcabdc1f02a7ed537411dd2346063ce6e3d55ecd6a2300e8",
               "records": 1
             }
           },
@@ -3355,7 +3427,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "683cee8227e005f567965da2e002ecda8ced9ff2fb5c69dd30802736d6ad39cb",
+              "sha256": "adbae7979d8fff9ea0fba81e88d2061669dca2c8d91247f49583da1a239eb9d3",
               "records": 1
             }
           },
@@ -3684,6 +3756,15 @@
               "observed_on": "2026-12-26",
               "sha256": "fa1b364755d8d82fecf5663a3896c268e8d02f3360a631f373163c1d6de284a0",
               "records": 1
+            }
+          },
+          {
+            "url": "https://github.com/gradle/gradle/security/advisories",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "67deabb72c5564e3e85113f7e18590298df8bc2f75ba1ba1bf6c8d5d1ee839fb",
+              "records": 13
             }
           },
           {
@@ -4041,7 +4122,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "8945cae5c826fb35938c081ffd45114877161f538eae592eec7f235361832510",
+              "sha256": "2141dd507fb43060275a0e8d7cd322cc0e7aeb28e55bf873ab4bd05c07bbb72f",
               "records": 12
             }
           },
@@ -4168,79 +4249,79 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "e729bc3b3738a35daae323b61f66a26d8111b472b75b4b640ad4a16472e59bc9",
+              "sha256": "4fdfc709985aa6d988b267acd99c89e30f860955102cc123dcd5d58ab7feaead",
               "records": 12,
               "releases": [
                 {
                   "version": "8.1.14",
                   "published_on": "2026-12-17",
-                  "sha256": "e729bc3b3738a35daae323b61f66a26d8111b472b75b4b640ad4a16472e59bc9",
+                  "sha256": "4fdfc709985aa6d988b267acd99c89e30f860955102cc123dcd5d58ab7feaead",
                   "channel": "stable"
                 },
                 {
                   "version": "8.1.12",
                   "published_on": "2026-12-03",
-                  "sha256": "e729bc3b3738a35daae323b61f66a26d8111b472b75b4b640ad4a16472e59bc9",
+                  "sha256": "4fdfc709985aa6d988b267acd99c89e30f860955102cc123dcd5d58ab7feaead",
                   "channel": "stable"
                 },
                 {
                   "version": "8.1.11",
                   "published_on": "2026-11-26",
-                  "sha256": "e729bc3b3738a35daae323b61f66a26d8111b472b75b4b640ad4a16472e59bc9",
+                  "sha256": "4fdfc709985aa6d988b267acd99c89e30f860955102cc123dcd5d58ab7feaead",
                   "channel": "stable"
                 },
                 {
                   "version": "8.1.5",
                   "published_on": "2026-10-08",
-                  "sha256": "e729bc3b3738a35daae323b61f66a26d8111b472b75b4b640ad4a16472e59bc9",
+                  "sha256": "4fdfc709985aa6d988b267acd99c89e30f860955102cc123dcd5d58ab7feaead",
                   "channel": "stable"
                 },
                 {
                   "version": "8.1.2",
                   "published_on": "2026-09-17",
-                  "sha256": "e729bc3b3738a35daae323b61f66a26d8111b472b75b4b640ad4a16472e59bc9",
+                  "sha256": "4fdfc709985aa6d988b267acd99c89e30f860955102cc123dcd5d58ab7feaead",
                   "channel": "stable"
                 },
                 {
                   "version": "8.1.1",
                   "published_on": "2026-09-10",
-                  "sha256": "e729bc3b3738a35daae323b61f66a26d8111b472b75b4b640ad4a16472e59bc9",
+                  "sha256": "4fdfc709985aa6d988b267acd99c89e30f860955102cc123dcd5d58ab7feaead",
                   "channel": "stable"
                 },
                 {
                   "version": "8.0.13",
                   "published_on": "2026-08-27",
-                  "sha256": "e729bc3b3738a35daae323b61f66a26d8111b472b75b4b640ad4a16472e59bc9",
+                  "sha256": "4fdfc709985aa6d988b267acd99c89e30f860955102cc123dcd5d58ab7feaead",
                   "channel": "stable"
                 },
                 {
                   "version": "8.0.12",
                   "published_on": "2026-08-20",
-                  "sha256": "e729bc3b3738a35daae323b61f66a26d8111b472b75b4b640ad4a16472e59bc9",
+                  "sha256": "4fdfc709985aa6d988b267acd99c89e30f860955102cc123dcd5d58ab7feaead",
                   "channel": "stable"
                 },
                 {
                   "version": "8.0.7",
                   "published_on": "2026-07-17",
-                  "sha256": "e729bc3b3738a35daae323b61f66a26d8111b472b75b4b640ad4a16472e59bc9",
+                  "sha256": "4fdfc709985aa6d988b267acd99c89e30f860955102cc123dcd5d58ab7feaead",
                   "channel": "stable"
                 },
                 {
                   "version": "8.0.6",
                   "published_on": "2026-07-10",
-                  "sha256": "e729bc3b3738a35daae323b61f66a26d8111b472b75b4b640ad4a16472e59bc9",
+                  "sha256": "4fdfc709985aa6d988b267acd99c89e30f860955102cc123dcd5d58ab7feaead",
                   "channel": "stable"
                 },
                 {
                   "version": "8.0.2",
                   "published_on": "2026-06-05",
-                  "sha256": "e729bc3b3738a35daae323b61f66a26d8111b472b75b4b640ad4a16472e59bc9",
+                  "sha256": "4fdfc709985aa6d988b267acd99c89e30f860955102cc123dcd5d58ab7feaead",
                   "channel": "stable"
                 },
                 {
                   "version": "7.3.15",
                   "published_on": "2026-05-08",
-                  "sha256": "e729bc3b3738a35daae323b61f66a26d8111b472b75b4b640ad4a16472e59bc9",
+                  "sha256": "4fdfc709985aa6d988b267acd99c89e30f860955102cc123dcd5d58ab7feaead",
                   "channel": "stable"
                 }
               ]
@@ -4327,7 +4408,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "683cee8227e005f567965da2e002ecda8ced9ff2fb5c69dd30802736d6ad39cb",
+              "sha256": "adbae7979d8fff9ea0fba81e88d2061669dca2c8d91247f49583da1a239eb9d3",
               "records": 1
             }
           },
@@ -4830,31 +4911,31 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
+              "sha256": "fe43df83426274da1db6fb041a147e70f02bf68c2f188bf3f4cbbde9b66f21ab",
               "records": 4,
               "releases": [
                 {
                   "version": "3.3.0",
                   "published_on": "2026-09-02",
-                  "sha256": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
+                  "sha256": "fe43df83426274da1db6fb041a147e70f02bf68c2f188bf3f4cbbde9b66f21ab",
                   "channel": "stable"
                 },
                 {
                   "version": "3.2.0",
                   "published_on": "2026-08-17",
-                  "sha256": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
+                  "sha256": "fe43df83426274da1db6fb041a147e70f02bf68c2f188bf3f4cbbde9b66f21ab",
                   "channel": "stable"
                 },
                 {
                   "version": "3.0.0",
                   "published_on": "2026-06-19",
-                  "sha256": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
+                  "sha256": "fe43df83426274da1db6fb041a147e70f02bf68c2f188bf3f4cbbde9b66f21ab",
                   "channel": "stable"
                 },
                 {
                   "version": "3.1.0",
                   "published_on": "2026-06-19",
-                  "sha256": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
+                  "sha256": "fe43df83426274da1db6fb041a147e70f02bf68c2f188bf3f4cbbde9b66f21ab",
                   "channel": "stable"
                 }
               ]
@@ -5029,43 +5110,43 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
+              "sha256": "995ef30fc3c4454c233a0171d1685c83a28beea74997b6c758aeb48c64eda185",
               "records": 6,
               "releases": [
                 {
                   "version": "2.2.0",
                   "published_on": "2026-12-11",
-                  "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
+                  "sha256": "995ef30fc3c4454c233a0171d1685c83a28beea74997b6c758aeb48c64eda185",
                   "channel": "stable"
                 },
                 {
                   "version": "2.1.0",
                   "published_on": "2026-11-22",
-                  "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
+                  "sha256": "995ef30fc3c4454c233a0171d1685c83a28beea74997b6c758aeb48c64eda185",
                   "channel": "stable"
                 },
                 {
                   "version": "2.0.2",
                   "published_on": "2026-10-10",
-                  "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
+                  "sha256": "995ef30fc3c4454c233a0171d1685c83a28beea74997b6c758aeb48c64eda185",
                   "channel": "stable"
                 },
                 {
                   "version": "1.0.1",
                   "published_on": "2026-10-09",
-                  "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
+                  "sha256": "995ef30fc3c4454c233a0171d1685c83a28beea74997b6c758aeb48c64eda185",
                   "channel": "stable"
                 },
                 {
                   "version": "2.0.1",
                   "published_on": "2026-10-09",
-                  "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
+                  "sha256": "995ef30fc3c4454c233a0171d1685c83a28beea74997b6c758aeb48c64eda185",
                   "channel": "stable"
                 },
                 {
                   "version": "2.0.0",
                   "published_on": "2026-10-03",
-                  "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
+                  "sha256": "995ef30fc3c4454c233a0171d1685c83a28beea74997b6c758aeb48c64eda185",
                   "channel": "stable"
                 }
               ]
@@ -5152,7 +5233,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "e54c0f19c85e5bab8d1af4a4dac5c4f494aa85e71673e57e03996cba07b90f7b",
+              "sha256": "29d68d37a2643ff6de52600fb6dabc40f5395b785a2475977267d9b95de60138",
               "records": 1
             }
           },
@@ -5417,6 +5498,67 @@
             "detail": "Removes protocol-level sessions and the Mcp-Session-Id header from Streamable HTTP.",
             "detailUrl": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
             "guide": "mcp.tasks-as-extension"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "dimensions": [
+        "nextjs.router",
+        "nextjs.release"
+      ],
+      "source_ids": [
+        "next-components",
+        "next165",
+        "next-news"
+      ],
+      "support_policy": "Layouts and pages in the Next.js App Router are Server Components by default.",
+      "observations": {
+        "technology": "nextjs",
+        "as_of": "2026-12-26",
+        "from": "2026-04-26",
+        "available": 3,
+        "total": 3,
+        "sources": [
+          {
+            "url": "https://nextjs.org/blog",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "b87347592702da4ae4ff2bf1cc3573e748109d9c19b78f6dc9a56f400d5d4588",
+              "records": 84
+            }
+          },
+          {
+            "url": "https://nextjs.org/blog/next-16-5",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "81fbd313f8f39496cb9b9579a132eb8be45ad5e6187e8cc414621063bf0581ce",
+              "records": 15
+            }
+          },
+          {
+            "url": "https://nextjs.org/docs/app/getting-started/server-and-client-components",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "d7f65e0034116cb92106691d2079a0d39a4aa835672f2da0d521334b1bd2bc27",
+              "records": 18
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "Next.js",
+            "version": "16.5",
+            "channel": "Stable",
+            "day": "2026-12-02",
+            "url": "https://nextjs.org/blog/next-16-5",
+            "detail": "The production build can now generate a bundle report with next build --analyze.",
+            "guide": "nextjs.server-client-boundary"
           }
         ]
       }
@@ -6308,6 +6450,126 @@
       }
     },
     {
+      "id": "openapi",
+      "name": "OpenAPI",
+      "dimensions": [
+        "openapi.version"
+      ],
+      "source_ids": [
+        "openapi-spec",
+        "openapi-latest",
+        "registry-methods"
+      ],
+      "support_policy": "OpenAPI 3.2.1 describes HTTP API capabilities independently of the programming language.",
+      "observations": {
+        "technology": "openapi",
+        "as_of": "2026-12-26",
+        "from": "2026-04-26",
+        "available": 3,
+        "total": 3,
+        "sources": [
+          {
+            "url": "https://spec.openapis.org/oas/latest.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "68a1729054df3707288f1907094de77c64b6f68107da1eb14dbbaa318dcc5e8b",
+              "records": 271
+            }
+          },
+          {
+            "url": "https://spec.openapis.org/oas/v3.2.1.html",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "68a1729054df3707288f1907094de77c64b6f68107da1eb14dbbaa318dcc5e8b",
+              "records": 271
+            }
+          },
+          {
+            "url": "https://www.iana.org/assignments/http-methods",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "e1efb89ef8e7a01159c358b1bc8b810bc157c087c15df62337dfe6bd8fbffcc3",
+              "records": 8
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "OpenAPI",
+            "version": "3.2.1",
+            "channel": "Specification",
+            "day": "2026-09-10",
+            "url": "https://spec.openapis.org/oas/latest.html",
+            "detail": "The Path Item field query describes the HTTP QUERY method defined in RFC 10008.",
+            "guide": "openapi.path-operations"
+          }
+        ]
+      }
+    },
+    {
+      "id": "opentelemetry",
+      "name": "OpenTelemetry",
+      "dimensions": [
+        "opentelemetry.spec",
+        "opentelemetry.signal"
+      ],
+      "source_ids": [
+        "otel-model",
+        "otel-status"
+      ],
+      "support_policy": "A `TracerProvider` gives access to tracers, which create spans to trace operations.",
+      "observations": {
+        "technology": "opentelemetry",
+        "as_of": "2026-12-26",
+        "from": "2026-04-26",
+        "available": 3,
+        "total": 3,
+        "sources": [
+          {
+            "url": "https://opentelemetry.io/docs/specs/otel/trace/api/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "aad6928d5b19f12aa69138562c39a09ad1fc2c19832d0868f7561faebf3648d7",
+              "records": 41
+            }
+          },
+          {
+            "url": "https://opentelemetry.io/docs/specs/status/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "832e04ec93ad6941dba410e38c3ed96857dde3de1de7ea24a2f389747a8423be",
+              "records": 9
+            }
+          },
+          {
+            "url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-specification/main/CHANGELOG.md",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "ce8e6d8fe3e0a26ee9603d731902aef24dbf23d9e1353ca5444938cf1c50dabc",
+              "records": 1
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "OpenTelemetry specification",
+            "version": "1.64.0",
+            "channel": "Specification",
+            "day": "2026-12-17",
+            "url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-specification/main/CHANGELOG.md",
+            "detail": "The trace specification clarifies handling of the OpenTelemetry entry in TraceState.",
+            "guide": "opentelemetry.span-context"
+          }
+        ]
+      }
+    },
+    {
       "id": "opus",
       "name": "Opus",
       "dimensions": [
@@ -6331,7 +6593,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "b0a9b91099476d4d44ae658e27ef2bd4bb8d181dcf1d7ac37bfc1294f12d3fcc",
+              "sha256": "4cd06d027adaa8c445b243be0bb5ab7909ad61b0ffbe0515dfa5ab53b7907304",
               "records": 1
             }
           },
@@ -6372,6 +6634,66 @@
             "url": "https://datatracker.ietf.org/doc/draft-ietf-mlcodec-opus-dred/",
             "detail": "The IETF working group draft proposes carrying low-bitrate audio redundancy in the Opus bitstream.",
             "guide": "opus.codec-and-library"
+          }
+        ]
+      }
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "dimensions": [
+        "postgresql.major"
+      ],
+      "source_ids": [
+        "pg19",
+        "pg-policy",
+        "pg-notes"
+      ],
+      "support_policy": "PostgreSQL 19 lists dump and restore, `pg_upgrade` and logical replication as paths for migrating data from an earlier release.",
+      "observations": {
+        "technology": "postgresql",
+        "as_of": "2026-12-26",
+        "from": "2026-04-26",
+        "available": 3,
+        "total": 3,
+        "sources": [
+          {
+            "url": "https://www.postgresql.org/docs/release/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "3034a912967ba8e91e3496f66941e41403c85812d265d4201cc4874ecc1820ee",
+              "records": 3
+            }
+          },
+          {
+            "url": "https://www.postgresql.org/docs/release/19.0/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "c8fafd3d97a6de710259b47d211c59b432b410e4143a5382eba67cab187f3119",
+              "records": 31
+            }
+          },
+          {
+            "url": "https://www.postgresql.org/support/versioning/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "6ac4aebf63e20a431abd356376a278d6565817edbaced8513fc906e951c342b8",
+              "records": 6
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "PostgreSQL",
+            "version": "19.0",
+            "channel": "Stable",
+            "day": "2026-11-19",
+            "url": "https://www.postgresql.org/docs/release/19.0/",
+            "detail": "The new REPACK command reorganizes table data and reclaims disk space.",
+            "guide": "postgresql.major-minor-upgrades"
           }
         ]
       }
@@ -6439,199 +6761,199 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+              "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
               "records": 32,
               "releases": [
                 {
                   "version": "7.6.11",
                   "published_on": "2026-12-08",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.1",
                   "published_on": "2026-12-08",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.10",
                   "published_on": "2026-11-10",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0",
                   "published_on": "2026-11-10",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-rc.1",
                   "published_on": "2026-10-29",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.22",
                   "published_on": "2026-10-25",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.13",
                   "published_on": "2026-10-25",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.9",
                   "published_on": "2026-10-25",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.8",
                   "published_on": "2026-10-22",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.4.21",
                   "published_on": "2026-10-13",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.12",
                   "published_on": "2026-10-13",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.7",
                   "published_on": "2026-10-13",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.5",
                   "published_on": "2026-09-23",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.20",
                   "published_on": "2026-09-08",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.11",
                   "published_on": "2026-09-08",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.6",
                   "published_on": "2026-09-08",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.4",
                   "published_on": "2026-09-01",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.19",
                   "published_on": "2026-08-14",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.10",
                   "published_on": "2026-08-14",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.5",
                   "published_on": "2026-08-14",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.4.18",
                   "published_on": "2026-07-20",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.9",
                   "published_on": "2026-07-20",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.4",
                   "published_on": "2026-07-20",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.3",
                   "published_on": "2026-07-20",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.17",
                   "published_on": "2026-06-16",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.8",
                   "published_on": "2026-06-16",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.3",
                   "published_on": "2026-06-16",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.2",
                   "published_on": "2026-05-27",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "preview"
                 },
                 {
                   "version": "7.4.16",
                   "published_on": "2026-05-21",
-                  "sha256": "7d5219da5312403c20a9d35c4716540f950864717a50a705f5c61b159fb3d592",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.5.7",
                   "published_on": "2026-05-21",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.6.2",
                   "published_on": "2026-05-21",
-                  "sha256": "bc64b1f6fb6bf22837b60d2726493a530277611e05f2da6fe353a5344dcc208b",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "stable"
                 },
                 {
                   "version": "7.7.0-preview.1",
                   "published_on": "2026-04-28",
-                  "sha256": "7d5219da5312403c20a9d35c4716540f950864717a50a705f5c61b159fb3d592",
+                  "sha256": "e7b34a0a0788a516dbae695206a9e487aec1b8c83763a7c31b63fe30ab3093be",
                   "channel": "preview"
                 }
               ]
@@ -6978,6 +7300,217 @@
             "detail": "Restores paragraph recognition in plain-text help when a paragraph starts with an unindented Rd comment.",
             "detailUrl": "https://cran.r-project.org/bin/windows/base/NEWS.R-4.6.2.html",
             "guide": "r.rhyper-large-populations"
+          }
+        ]
+      }
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "dimensions": [
+        "react.release",
+        "react.context"
+      ],
+      "source_ids": [
+        "react-server",
+        "react193",
+        "react-news"
+      ],
+      "support_policy": "In React Server Components, `use client` marks a module and its transitive dependencies as client code.",
+      "observations": {
+        "technology": "react",
+        "as_of": "2026-12-26",
+        "from": "2026-04-26",
+        "available": 5,
+        "total": 5,
+        "sources": [
+          {
+            "url": "https://docs.expo.dev/versions/v58.0.0/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "62580bef4fdb46ba1de912b681bf465ac618d74d2f8c728808bc1128b8a3d52c",
+              "records": 9
+            }
+          },
+          {
+            "url": "https://nextjs.org/docs/app/getting-started/server-and-client-components",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "d7f65e0034116cb92106691d2079a0d39a4aa835672f2da0d521334b1bd2bc27",
+              "records": 18
+            }
+          },
+          {
+            "url": "https://react.dev/blog",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "7a9839e2799f7320004016eab0f6d386a9223ce9cd30177ebd1fc129767d1490",
+              "records": 28
+            }
+          },
+          {
+            "url": "https://react.dev/blog/2026/09/09/react-19-3",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "4f11fe00816231302ec9a94b98efb2ee186ef2edb4fd098d9e61fee3c60fc4dc",
+              "records": 13
+            }
+          },
+          {
+            "url": "https://react.dev/reference/rsc/use-client",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "cef516445477d433d0e86dd514a197fea0e4f978371a3532df3c7fa85ec3214b",
+              "records": 19
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "React",
+            "version": "19.3",
+            "channel": "Stable",
+            "day": "2026-09-09",
+            "url": "https://react.dev/blog/2026/09/09/react-19-3",
+            "detail": "View Transitions and Fragment Refs are now stable.",
+            "guide": "react.client-module-tree"
+          }
+        ]
+      }
+    },
+    {
+      "id": "react-native",
+      "name": "React Native",
+      "dimensions": [
+        "react-native.version",
+        "host.os",
+        "project.generator"
+      ],
+      "source_ids": [
+        "rn089",
+        "rn-release",
+        "rn-news"
+      ],
+      "support_policy": "React Native 0.89 uses Swift Package Manager by default for new apps created with the Community CLI on macOS.",
+      "observations": {
+        "technology": "react-native",
+        "as_of": "2026-12-26",
+        "from": "2026-04-26",
+        "available": 5,
+        "total": 5,
+        "sources": [
+          {
+            "url": "https://docs.expo.dev/versions/v58.0.0/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "62580bef4fdb46ba1de912b681bf465ac618d74d2f8c728808bc1128b8a3d52c",
+              "records": 9
+            }
+          },
+          {
+            "url": "https://expo.dev/changelog/sdk-59-beta",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "e794c1bb6bc68f7202d63edd3c8e77fba28df52a23a10e92aacdbae92d1682ca",
+              "records": 29
+            }
+          },
+          {
+            "url": "https://reactnative.dev/blog/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "868944adc7637902152f4bc94c8967fa30f8e1923cdb4e79fced550fa458ed2c",
+              "records": 20
+            }
+          },
+          {
+            "url": "https://reactnative.dev/blog/2026/12/09/react-native-0.89",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "42f09f38b464eec09ef4a56e9bd1162ae4c4a005d4c2f289654cb03c00931a2e",
+              "records": 36
+            }
+          },
+          {
+            "url": "https://reactnative.dev/releases/overview",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "4987639bf7809cef9822076249314ea746040e295ebb5b01c0a82a4dfd7a8089",
+              "records": 6
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "React Native",
+            "version": "0.89",
+            "channel": "Stable",
+            "day": "2026-12-09",
+            "url": "https://reactnative.dev/blog/2026/12/09/react-native-0.89",
+            "detail": "New apps created with the Community CLI on macOS default to Swift Package Manager.",
+            "guide": "react-native.swift-package-manager"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rest",
+      "name": "REST",
+      "dimensions": [
+        "rest.reference",
+        "http.registry"
+      ],
+      "source_ids": [
+        "rest-constraints",
+        "registry-methods"
+      ],
+      "support_policy": "A REST request carries the information the server needs to understand it without relying on saved session context.",
+      "observations": {
+        "technology": "rest",
+        "as_of": "2026-12-26",
+        "from": "2026-04-26",
+        "available": 2,
+        "total": 2,
+        "sources": [
+          {
+            "url": "https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "81df71b62240941f8545a175869129e77c7c45a959c1a76e1eb7e37c8e340a41",
+              "records": 24
+            }
+          },
+          {
+            "url": "https://www.iana.org/assignments/http-methods",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "e1efb89ef8e7a01159c358b1bc8b810bc157c087c15df62337dfe6bd8fbffcc3",
+              "records": 8
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "IANA HTTP Method Registry",
+            "version": "QUERY",
+            "channel": "Documentation",
+            "day": "2026-06-17",
+            "url": "https://www.iana.org/assignments/http-methods",
+            "detail": "IANA lists QUERY as a safe, idempotent HTTP method and cites RFC 10008.",
+            "stamp": "Index updated",
+            "guide": "rest.stateless-requests"
           }
         ]
       }
@@ -7362,6 +7895,56 @@
       }
     },
     {
+      "id": "typescript",
+      "name": "TypeScript",
+      "dimensions": [
+        "typescript.version"
+      ],
+      "source_ids": [
+        "ts71",
+        "ts-tracker"
+      ],
+      "support_policy": "TypeScript 7.1 adds import attributes to ambient module declarations.",
+      "observations": {
+        "technology": "typescript",
+        "as_of": "2026-12-26",
+        "from": "2026-04-26",
+        "available": 2,
+        "total": 2,
+        "sources": [
+          {
+            "url": "https://devblogs.microsoft.com/typescript/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "9761c72cedcf97710b0c7223854ac692811f31caba730f1d3d5fb233e4cc2ef0",
+              "records": 17
+            }
+          },
+          {
+            "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+            "available": true,
+            "last": {
+              "observed_on": "2026-12-26",
+              "sha256": "3ec4d3e640ea2a72ff4b22d0e6bb696e363fdea8e029d85e3db6121091075e16",
+              "records": 28
+            }
+          }
+        ],
+        "official_updates": [
+          {
+            "product": "TypeScript",
+            "version": "7.1",
+            "channel": "Stable",
+            "day": "2026-12-17",
+            "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+            "detail": "This release adds support for import attributes in ambient module declarations.",
+            "guide": "typescript.ambient-import-attributes"
+          }
+        ]
+      }
+    },
+    {
       "id": "web",
       "name": "Web platform",
       "dimensions": [
@@ -7464,199 +8047,199 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+              "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
               "records": 34,
               "releases": [
                 {
                   "version": "3.51.0",
                   "published_on": "2026-12-17",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.50.0",
                   "published_on": "2026-12-10",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.49.0",
                   "published_on": "2026-12-03",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.48.0",
                   "published_on": "2026-11-26",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.47.0",
                   "published_on": "2026-11-19",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.46.0",
                   "published_on": "2026-11-12",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.45.0",
                   "published_on": "2026-11-02",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.44.0",
                   "published_on": "2026-10-22",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.43.0",
                   "published_on": "2026-10-15",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.42.0",
                   "published_on": "2026-10-09",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.41.0",
                   "published_on": "2026-10-08",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.40.1",
                   "published_on": "2026-10-01",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.40.0",
                   "published_on": "2026-09-24",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.39.0",
                   "published_on": "2026-09-17",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.38.0",
                   "published_on": "2026-09-10",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.37.0",
                   "published_on": "2026-09-03",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.36.0",
                   "published_on": "2026-08-27",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.35.1",
                   "published_on": "2026-08-21",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.35.0",
                   "published_on": "2026-08-17",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.34.3",
                   "published_on": "2026-08-03",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.34.2",
                   "published_on": "2026-07-24",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.34.1",
                   "published_on": "2026-07-20",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.34.0",
                   "published_on": "2026-07-15",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.33.0",
                   "published_on": "2026-07-06",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.32.0",
                   "published_on": "2026-06-25",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.31.0",
                   "published_on": "2026-06-19",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.30.0",
                   "published_on": "2026-06-05",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.29.0",
                   "published_on": "2026-05-22",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.28.0",
                   "published_on": "2026-05-18",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.27.0",
                   "published_on": "2026-05-08",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.26.0",
                   "published_on": "2026-05-01",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 },
                 {
                   "version": "3.25.0",
                   "published_on": "2026-04-28",
-                  "sha256": "f07a530d4bb97deb8e58427166eac2ee7bdf95b066419bb45a42d2e6ba8bdba1",
+                  "sha256": "bf915f973d98ac4a26775773b7a801bc4a04af42cd1c93168cd9d52526f1e8fc",
                   "channel": "stable"
                 }
               ]
@@ -7895,7 +8478,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "2c5f201f0eed72dbcde81c1dd5ce55b049cc8aa3106b4f292ed086b42a65e4b8",
+              "sha256": "524f2e3dcae7a037635716f84a83ce691e67b677356fc42f6f1ea8e659ce78ed",
               "records": 13
             }
           },
@@ -7904,7 +8487,7 @@
             "available": true,
             "last": {
               "observed_on": "2026-12-26",
-              "sha256": "b59b97745d1ea32bb264c00f0a0355746ae433e0339132ef6baf6a48fa709396",
+              "sha256": "3cfecd57da5a49f3350ce4c571d1ce759f6b297839ee01b8a8abc3b5dacd9273",
               "records": 10
             }
           }
@@ -8342,6 +8925,30 @@
       "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/protocols/esp_tls.html",
       "owner": "Espressif Systems",
       "scope": "ESP-IDF 6.1.1 · ESP-TLS connection functions on ESP32"
+    },
+    {
+      "id": "expo-changes",
+      "url": "https://expo.dev/changelog",
+      "owner": "Expo",
+      "scope": "Expo SDK changelog"
+    },
+    {
+      "id": "expo58",
+      "url": "https://expo.dev/changelog/sdk-58",
+      "owner": "Expo",
+      "scope": "Expo SDK 58 release notes"
+    },
+    {
+      "id": "expo58-matrix",
+      "url": "https://docs.expo.dev/versions/v58.0.0/",
+      "owner": "Expo",
+      "scope": "Expo SDK 58 · Versions of React Native and React"
+    },
+    {
+      "id": "expo59",
+      "url": "https://expo.dev/changelog/sdk-59-beta",
+      "owner": "Expo",
+      "scope": "Expo SDK 59 beta announcement"
     },
     {
       "id": "express.community",
@@ -8974,6 +9581,24 @@
       "url": "https://modelcontextprotocol.io/specification/"
     },
     {
+      "id": "next-components",
+      "url": "https://nextjs.org/docs/app/getting-started/server-and-client-components",
+      "owner": "Vercel",
+      "scope": "Next.js App Router · Server and Client Components"
+    },
+    {
+      "id": "next-news",
+      "url": "https://nextjs.org/blog",
+      "owner": "Vercel",
+      "scope": "Next.js blog · Releases"
+    },
+    {
+      "id": "next165",
+      "url": "https://nextjs.org/blog/next-16-5",
+      "owner": "Vercel",
+      "scope": "Next.js 16.5 release notes"
+    },
+    {
       "id": "node.buffer-2419",
       "owner": "Node.js project",
       "scope": "Versioned Blob API reference",
@@ -9131,6 +9756,18 @@
       "scope": "OpenAI API changelog · GPT-Live sessions"
     },
     {
+      "id": "openapi-latest",
+      "url": "https://spec.openapis.org/oas/latest.html",
+      "owner": "OpenAPI Initiative",
+      "scope": "Latest published OpenAPI Specification"
+    },
+    {
+      "id": "openapi-spec",
+      "url": "https://spec.openapis.org/oas/v3.2.1.html",
+      "owner": "OpenAPI Initiative",
+      "scope": "OpenAPI 3.2.1 · Paths and operations"
+    },
+    {
       "id": "opus-downloads",
       "url": "https://www.opus-codec.org/downloads/",
       "owner": "Xiph.Org Foundation",
@@ -9147,6 +9784,42 @@
       "url": "https://www.rfc-editor.org/rfc/rfc6716.html",
       "owner": "IETF",
       "scope": "RFC 6716 · Interactive speech and audio"
+    },
+    {
+      "id": "otel-changes",
+      "url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-specification/main/CHANGELOG.md",
+      "owner": "OpenTelemetry Authors",
+      "scope": "OpenTelemetry specification changelog"
+    },
+    {
+      "id": "otel-model",
+      "url": "https://opentelemetry.io/docs/specs/otel/trace/api/",
+      "owner": "OpenTelemetry Authors",
+      "scope": "Tracing API · Tracers and span context"
+    },
+    {
+      "id": "otel-status",
+      "url": "https://opentelemetry.io/docs/specs/status/",
+      "owner": "OpenTelemetry Authors",
+      "scope": "Specification status by signal and component"
+    },
+    {
+      "id": "pg-notes",
+      "url": "https://www.postgresql.org/docs/release/",
+      "owner": "PostgreSQL Global Development Group",
+      "scope": "PostgreSQL archive of release notes"
+    },
+    {
+      "id": "pg-policy",
+      "url": "https://www.postgresql.org/support/versioning/",
+      "owner": "PostgreSQL Global Development Group",
+      "scope": "PostgreSQL versioning and support policy"
+    },
+    {
+      "id": "pg19",
+      "url": "https://www.postgresql.org/docs/release/19.0/",
+      "owner": "PostgreSQL Global Development Group",
+      "scope": "PostgreSQL 19 release notes"
     },
     {
       "id": "ps.750",
@@ -9263,6 +9936,54 @@
       "url": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Hypergeometric.html"
     },
     {
+      "id": "react-news",
+      "url": "https://react.dev/blog",
+      "owner": "React Team",
+      "scope": "React release announcements"
+    },
+    {
+      "id": "react-server",
+      "url": "https://react.dev/reference/rsc/use-client",
+      "owner": "React Team",
+      "scope": "React Server Components · The use client directive"
+    },
+    {
+      "id": "react193",
+      "url": "https://react.dev/blog/2026/09/09/react-19-3",
+      "owner": "React Team",
+      "scope": "React 19.3 release notes"
+    },
+    {
+      "id": "registry-methods",
+      "url": "https://www.iana.org/assignments/http-methods",
+      "owner": "IANA",
+      "scope": "HTTP Method Registry · Safety and idempotence"
+    },
+    {
+      "id": "rest-constraints",
+      "url": "https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm",
+      "owner": "Roy T. Fielding",
+      "scope": "REST constraints · Dissertation chapter 5"
+    },
+    {
+      "id": "rn-news",
+      "url": "https://reactnative.dev/blog/",
+      "owner": "Meta · React Native",
+      "scope": "React Native release announcements"
+    },
+    {
+      "id": "rn-release",
+      "url": "https://reactnative.dev/releases/overview",
+      "owner": "Meta · React Native",
+      "scope": "React Native release schedule and support levels"
+    },
+    {
+      "id": "rn089",
+      "url": "https://reactnative.dev/blog/2026/12/09/react-native-0.89",
+      "owner": "Meta · React Native",
+      "scope": "React Native 0.89 release notes"
+    },
+    {
       "id": "sqlite.alter-table",
       "owner": "SQLite project",
       "scope": "ALTER COLUMN restrictions and transactional rebuild procedure",
@@ -9363,6 +10084,18 @@
       "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
       "owner": "IETF",
       "scope": "RFC 8446 · TLS 1.3"
+    },
+    {
+      "id": "ts-tracker",
+      "url": "https://devblogs.microsoft.com/typescript/",
+      "owner": "Microsoft",
+      "scope": "TypeScript team blog · Release announcements"
+    },
+    {
+      "id": "ts71",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+      "owner": "Microsoft",
+      "scope": "TypeScript 7.1 release notes"
     },
     {
       "id": "web.baseline-june",
@@ -9826,6 +10559,18 @@
       "summary": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch.",
       "source_ids": [
         "esp-idf-611"
+      ]
+    },
+    {
+      "id": "expo.react-native-target.documented",
+      "technology": "expo",
+      "kind": "documentation",
+      "date": "2026-10-15",
+      "found_on": "2026-12-26",
+      "version": "Expo SDK 58",
+      "summary": "Expo SDK 58 includes React Native 0.88.",
+      "source_ids": [
+        "expo58"
       ]
     },
     {
@@ -10335,6 +11080,18 @@
       ]
     },
     {
+      "id": "nextjs.server-client-boundary.documented",
+      "technology": "nextjs",
+      "kind": "documentation",
+      "date": "2026-12-02",
+      "found_on": "2026-12-26",
+      "version": "Next.js 16.5",
+      "summary": "Next.js 16.5 can generate a bundle report during a production build with `next build --analyze`.",
+      "source_ids": [
+        "next165"
+      ]
+    },
+    {
       "id": "node.blob-text-stream.24-19",
       "technology": "node",
       "kind": "backported",
@@ -10492,6 +11249,30 @@
       ]
     },
     {
+      "id": "openapi.path-operations.documented",
+      "technology": "openapi",
+      "kind": "documentation",
+      "date": "2026-09-10",
+      "found_on": "2026-12-26",
+      "version": "OpenAPI 3.2.1",
+      "summary": "OpenAPI 3.2.1 describes HTTP API capabilities independently of the programming language.",
+      "source_ids": [
+        "openapi-spec"
+      ]
+    },
+    {
+      "id": "opentelemetry.span-context.documented",
+      "technology": "opentelemetry",
+      "kind": "documentation",
+      "date": "2026-12-17",
+      "found_on": "2026-12-26",
+      "version": "OpenTelemetry specification 1.64.0",
+      "summary": "Specification 1.64.0 clarifies how the OpenTelemetry entry in `TraceState` handles trailing zeros and empty entries.",
+      "source_ids": [
+        "otel-changes"
+      ]
+    },
+    {
       "id": "opus.codec-and-library.documented",
       "technology": "opus",
       "kind": "documentation",
@@ -10501,6 +11282,18 @@
       "summary": "Xiph.Org lists libopus 1.6.1 as a stable release with fixes for issues found after 1.6.",
       "source_ids": [
         "opus-downloads"
+      ]
+    },
+    {
+      "id": "postgresql.major-minor-upgrades.documented",
+      "technology": "postgresql",
+      "kind": "documentation",
+      "date": "2026-11-19",
+      "found_on": "2026-12-26",
+      "version": "PostgreSQL 19",
+      "summary": "PostgreSQL 19 lists dump and restore, `pg_upgrade` and logical replication as paths for migrating data from an earlier release.",
+      "source_ids": [
+        "pg19"
       ]
     },
     {
@@ -10603,6 +11396,42 @@
       ]
     },
     {
+      "id": "react-native.swift-package-manager.documented",
+      "technology": "react-native",
+      "kind": "documentation",
+      "date": "2026-12-09",
+      "found_on": "2026-12-26",
+      "version": "React Native 0.89",
+      "summary": "React Native 0.89 uses Swift Package Manager by default for new apps created with the Community CLI on macOS.",
+      "source_ids": [
+        "rn089"
+      ]
+    },
+    {
+      "id": "react.client-module-tree.documented",
+      "technology": "react",
+      "kind": "documentation",
+      "date": "2026-09-09",
+      "found_on": "2026-12-26",
+      "version": "React 19.3",
+      "summary": "React 19.3 stabilized View Transitions and Fragment Refs.",
+      "source_ids": [
+        "react193"
+      ]
+    },
+    {
+      "id": "rest.stateless-requests.documented",
+      "technology": "rest",
+      "kind": "documentation",
+      "date": "2026-06-17",
+      "found_on": "2026-12-26",
+      "version": "HTTP Method Registry",
+      "summary": "The IANA HTTP registry lists GET as safe and idempotent, PUT as idempotent but unsafe, and POST as neither.",
+      "source_ids": [
+        "registry-methods"
+      ]
+    },
+    {
       "id": "sqlite.alter-column-nullability",
       "technology": "sqlite",
       "kind": "introduced",
@@ -10662,6 +11491,18 @@
       "summary": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async().",
       "source_ids": [
         "esp-idf-tls"
+      ]
+    },
+    {
+      "id": "typescript.ambient-import-attributes.documented",
+      "technology": "typescript",
+      "kind": "documentation",
+      "date": "2026-12-17",
+      "found_on": "2026-12-26",
+      "version": "TypeScript 7.1",
+      "summary": "TypeScript 7.1 adds import attributes to ambient module declarations.",
+      "source_ids": [
+        "ts71"
       ]
     },
     {
@@ -11154,6 +11995,21 @@
           "line": "ESP-IDF 6.1.1",
           "state": "documented",
           "notes": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch."
+        }
+      ]
+    },
+    {
+      "id": "expo.react-native-target.support",
+      "technology": "expo",
+      "as_of": "2026-12-26",
+      "source_ids": [
+        "expo58"
+      ],
+      "versions": [
+        {
+          "line": "Expo SDK 58",
+          "state": "documented",
+          "notes": "Expo SDK 58 includes React Native 0.88."
         }
       ]
     },
@@ -11682,6 +12538,21 @@
       ]
     },
     {
+      "id": "nextjs.server-client-boundary.support",
+      "technology": "nextjs",
+      "as_of": "2026-12-26",
+      "source_ids": [
+        "next165"
+      ],
+      "versions": [
+        {
+          "line": "Next.js 16.5",
+          "state": "documented",
+          "notes": "Next.js 16.5 can generate a bundle report during a production build with `next build --analyze`."
+        }
+      ]
+    },
+    {
       "id": "node.buffer-string-length.support",
       "technology": "node",
       "as_of": "2026-12-07",
@@ -11772,6 +12643,36 @@
       ]
     },
     {
+      "id": "openapi.path-operations.support",
+      "technology": "openapi",
+      "as_of": "2026-12-26",
+      "source_ids": [
+        "openapi-spec"
+      ],
+      "versions": [
+        {
+          "line": "OpenAPI 3.2.1",
+          "state": "documented",
+          "notes": "OpenAPI 3.2.1 describes HTTP API capabilities independently of the programming language."
+        }
+      ]
+    },
+    {
+      "id": "opentelemetry.span-context.support",
+      "technology": "opentelemetry",
+      "as_of": "2026-12-26",
+      "source_ids": [
+        "otel-changes"
+      ],
+      "versions": [
+        {
+          "line": "OpenTelemetry specification 1.64.0",
+          "state": "documented",
+          "notes": "Specification 1.64.0 clarifies how the OpenTelemetry entry in `TraceState` handles trailing zeros and empty entries."
+        }
+      ]
+    },
+    {
       "id": "opus.codec-and-library.support",
       "technology": "opus",
       "as_of": "2026-12-24",
@@ -11783,6 +12684,21 @@
           "line": "libopus 1.6.1",
           "state": "documented",
           "notes": "Xiph.Org lists libopus 1.6.1 as a stable release with fixes for issues found after 1.6."
+        }
+      ]
+    },
+    {
+      "id": "postgresql.major-minor-upgrades.support",
+      "technology": "postgresql",
+      "as_of": "2026-12-26",
+      "source_ids": [
+        "pg19"
+      ],
+      "versions": [
+        {
+          "line": "PostgreSQL 19",
+          "state": "documented",
+          "notes": "PostgreSQL 19 lists dump and restore, `pg_upgrade` and logical replication as paths for migrating data from an earlier release."
         }
       ]
     },
@@ -11921,6 +12837,51 @@
       ]
     },
     {
+      "id": "react-native.swift-package-manager.support",
+      "technology": "react-native",
+      "as_of": "2026-12-26",
+      "source_ids": [
+        "rn089"
+      ],
+      "versions": [
+        {
+          "line": "React Native 0.89",
+          "state": "documented",
+          "notes": "React Native 0.89 uses Swift Package Manager by default for new apps created with the Community CLI on macOS."
+        }
+      ]
+    },
+    {
+      "id": "react.client-module-tree.support",
+      "technology": "react",
+      "as_of": "2026-12-26",
+      "source_ids": [
+        "react193"
+      ],
+      "versions": [
+        {
+          "line": "React 19.3",
+          "state": "documented",
+          "notes": "React 19.3 stabilized View Transitions and Fragment Refs."
+        }
+      ]
+    },
+    {
+      "id": "rest.stateless-requests.support",
+      "technology": "rest",
+      "as_of": "2026-12-26",
+      "source_ids": [
+        "registry-methods"
+      ],
+      "versions": [
+        {
+          "line": "HTTP Method Registry",
+          "state": "documented",
+          "notes": "The IANA HTTP registry lists GET as safe and idempotent, PUT as idempotent but unsafe, and POST as neither."
+        }
+      ]
+    },
+    {
       "id": "sqlite.diskused-dot-command.support",
       "technology": "sqlite",
       "as_of": "2026-12-07",
@@ -11990,6 +12951,21 @@
           "line": "ESP-IDF 6.1.1",
           "state": "documented",
           "notes": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async()."
+        }
+      ]
+    },
+    {
+      "id": "typescript.ambient-import-attributes.support",
+      "technology": "typescript",
+      "as_of": "2026-12-26",
+      "source_ids": [
+        "ts71"
+      ],
+      "versions": [
+        {
+          "line": "TypeScript 7.1",
+          "state": "documented",
+          "notes": "TypeScript 7.1 adds import attributes to ambient module declarations."
         }
       ]
     },
@@ -12290,6 +13266,27 @@
         "ESP-IDF 6.1.1 Kconfig options and generated names for ESP32"
       ],
       "remaining": "The sample covers ESP-IDF 6.1.1. Other releases and targets remain outside this review."
+    },
+    {
+      "id": "expo.window",
+      "technology": "expo",
+      "source_ids": [
+        "expo58",
+        "expo58-matrix",
+        "expo59",
+        "expo-changes"
+      ],
+      "from": "2026-04-26",
+      "through": "2026-12-26",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "Expo SDK 58 release notes",
+        "Expo SDK 58 · Versions of React Native and React",
+        "Expo SDK 59 beta announcement",
+        "Expo SDK changelog"
+      ],
+      "remaining": "Coverage is limited to SDK dependencies · Expo SDK 58. Other releases and implementations are outside this sample."
     },
     {
       "id": "express.window",
@@ -12596,6 +13593,25 @@
       "remaining": "Inventory specification revisions, extensions and SDK release notes."
     },
     {
+      "id": "nextjs.window",
+      "technology": "nextjs",
+      "source_ids": [
+        "next-components",
+        "next165",
+        "next-news"
+      ],
+      "from": "2026-04-26",
+      "through": "2026-12-26",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "Next.js App Router · Server and Client Components",
+        "Next.js 16.5 release notes",
+        "Next.js blog · Releases"
+      ],
+      "remaining": "Coverage is limited to App Router · Next.js 16.5. Other releases and implementations are outside this sample."
+    },
+    {
       "id": "node.window",
       "technology": "node",
       "source_ids": [
@@ -12668,6 +13684,44 @@
       "remaining": "Coverage is limited to Live API sessions. Other releases and implementations are outside this sample."
     },
     {
+      "id": "openapi.window",
+      "technology": "openapi",
+      "source_ids": [
+        "openapi-spec",
+        "openapi-latest",
+        "registry-methods"
+      ],
+      "from": "2026-04-26",
+      "through": "2026-12-26",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "OpenAPI 3.2.1 · Paths and operations",
+        "Latest published OpenAPI Specification",
+        "HTTP Method Registry · Safety and idempotence"
+      ],
+      "remaining": "Coverage is limited to HTTP interface descriptions · OpenAPI 3.2.1. Other releases and implementations are outside this sample."
+    },
+    {
+      "id": "opentelemetry.window",
+      "technology": "opentelemetry",
+      "source_ids": [
+        "otel-model",
+        "otel-status",
+        "otel-changes"
+      ],
+      "from": "2026-04-26",
+      "through": "2026-12-26",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "Tracing API · Tracers and span context",
+        "Specification status by signal and component",
+        "OpenTelemetry specification changelog"
+      ],
+      "remaining": "Coverage is limited to Distributed tracing · OpenTelemetry specification 1.64.0. Other releases and implementations are outside this sample."
+    },
+    {
       "id": "opus.window",
       "technology": "opus",
       "source_ids": [
@@ -12687,6 +13741,25 @@
         "RFC 7874 · Audio codecs required for WebRTC endpoints"
       ],
       "remaining": "Coverage is limited to Interactive audio. Other releases and implementations are outside this sample."
+    },
+    {
+      "id": "postgresql.window",
+      "technology": "postgresql",
+      "source_ids": [
+        "pg19",
+        "pg-policy",
+        "pg-notes"
+      ],
+      "from": "2026-04-26",
+      "through": "2026-12-26",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "PostgreSQL 19 release notes",
+        "PostgreSQL versioning and support policy",
+        "PostgreSQL archive of release notes"
+      ],
+      "remaining": "Coverage is limited to Versioning and upgrades · PostgreSQL 19. Other releases and implementations are outside this sample."
     },
     {
       "id": "powershell.window",
@@ -12740,6 +13813,61 @@
       "remaining": "Inventory publications in this window and review their impact on the existing guides."
     },
     {
+      "id": "react-native.window",
+      "technology": "react-native",
+      "source_ids": [
+        "rn089",
+        "rn-release",
+        "rn-news"
+      ],
+      "from": "2026-04-26",
+      "through": "2026-12-26",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "React Native 0.89 release notes",
+        "React Native release schedule and support levels",
+        "React Native release announcements"
+      ],
+      "remaining": "Coverage is limited to iOS dependencies · React Native 0.89. Other releases and implementations are outside this sample."
+    },
+    {
+      "id": "react.window",
+      "technology": "react",
+      "source_ids": [
+        "react-server",
+        "react193",
+        "react-news"
+      ],
+      "from": "2026-04-26",
+      "through": "2026-12-26",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "React Server Components · The use client directive",
+        "React 19.3 release notes",
+        "React release announcements"
+      ],
+      "remaining": "Coverage is limited to React Server Components · React 19.3. Other releases and implementations are outside this sample."
+    },
+    {
+      "id": "rest.window",
+      "technology": "rest",
+      "source_ids": [
+        "rest-constraints",
+        "registry-methods"
+      ],
+      "from": "2026-04-26",
+      "through": "2026-12-26",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "REST constraints · Dissertation chapter 5",
+        "HTTP Method Registry · Safety and idempotence"
+      ],
+      "remaining": "Coverage is limited to Architectural constraints and HTTP · HTTP Method Registry. Other releases and implementations are outside this sample."
+    },
+    {
       "id": "sqlite.window",
       "technology": "sqlite",
       "source_ids": [
@@ -12783,6 +13911,23 @@
         "RFC 8446 · TLS 1.3"
       ],
       "remaining": "Coverage is limited to ESP-IDF 6.1.1 · ESP32. Other releases and implementations are outside this sample."
+    },
+    {
+      "id": "typescript.window",
+      "technology": "typescript",
+      "source_ids": [
+        "ts71",
+        "ts-tracker"
+      ],
+      "from": "2026-04-26",
+      "through": "2026-12-26",
+      "status": "sampled",
+      "expected_count": null,
+      "publications": [
+        "TypeScript 7.1 release notes",
+        "TypeScript team blog · Release announcements"
+      ],
+      "remaining": "Coverage is limited to Module resolution · TypeScript 7.1. Other releases and implementations are outside this sample."
     },
     {
       "id": "web.dialog-modernization-notes",
@@ -13413,6 +14558,19 @@
         "esp-idf.version": "6.1.1"
       },
       "result": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch."
+    },
+    {
+      "id": "expo.react-native-target.source",
+      "guide_id": "expo.react-native-target",
+      "kind": "source",
+      "observed_on": "2026-12-26",
+      "status": "passed",
+      "environment": {
+        "expo.sdk": "58.0.0",
+        "react-native.version": "0.88",
+        "react.version": "19.3.0"
+      },
+      "result": "Expo SDK 58 includes React Native 0.88."
     },
     {
       "id": "express.named-route-wildcards.matrix",
@@ -14131,6 +15289,18 @@
       }
     },
     {
+      "id": "nextjs.server-client-boundary.source",
+      "guide_id": "nextjs.server-client-boundary",
+      "kind": "source",
+      "observed_on": "2026-12-26",
+      "status": "passed",
+      "environment": {
+        "nextjs.router": "App Router",
+        "nextjs.release": "16.5"
+      },
+      "result": "Layouts and pages in the Next.js App Router are Server Components by default."
+    },
+    {
       "id": "node.blob.behavior",
       "guide_id": "node.blob-stream-as-text",
       "kind": "behavior",
@@ -14321,6 +15491,29 @@
       "result": "GPT-Live can listen while speaking and continue a conversation while a backend agent works."
     },
     {
+      "id": "openapi.path-operations.source",
+      "guide_id": "openapi.path-operations",
+      "kind": "source",
+      "observed_on": "2026-12-26",
+      "status": "passed",
+      "environment": {
+        "openapi.version": "3.2.1"
+      },
+      "result": "OpenAPI 3.2.1 describes HTTP API capabilities independently of the programming language."
+    },
+    {
+      "id": "opentelemetry.span-context.source",
+      "guide_id": "opentelemetry.span-context",
+      "kind": "source",
+      "observed_on": "2026-12-26",
+      "status": "passed",
+      "environment": {
+        "opentelemetry.spec": "1.64.0",
+        "opentelemetry.signal": "traces"
+      },
+      "result": "A `TracerProvider` gives access to tracers, which create spans to trace operations."
+    },
+    {
       "id": "opus.codec-and-library.source",
       "guide_id": "opus.codec-and-library",
       "kind": "source",
@@ -14331,6 +15524,17 @@
         "libopus.version": "1.6.1"
       },
       "result": "RFC 6716 defines Opus for interactive speech and audio, including voice calls and videoconferencing."
+    },
+    {
+      "id": "postgresql.major-minor-upgrades.source",
+      "guide_id": "postgresql.major-minor-upgrades",
+      "kind": "source",
+      "observed_on": "2026-12-26",
+      "status": "passed",
+      "environment": {
+        "postgresql.major": "19"
+      },
+      "result": "PostgreSQL 19 lists dump and restore, `pg_upgrade` and logical replication as paths for migrating data from an earlier release."
     },
     {
       "id": "powershell.autosize.behavior",
@@ -14512,6 +15716,43 @@
       }
     },
     {
+      "id": "react-native.swift-package-manager.source",
+      "guide_id": "react-native.swift-package-manager",
+      "kind": "source",
+      "observed_on": "2026-12-26",
+      "status": "passed",
+      "environment": {
+        "react-native.version": "0.89",
+        "host.os": "macOS",
+        "project.generator": "Community CLI"
+      },
+      "result": "React Native 0.89 uses Swift Package Manager by default for new apps created with the Community CLI on macOS."
+    },
+    {
+      "id": "react.client-module-tree.source",
+      "guide_id": "react.client-module-tree",
+      "kind": "source",
+      "observed_on": "2026-12-26",
+      "status": "passed",
+      "environment": {
+        "react.release": "19.3",
+        "react.context": "Server Components"
+      },
+      "result": "In React Server Components, `use client` marks a module and its transitive dependencies as client code."
+    },
+    {
+      "id": "rest.stateless-requests.source",
+      "guide_id": "rest.stateless-requests",
+      "kind": "source",
+      "observed_on": "2026-12-26",
+      "status": "passed",
+      "environment": {
+        "rest.reference": "Fielding, chapter 5",
+        "http.registry": "2026-06-17"
+      },
+      "result": "A REST request carries the information the server needs to understand it without relying on saved session context."
+    },
+    {
       "id": "sqlite.diskused-dot-command.documented.source",
       "observed_on": "2026-12-07",
       "guide_id": "sqlite.diskused-dot-command",
@@ -14606,6 +15847,17 @@
         "esp-idf.target": "esp32"
       },
       "result": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async()."
+    },
+    {
+      "id": "typescript.ambient-import-attributes.source",
+      "guide_id": "typescript.ambient-import-attributes",
+      "kind": "source",
+      "observed_on": "2026-12-26",
+      "status": "passed",
+      "environment": {
+        "typescript.version": "7.1"
+      },
+      "result": "TypeScript 7.1 adds import attributes to ambient module declarations."
     },
     {
       "id": "web.autosize.chromium",
@@ -14838,6 +16090,72 @@
       ]
     },
     {
+      "id": "expo.react-58",
+      "from": "expo",
+      "to": "react",
+      "subject": "Expo SDK 58.0.0",
+      "predicate": "targets",
+      "object": "React 19.3.0",
+      "scope": "Expo SDK 58.0.0 · React column",
+      "guide_ids": [
+        "expo.react-native-target",
+        "react.client-module-tree"
+      ],
+      "claims": [
+        {
+          "source_id": "expo58-matrix",
+          "locator": "React version · SDK 58.0.0",
+          "value": "19.3.0"
+        }
+      ],
+      "status": "declared",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "expo.rn-58",
+      "from": "expo",
+      "to": "react-native",
+      "subject": "Expo SDK 58.0.0",
+      "predicate": "targets",
+      "object": "React Native 0.88",
+      "scope": "Expo SDK 58.0.0 · React Native column",
+      "guide_ids": [
+        "react-native.swift-package-manager",
+        "expo.react-native-target"
+      ],
+      "claims": [
+        {
+          "source_id": "expo58-matrix",
+          "locator": "React Native version · SDK 58.0.0",
+          "value": "0.88"
+        }
+      ],
+      "status": "declared",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "expo.rn-59-beta",
+      "from": "expo",
+      "to": "react-native",
+      "subject": "Expo SDK 59 beta",
+      "predicate": "includes",
+      "object": "React Native 0.89.1",
+      "scope": "Expo SDK 59 · December 16 beta",
+      "guide_ids": [
+        "react-native.swift-package-manager",
+        "expo.react-native-target"
+      ],
+      "claims": [
+        {
+          "source_id": "expo59",
+          "locator": "SDK 59 beta announcement",
+          "value": "0.89.1"
+        }
+      ],
+      "status": "declared",
+      "checked_on": "2026-12-26"
+    },
+    {
       "id": "gradle.daemon-21",
       "from": "gradle",
       "subject": "Gradle",
@@ -15034,6 +16352,28 @@
           "value": "8.14–9.8.1"
         }
       ]
+    },
+    {
+      "id": "nextjs.react-rendering",
+      "from": "nextjs",
+      "to": "react",
+      "subject": "Next.js App Router",
+      "predicate": "uses",
+      "object": "React APIs",
+      "scope": "Next.js App Router · Server rendering",
+      "guide_ids": [
+        "nextjs.server-client-boundary",
+        "react.client-module-tree"
+      ],
+      "claims": [
+        {
+          "source_id": "next-components",
+          "locator": "On the server",
+          "value": "React"
+        }
+      ],
+      "status": "declared",
+      "checked_on": "2026-12-26"
     }
   ],
   "areas": [
@@ -15176,6 +16516,13 @@
       "title": "SDK releases",
       "path": "catalog/esp-idf/releases/README.md",
       "body": "# SDK releases\n\n## Guides\n\n- [What changed in ESP-IDF 6.1.1](release-6-1-1/guide.md). Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "expo",
+      "id": "sdk",
+      "title": "SDK dependencies",
+      "path": "catalog/expo/sdk/README.md",
+      "body": "# SDK dependencies\n\n## Guides\n\n- [React Native and React versions in the Expo SDK](react-native-target/guide.md). Expo SDK 58 includes React Native 0.88.\n\n[Browse the technology](../README.md)\n"
     },
     {
       "technology": "express",
@@ -15409,6 +16756,13 @@
       "body": "# Lifecycle, transport and compatibility\n\n## Guides\n\n- [Request-scoped and handshake-based MCP lifecycles](negotiate-protocol-era/guide.md). Wire revisions, transports, and SDK releases have independent compatibility boundaries.\n\n[Browse the technology](../README.md)\n"
     },
     {
+      "technology": "nextjs",
+      "id": "app-router",
+      "title": "App Router",
+      "path": "catalog/nextjs/app-router/README.md",
+      "body": "# App Router\n\n## Guides\n\n- [React Server and Client Components in the Next.js App Router](server-client-boundary/guide.md). Layouts and pages in the Next.js App Router are Server Components by default.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
       "technology": "node",
       "id": "buffers",
       "title": "Buffers and encodings",
@@ -15458,11 +16812,32 @@
       "body": "# Live API sessions\n\n## Guides\n\n- [GPT-Live voice conversations and video over WebRTC](voice-and-video/guide.md). GPT-Live can listen while speaking and continue a conversation while a backend agent works.\n\n[Browse the technology](../README.md)\n"
     },
     {
+      "technology": "openapi",
+      "id": "http",
+      "title": "HTTP interface descriptions",
+      "path": "catalog/openapi/http/README.md",
+      "body": "# HTTP interface descriptions\n\n## Guides\n\n- [HTTP methods and operation identifiers in OpenAPI](path-operations/guide.md). OpenAPI 3.2.1 describes HTTP API capabilities independently of the programming language.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "opentelemetry",
+      "id": "tracing",
+      "title": "Distributed tracing",
+      "path": "catalog/opentelemetry/tracing/README.md",
+      "body": "# Distributed tracing\n\n## Guides\n\n- [Trace identity and span context in OpenTelemetry](span-context/guide.md). A `TracerProvider` gives access to tracers, which create spans to trace operations.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
       "technology": "opus",
       "id": "audio",
       "title": "Interactive audio",
       "path": "catalog/opus/audio/README.md",
       "body": "# Interactive audio\n\n## Guides\n\n- [Opus audio and the libopus implementation](codec-and-library/guide.md). RFC 6716 defines Opus for interactive speech and audio, including voice calls and videoconferencing.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "postgresql",
+      "id": "maintenance",
+      "title": "Versioning and upgrades",
+      "path": "catalog/postgresql/maintenance/README.md",
+      "body": "# Versioning and upgrades\n\n## Guides\n\n- [Major migrations and minor updates in PostgreSQL](major-minor-upgrades/guide.md). PostgreSQL 19 lists dump and restore, `pg_upgrade` and logical replication as paths for migrating data from an earlier release.\n\n[Browse the technology](../README.md)\n"
     },
     {
       "technology": "powershell",
@@ -15514,6 +16889,27 @@
       "body": "# Statistics\n\n## Find a task\n\n- [Sampling large populations with R rhyper](rhyper-large-populations/guide.md)\n"
     },
     {
+      "technology": "react-native",
+      "id": "ios",
+      "title": "iOS dependencies",
+      "path": "catalog/react-native/ios/README.md",
+      "body": "# iOS dependencies\n\n## Guides\n\n- [Swift Package Manager in new React Native projects](swift-package-manager/guide.md). React Native 0.89 uses Swift Package Manager by default for new apps created with the Community CLI on macOS.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "react",
+      "id": "server-components",
+      "title": "React Server Components",
+      "path": "catalog/react/server-components/README.md",
+      "body": "# React Server Components\n\n## Guides\n\n- [How React marks client modules with use client](client-module-tree/guide.md). In React Server Components, `use client` marks a module and its transitive dependencies as client code.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "rest",
+      "id": "http",
+      "title": "Architectural constraints and HTTP",
+      "path": "catalog/rest/http/README.md",
+      "body": "# Architectural constraints and HTTP\n\n## Guides\n\n- [Stateless requests and HTTP method properties in REST](stateless-requests/guide.md). A REST request carries the information the server needs to understand it without relying on saved session context.\n\n[Browse the technology](../README.md)\n"
+    },
+    {
       "technology": "sqlite",
       "id": "cli",
       "title": "Command-line interface",
@@ -15547,6 +16943,13 @@
       "title": "ESP-IDF on ESP32",
       "path": "catalog/tls/esp-idf/README.md",
       "body": "# ESP-IDF on ESP32\n\n## Guides\n\n- [TLS and ESP-TLS connection modes on ESP32](connections/guide.md). ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async().\n\n[Browse the technology](../README.md)\n"
+    },
+    {
+      "technology": "typescript",
+      "id": "modules",
+      "title": "Module resolution",
+      "path": "catalog/typescript/modules/README.md",
+      "body": "# Module resolution\n\n## Guides\n\n- [Import attributes in TypeScript ambient module declarations](ambient-import-attributes/guide.md). TypeScript 7.1 adds import attributes to ambient module declarations.\n\n[Browse the technology](../README.md)\n"
     },
     {
       "technology": "web",
@@ -16986,6 +18389,61 @@
         {
           "label": "Browse this area",
           "document": "references/catalog/esp-idf/releases/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
+      "id": "expo.react-native-target",
+      "technology": "expo",
+      "task": "React Native and React versions in the Expo SDK",
+      "aliases": [
+        "Expo",
+        "Expo SDK",
+        "React Native + Expo",
+        "Expo Go",
+        "Expo beta"
+      ],
+      "event_ids": [
+        "expo.react-native-target.documented"
+      ],
+      "support_id": "expo.react-native-target.support",
+      "source_ids": [
+        "expo58",
+        "expo58-matrix",
+        "expo59",
+        "expo-changes"
+      ],
+      "status": "documented",
+      "area": "sdk",
+      "area_title": "SDK dependencies",
+      "source_path": "catalog/expo/sdk/react-native-target",
+      "body": "# React Native and React versions in the Expo SDK\n\n## SDK dependencies · Expo SDK 58\n\nExpo SDK 58 includes React Native 0.88.\n\nEach Expo SDK release targets one React Native version.\n\nThe Expo SDK 58.0.0 row pairs React Native 0.88 with React 19.3.0.\n\nExpo announced SDK 59 as a beta on December 16, 2026, with React Native 0.89.1.\n\n[Expo SDK 58 release notes](https://expo.dev/changelog/sdk-58)\n\n[Expo SDK 58 · Versions of React Native and React](https://docs.expo.dev/versions/v58.0.0/)\n\n[Expo SDK 59 beta announcement](https://expo.dev/changelog/sdk-59-beta)\n\n## Official updates\n\n- 2026-12-16 · [Expo SDK 59](https://expo.dev/changelog/sdk-59-beta) · Beta — The beta SDK includes React Native 0.89.1.\n- 2026-10-15 · [Expo SDK 58](https://expo.dev/changelog/sdk-58) · Stable — The stable SDK includes React Native 0.88.\n",
+      "document": "references/catalog/expo/sdk/react-native-target/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/expo/sdk/react-native-target/react-native-target-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/expo/sdk/react-native-target/react-native-target-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/expo/sdk/react-native-target/react-native-target-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/expo/sdk/react-native-target/react-native-target-history.md"
+        },
+        {
+          "label": "Related guide · React Native",
+          "document": "references/catalog/react-native/ios/swift-package-manager/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/expo/sdk/README.md"
         }
       ]
     },
@@ -19097,6 +20555,62 @@
       ]
     },
     {
+      "alternatives": [],
+      "id": "nextjs.server-client-boundary",
+      "technology": "nextjs",
+      "task": "React Server and Client Components in the Next.js App Router",
+      "aliases": [
+        "Next.js",
+        "NextJS",
+        "Next.js + React",
+        "App Router",
+        "RSC",
+        "Server Components",
+        "use client"
+      ],
+      "event_ids": [
+        "nextjs.server-client-boundary.documented"
+      ],
+      "support_id": "nextjs.server-client-boundary.support",
+      "source_ids": [
+        "next-components",
+        "next165",
+        "next-news"
+      ],
+      "status": "documented",
+      "area": "app-router",
+      "area_title": "App Router",
+      "source_path": "catalog/nextjs/app-router/server-client-boundary",
+      "body": "# React Server and Client Components in the Next.js App Router\n\n## App Router · Next.js 16.5\n\nLayouts and pages in the Next.js App Router are Server Components by default.\n\nOn the server, Next.js uses React APIs to coordinate rendering by route segment.\n\nThe `use client` directive marks a boundary in the module graph and brings the file’s imports into the client bundle.\n\nReact must be able to serialize props passed from a Server Component to a Client Component.\n\nNext.js 16.5 can generate a bundle report during a production build with `next build --analyze`.\n\n[Next.js App Router · Server and Client Components](https://nextjs.org/docs/app/getting-started/server-and-client-components)\n\n[Next.js 16.5 release notes](https://nextjs.org/blog/next-16-5)\n\n## Official updates\n\n- 2026-12-02 · [Next.js 16.5](https://nextjs.org/blog/next-16-5) · Stable — The production build can now generate a bundle report with next build --analyze.\n",
+      "document": "references/catalog/nextjs/app-router/server-client-boundary/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/nextjs/app-router/server-client-boundary/server-client-boundary-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/nextjs/app-router/server-client-boundary/server-client-boundary-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/nextjs/app-router/server-client-boundary/server-client-boundary-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/nextjs/app-router/server-client-boundary/server-client-boundary-history.md"
+        },
+        {
+          "label": "Related guide · React",
+          "document": "references/catalog/react/server-components/client-module-tree/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/nextjs/app-router/README.md"
+        }
+      ]
+    },
+    {
       "id": "node.blob-stream-as-text",
       "technology": "node",
       "task": "Blob.textStream() and streaming UTF-8 decoding",
@@ -19656,6 +21170,114 @@
     },
     {
       "alternatives": [],
+      "id": "openapi.path-operations",
+      "technology": "openapi",
+      "task": "HTTP methods and operation identifiers in OpenAPI",
+      "aliases": [
+        "OpenAPI",
+        "OAS",
+        "Swagger",
+        "REST + OpenAPI",
+        "Path Item Object",
+        "operationId",
+        "HTTP QUERY"
+      ],
+      "event_ids": [
+        "openapi.path-operations.documented"
+      ],
+      "support_id": "openapi.path-operations.support",
+      "source_ids": [
+        "openapi-spec",
+        "openapi-latest",
+        "registry-methods"
+      ],
+      "status": "documented",
+      "area": "http",
+      "area_title": "HTTP interface descriptions",
+      "source_path": "catalog/openapi/http/path-operations",
+      "body": "# HTTP methods and operation identifiers in OpenAPI\n\n## HTTP interface descriptions · OpenAPI 3.2.1\n\nOpenAPI 3.2.1 describes HTTP API capabilities independently of the programming language.\n\nA Path Item can describe GET, PUT and POST operations separately for the same path.\n\nAn `operationId`, when supplied, is case-sensitive and must be unique across the API.\n\nThe `query` field describes the HTTP QUERY method on that path.\n\nIANA classifies QUERY as safe and idempotent.\n\n[OpenAPI 3.2.1 · Paths and operations](https://spec.openapis.org/oas/v3.2.1.html)\n\n[HTTP Method Registry · Safety and idempotence](https://www.iana.org/assignments/http-methods)\n\n## Official updates\n\n- 2026-09-10 · [OpenAPI 3.2.1](https://spec.openapis.org/oas/latest.html) · Specification — The Path Item field query describes the HTTP QUERY method defined in RFC 10008.\n",
+      "document": "references/catalog/openapi/http/path-operations/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/openapi/http/path-operations/path-operations-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/openapi/http/path-operations/path-operations-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/openapi/http/path-operations/path-operations-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/openapi/http/path-operations/path-operations-history.md"
+        },
+        {
+          "label": "Related guide · REST",
+          "document": "references/catalog/rest/http/stateless-requests/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/openapi/http/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
+      "id": "opentelemetry.span-context",
+      "technology": "opentelemetry",
+      "task": "Trace identity and span context in OpenTelemetry",
+      "aliases": [
+        "OpenTelemetry",
+        "OTel",
+        "SpanContext",
+        "TraceId",
+        "SpanId",
+        "TraceState",
+        "TracerProvider"
+      ],
+      "event_ids": [
+        "opentelemetry.span-context.documented"
+      ],
+      "support_id": "opentelemetry.span-context.support",
+      "source_ids": [
+        "otel-model",
+        "otel-status",
+        "otel-changes"
+      ],
+      "status": "documented",
+      "area": "tracing",
+      "area_title": "Distributed tracing",
+      "source_path": "catalog/opentelemetry/tracing/span-context",
+      "body": "# Trace identity and span context in OpenTelemetry\n\n## Distributed tracing · OpenTelemetry specification 1.64.0\n\nA `TracerProvider` gives access to tracers, which create spans to trace operations.\n\nThe immutable `SpanContext` carries the trace and span identifiers, trace flags and trace state across a distributed context.\n\nA valid trace ID has 16 bytes and a valid span ID has 8 bytes, each with at least one nonzero byte.\n\nSpecification 1.64.0 clarifies how the OpenTelemetry entry in `TraceState` handles trailing zeros and empty entries.\n\nOpenTelemetry clients implement the shared specification independently.\n\n[Tracing API · Tracers and span context](https://opentelemetry.io/docs/specs/otel/trace/api/)\n\n[OpenTelemetry specification changelog](https://raw.githubusercontent.com/open-telemetry/opentelemetry-specification/main/CHANGELOG.md)\n\n[Specification status by signal and component](https://opentelemetry.io/docs/specs/status/)\n\n## Official updates\n\n- 2026-12-17 · [OpenTelemetry specification 1.64.0](https://raw.githubusercontent.com/open-telemetry/opentelemetry-specification/main/CHANGELOG.md) · Specification — The trace specification clarifies handling of the OpenTelemetry entry in TraceState.\n",
+      "document": "references/catalog/opentelemetry/tracing/span-context/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/opentelemetry/tracing/span-context/span-context-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/opentelemetry/tracing/span-context/span-context-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/opentelemetry/tracing/span-context/span-context-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/opentelemetry/tracing/span-context/span-context-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/opentelemetry/tracing/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
       "id": "opus.codec-and-library",
       "technology": "opus",
       "task": "Opus audio and the libopus implementation",
@@ -19703,6 +21325,57 @@
         {
           "label": "Browse this area",
           "document": "references/catalog/opus/audio/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
+      "id": "postgresql.major-minor-upgrades",
+      "technology": "postgresql",
+      "task": "Major migrations and minor updates in PostgreSQL",
+      "aliases": [
+        "PostgreSQL",
+        "Postgres",
+        "pg_upgrade",
+        "pg_dumpall",
+        "REPACK",
+        "logical replication"
+      ],
+      "event_ids": [
+        "postgresql.major-minor-upgrades.documented"
+      ],
+      "support_id": "postgresql.major-minor-upgrades.support",
+      "source_ids": [
+        "pg19",
+        "pg-policy",
+        "pg-notes"
+      ],
+      "status": "documented",
+      "area": "maintenance",
+      "area_title": "Versioning and upgrades",
+      "source_path": "catalog/postgresql/maintenance/major-minor-upgrades",
+      "body": "# Major migrations and minor updates in PostgreSQL\n\n## Versioning and upgrades · PostgreSQL 19\n\nPostgreSQL 19 lists dump and restore, `pg_upgrade` and logical replication as paths for migrating data from an earlier release.\n\nSince PostgreSQL 10, the first number identifies the major version and the second identifies the minor release.\n\nMinor upgrades do not require a dump and restore, although a release can have additional steps.\n\nPostgreSQL supports each major version for five years after its initial release.\n\n[PostgreSQL 19 release notes](https://www.postgresql.org/docs/release/19.0/)\n\n[PostgreSQL versioning and support policy](https://www.postgresql.org/support/versioning/)\n\n## Official updates\n\n- 2026-11-19 · [PostgreSQL 19.0](https://www.postgresql.org/docs/release/19.0/) · Stable — The new REPACK command reorganizes table data and reclaims disk space.\n",
+      "document": "references/catalog/postgresql/maintenance/major-minor-upgrades/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/postgresql/maintenance/major-minor-upgrades/major-minor-upgrades-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/postgresql/maintenance/major-minor-upgrades/major-minor-upgrades-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/postgresql/maintenance/major-minor-upgrades/major-minor-upgrades-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/postgresql/maintenance/major-minor-upgrades/major-minor-upgrades-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/postgresql/maintenance/README.md"
         }
       ]
     },
@@ -20191,6 +21864,171 @@
       ]
     },
     {
+      "alternatives": [],
+      "id": "react-native.swift-package-manager",
+      "technology": "react-native",
+      "task": "Swift Package Manager in new React Native projects",
+      "aliases": [
+        "React Native",
+        "React Native CLI",
+        "SwiftPM",
+        "CocoaPods",
+        "iOS dependencies"
+      ],
+      "event_ids": [
+        "react-native.swift-package-manager.documented"
+      ],
+      "support_id": "react-native.swift-package-manager.support",
+      "source_ids": [
+        "rn089",
+        "rn-release",
+        "rn-news"
+      ],
+      "status": "documented",
+      "area": "ios",
+      "area_title": "iOS dependencies",
+      "source_path": "catalog/react-native/ios/swift-package-manager",
+      "body": "# Swift Package Manager in new React Native projects\n\n## iOS dependencies · React Native 0.89\n\nReact Native 0.89 uses Swift Package Manager by default for new apps created with the Community CLI on macOS.\n\nNew projects can still select CocoaPods with the `--skip-spm` option to `init`.\n\nExisting apps stay on CocoaPods until the project runs `react-native spm add --deintegrate`.\n\nThe release schedule distinguishes the branch cut on November 2 from the stable release on December 9, 2026.\n\n[React Native 0.89 release notes](https://reactnative.dev/blog/2026/12/09/react-native-0.89)\n\n[React Native release schedule and support levels](https://reactnative.dev/releases/overview)\n\n## Official updates\n\n- 2026-12-09 · [React Native 0.89](https://reactnative.dev/blog/2026/12/09/react-native-0.89) · Stable — New apps created with the Community CLI on macOS default to Swift Package Manager.\n",
+      "document": "references/catalog/react-native/ios/swift-package-manager/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/react-native/ios/swift-package-manager/swift-package-manager-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/react-native/ios/swift-package-manager/swift-package-manager-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/react-native/ios/swift-package-manager/swift-package-manager-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/react-native/ios/swift-package-manager/swift-package-manager-history.md"
+        },
+        {
+          "label": "Related guide · Expo",
+          "document": "references/catalog/expo/sdk/react-native-target/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/react-native/ios/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
+      "id": "react.client-module-tree",
+      "technology": "react",
+      "task": "How React marks client modules with use client",
+      "aliases": [
+        "React",
+        "React Server Components",
+        "RSC",
+        "use client",
+        "module dependency tree",
+        "Next.js + React"
+      ],
+      "event_ids": [
+        "react.client-module-tree.documented"
+      ],
+      "support_id": "react.client-module-tree.support",
+      "source_ids": [
+        "react-server",
+        "react193",
+        "react-news"
+      ],
+      "status": "documented",
+      "area": "server-components",
+      "area_title": "React Server Components",
+      "source_path": "catalog/react/server-components/client-module-tree",
+      "body": "# How React marks client modules with use client\n\n## React Server Components · React 19.3\n\nIn React Server Components, `use client` marks a module and its transitive dependencies as client code.\n\nThe directive precedes imports and other code, with comments allowed above it.\n\nA shared module can run on the server and on the client, depending on which code imports it.\n\nReact 19.3 stabilized View Transitions and Fragment Refs.\n\n[React Server Components · The use client directive](https://react.dev/reference/rsc/use-client)\n\n[React 19.3 release notes](https://react.dev/blog/2026/09/09/react-19-3)\n\n## Official updates\n\n- 2026-09-09 · [React 19.3](https://react.dev/blog/2026/09/09/react-19-3) · Stable — View Transitions and Fragment Refs are now stable.\n",
+      "document": "references/catalog/react/server-components/client-module-tree/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/react/server-components/client-module-tree/client-module-tree-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/react/server-components/client-module-tree/client-module-tree-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/react/server-components/client-module-tree/client-module-tree-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/react/server-components/client-module-tree/client-module-tree-history.md"
+        },
+        {
+          "label": "Related guide · Next.js",
+          "document": "references/catalog/nextjs/app-router/server-client-boundary/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/react/server-components/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
+      "id": "rest.stateless-requests",
+      "technology": "rest",
+      "task": "Stateless requests and HTTP method properties in REST",
+      "aliases": [
+        "REST",
+        "RESTful",
+        "REST API",
+        "stateless",
+        "uniform interface",
+        "HTTP methods",
+        "REST + OpenAPI",
+        "idempotence"
+      ],
+      "event_ids": [
+        "rest.stateless-requests.documented"
+      ],
+      "support_id": "rest.stateless-requests.support",
+      "source_ids": [
+        "rest-constraints",
+        "registry-methods"
+      ],
+      "status": "documented",
+      "area": "http",
+      "area_title": "Architectural constraints and HTTP",
+      "source_path": "catalog/rest/http/stateless-requests",
+      "body": "# Stateless requests and HTTP method properties in REST\n\n## Architectural constraints and HTTP · HTTP Method Registry\n\nA REST request carries the information the server needs to understand it without relying on saved session context.\n\nThe client keeps the session state.\n\nThe uniform interface combines resource identification, manipulation through representations, self-describing messages and hypermedia to drive application state.\n\nThe IANA HTTP registry lists GET as safe and idempotent, PUT as idempotent but unsafe, and POST as neither.\n\n[REST constraints · Dissertation chapter 5](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)\n\n[HTTP Method Registry · Safety and idempotence](https://www.iana.org/assignments/http-methods)\n\n## Official updates\n\n- Index updated 2026-06-17 · [IANA HTTP Method Registry QUERY](https://www.iana.org/assignments/http-methods) · Documentation — IANA lists QUERY as a safe, idempotent HTTP method and cites RFC 10008.\n",
+      "document": "references/catalog/rest/http/stateless-requests/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/rest/http/stateless-requests/stateless-requests-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/rest/http/stateless-requests/stateless-requests-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/rest/http/stateless-requests/stateless-requests-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/rest/http/stateless-requests/stateless-requests-history.md"
+        },
+        {
+          "label": "Related guide · OpenAPI",
+          "document": "references/catalog/openapi/http/path-operations/guide.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/rest/http/README.md"
+        }
+      ]
+    },
+    {
       "id": "sqlite.alter-not-null",
       "technology": "sqlite",
       "task": "ALTER COLUMN SET NOT NULL in SQLite",
@@ -20521,6 +22359,55 @@
         {
           "label": "Browse this area",
           "document": "references/catalog/tls/esp-idf/README.md"
+        }
+      ]
+    },
+    {
+      "alternatives": [],
+      "id": "typescript.ambient-import-attributes",
+      "technology": "typescript",
+      "task": "Import attributes in TypeScript ambient module declarations",
+      "aliases": [
+        "TypeScript",
+        "tsc",
+        "ambient modules",
+        "import attributes",
+        "declare module"
+      ],
+      "event_ids": [
+        "typescript.ambient-import-attributes.documented"
+      ],
+      "support_id": "typescript.ambient-import-attributes.support",
+      "source_ids": [
+        "ts71",
+        "ts-tracker"
+      ],
+      "status": "documented",
+      "area": "modules",
+      "area_title": "Module resolution",
+      "source_path": "catalog/typescript/modules/ambient-import-attributes",
+      "body": "# Import attributes in TypeScript ambient module declarations\n\n## Module resolution · TypeScript 7.1\n\nTypeScript 7.1 adds import attributes to ambient module declarations.\n\nA declaration can require attributes on imports and use them to determine the imported type.\n\nA matching declaration does not check for a file on disk.\n\nMissing files can surface during bundling or at runtime.\n\n[TypeScript 7.1 release notes](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/)\n\n## Official updates\n\n- 2026-12-17 · [TypeScript 7.1](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/) · Stable — This release adds support for import attributes in ambient module declarations.\n",
+      "document": "references/catalog/typescript/modules/ambient-import-attributes/guide.md",
+      "links": [
+        {
+          "label": "Changes",
+          "document": "references/catalog/typescript/modules/ambient-import-attributes/ambient-import-attributes-changes.md"
+        },
+        {
+          "label": "Official sources",
+          "document": "references/catalog/typescript/modules/ambient-import-attributes/ambient-import-attributes-sources.md"
+        },
+        {
+          "label": "Documentary evidence",
+          "document": "references/catalog/typescript/modules/ambient-import-attributes/ambient-import-attributes-verification.md"
+        },
+        {
+          "label": "History",
+          "document": "references/catalog/typescript/modules/ambient-import-attributes/ambient-import-attributes-history.md"
+        },
+        {
+          "label": "Browse this area",
+          "document": "references/catalog/typescript/modules/README.md"
         }
       ]
     },
@@ -20920,6 +22807,10 @@
   "views": {
     "recent_event_ids": [
       "openai-live.voice-and-video.documented",
+      "opentelemetry.span-context.documented",
+      "typescript.ambient-import-attributes.documented",
+      "react-native.swift-package-manager.documented",
+      "nextjs.server-client-boundary.documented",
       "json-schema.ajv-draft-2020-12-compatibility.documented",
       "node.buffer-string-length.documented",
       "javascript.intl-locales-first-day-data.documented",
@@ -20927,6 +22818,7 @@
       "acp.boolean-config-types.documented",
       "jsonpath.rfc9535-python-runtimes.documented",
       "android.emulator-37-3-10.boot-snapshot-fixes",
+      "postgresql.major-minor-upgrades.documented",
       "android-jetpack.stable-artifact-set.documented",
       "android.compose.flexbox-line-item-cap",
       "android.compose.flexbox-stable",
@@ -20948,6 +22840,7 @@
       "build-release.goreleaser-zstd-settings.documented",
       "markdown.reference-label-length.documented",
       "sqlite.runtime-version.upstream-3541",
+      "expo.react-native-target.documented",
       "curl.no-clobber-output-names.documented",
       "json-schema.validate-tuple-by-dialect.documented",
       "node.sqlite-statement-close.24-22",
@@ -20961,6 +22854,8 @@
       "powershell.autosize.preview",
       "web.dialog-light-dismiss.chrome-154",
       "javascript.deferred-module-evaluation.documented",
+      "openapi.path-operations.documented",
+      "react.client-module-tree.documented",
       "json-ld.local-context-loading.documented",
       "node.request-signal.normal-close.24-20",
       "node.sqlite-statement-close.26-8",
@@ -20979,6 +22874,7 @@
       "git.rev-list-oldest.introduced",
       "curl.named-upload-globs.documented",
       "json-ld.pyld-base-expansion.documented",
+      "rest.stateless-requests.documented",
       "android-platform.cross-profile-loopback.documented",
       "android.contacts-picker.ga",
       "android.large-screen-orientation.target-37",
@@ -21042,6 +22938,7 @@
       "curl.no-clobber-output-names",
       "esp-idf.kconfig-options",
       "esp-idf.release-6-1-1",
+      "expo.react-native-target",
       "express.named-route-wildcards",
       "express.repeated-query-keys",
       "fastify.find-route-method-normalization",
@@ -21077,6 +22974,7 @@
       "markdown.reference-label-length",
       "mcp.negotiate-protocol-era",
       "mcp.tasks-as-extension",
+      "nextjs.server-client-boundary",
       "node.blob-stream-as-text",
       "node.buffer-string-length",
       "node.http-request-cancellation",
@@ -21084,7 +22982,10 @@
       "node.temporal-calendar-dates",
       "nvs.flash-storage",
       "openai-live.voice-and-video",
+      "openapi.path-operations",
+      "opentelemetry.span-context",
       "opus.codec-and-library",
+      "postgresql.major-minor-upgrades",
       "powershell.autosize-default-tables",
       "powershell.preserve-json-timestamps",
       "powershell.sha1-file-catalog-warning",
@@ -21092,11 +22993,15 @@
       "python.builtin-frozendict",
       "r.rd2txt-paragraphs",
       "r.rhyper-large-populations",
+      "react-native.swift-package-manager",
+      "react.client-module-tree",
+      "rest.stateless-requests",
       "sqlite.alter-not-null",
       "sqlite.diskused-dot-command",
       "sqlite.enforce-foreign-keys",
       "sqlite.runtime-version",
       "tls.connections",
+      "typescript.ambient-import-attributes",
       "web.autosize-textarea",
       "web.dialog-light-dismiss",
       "web.typed-om-baseline-evidence",

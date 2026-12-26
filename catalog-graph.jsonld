@@ -152,7 +152,7 @@
       "@type": "mdg:Snapshot",
       "key": "catalog",
       "label": "Modern Dev Guidance",
-      "version": "0.1.0-alpha.34",
+      "version": "0.1.0-alpha.35",
       "date": "2026-12-26"
     },
     {
@@ -302,6 +302,20 @@
       },
       "skos:prefLabel": {
         "@value": "ESP-IDF",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/expo",
+      "@type": "skos:Concept",
+      "key": "expo",
+      "label": "Expo",
+      "skos:notation": "expo",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Expo",
         "@language": "en"
       }
     },
@@ -544,6 +558,20 @@
       }
     },
     {
+      "@id": "mdgr:technology/nextjs",
+      "@type": "skos:Concept",
+      "key": "nextjs",
+      "label": "Next.js",
+      "skos:notation": "nextjs",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "Next.js",
+        "@language": "en"
+      }
+    },
+    {
       "@id": "mdgr:technology/node",
       "@type": "skos:Concept",
       "key": "node",
@@ -586,6 +614,34 @@
       }
     },
     {
+      "@id": "mdgr:technology/openapi",
+      "@type": "skos:Concept",
+      "key": "openapi",
+      "label": "OpenAPI",
+      "skos:notation": "openapi",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "OpenAPI",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/opentelemetry",
+      "@type": "skos:Concept",
+      "key": "opentelemetry",
+      "label": "OpenTelemetry",
+      "skos:notation": "opentelemetry",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "OpenTelemetry",
+        "@language": "en"
+      }
+    },
+    {
       "@id": "mdgr:technology/opus",
       "@type": "skos:Concept",
       "key": "opus",
@@ -596,6 +652,20 @@
       },
       "skos:prefLabel": {
         "@value": "Opus",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/postgresql",
+      "@type": "skos:Concept",
+      "key": "postgresql",
+      "label": "PostgreSQL",
+      "skos:notation": "postgresql",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "PostgreSQL",
         "@language": "en"
       }
     },
@@ -642,6 +712,48 @@
       }
     },
     {
+      "@id": "mdgr:technology/react",
+      "@type": "skos:Concept",
+      "key": "react",
+      "label": "React",
+      "skos:notation": "react",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "React",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/react-native",
+      "@type": "skos:Concept",
+      "key": "react-native",
+      "label": "React Native",
+      "skos:notation": "react-native",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "React Native",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/rest",
+      "@type": "skos:Concept",
+      "key": "rest",
+      "label": "REST",
+      "skos:notation": "rest",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "REST",
+        "@language": "en"
+      }
+    },
+    {
       "@id": "mdgr:technology/sqlite",
       "@type": "skos:Concept",
       "key": "sqlite",
@@ -666,6 +778,20 @@
       },
       "skos:prefLabel": {
         "@value": "TLS",
+        "@language": "en"
+      }
+    },
+    {
+      "@id": "mdgr:technology/typescript",
+      "@type": "skos:Concept",
+      "key": "typescript",
+      "label": "TypeScript",
+      "skos:notation": "typescript",
+      "skos:inScheme": {
+        "@id": "mdgr:scheme/technologies"
+      },
+      "skos:prefLabel": {
+        "@value": "TypeScript",
         "@language": "en"
       }
     },
@@ -1275,6 +1401,38 @@
       "label": "ESP-IDF 6.1.1 · ESP-TLS connection functions on ESP32",
       "owner": "Espressif Systems",
       "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/protocols/esp_tls.html"
+    },
+    {
+      "@id": "mdgr:source/expo-changes",
+      "@type": "mdg:Source",
+      "key": "expo-changes",
+      "label": "Expo SDK changelog",
+      "owner": "Expo",
+      "url": "https://expo.dev/changelog"
+    },
+    {
+      "@id": "mdgr:source/expo58",
+      "@type": "mdg:Source",
+      "key": "expo58",
+      "label": "Expo SDK 58 release notes",
+      "owner": "Expo",
+      "url": "https://expo.dev/changelog/sdk-58"
+    },
+    {
+      "@id": "mdgr:source/expo58-matrix",
+      "@type": "mdg:Source",
+      "key": "expo58-matrix",
+      "label": "Expo SDK 58 · Versions of React Native and React",
+      "owner": "Expo",
+      "url": "https://docs.expo.dev/versions/v58.0.0/"
+    },
+    {
+      "@id": "mdgr:source/expo59",
+      "@type": "mdg:Source",
+      "key": "expo59",
+      "label": "Expo SDK 59 beta announcement",
+      "owner": "Expo",
+      "url": "https://expo.dev/changelog/sdk-59-beta"
     },
     {
       "@id": "mdgr:source/express.community",
@@ -2117,6 +2275,30 @@
       "url": "https://modelcontextprotocol.io/specification/"
     },
     {
+      "@id": "mdgr:source/next-components",
+      "@type": "mdg:Source",
+      "key": "next-components",
+      "label": "Next.js App Router · Server and Client Components",
+      "owner": "Vercel",
+      "url": "https://nextjs.org/docs/app/getting-started/server-and-client-components"
+    },
+    {
+      "@id": "mdgr:source/next-news",
+      "@type": "mdg:Source",
+      "key": "next-news",
+      "label": "Next.js blog · Releases",
+      "owner": "Vercel",
+      "url": "https://nextjs.org/blog"
+    },
+    {
+      "@id": "mdgr:source/next165",
+      "@type": "mdg:Source",
+      "key": "next165",
+      "label": "Next.js 16.5 release notes",
+      "owner": "Vercel",
+      "url": "https://nextjs.org/blog/next-16-5"
+    },
+    {
       "@id": "mdgr:source/node.buffer-2419",
       "@type": "mdg:Source",
       "key": "node.buffer-2419",
@@ -2325,6 +2507,22 @@
       "url": "https://developers.openai.com/api/docs/changelog"
     },
     {
+      "@id": "mdgr:source/openapi-latest",
+      "@type": "mdg:Source",
+      "key": "openapi-latest",
+      "label": "Latest published OpenAPI Specification",
+      "owner": "OpenAPI Initiative",
+      "url": "https://spec.openapis.org/oas/latest.html"
+    },
+    {
+      "@id": "mdgr:source/openapi-spec",
+      "@type": "mdg:Source",
+      "key": "openapi-spec",
+      "label": "OpenAPI 3.2.1 · Paths and operations",
+      "owner": "OpenAPI Initiative",
+      "url": "https://spec.openapis.org/oas/v3.2.1.html"
+    },
+    {
       "@id": "mdgr:source/opus-downloads",
       "@type": "mdg:Source",
       "key": "opus-downloads",
@@ -2347,6 +2545,54 @@
       "label": "RFC 6716 · Interactive speech and audio",
       "owner": "IETF",
       "url": "https://www.rfc-editor.org/rfc/rfc6716.html"
+    },
+    {
+      "@id": "mdgr:source/otel-changes",
+      "@type": "mdg:Source",
+      "key": "otel-changes",
+      "label": "OpenTelemetry specification changelog",
+      "owner": "OpenTelemetry Authors",
+      "url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-specification/main/CHANGELOG.md"
+    },
+    {
+      "@id": "mdgr:source/otel-model",
+      "@type": "mdg:Source",
+      "key": "otel-model",
+      "label": "Tracing API · Tracers and span context",
+      "owner": "OpenTelemetry Authors",
+      "url": "https://opentelemetry.io/docs/specs/otel/trace/api/"
+    },
+    {
+      "@id": "mdgr:source/otel-status",
+      "@type": "mdg:Source",
+      "key": "otel-status",
+      "label": "Specification status by signal and component",
+      "owner": "OpenTelemetry Authors",
+      "url": "https://opentelemetry.io/docs/specs/status/"
+    },
+    {
+      "@id": "mdgr:source/pg-notes",
+      "@type": "mdg:Source",
+      "key": "pg-notes",
+      "label": "PostgreSQL archive of release notes",
+      "owner": "PostgreSQL Global Development Group",
+      "url": "https://www.postgresql.org/docs/release/"
+    },
+    {
+      "@id": "mdgr:source/pg-policy",
+      "@type": "mdg:Source",
+      "key": "pg-policy",
+      "label": "PostgreSQL versioning and support policy",
+      "owner": "PostgreSQL Global Development Group",
+      "url": "https://www.postgresql.org/support/versioning/"
+    },
+    {
+      "@id": "mdgr:source/pg19",
+      "@type": "mdg:Source",
+      "key": "pg19",
+      "label": "PostgreSQL 19 release notes",
+      "owner": "PostgreSQL Global Development Group",
+      "url": "https://www.postgresql.org/docs/release/19.0/"
     },
     {
       "@id": "mdgr:source/ps.750",
@@ -2501,6 +2747,70 @@
       "url": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Hypergeometric.html"
     },
     {
+      "@id": "mdgr:source/react-news",
+      "@type": "mdg:Source",
+      "key": "react-news",
+      "label": "React release announcements",
+      "owner": "React Team",
+      "url": "https://react.dev/blog"
+    },
+    {
+      "@id": "mdgr:source/react-server",
+      "@type": "mdg:Source",
+      "key": "react-server",
+      "label": "React Server Components · The use client directive",
+      "owner": "React Team",
+      "url": "https://react.dev/reference/rsc/use-client"
+    },
+    {
+      "@id": "mdgr:source/react193",
+      "@type": "mdg:Source",
+      "key": "react193",
+      "label": "React 19.3 release notes",
+      "owner": "React Team",
+      "url": "https://react.dev/blog/2026/09/09/react-19-3"
+    },
+    {
+      "@id": "mdgr:source/registry-methods",
+      "@type": "mdg:Source",
+      "key": "registry-methods",
+      "label": "HTTP Method Registry · Safety and idempotence",
+      "owner": "IANA",
+      "url": "https://www.iana.org/assignments/http-methods"
+    },
+    {
+      "@id": "mdgr:source/rest-constraints",
+      "@type": "mdg:Source",
+      "key": "rest-constraints",
+      "label": "REST constraints · Dissertation chapter 5",
+      "owner": "Roy T. Fielding",
+      "url": "https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm"
+    },
+    {
+      "@id": "mdgr:source/rn-news",
+      "@type": "mdg:Source",
+      "key": "rn-news",
+      "label": "React Native release announcements",
+      "owner": "Meta · React Native",
+      "url": "https://reactnative.dev/blog/"
+    },
+    {
+      "@id": "mdgr:source/rn-release",
+      "@type": "mdg:Source",
+      "key": "rn-release",
+      "label": "React Native release schedule and support levels",
+      "owner": "Meta · React Native",
+      "url": "https://reactnative.dev/releases/overview"
+    },
+    {
+      "@id": "mdgr:source/rn089",
+      "@type": "mdg:Source",
+      "key": "rn089",
+      "label": "React Native 0.89 release notes",
+      "owner": "Meta · React Native",
+      "url": "https://reactnative.dev/blog/2026/12/09/react-native-0.89"
+    },
+    {
       "@id": "mdgr:source/sqlite.alter-table",
       "@type": "mdg:Source",
       "key": "sqlite.alter-table",
@@ -2635,6 +2945,22 @@
       "label": "RFC 8446 · TLS 1.3",
       "owner": "IETF",
       "url": "https://www.rfc-editor.org/rfc/rfc8446.html"
+    },
+    {
+      "@id": "mdgr:source/ts-tracker",
+      "@type": "mdg:Source",
+      "key": "ts-tracker",
+      "label": "TypeScript team blog · Release announcements",
+      "owner": "Microsoft",
+      "url": "https://devblogs.microsoft.com/typescript/"
+    },
+    {
+      "@id": "mdgr:source/ts71",
+      "@type": "mdg:Source",
+      "key": "ts71",
+      "label": "TypeScript 7.1 release notes",
+      "owner": "Microsoft",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/"
     },
     {
       "@id": "mdgr:source/web.baseline-june",
@@ -3138,6 +3464,18 @@
       "description": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch.",
       "documentedBy": [
         "mdgr:source/esp-idf-611"
+      ]
+    },
+    {
+      "@id": "mdgr:change/expo.react-native-target.documented",
+      "@type": "mdg:Change",
+      "key": "expo.react-native-target.documented",
+      "label": "Expo SDK 58",
+      "version": "Expo SDK 58",
+      "date": "2026-10-15",
+      "description": "Expo SDK 58 includes React Native 0.88.",
+      "documentedBy": [
+        "mdgr:source/expo58"
       ]
     },
     {
@@ -3647,6 +3985,18 @@
       ]
     },
     {
+      "@id": "mdgr:change/nextjs.server-client-boundary.documented",
+      "@type": "mdg:Change",
+      "key": "nextjs.server-client-boundary.documented",
+      "label": "Next.js 16.5",
+      "version": "Next.js 16.5",
+      "date": "2026-12-02",
+      "description": "Next.js 16.5 can generate a bundle report during a production build with `next build --analyze`.",
+      "documentedBy": [
+        "mdgr:source/next165"
+      ]
+    },
+    {
       "@id": "mdgr:change/node.blob-text-stream.24-19",
       "@type": "mdg:Change",
       "key": "node.blob-text-stream.24-19",
@@ -3804,6 +4154,30 @@
       ]
     },
     {
+      "@id": "mdgr:change/openapi.path-operations.documented",
+      "@type": "mdg:Change",
+      "key": "openapi.path-operations.documented",
+      "label": "OpenAPI 3.2.1",
+      "version": "OpenAPI 3.2.1",
+      "date": "2026-09-10",
+      "description": "OpenAPI 3.2.1 describes HTTP API capabilities independently of the programming language.",
+      "documentedBy": [
+        "mdgr:source/openapi-spec"
+      ]
+    },
+    {
+      "@id": "mdgr:change/opentelemetry.span-context.documented",
+      "@type": "mdg:Change",
+      "key": "opentelemetry.span-context.documented",
+      "label": "OpenTelemetry specification 1.64.0",
+      "version": "OpenTelemetry specification 1.64.0",
+      "date": "2026-12-17",
+      "description": "Specification 1.64.0 clarifies how the OpenTelemetry entry in `TraceState` handles trailing zeros and empty entries.",
+      "documentedBy": [
+        "mdgr:source/otel-changes"
+      ]
+    },
+    {
       "@id": "mdgr:change/opus.codec-and-library.documented",
       "@type": "mdg:Change",
       "key": "opus.codec-and-library.documented",
@@ -3813,6 +4187,18 @@
       "description": "Xiph.Org lists libopus 1.6.1 as a stable release with fixes for issues found after 1.6.",
       "documentedBy": [
         "mdgr:source/opus-downloads"
+      ]
+    },
+    {
+      "@id": "mdgr:change/postgresql.major-minor-upgrades.documented",
+      "@type": "mdg:Change",
+      "key": "postgresql.major-minor-upgrades.documented",
+      "label": "PostgreSQL 19",
+      "version": "PostgreSQL 19",
+      "date": "2026-11-19",
+      "description": "PostgreSQL 19 lists dump and restore, `pg_upgrade` and logical replication as paths for migrating data from an earlier release.",
+      "documentedBy": [
+        "mdgr:source/pg19"
       ]
     },
     {
@@ -3915,6 +4301,42 @@
       ]
     },
     {
+      "@id": "mdgr:change/react-native.swift-package-manager.documented",
+      "@type": "mdg:Change",
+      "key": "react-native.swift-package-manager.documented",
+      "label": "React Native 0.89",
+      "version": "React Native 0.89",
+      "date": "2026-12-09",
+      "description": "React Native 0.89 uses Swift Package Manager by default for new apps created with the Community CLI on macOS.",
+      "documentedBy": [
+        "mdgr:source/rn089"
+      ]
+    },
+    {
+      "@id": "mdgr:change/react.client-module-tree.documented",
+      "@type": "mdg:Change",
+      "key": "react.client-module-tree.documented",
+      "label": "React 19.3",
+      "version": "React 19.3",
+      "date": "2026-09-09",
+      "description": "React 19.3 stabilized View Transitions and Fragment Refs.",
+      "documentedBy": [
+        "mdgr:source/react193"
+      ]
+    },
+    {
+      "@id": "mdgr:change/rest.stateless-requests.documented",
+      "@type": "mdg:Change",
+      "key": "rest.stateless-requests.documented",
+      "label": "HTTP Method Registry",
+      "version": "HTTP Method Registry",
+      "date": "2026-06-17",
+      "description": "The IANA HTTP registry lists GET as safe and idempotent, PUT as idempotent but unsafe, and POST as neither.",
+      "documentedBy": [
+        "mdgr:source/registry-methods"
+      ]
+    },
+    {
       "@id": "mdgr:change/sqlite.alter-column-nullability",
       "@type": "mdg:Change",
       "key": "sqlite.alter-column-nullability",
@@ -3974,6 +4396,18 @@
       "description": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async().",
       "documentedBy": [
         "mdgr:source/esp-idf-tls"
+      ]
+    },
+    {
+      "@id": "mdgr:change/typescript.ambient-import-attributes.documented",
+      "@type": "mdg:Change",
+      "key": "typescript.ambient-import-attributes.documented",
+      "label": "TypeScript 7.1",
+      "version": "TypeScript 7.1",
+      "date": "2026-12-17",
+      "description": "TypeScript 7.1 adds import attributes to ambient module declarations.",
+      "documentedBy": [
+        "mdgr:source/ts71"
       ]
     },
     {
@@ -4261,6 +4695,13 @@
       "key": "event/esp-idf.release-6-1-1.documented/1/1",
       "label": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch.",
       "statedIn": "mdgr:change/esp-idf.release-6-1-1.documented"
+    },
+    {
+      "@id": "mdgr:statement/event%2Fexpo.react-native-target.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/expo.react-native-target.documented/1/1",
+      "label": "Expo SDK 58 includes React Native 0.88.",
+      "statedIn": "mdgr:change/expo.react-native-target.documented"
     },
     {
       "@id": "mdgr:statement/event%2Fexpress.named-wildcards.5-0%2F1%2F1",
@@ -4557,6 +4998,13 @@
       "statedIn": "mdgr:change/mcp.tasks-as-extension.documented"
     },
     {
+      "@id": "mdgr:statement/event%2Fnextjs.server-client-boundary.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/nextjs.server-client-boundary.documented/1/1",
+      "label": "Next.js 16.5 can generate a bundle report during a production build with `next build --analyze`.",
+      "statedIn": "mdgr:change/nextjs.server-client-boundary.documented"
+    },
+    {
       "@id": "mdgr:statement/event%2Fnode.blob-text-stream.24-19%2F1%2F1",
       "@type": "mdg:Statement",
       "key": "event/node.blob-text-stream.24-19/1/1",
@@ -4641,11 +5089,32 @@
       "statedIn": "mdgr:change/openai-live.voice-and-video.documented"
     },
     {
+      "@id": "mdgr:statement/event%2Fopenapi.path-operations.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/openapi.path-operations.documented/1/1",
+      "label": "OpenAPI 3.2.1 describes HTTP API capabilities independently of the programming language.",
+      "statedIn": "mdgr:change/openapi.path-operations.documented"
+    },
+    {
+      "@id": "mdgr:statement/event%2Fopentelemetry.span-context.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/opentelemetry.span-context.documented/1/1",
+      "label": "Specification 1.64.0 clarifies how the OpenTelemetry entry in `TraceState` handles trailing zeros and empty entries.",
+      "statedIn": "mdgr:change/opentelemetry.span-context.documented"
+    },
+    {
       "@id": "mdgr:statement/event%2Fopus.codec-and-library.documented%2F1%2F1",
       "@type": "mdg:Statement",
       "key": "event/opus.codec-and-library.documented/1/1",
       "label": "Xiph.Org lists libopus 1.6.1 as a stable release with fixes for issues found after 1.6.",
       "statedIn": "mdgr:change/opus.codec-and-library.documented"
+    },
+    {
+      "@id": "mdgr:statement/event%2Fpostgresql.major-minor-upgrades.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/postgresql.major-minor-upgrades.documented/1/1",
+      "label": "PostgreSQL 19 lists dump and restore, `pg_upgrade` and logical replication as paths for migrating data from an earlier release.",
+      "statedIn": "mdgr:change/postgresql.major-minor-upgrades.documented"
     },
     {
       "@id": "mdgr:statement/event%2Fpowershell.autosize.lts%2F1%2F1",
@@ -4704,6 +5173,27 @@
       "statedIn": "mdgr:change/r.rhyper-large-populations.documented"
     },
     {
+      "@id": "mdgr:statement/event%2Freact-native.swift-package-manager.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/react-native.swift-package-manager.documented/1/1",
+      "label": "React Native 0.89 uses Swift Package Manager by default for new apps created with the Community CLI on macOS.",
+      "statedIn": "mdgr:change/react-native.swift-package-manager.documented"
+    },
+    {
+      "@id": "mdgr:statement/event%2Freact.client-module-tree.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/react.client-module-tree.documented/1/1",
+      "label": "React 19.3 stabilized View Transitions and Fragment Refs.",
+      "statedIn": "mdgr:change/react.client-module-tree.documented"
+    },
+    {
+      "@id": "mdgr:statement/event%2Frest.stateless-requests.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/rest.stateless-requests.documented/1/1",
+      "label": "The IANA HTTP registry lists GET as safe and idempotent, PUT as idempotent but unsafe, and POST as neither.",
+      "statedIn": "mdgr:change/rest.stateless-requests.documented"
+    },
+    {
       "@id": "mdgr:statement/event%2Fsqlite.alter-column-nullability%2F1%2F1",
       "@type": "mdg:Statement",
       "key": "event/sqlite.alter-column-nullability/1/1",
@@ -4744,6 +5234,13 @@
       "key": "event/tls.connections.documented/1/1",
       "label": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async().",
       "statedIn": "mdgr:change/tls.connections.documented"
+    },
+    {
+      "@id": "mdgr:statement/event%2Ftypescript.ambient-import-attributes.documented%2F1%2F1",
+      "@type": "mdg:Statement",
+      "key": "event/typescript.ambient-import-attributes.documented/1/1",
+      "label": "TypeScript 7.1 adds import attributes to ambient module declarations.",
+      "statedIn": "mdgr:change/typescript.ambient-import-attributes.documented"
     },
     {
       "@id": "mdgr:statement/event%2Fweb.dialog-closedby.chrome-134%2F1%2F1",
@@ -5976,6 +6473,41 @@
       "key": "guide/esp-idf.release-6-1-1/8/1",
       "label": "- 2026-11-16 · [ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Release — The HTTP server adds a configurable request body limit of 16 MB by default.",
       "statedIn": "mdgr:guide/esp-idf.release-6-1-1"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fexpo.react-native-target%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/expo.react-native-target/3/1",
+      "label": "Expo SDK 58 includes React Native 0.88.",
+      "statedIn": "mdgr:guide/expo.react-native-target"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fexpo.react-native-target%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/expo.react-native-target/4/1",
+      "label": "Each Expo SDK release targets one React Native version.",
+      "statedIn": "mdgr:guide/expo.react-native-target"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fexpo.react-native-target%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/expo.react-native-target/5/1",
+      "label": "The Expo SDK 58.0.0 row pairs React Native 0.88 with React 19.3.0.",
+      "statedIn": "mdgr:guide/expo.react-native-target"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fexpo.react-native-target%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/expo.react-native-target/6/1",
+      "label": "Expo announced SDK 59 as a beta on December 16, 2026, with React Native 0.89.1.",
+      "statedIn": "mdgr:guide/expo.react-native-target"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fexpo.react-native-target%2F11%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/expo.react-native-target/11/1",
+      "label": "- 2026-12-16 · [Expo SDK 59](https://expo.dev/changelog/sdk-59-beta) · Beta — The beta SDK includes React Native 0.89.1.\n- 2026-10-15 · [Expo SDK 58](https://expo.dev/changelog/sdk-58) · Stable — The stable SDK includes React Native 0.88.",
+      "statedIn": "mdgr:guide/expo.react-native-target"
     },
     {
       "@id": "mdgr:statement/guide%2Fexpress.named-route-wildcards%2F2%2F1",
@@ -7714,6 +8246,48 @@
       "statedIn": "mdgr:guide/mcp.tasks-as-extension"
     },
     {
+      "@id": "mdgr:statement/guide%2Fnextjs.server-client-boundary%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/nextjs.server-client-boundary/3/1",
+      "label": "Layouts and pages in the Next.js App Router are Server Components by default.",
+      "statedIn": "mdgr:guide/nextjs.server-client-boundary"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnextjs.server-client-boundary%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/nextjs.server-client-boundary/4/1",
+      "label": "On the server, Next.js uses React APIs to coordinate rendering by route segment.",
+      "statedIn": "mdgr:guide/nextjs.server-client-boundary"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnextjs.server-client-boundary%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/nextjs.server-client-boundary/5/1",
+      "label": "The `use client` directive marks a boundary in the module graph and brings the file’s imports into the client bundle.",
+      "statedIn": "mdgr:guide/nextjs.server-client-boundary"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnextjs.server-client-boundary%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/nextjs.server-client-boundary/6/1",
+      "label": "React must be able to serialize props passed from a Server Component to a Client Component.",
+      "statedIn": "mdgr:guide/nextjs.server-client-boundary"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnextjs.server-client-boundary%2F7%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/nextjs.server-client-boundary/7/1",
+      "label": "Next.js 16.5 can generate a bundle report during a production build with `next build --analyze`.",
+      "statedIn": "mdgr:guide/nextjs.server-client-boundary"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fnextjs.server-client-boundary%2F11%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/nextjs.server-client-boundary/11/1",
+      "label": "- 2026-12-02 · [Next.js 16.5](https://nextjs.org/blog/next-16-5) · Stable — The production build can now generate a bundle report with next build --analyze.",
+      "statedIn": "mdgr:guide/nextjs.server-client-boundary"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fnode.blob-stream-as-text%2F2%2F1",
       "@type": "mdg:Statement",
       "key": "guide/node.blob-stream-as-text/2/1",
@@ -8134,6 +8708,90 @@
       "statedIn": "mdgr:guide/openai-live.voice-and-video"
     },
     {
+      "@id": "mdgr:statement/guide%2Fopenapi.path-operations%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/openapi.path-operations/3/1",
+      "label": "OpenAPI 3.2.1 describes HTTP API capabilities independently of the programming language.",
+      "statedIn": "mdgr:guide/openapi.path-operations"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopenapi.path-operations%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/openapi.path-operations/4/1",
+      "label": "A Path Item can describe GET, PUT and POST operations separately for the same path.",
+      "statedIn": "mdgr:guide/openapi.path-operations"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopenapi.path-operations%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/openapi.path-operations/5/1",
+      "label": "An `operationId`, when supplied, is case-sensitive and must be unique across the API.",
+      "statedIn": "mdgr:guide/openapi.path-operations"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopenapi.path-operations%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/openapi.path-operations/6/1",
+      "label": "The `query` field describes the HTTP QUERY method on that path.",
+      "statedIn": "mdgr:guide/openapi.path-operations"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopenapi.path-operations%2F7%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/openapi.path-operations/7/1",
+      "label": "IANA classifies QUERY as safe and idempotent.",
+      "statedIn": "mdgr:guide/openapi.path-operations"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopenapi.path-operations%2F11%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/openapi.path-operations/11/1",
+      "label": "- 2026-09-10 · [OpenAPI 3.2.1](https://spec.openapis.org/oas/latest.html) · Specification — The Path Item field query describes the HTTP QUERY method defined in RFC 10008.",
+      "statedIn": "mdgr:guide/openapi.path-operations"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopentelemetry.span-context%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/opentelemetry.span-context/3/1",
+      "label": "A `TracerProvider` gives access to tracers, which create spans to trace operations.",
+      "statedIn": "mdgr:guide/opentelemetry.span-context"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopentelemetry.span-context%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/opentelemetry.span-context/4/1",
+      "label": "The immutable `SpanContext` carries the trace and span identifiers, trace flags and trace state across a distributed context.",
+      "statedIn": "mdgr:guide/opentelemetry.span-context"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopentelemetry.span-context%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/opentelemetry.span-context/5/1",
+      "label": "A valid trace ID has 16 bytes and a valid span ID has 8 bytes, each with at least one nonzero byte.",
+      "statedIn": "mdgr:guide/opentelemetry.span-context"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopentelemetry.span-context%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/opentelemetry.span-context/6/1",
+      "label": "Specification 1.64.0 clarifies how the OpenTelemetry entry in `TraceState` handles trailing zeros and empty entries.",
+      "statedIn": "mdgr:guide/opentelemetry.span-context"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopentelemetry.span-context%2F7%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/opentelemetry.span-context/7/1",
+      "label": "OpenTelemetry clients implement the shared specification independently.",
+      "statedIn": "mdgr:guide/opentelemetry.span-context"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fopentelemetry.span-context%2F12%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/opentelemetry.span-context/12/1",
+      "label": "- 2026-12-17 · [OpenTelemetry specification 1.64.0](https://raw.githubusercontent.com/open-telemetry/opentelemetry-specification/main/CHANGELOG.md) · Specification — The trace specification clarifies handling of the OpenTelemetry entry in TraceState.",
+      "statedIn": "mdgr:guide/opentelemetry.span-context"
+    },
+    {
       "@id": "mdgr:statement/guide%2Fopus.codec-and-library%2F3%2F1",
       "@type": "mdg:Statement",
       "key": "guide/opus.codec-and-library/3/1",
@@ -8160,6 +8818,41 @@
       "key": "guide/opus.codec-and-library/10/1",
       "label": "- 2026-08-04 · [Opus DRED 07](https://datatracker.ietf.org/doc/draft-ietf-mlcodec-opus-dred/) · Draft — The IETF working group draft proposes carrying low-bitrate audio redundancy in the Opus bitstream.",
       "statedIn": "mdgr:guide/opus.codec-and-library"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fpostgresql.major-minor-upgrades%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/postgresql.major-minor-upgrades/3/1",
+      "label": "PostgreSQL 19 lists dump and restore, `pg_upgrade` and logical replication as paths for migrating data from an earlier release.",
+      "statedIn": "mdgr:guide/postgresql.major-minor-upgrades"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fpostgresql.major-minor-upgrades%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/postgresql.major-minor-upgrades/4/1",
+      "label": "Since PostgreSQL 10, the first number identifies the major version and the second identifies the minor release.",
+      "statedIn": "mdgr:guide/postgresql.major-minor-upgrades"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fpostgresql.major-minor-upgrades%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/postgresql.major-minor-upgrades/5/1",
+      "label": "Minor upgrades do not require a dump and restore, although a release can have additional steps.",
+      "statedIn": "mdgr:guide/postgresql.major-minor-upgrades"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fpostgresql.major-minor-upgrades%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/postgresql.major-minor-upgrades/6/1",
+      "label": "PostgreSQL supports each major version for five years after its initial release.",
+      "statedIn": "mdgr:guide/postgresql.major-minor-upgrades"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Fpostgresql.major-minor-upgrades%2F10%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/postgresql.major-minor-upgrades/10/1",
+      "label": "- 2026-11-19 · [PostgreSQL 19.0](https://www.postgresql.org/docs/release/19.0/) · Stable — The new REPACK command reorganizes table data and reclaims disk space.",
+      "statedIn": "mdgr:guide/postgresql.major-minor-upgrades"
     },
     {
       "@id": "mdgr:statement/guide%2Fpowershell.autosize-default-tables%2F2%2F1",
@@ -8454,6 +9147,111 @@
       "key": "guide/r.rhyper-large-populations/5/1",
       "label": "- 2026-10-29 · [R 4.6.2](https://developer.r-project.org/) · Release — Restores paragraph recognition in plain-text help when a paragraph starts with an unindented Rd comment. [Details](https://cran.r-project.org/bin/windows/base/NEWS.R-4.6.2.html)",
       "statedIn": "mdgr:guide/r.rhyper-large-populations"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Freact-native.swift-package-manager%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/react-native.swift-package-manager/3/1",
+      "label": "React Native 0.89 uses Swift Package Manager by default for new apps created with the Community CLI on macOS.",
+      "statedIn": "mdgr:guide/react-native.swift-package-manager"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Freact-native.swift-package-manager%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/react-native.swift-package-manager/4/1",
+      "label": "New projects can still select CocoaPods with the `--skip-spm` option to `init`.",
+      "statedIn": "mdgr:guide/react-native.swift-package-manager"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Freact-native.swift-package-manager%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/react-native.swift-package-manager/5/1",
+      "label": "Existing apps stay on CocoaPods until the project runs `react-native spm add --deintegrate`.",
+      "statedIn": "mdgr:guide/react-native.swift-package-manager"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Freact-native.swift-package-manager%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/react-native.swift-package-manager/6/1",
+      "label": "The release schedule distinguishes the branch cut on November 2 from the stable release on December 9, 2026.",
+      "statedIn": "mdgr:guide/react-native.swift-package-manager"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Freact-native.swift-package-manager%2F10%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/react-native.swift-package-manager/10/1",
+      "label": "- 2026-12-09 · [React Native 0.89](https://reactnative.dev/blog/2026/12/09/react-native-0.89) · Stable — New apps created with the Community CLI on macOS default to Swift Package Manager.",
+      "statedIn": "mdgr:guide/react-native.swift-package-manager"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Freact.client-module-tree%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/react.client-module-tree/3/1",
+      "label": "In React Server Components, `use client` marks a module and its transitive dependencies as client code.",
+      "statedIn": "mdgr:guide/react.client-module-tree"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Freact.client-module-tree%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/react.client-module-tree/4/1",
+      "label": "The directive precedes imports and other code, with comments allowed above it.",
+      "statedIn": "mdgr:guide/react.client-module-tree"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Freact.client-module-tree%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/react.client-module-tree/5/1",
+      "label": "A shared module can run on the server and on the client, depending on which code imports it.",
+      "statedIn": "mdgr:guide/react.client-module-tree"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Freact.client-module-tree%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/react.client-module-tree/6/1",
+      "label": "React 19.3 stabilized View Transitions and Fragment Refs.",
+      "statedIn": "mdgr:guide/react.client-module-tree"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Freact.client-module-tree%2F10%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/react.client-module-tree/10/1",
+      "label": "- 2026-09-09 · [React 19.3](https://react.dev/blog/2026/09/09/react-19-3) · Stable — View Transitions and Fragment Refs are now stable.",
+      "statedIn": "mdgr:guide/react.client-module-tree"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Frest.stateless-requests%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/rest.stateless-requests/3/1",
+      "label": "A REST request carries the information the server needs to understand it without relying on saved session context.",
+      "statedIn": "mdgr:guide/rest.stateless-requests"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Frest.stateless-requests%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/rest.stateless-requests/4/1",
+      "label": "The client keeps the session state.",
+      "statedIn": "mdgr:guide/rest.stateless-requests"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Frest.stateless-requests%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/rest.stateless-requests/5/1",
+      "label": "The uniform interface combines resource identification, manipulation through representations, self-describing messages and hypermedia to drive application state.",
+      "statedIn": "mdgr:guide/rest.stateless-requests"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Frest.stateless-requests%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/rest.stateless-requests/6/1",
+      "label": "The IANA HTTP registry lists GET as safe and idempotent, PUT as idempotent but unsafe, and POST as neither.",
+      "statedIn": "mdgr:guide/rest.stateless-requests"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Frest.stateless-requests%2F10%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/rest.stateless-requests/10/1",
+      "label": "- Index updated 2026-06-17 · [IANA HTTP Method Registry QUERY](https://www.iana.org/assignments/http-methods) · Documentation — IANA lists QUERY as a safe, idempotent HTTP method and cites RFC 10008.",
+      "statedIn": "mdgr:guide/rest.stateless-requests"
     },
     {
       "@id": "mdgr:statement/guide%2Fsqlite.alter-not-null%2F2%2F1",
@@ -8783,6 +9581,41 @@
       "key": "guide/tls.connections/10/1",
       "label": "- 2026-11-16 · [ESP-TLS in ESP-IDF 6.1.1](https://github.com/espressif/esp-idf/releases/tag/v6.1.1) · Documentation — ESP-TLS exposes separate calls for opening blocking and non-blocking connections on ESP32. [Details](https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/protocols/esp_tls.html)",
       "statedIn": "mdgr:guide/tls.connections"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Ftypescript.ambient-import-attributes%2F3%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/typescript.ambient-import-attributes/3/1",
+      "label": "TypeScript 7.1 adds import attributes to ambient module declarations.",
+      "statedIn": "mdgr:guide/typescript.ambient-import-attributes"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Ftypescript.ambient-import-attributes%2F4%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/typescript.ambient-import-attributes/4/1",
+      "label": "A declaration can require attributes on imports and use them to determine the imported type.",
+      "statedIn": "mdgr:guide/typescript.ambient-import-attributes"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Ftypescript.ambient-import-attributes%2F5%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/typescript.ambient-import-attributes/5/1",
+      "label": "A matching declaration does not check for a file on disk.",
+      "statedIn": "mdgr:guide/typescript.ambient-import-attributes"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Ftypescript.ambient-import-attributes%2F6%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/typescript.ambient-import-attributes/6/1",
+      "label": "Missing files can surface during bundling or at runtime.",
+      "statedIn": "mdgr:guide/typescript.ambient-import-attributes"
+    },
+    {
+      "@id": "mdgr:statement/guide%2Ftypescript.ambient-import-attributes%2F9%2F1",
+      "@type": "mdg:Statement",
+      "key": "guide/typescript.ambient-import-attributes/9/1",
+      "label": "- 2026-12-17 · [TypeScript 7.1](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/) · Stable — This release adds support for import attributes in ambient module declarations.",
+      "statedIn": "mdgr:guide/typescript.ambient-import-attributes"
     },
     {
       "@id": "mdgr:statement/guide%2Fweb.autosize-textarea%2F2%2F1",
@@ -9479,6 +10312,15 @@
       "description": "Espressif published ESP-IDF 6.1.1 as a bugfix release for the 6.1 branch."
     },
     {
+      "@id": "mdgr:evidence/expo.react-native-target.source",
+      "@type": "mdg:Evidence",
+      "key": "expo.react-native-target.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-26",
+      "description": "Expo SDK 58 includes React Native 0.88."
+    },
+    {
       "@id": "mdgr:evidence/express.named-route-wildcards.matrix",
       "@type": "mdg:Evidence",
       "key": "express.named-route-wildcards.matrix",
@@ -9859,6 +10701,15 @@
       "description": "Archived official publication for 2026-07-28."
     },
     {
+      "@id": "mdgr:evidence/nextjs.server-client-boundary.source",
+      "@type": "mdg:Evidence",
+      "key": "nextjs.server-client-boundary.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-26",
+      "description": "Layouts and pages in the Next.js App Router are Server Components by default."
+    },
+    {
       "@id": "mdgr:evidence/node.blob.behavior",
       "@type": "mdg:Evidence",
       "key": "node.blob.behavior",
@@ -9973,6 +10824,24 @@
       "description": "GPT-Live can listen while speaking and continue a conversation while a backend agent works."
     },
     {
+      "@id": "mdgr:evidence/openapi.path-operations.source",
+      "@type": "mdg:Evidence",
+      "key": "openapi.path-operations.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-26",
+      "description": "OpenAPI 3.2.1 describes HTTP API capabilities independently of the programming language."
+    },
+    {
+      "@id": "mdgr:evidence/opentelemetry.span-context.source",
+      "@type": "mdg:Evidence",
+      "key": "opentelemetry.span-context.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-26",
+      "description": "A `TracerProvider` gives access to tracers, which create spans to trace operations."
+    },
+    {
       "@id": "mdgr:evidence/opus.codec-and-library.source",
       "@type": "mdg:Evidence",
       "key": "opus.codec-and-library.source",
@@ -9980,6 +10849,15 @@
       "status": "passed",
       "date": "2026-12-24",
       "description": "RFC 6716 defines Opus for interactive speech and audio, including voice calls and videoconferencing."
+    },
+    {
+      "@id": "mdgr:evidence/postgresql.major-minor-upgrades.source",
+      "@type": "mdg:Evidence",
+      "key": "postgresql.major-minor-upgrades.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-26",
+      "description": "PostgreSQL 19 lists dump and restore, `pg_upgrade` and logical replication as paths for migrating data from an earlier release."
     },
     {
       "@id": "mdgr:evidence/powershell.autosize.behavior",
@@ -10081,6 +10959,33 @@
       "description": "Archived official publication for 4.6.2."
     },
     {
+      "@id": "mdgr:evidence/react-native.swift-package-manager.source",
+      "@type": "mdg:Evidence",
+      "key": "react-native.swift-package-manager.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-26",
+      "description": "React Native 0.89 uses Swift Package Manager by default for new apps created with the Community CLI on macOS."
+    },
+    {
+      "@id": "mdgr:evidence/react.client-module-tree.source",
+      "@type": "mdg:Evidence",
+      "key": "react.client-module-tree.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-26",
+      "description": "In React Server Components, `use client` marks a module and its transitive dependencies as client code."
+    },
+    {
+      "@id": "mdgr:evidence/rest.stateless-requests.source",
+      "@type": "mdg:Evidence",
+      "key": "rest.stateless-requests.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-26",
+      "description": "A REST request carries the information the server needs to understand it without relying on saved session context."
+    },
+    {
       "@id": "mdgr:evidence/sqlite.diskused-dot-command.documented.source",
       "@type": "mdg:Evidence",
       "key": "sqlite.diskused-dot-command.documented.source",
@@ -10136,6 +11041,15 @@
       "status": "passed",
       "date": "2026-12-24",
       "description": "ESP-TLS opens blocking connections with esp_tls_conn_new_sync() and non-blocking connections with esp_tls_conn_new_async()."
+    },
+    {
+      "@id": "mdgr:evidence/typescript.ambient-import-attributes.source",
+      "@type": "mdg:Evidence",
+      "key": "typescript.ambient-import-attributes.source",
+      "label": "source",
+      "status": "passed",
+      "date": "2026-12-26",
+      "description": "TypeScript 7.1 adds import attributes to ambient module declarations."
     },
     {
       "@id": "mdgr:evidence/web.autosize.chromium",
@@ -11565,6 +12479,90 @@
       "declaredBy": "mdgr:source/android.compose-compiler"
     },
     {
+      "@id": "mdgr:technologyrelationship/expo.react-58",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "expo.react-58",
+      "label": "Expo SDK 58.0.0 targets React 19.3.0",
+      "fromTechnology": "mdgr:technology/expo",
+      "toTechnology": "mdgr:technology/react",
+      "subjectComponent": "Expo SDK 58.0.0",
+      "targetComponent": "React 19.3.0",
+      "relationshipType": "targets",
+      "description": "Expo SDK 58.0.0 · React column",
+      "status": "declared",
+      "checkedOn": "2026-12-26",
+      "hasDeclaration": [
+        "mdgr:declaration/expo.react-58%2Fexpo58-matrix"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/expo.react-58%2Fexpo58-matrix",
+      "@type": "mdg:Declaration",
+      "key": "expo.react-58/expo58-matrix",
+      "label": "19.3.0",
+      "declaredValue": "19.3.0",
+      "locator": "React version · SDK 58.0.0",
+      "checkedOn": "2026-12-26",
+      "declaredBy": "mdgr:source/expo58-matrix"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/expo.rn-58",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "expo.rn-58",
+      "label": "Expo SDK 58.0.0 targets React Native 0.88",
+      "fromTechnology": "mdgr:technology/expo",
+      "toTechnology": "mdgr:technology/react-native",
+      "subjectComponent": "Expo SDK 58.0.0",
+      "targetComponent": "React Native 0.88",
+      "relationshipType": "targets",
+      "description": "Expo SDK 58.0.0 · React Native column",
+      "status": "declared",
+      "checkedOn": "2026-12-26",
+      "hasDeclaration": [
+        "mdgr:declaration/expo.rn-58%2Fexpo58-matrix"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/expo.rn-58%2Fexpo58-matrix",
+      "@type": "mdg:Declaration",
+      "key": "expo.rn-58/expo58-matrix",
+      "label": "0.88",
+      "declaredValue": "0.88",
+      "locator": "React Native version · SDK 58.0.0",
+      "checkedOn": "2026-12-26",
+      "declaredBy": "mdgr:source/expo58-matrix"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/expo.rn-59-beta",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "expo.rn-59-beta",
+      "label": "Expo SDK 59 beta includes React Native 0.89.1",
+      "fromTechnology": "mdgr:technology/expo",
+      "toTechnology": "mdgr:technology/react-native",
+      "subjectComponent": "Expo SDK 59 beta",
+      "targetComponent": "React Native 0.89.1",
+      "relationshipType": "includes",
+      "description": "Expo SDK 59 · December 16 beta",
+      "status": "declared",
+      "checkedOn": "2026-12-26",
+      "hasDeclaration": [
+        "mdgr:declaration/expo.rn-59-beta%2Fexpo59"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/expo.rn-59-beta%2Fexpo59",
+      "@type": "mdg:Declaration",
+      "key": "expo.rn-59-beta/expo59",
+      "label": "0.89.1",
+      "declaredValue": "0.89.1",
+      "locator": "SDK 59 beta announcement",
+      "checkedOn": "2026-12-26",
+      "declaredBy": "mdgr:source/expo59"
+    },
+    {
       "@id": "mdgr:technologyrelationship/gradle.daemon-21",
       "@type": "mdg:TechnologyRelationship",
       "key": "gradle.daemon-21",
@@ -11815,6 +12813,34 @@
       "locator": "KGP version / 2.5.0 / Gradle min and max versions",
       "checkedOn": "2026-12-12",
       "declaredBy": "mdgr:source/kotlin.gradle-compatibility"
+    },
+    {
+      "@id": "mdgr:technologyrelationship/nextjs.react-rendering",
+      "@type": "mdg:TechnologyRelationship",
+      "key": "nextjs.react-rendering",
+      "label": "Next.js App Router uses React APIs",
+      "fromTechnology": "mdgr:technology/nextjs",
+      "toTechnology": "mdgr:technology/react",
+      "subjectComponent": "Next.js App Router",
+      "targetComponent": "React APIs",
+      "relationshipType": "uses",
+      "description": "Next.js App Router · Server rendering",
+      "status": "declared",
+      "checkedOn": "2026-12-26",
+      "hasDeclaration": [
+        "mdgr:declaration/nextjs.react-rendering%2Fnext-components"
+      ],
+      "testedBy": []
+    },
+    {
+      "@id": "mdgr:declaration/nextjs.react-rendering%2Fnext-components",
+      "@type": "mdg:Declaration",
+      "key": "nextjs.react-rendering/next-components",
+      "label": "React",
+      "declaredValue": "React",
+      "locator": "On the server",
+      "checkedOn": "2026-12-26",
+      "declaredBy": "mdgr:source/next-components"
     },
     {
       "@id": "mdgr:guide/acp.boolean-config-types",
@@ -12396,6 +13422,36 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/esp-idf.release-6-1-1.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/expo.react-native-target",
+      "@type": "mdg:Guide",
+      "key": "expo.react-native-target",
+      "label": "React Native and React versions in the Expo SDK",
+      "technology": "mdgr:technology/expo",
+      "referencesRelationship": [
+        "mdgr:technologyrelationship/expo.react-58",
+        "mdgr:technologyrelationship/expo.rn-58",
+        "mdgr:technologyrelationship/expo.rn-59-beta"
+      ],
+      "guidePath": "catalog/expo/sdk/react-native-target",
+      "area": "sdk",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/expo.react-native-target.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/expo58",
+        "mdgr:source/expo58-matrix",
+        "mdgr:source/expo59",
+        "mdgr:source/expo-changes"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/expo.react-native-target.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],
@@ -13323,6 +14379,33 @@
       "usesFixture": []
     },
     {
+      "@id": "mdgr:guide/nextjs.server-client-boundary",
+      "@type": "mdg:Guide",
+      "key": "nextjs.server-client-boundary",
+      "label": "React Server and Client Components in the Next.js App Router",
+      "technology": "mdgr:technology/nextjs",
+      "referencesRelationship": [
+        "mdgr:technologyrelationship/nextjs.react-rendering"
+      ],
+      "guidePath": "catalog/nextjs/app-router/server-client-boundary",
+      "area": "app-router",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/nextjs.server-client-boundary.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/next165",
+        "mdgr:source/next-components",
+        "mdgr:source/next-news"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/nextjs.server-client-boundary.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/node.blob-stream-as-text",
       "@type": "mdg:Guide",
       "key": "node.blob-stream-as-text",
@@ -13530,6 +14613,56 @@
       "usesFixture": []
     },
     {
+      "@id": "mdgr:guide/openapi.path-operations",
+      "@type": "mdg:Guide",
+      "key": "openapi.path-operations",
+      "label": "HTTP methods and operation identifiers in OpenAPI",
+      "technology": "mdgr:technology/openapi",
+      "referencesRelationship": [],
+      "guidePath": "catalog/openapi/http/path-operations",
+      "area": "http",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/openapi.path-operations.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/openapi-spec",
+        "mdgr:source/openapi-latest",
+        "mdgr:source/registry-methods"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/openapi.path-operations.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/opentelemetry.span-context",
+      "@type": "mdg:Guide",
+      "key": "opentelemetry.span-context",
+      "label": "Trace identity and span context in OpenTelemetry",
+      "technology": "mdgr:technology/opentelemetry",
+      "referencesRelationship": [],
+      "guidePath": "catalog/opentelemetry/tracing/span-context",
+      "area": "tracing",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/opentelemetry.span-context.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/otel-changes",
+        "mdgr:source/otel-model",
+        "mdgr:source/otel-status"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/opentelemetry.span-context.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/opus.codec-and-library",
       "@type": "mdg:Guide",
       "key": "opus.codec-and-library",
@@ -13550,6 +14683,31 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/opus.codec-and-library.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/postgresql.major-minor-upgrades",
+      "@type": "mdg:Guide",
+      "key": "postgresql.major-minor-upgrades",
+      "label": "Major migrations and minor updates in PostgreSQL",
+      "technology": "mdgr:technology/postgresql",
+      "referencesRelationship": [],
+      "guidePath": "catalog/postgresql/maintenance/major-minor-upgrades",
+      "area": "maintenance",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/postgresql.major-minor-upgrades.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/pg19",
+        "mdgr:source/pg-policy",
+        "mdgr:source/pg-notes"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/postgresql.major-minor-upgrades.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],
@@ -13747,6 +14905,86 @@
       "usesFixture": []
     },
     {
+      "@id": "mdgr:guide/react-native.swift-package-manager",
+      "@type": "mdg:Guide",
+      "key": "react-native.swift-package-manager",
+      "label": "Swift Package Manager in new React Native projects",
+      "technology": "mdgr:technology/react-native",
+      "referencesRelationship": [
+        "mdgr:technologyrelationship/expo.rn-58",
+        "mdgr:technologyrelationship/expo.rn-59-beta"
+      ],
+      "guidePath": "catalog/react-native/ios/swift-package-manager",
+      "area": "ios",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/react-native.swift-package-manager.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/rn089",
+        "mdgr:source/rn-release",
+        "mdgr:source/rn-news"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/react-native.swift-package-manager.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/react.client-module-tree",
+      "@type": "mdg:Guide",
+      "key": "react.client-module-tree",
+      "label": "How React marks client modules with use client",
+      "technology": "mdgr:technology/react",
+      "referencesRelationship": [
+        "mdgr:technologyrelationship/expo.react-58",
+        "mdgr:technologyrelationship/nextjs.react-rendering"
+      ],
+      "guidePath": "catalog/react/server-components/client-module-tree",
+      "area": "server-components",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/react.client-module-tree.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/react193",
+        "mdgr:source/react-server",
+        "mdgr:source/react-news"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/react.client-module-tree.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/rest.stateless-requests",
+      "@type": "mdg:Guide",
+      "key": "rest.stateless-requests",
+      "label": "Stateless requests and HTTP method properties in REST",
+      "technology": "mdgr:technology/rest",
+      "referencesRelationship": [],
+      "guidePath": "catalog/rest/http/stateless-requests",
+      "area": "http",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/rest.stateless-requests.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/registry-methods",
+        "mdgr:source/rest-constraints"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/rest.stateless-requests.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
       "@id": "mdgr:guide/sqlite.alter-not-null",
       "@type": "mdg:Guide",
       "key": "sqlite.alter-not-null",
@@ -13875,6 +15113,30 @@
       ],
       "hasEvidence": [
         "mdgr:evidence/tls.connections.source"
+      ],
+      "hasSubject": [],
+      "usesArtifact": [],
+      "usesFixture": []
+    },
+    {
+      "@id": "mdgr:guide/typescript.ambient-import-attributes",
+      "@type": "mdg:Guide",
+      "key": "typescript.ambient-import-attributes",
+      "label": "Import attributes in TypeScript ambient module declarations",
+      "technology": "mdgr:technology/typescript",
+      "referencesRelationship": [],
+      "guidePath": "catalog/typescript/modules/ambient-import-attributes",
+      "area": "modules",
+      "status": "documented",
+      "hasChange": [
+        "mdgr:change/typescript.ambient-import-attributes.documented"
+      ],
+      "citesSource": [
+        "mdgr:source/ts71",
+        "mdgr:source/ts-tracker"
+      ],
+      "hasEvidence": [
+        "mdgr:evidence/typescript.ambient-import-attributes.source"
       ],
       "hasSubject": [],
       "usesArtifact": [],
