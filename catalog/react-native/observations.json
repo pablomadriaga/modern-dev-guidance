@@ -1,0 +1,65 @@
+{
+  "technology": "react-native",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
+  "available": 5,
+  "total": 5,
+  "sources": [
+    {
+      "url": "https://docs.expo.dev/versions/v58.0.0/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "62580bef4fdb46ba1de912b681bf465ac618d74d2f8c728808bc1128b8a3d52c",
+        "records": 9
+      }
+    },
+    {
+      "url": "https://expo.dev/changelog/sdk-59-beta",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "e794c1bb6bc68f7202d63edd3c8e77fba28df52a23a10e92aacdbae92d1682ca",
+        "records": 29
+      }
+    },
+    {
+      "url": "https://reactnative.dev/blog/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "868944adc7637902152f4bc94c8967fa30f8e1923cdb4e79fced550fa458ed2c",
+        "records": 20
+      }
+    },
+    {
+      "url": "https://reactnative.dev/blog/2026/12/09/react-native-0.89",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "42f09f38b464eec09ef4a56e9bd1162ae4c4a005d4c2f289654cb03c00931a2e",
+        "records": 36
+      }
+    },
+    {
+      "url": "https://reactnative.dev/releases/overview",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "4987639bf7809cef9822076249314ea746040e295ebb5b01c0a82a4dfd7a8089",
+        "records": 6
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "React Native",
+      "version": "0.89",
+      "channel": "Stable",
+      "day": "2026-12-09",
+      "url": "https://reactnative.dev/blog/2026/12/09/react-native-0.89",
+      "detail": "New apps created with the Community CLI on macOS default to Swift Package Manager.",
+      "guide": "react-native.swift-package-manager"
+    }
+  ]
+}

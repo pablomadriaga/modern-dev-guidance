@@ -10,43 +10,43 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-26",
-        "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
+        "sha256": "995ef30fc3c4454c233a0171d1685c83a28beea74997b6c758aeb48c64eda185",
         "records": 6,
         "releases": [
           {
             "version": "2.2.0",
             "published_on": "2026-12-11",
-            "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
+            "sha256": "995ef30fc3c4454c233a0171d1685c83a28beea74997b6c758aeb48c64eda185",
             "channel": "stable"
           },
           {
             "version": "2.1.0",
             "published_on": "2026-11-22",
-            "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
+            "sha256": "995ef30fc3c4454c233a0171d1685c83a28beea74997b6c758aeb48c64eda185",
             "channel": "stable"
           },
           {
             "version": "2.0.2",
             "published_on": "2026-10-10",
-            "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
+            "sha256": "995ef30fc3c4454c233a0171d1685c83a28beea74997b6c758aeb48c64eda185",
             "channel": "stable"
           },
           {
             "version": "1.0.1",
             "published_on": "2026-10-09",
-            "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
+            "sha256": "995ef30fc3c4454c233a0171d1685c83a28beea74997b6c758aeb48c64eda185",
             "channel": "stable"
           },
           {
             "version": "2.0.1",
             "published_on": "2026-10-09",
-            "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
+            "sha256": "995ef30fc3c4454c233a0171d1685c83a28beea74997b6c758aeb48c64eda185",
             "channel": "stable"
           },
           {
             "version": "2.0.0",
             "published_on": "2026-10-03",
-            "sha256": "3b06a80f70800e90ded21d96c96ae1936af72dd2cf860e79803324b5e706a2ea",
+            "sha256": "995ef30fc3c4454c233a0171d1685c83a28beea74997b6c758aeb48c64eda185",
             "channel": "stable"
           }
         ]

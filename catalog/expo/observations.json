@@ -1,0 +1,65 @@
+{
+  "technology": "expo",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
+  "available": 4,
+  "total": 4,
+  "sources": [
+    {
+      "url": "https://docs.expo.dev/versions/v58.0.0/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "62580bef4fdb46ba1de912b681bf465ac618d74d2f8c728808bc1128b8a3d52c",
+        "records": 9
+      }
+    },
+    {
+      "url": "https://expo.dev/changelog",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "e83b06e4953ba96ccb46a53aa86ce5b380310663c3d31d4640927c4885ef6ae4",
+        "records": 2
+      }
+    },
+    {
+      "url": "https://expo.dev/changelog/sdk-58",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "a8052f4a649ada1138ec4d1db6faee171a120fbae0d55ba07b7e7bcf71dd5a85",
+        "records": 33
+      }
+    },
+    {
+      "url": "https://expo.dev/changelog/sdk-59-beta",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "e794c1bb6bc68f7202d63edd3c8e77fba28df52a23a10e92aacdbae92d1682ca",
+        "records": 29
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "Expo SDK",
+      "version": "59",
+      "channel": "Beta",
+      "day": "2026-12-16",
+      "url": "https://expo.dev/changelog/sdk-59-beta",
+      "detail": "The beta SDK includes React Native 0.89.1.",
+      "guide": "expo.react-native-target"
+    },
+    {
+      "product": "Expo SDK",
+      "version": "58",
+      "channel": "Stable",
+      "day": "2026-10-15",
+      "url": "https://expo.dev/changelog/sdk-58",
+      "detail": "The stable SDK includes React Native 0.88.",
+      "guide": "expo.react-native-target"
+    }
+  ]
+}

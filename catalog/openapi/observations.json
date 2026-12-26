@@ -1,0 +1,47 @@
+{
+  "technology": "openapi",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
+  "available": 3,
+  "total": 3,
+  "sources": [
+    {
+      "url": "https://spec.openapis.org/oas/latest.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "68a1729054df3707288f1907094de77c64b6f68107da1eb14dbbaa318dcc5e8b",
+        "records": 271
+      }
+    },
+    {
+      "url": "https://spec.openapis.org/oas/v3.2.1.html",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "68a1729054df3707288f1907094de77c64b6f68107da1eb14dbbaa318dcc5e8b",
+        "records": 271
+      }
+    },
+    {
+      "url": "https://www.iana.org/assignments/http-methods",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "e1efb89ef8e7a01159c358b1bc8b810bc157c087c15df62337dfe6bd8fbffcc3",
+        "records": 8
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "OpenAPI",
+      "version": "3.2.1",
+      "channel": "Specification",
+      "day": "2026-09-10",
+      "url": "https://spec.openapis.org/oas/latest.html",
+      "detail": "The Path Item field query describes the HTTP QUERY method defined in RFC 10008.",
+      "guide": "openapi.path-operations"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "alternatives": [],
+  "id": "rest.stateless-requests",
+  "technology": "rest",
+  "task": "Stateless requests and HTTP method properties in REST",
+  "aliases": [
+    "REST",
+    "RESTful",
+    "REST API",
+    "stateless",
+    "uniform interface",
+    "HTTP methods",
+    "REST + OpenAPI",
+    "idempotence"
+  ],
+  "event_ids": [
+    "rest.stateless-requests.documented"
+  ],
+  "support_id": "rest.stateless-requests.support",
+  "source_ids": [
+    "rest-constraints",
+    "registry-methods"
+  ],
+  "status": "documented"
+}

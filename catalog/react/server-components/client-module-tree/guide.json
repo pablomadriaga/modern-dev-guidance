@@ -1,0 +1,24 @@
+{
+  "alternatives": [],
+  "id": "react.client-module-tree",
+  "technology": "react",
+  "task": "How React marks client modules with use client",
+  "aliases": [
+    "React",
+    "React Server Components",
+    "RSC",
+    "use client",
+    "module dependency tree",
+    "Next.js + React"
+  ],
+  "event_ids": [
+    "react.client-module-tree.documented"
+  ],
+  "support_id": "react.client-module-tree.support",
+  "source_ids": [
+    "react-server",
+    "react193",
+    "react-news"
+  ],
+  "status": "documented"
+}

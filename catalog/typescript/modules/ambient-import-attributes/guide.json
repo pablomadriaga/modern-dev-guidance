@@ -1,0 +1,22 @@
+{
+  "alternatives": [],
+  "id": "typescript.ambient-import-attributes",
+  "technology": "typescript",
+  "task": "Import attributes in TypeScript ambient module declarations",
+  "aliases": [
+    "TypeScript",
+    "tsc",
+    "ambient modules",
+    "import attributes",
+    "declare module"
+  ],
+  "event_ids": [
+    "typescript.ambient-import-attributes.documented"
+  ],
+  "support_id": "typescript.ambient-import-attributes.support",
+  "source_ids": [
+    "ts71",
+    "ts-tracker"
+  ],
+  "status": "documented"
+}

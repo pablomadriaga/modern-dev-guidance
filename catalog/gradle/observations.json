@@ -6,15 +6,6 @@
   "total": 30,
   "sources": [
     {
-      "url": "https://api.github.com/repos/gradle/gradle/security-advisories?per_page=100",
-      "available": true,
-      "last": {
-        "observed_on": "2026-12-26",
-        "sha256": "8a7fbe595ee9aa84ed44624f34e0511fee0f5942e69f9a3b4e87889e6a5340ce",
-        "records": 13
-      }
-    },
-    {
       "url": "https://blog.gradle.org/introducing-isolated-projects",
       "available": true,
       "last": {
@@ -28,7 +19,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-26",
-        "sha256": "e7bf609a308b770d20cc2424f30b0fd105ab0296be6501206a0d0fd9a761aa5d",
+        "sha256": "3f2b3c359b9cfab0bcabdc1f02a7ed537411dd2346063ce6e3d55ecd6a2300e8",
         "records": 1
       }
     },
@@ -37,7 +28,7 @@
       "available": true,
       "last": {
         "observed_on": "2026-12-26",
-        "sha256": "683cee8227e005f567965da2e002ecda8ced9ff2fb5c69dd30802736d6ad39cb",
+        "sha256": "adbae7979d8fff9ea0fba81e88d2061669dca2c8d91247f49583da1a239eb9d3",
         "records": 1
       }
     },
@@ -366,6 +357,15 @@
         "observed_on": "2026-12-26",
         "sha256": "fa1b364755d8d82fecf5663a3896c268e8d02f3360a631f373163c1d6de284a0",
         "records": 1
+      }
+    },
+    {
+      "url": "https://github.com/gradle/gradle/security/advisories",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "67deabb72c5564e3e85113f7e18590298df8bc2f75ba1ba1bf6c8d5d1ee839fb",
+        "records": 13
       }
     },
     {

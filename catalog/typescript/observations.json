@@ -1,0 +1,38 @@
+{
+  "technology": "typescript",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
+  "available": 2,
+  "total": 2,
+  "sources": [
+    {
+      "url": "https://devblogs.microsoft.com/typescript/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "9761c72cedcf97710b0c7223854ac692811f31caba730f1d3d5fb233e4cc2ef0",
+        "records": 17
+      }
+    },
+    {
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "3ec4d3e640ea2a72ff4b22d0e6bb696e363fdea8e029d85e3db6121091075e16",
+        "records": 28
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "TypeScript",
+      "version": "7.1",
+      "channel": "Stable",
+      "day": "2026-12-17",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+      "detail": "This release adds support for import attributes in ambient module declarations.",
+      "guide": "typescript.ambient-import-attributes"
+    }
+  ]
+}

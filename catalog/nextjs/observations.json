@@ -1,0 +1,47 @@
+{
+  "technology": "nextjs",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
+  "available": 3,
+  "total": 3,
+  "sources": [
+    {
+      "url": "https://nextjs.org/blog",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "b87347592702da4ae4ff2bf1cc3573e748109d9c19b78f6dc9a56f400d5d4588",
+        "records": 84
+      }
+    },
+    {
+      "url": "https://nextjs.org/blog/next-16-5",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "81fbd313f8f39496cb9b9579a132eb8be45ad5e6187e8cc414621063bf0581ce",
+        "records": 15
+      }
+    },
+    {
+      "url": "https://nextjs.org/docs/app/getting-started/server-and-client-components",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "d7f65e0034116cb92106691d2079a0d39a4aa835672f2da0d521334b1bd2bc27",
+        "records": 18
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "Next.js",
+      "version": "16.5",
+      "channel": "Stable",
+      "day": "2026-12-02",
+      "url": "https://nextjs.org/blog/next-16-5",
+      "detail": "The production build can now generate a bundle report with next build --analyze.",
+      "guide": "nextjs.server-client-boundary"
+    }
+  ]
+}

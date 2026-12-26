@@ -65,3 +65,21 @@ Technology relationships record dated vendor statements or checks in the named e
 - [TLS](tls/README.md). TLS and ESP-TLS connection modes on ESP32.
 
 - [NVS](nvs/README.md). NVS keys, namespaces and commits on ESP32.
+
+- [React Native](react-native/README.md). Swift Package Manager in new React Native projects.
+
+- [Expo](expo/README.md). React Native and React versions in the Expo SDK.
+
+- [Next.js](nextjs/README.md). React Server and Client Components in the Next.js App Router.
+
+- [React](react/README.md). How React marks client modules with use client.
+
+- [TypeScript](typescript/README.md). Import attributes in TypeScript ambient module declarations.
+
+- [PostgreSQL](postgresql/README.md). Major migrations and minor updates in PostgreSQL.
+
+- [REST](rest/README.md). Stateless requests and HTTP method properties in REST.
+
+- [OpenAPI](openapi/README.md). HTTP methods and operation identifiers in OpenAPI.
+
+- [OpenTelemetry](opentelemetry/README.md). Trace identity and span context in OpenTelemetry.

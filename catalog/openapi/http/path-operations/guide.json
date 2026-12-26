@@ -1,0 +1,25 @@
+{
+  "alternatives": [],
+  "id": "openapi.path-operations",
+  "technology": "openapi",
+  "task": "HTTP methods and operation identifiers in OpenAPI",
+  "aliases": [
+    "OpenAPI",
+    "OAS",
+    "Swagger",
+    "REST + OpenAPI",
+    "Path Item Object",
+    "operationId",
+    "HTTP QUERY"
+  ],
+  "event_ids": [
+    "openapi.path-operations.documented"
+  ],
+  "support_id": "openapi.path-operations.support",
+  "source_ids": [
+    "openapi-spec",
+    "openapi-latest",
+    "registry-methods"
+  ],
+  "status": "documented"
+}

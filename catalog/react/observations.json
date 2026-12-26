@@ -1,0 +1,65 @@
+{
+  "technology": "react",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
+  "available": 5,
+  "total": 5,
+  "sources": [
+    {
+      "url": "https://docs.expo.dev/versions/v58.0.0/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "62580bef4fdb46ba1de912b681bf465ac618d74d2f8c728808bc1128b8a3d52c",
+        "records": 9
+      }
+    },
+    {
+      "url": "https://nextjs.org/docs/app/getting-started/server-and-client-components",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "d7f65e0034116cb92106691d2079a0d39a4aa835672f2da0d521334b1bd2bc27",
+        "records": 18
+      }
+    },
+    {
+      "url": "https://react.dev/blog",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "7a9839e2799f7320004016eab0f6d386a9223ce9cd30177ebd1fc129767d1490",
+        "records": 28
+      }
+    },
+    {
+      "url": "https://react.dev/blog/2026/09/09/react-19-3",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "4f11fe00816231302ec9a94b98efb2ee186ef2edb4fd098d9e61fee3c60fc4dc",
+        "records": 13
+      }
+    },
+    {
+      "url": "https://react.dev/reference/rsc/use-client",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "cef516445477d433d0e86dd514a197fea0e4f978371a3532df3c7fa85ec3214b",
+        "records": 19
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "React",
+      "version": "19.3",
+      "channel": "Stable",
+      "day": "2026-09-09",
+      "url": "https://react.dev/blog/2026/09/09/react-19-3",
+      "detail": "View Transitions and Fragment Refs are now stable.",
+      "guide": "react.client-module-tree"
+    }
+  ]
+}

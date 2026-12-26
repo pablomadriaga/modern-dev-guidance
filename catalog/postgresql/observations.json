@@ -1,0 +1,47 @@
+{
+  "technology": "postgresql",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
+  "available": 3,
+  "total": 3,
+  "sources": [
+    {
+      "url": "https://www.postgresql.org/docs/release/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "3034a912967ba8e91e3496f66941e41403c85812d265d4201cc4874ecc1820ee",
+        "records": 3
+      }
+    },
+    {
+      "url": "https://www.postgresql.org/docs/release/19.0/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "c8fafd3d97a6de710259b47d211c59b432b410e4143a5382eba67cab187f3119",
+        "records": 31
+      }
+    },
+    {
+      "url": "https://www.postgresql.org/support/versioning/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "6ac4aebf63e20a431abd356376a278d6565817edbaced8513fc906e951c342b8",
+        "records": 6
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "PostgreSQL",
+      "version": "19.0",
+      "channel": "Stable",
+      "day": "2026-11-19",
+      "url": "https://www.postgresql.org/docs/release/19.0/",
+      "detail": "The new REPACK command reorganizes table data and reclaims disk space.",
+      "guide": "postgresql.major-minor-upgrades"
+    }
+  ]
+}

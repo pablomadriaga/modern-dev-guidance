@@ -1,0 +1,24 @@
+{
+  "alternatives": [],
+  "id": "expo.react-native-target",
+  "technology": "expo",
+  "task": "React Native and React versions in the Expo SDK",
+  "aliases": [
+    "Expo",
+    "Expo SDK",
+    "React Native + Expo",
+    "Expo Go",
+    "Expo beta"
+  ],
+  "event_ids": [
+    "expo.react-native-target.documented"
+  ],
+  "support_id": "expo.react-native-target.support",
+  "source_ids": [
+    "expo58",
+    "expo58-matrix",
+    "expo59",
+    "expo-changes"
+  ],
+  "status": "documented"
+}

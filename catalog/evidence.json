@@ -1138,5 +1138,112 @@
       "esp-idf.target": "esp32"
     },
     "result": "The NVS library stores key-value pairs in flash memory."
+  },
+  {
+    "id": "react-native.swift-package-manager.source",
+    "guide_id": "react-native.swift-package-manager",
+    "kind": "source",
+    "observed_on": "2026-12-26",
+    "status": "passed",
+    "environment": {
+      "react-native.version": "0.89",
+      "host.os": "macOS",
+      "project.generator": "Community CLI"
+    },
+    "result": "React Native 0.89 uses Swift Package Manager by default for new apps created with the Community CLI on macOS."
+  },
+  {
+    "id": "expo.react-native-target.source",
+    "guide_id": "expo.react-native-target",
+    "kind": "source",
+    "observed_on": "2026-12-26",
+    "status": "passed",
+    "environment": {
+      "expo.sdk": "58.0.0",
+      "react-native.version": "0.88",
+      "react.version": "19.3.0"
+    },
+    "result": "Expo SDK 58 includes React Native 0.88."
+  },
+  {
+    "id": "nextjs.server-client-boundary.source",
+    "guide_id": "nextjs.server-client-boundary",
+    "kind": "source",
+    "observed_on": "2026-12-26",
+    "status": "passed",
+    "environment": {
+      "nextjs.router": "App Router",
+      "nextjs.release": "16.5"
+    },
+    "result": "Layouts and pages in the Next.js App Router are Server Components by default."
+  },
+  {
+    "id": "react.client-module-tree.source",
+    "guide_id": "react.client-module-tree",
+    "kind": "source",
+    "observed_on": "2026-12-26",
+    "status": "passed",
+    "environment": {
+      "react.release": "19.3",
+      "react.context": "Server Components"
+    },
+    "result": "In React Server Components, `use client` marks a module and its transitive dependencies as client code."
+  },
+  {
+    "id": "typescript.ambient-import-attributes.source",
+    "guide_id": "typescript.ambient-import-attributes",
+    "kind": "source",
+    "observed_on": "2026-12-26",
+    "status": "passed",
+    "environment": {
+      "typescript.version": "7.1"
+    },
+    "result": "TypeScript 7.1 adds import attributes to ambient module declarations."
+  },
+  {
+    "id": "postgresql.major-minor-upgrades.source",
+    "guide_id": "postgresql.major-minor-upgrades",
+    "kind": "source",
+    "observed_on": "2026-12-26",
+    "status": "passed",
+    "environment": {
+      "postgresql.major": "19"
+    },
+    "result": "PostgreSQL 19 lists dump and restore, `pg_upgrade` and logical replication as paths for migrating data from an earlier release."
+  },
+  {
+    "id": "rest.stateless-requests.source",
+    "guide_id": "rest.stateless-requests",
+    "kind": "source",
+    "observed_on": "2026-12-26",
+    "status": "passed",
+    "environment": {
+      "rest.reference": "Fielding, chapter 5",
+      "http.registry": "2026-06-17"
+    },
+    "result": "A REST request carries the information the server needs to understand it without relying on saved session context."
+  },
+  {
+    "id": "openapi.path-operations.source",
+    "guide_id": "openapi.path-operations",
+    "kind": "source",
+    "observed_on": "2026-12-26",
+    "status": "passed",
+    "environment": {
+      "openapi.version": "3.2.1"
+    },
+    "result": "OpenAPI 3.2.1 describes HTTP API capabilities independently of the programming language."
+  },
+  {
+    "id": "opentelemetry.span-context.source",
+    "guide_id": "opentelemetry.span-context",
+    "kind": "source",
+    "observed_on": "2026-12-26",
+    "status": "passed",
+    "environment": {
+      "opentelemetry.spec": "1.64.0",
+      "opentelemetry.signal": "traces"
+    },
+    "result": "A `TracerProvider` gives access to tracers, which create spans to trace operations."
   }
 ]

@@ -1,0 +1,47 @@
+{
+  "technology": "opentelemetry",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
+  "available": 3,
+  "total": 3,
+  "sources": [
+    {
+      "url": "https://opentelemetry.io/docs/specs/otel/trace/api/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "aad6928d5b19f12aa69138562c39a09ad1fc2c19832d0868f7561faebf3648d7",
+        "records": 41
+      }
+    },
+    {
+      "url": "https://opentelemetry.io/docs/specs/status/",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "832e04ec93ad6941dba410e38c3ed96857dde3de1de7ea24a2f389747a8423be",
+        "records": 9
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-specification/main/CHANGELOG.md",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "ce8e6d8fe3e0a26ee9603d731902aef24dbf23d9e1353ca5444938cf1c50dabc",
+        "records": 1
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "OpenTelemetry specification",
+      "version": "1.64.0",
+      "channel": "Specification",
+      "day": "2026-12-17",
+      "url": "https://raw.githubusercontent.com/open-telemetry/opentelemetry-specification/main/CHANGELOG.md",
+      "detail": "The trace specification clarifies handling of the OpenTelemetry entry in TraceState.",
+      "guide": "opentelemetry.span-context"
+    }
+  ]
+}

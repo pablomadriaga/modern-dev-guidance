@@ -1,0 +1,24 @@
+{
+  "alternatives": [],
+  "id": "postgresql.major-minor-upgrades",
+  "technology": "postgresql",
+  "task": "Major migrations and minor updates in PostgreSQL",
+  "aliases": [
+    "PostgreSQL",
+    "Postgres",
+    "pg_upgrade",
+    "pg_dumpall",
+    "REPACK",
+    "logical replication"
+  ],
+  "event_ids": [
+    "postgresql.major-minor-upgrades.documented"
+  ],
+  "support_id": "postgresql.major-minor-upgrades.support",
+  "source_ids": [
+    "pg19",
+    "pg-policy",
+    "pg-notes"
+  ],
+  "status": "documented"
+}

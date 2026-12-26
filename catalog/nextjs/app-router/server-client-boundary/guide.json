@@ -1,0 +1,25 @@
+{
+  "alternatives": [],
+  "id": "nextjs.server-client-boundary",
+  "technology": "nextjs",
+  "task": "React Server and Client Components in the Next.js App Router",
+  "aliases": [
+    "Next.js",
+    "NextJS",
+    "Next.js + React",
+    "App Router",
+    "RSC",
+    "Server Components",
+    "use client"
+  ],
+  "event_ids": [
+    "nextjs.server-client-boundary.documented"
+  ],
+  "support_id": "nextjs.server-client-boundary.support",
+  "source_ids": [
+    "next-components",
+    "next165",
+    "next-news"
+  ],
+  "status": "documented"
+}

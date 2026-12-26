@@ -1328,5 +1328,140 @@
         "notes": "The NVS library stores key-value pairs in flash memory."
       }
     ]
+  },
+  {
+    "id": "react-native.swift-package-manager.support",
+    "technology": "react-native",
+    "as_of": "2026-12-26",
+    "source_ids": [
+      "rn089"
+    ],
+    "versions": [
+      {
+        "line": "React Native 0.89",
+        "state": "documented",
+        "notes": "React Native 0.89 uses Swift Package Manager by default for new apps created with the Community CLI on macOS."
+      }
+    ]
+  },
+  {
+    "id": "expo.react-native-target.support",
+    "technology": "expo",
+    "as_of": "2026-12-26",
+    "source_ids": [
+      "expo58"
+    ],
+    "versions": [
+      {
+        "line": "Expo SDK 58",
+        "state": "documented",
+        "notes": "Expo SDK 58 includes React Native 0.88."
+      }
+    ]
+  },
+  {
+    "id": "nextjs.server-client-boundary.support",
+    "technology": "nextjs",
+    "as_of": "2026-12-26",
+    "source_ids": [
+      "next165"
+    ],
+    "versions": [
+      {
+        "line": "Next.js 16.5",
+        "state": "documented",
+        "notes": "Next.js 16.5 can generate a bundle report during a production build with `next build --analyze`."
+      }
+    ]
+  },
+  {
+    "id": "react.client-module-tree.support",
+    "technology": "react",
+    "as_of": "2026-12-26",
+    "source_ids": [
+      "react193"
+    ],
+    "versions": [
+      {
+        "line": "React 19.3",
+        "state": "documented",
+        "notes": "React 19.3 stabilized View Transitions and Fragment Refs."
+      }
+    ]
+  },
+  {
+    "id": "typescript.ambient-import-attributes.support",
+    "technology": "typescript",
+    "as_of": "2026-12-26",
+    "source_ids": [
+      "ts71"
+    ],
+    "versions": [
+      {
+        "line": "TypeScript 7.1",
+        "state": "documented",
+        "notes": "TypeScript 7.1 adds import attributes to ambient module declarations."
+      }
+    ]
+  },
+  {
+    "id": "postgresql.major-minor-upgrades.support",
+    "technology": "postgresql",
+    "as_of": "2026-12-26",
+    "source_ids": [
+      "pg19"
+    ],
+    "versions": [
+      {
+        "line": "PostgreSQL 19",
+        "state": "documented",
+        "notes": "PostgreSQL 19 lists dump and restore, `pg_upgrade` and logical replication as paths for migrating data from an earlier release."
+      }
+    ]
+  },
+  {
+    "id": "rest.stateless-requests.support",
+    "technology": "rest",
+    "as_of": "2026-12-26",
+    "source_ids": [
+      "registry-methods"
+    ],
+    "versions": [
+      {
+        "line": "HTTP Method Registry",
+        "state": "documented",
+        "notes": "The IANA HTTP registry lists GET as safe and idempotent, PUT as idempotent but unsafe, and POST as neither."
+      }
+    ]
+  },
+  {
+    "id": "openapi.path-operations.support",
+    "technology": "openapi",
+    "as_of": "2026-12-26",
+    "source_ids": [
+      "openapi-spec"
+    ],
+    "versions": [
+      {
+        "line": "OpenAPI 3.2.1",
+        "state": "documented",
+        "notes": "OpenAPI 3.2.1 describes HTTP API capabilities independently of the programming language."
+      }
+    ]
+  },
+  {
+    "id": "opentelemetry.span-context.support",
+    "technology": "opentelemetry",
+    "as_of": "2026-12-26",
+    "source_ids": [
+      "otel-changes"
+    ],
+    "versions": [
+      {
+        "line": "OpenTelemetry specification 1.64.0",
+        "state": "documented",
+        "notes": "Specification 1.64.0 clarifies how the OpenTelemetry entry in `TraceState` handles trailing zeros and empty entries."
+      }
+    ]
   }
 ]

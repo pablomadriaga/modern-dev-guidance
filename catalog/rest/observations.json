@@ -1,0 +1,39 @@
+{
+  "technology": "rest",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
+  "available": 2,
+  "total": 2,
+  "sources": [
+    {
+      "url": "https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "81df71b62240941f8545a175869129e77c7c45a959c1a76e1eb7e37c8e340a41",
+        "records": 24
+      }
+    },
+    {
+      "url": "https://www.iana.org/assignments/http-methods",
+      "available": true,
+      "last": {
+        "observed_on": "2026-12-26",
+        "sha256": "e1efb89ef8e7a01159c358b1bc8b810bc157c087c15df62337dfe6bd8fbffcc3",
+        "records": 8
+      }
+    }
+  ],
+  "official_updates": [
+    {
+      "product": "IANA HTTP Method Registry",
+      "version": "QUERY",
+      "channel": "Documentation",
+      "day": "2026-06-17",
+      "url": "https://www.iana.org/assignments/http-methods",
+      "detail": "IANA lists QUERY as a safe, idempotent HTTP method and cites RFC 10008.",
+      "stamp": "Index updated",
+      "guide": "rest.stateless-requests"
+    }
+  ]
+}

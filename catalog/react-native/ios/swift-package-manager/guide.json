@@ -1,0 +1,23 @@
+{
+  "alternatives": [],
+  "id": "react-native.swift-package-manager",
+  "technology": "react-native",
+  "task": "Swift Package Manager in new React Native projects",
+  "aliases": [
+    "React Native",
+    "React Native CLI",
+    "SwiftPM",
+    "CocoaPods",
+    "iOS dependencies"
+  ],
+  "event_ids": [
+    "react-native.swift-package-manager.documented"
+  ],
+  "support_id": "react-native.swift-package-manager.support",
+  "source_ids": [
+    "rn089",
+    "rn-release",
+    "rn-news"
+  ],
+  "status": "documented"
+}

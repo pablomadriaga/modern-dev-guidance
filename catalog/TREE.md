@@ -74,6 +74,11 @@
 - [SDK releases](esp-idf/releases/README.md)
   - [What changed in ESP-IDF 6.1.1](esp-idf/releases/release-6-1-1/guide.md)
 
+## [Expo](expo/README.md)
+
+- [SDK dependencies](expo/sdk/README.md)
+  - [React Native and React versions in the Expo SDK](expo/sdk/react-native-target/guide.md)
+
 ## [Express](express/README.md)
 
 - [Routing and migration](express/routing/README.md)
@@ -193,6 +198,11 @@
 - [Protocol extensions](mcp/extensions/README.md)
   - [Tasks as an MCP extension](mcp/extensions/tasks-as-extension/guide.md)
 
+## [Next.js](nextjs/README.md)
+
+- [App Router](nextjs/app-router/README.md)
+  - [React Server and Client Components in the Next.js App Router](nextjs/app-router/server-client-boundary/guide.md)
+
 ## [Node.js](node/README.md)
 
 - [Streams and data encoding](node/streams/README.md)
@@ -216,10 +226,25 @@
 - [Live API sessions](openai-live/sessions/README.md)
   - [GPT-Live voice conversations and video over WebRTC](openai-live/sessions/voice-and-video/guide.md)
 
+## [OpenAPI](openapi/README.md)
+
+- [HTTP interface descriptions](openapi/http/README.md)
+  - [HTTP methods and operation identifiers in OpenAPI](openapi/http/path-operations/guide.md)
+
+## [OpenTelemetry](opentelemetry/README.md)
+
+- [Distributed tracing](opentelemetry/tracing/README.md)
+  - [Trace identity and span context in OpenTelemetry](opentelemetry/tracing/span-context/guide.md)
+
 ## [Opus](opus/README.md)
 
 - [Interactive audio](opus/audio/README.md)
   - [Opus audio and the libopus implementation](opus/audio/codec-and-library/guide.md)
+
+## [PostgreSQL](postgresql/README.md)
+
+- [Versioning and upgrades](postgresql/maintenance/README.md)
+  - [Major migrations and minor updates in PostgreSQL](postgresql/maintenance/major-minor-upgrades/guide.md)
 
 ## [PowerShell](powershell/README.md)
 
@@ -244,6 +269,21 @@
 - [Statistics](r/statistics/README.md)
   - [Sampling large populations with R rhyper](r/statistics/rhyper-large-populations/guide.md)
 
+## [React](react/README.md)
+
+- [React Server Components](react/server-components/README.md)
+  - [How React marks client modules with use client](react/server-components/client-module-tree/guide.md)
+
+## [React Native](react-native/README.md)
+
+- [iOS dependencies](react-native/ios/README.md)
+  - [Swift Package Manager in new React Native projects](react-native/ios/swift-package-manager/guide.md)
+
+## [REST](rest/README.md)
+
+- [Architectural constraints and HTTP](rest/http/README.md)
+  - [Stateless requests and HTTP method properties in REST](rest/http/stateless-requests/guide.md)
+
 ## [SQLite](sqlite/README.md)
 
 - [Schema and migrations](sqlite/schema/README.md)
@@ -259,6 +299,11 @@
 
 - [ESP-IDF on ESP32](tls/esp-idf/README.md)
   - [TLS and ESP-TLS connection modes on ESP32](tls/esp-idf/connections/guide.md)
+
+## [TypeScript](typescript/README.md)
+
+- [Module resolution](typescript/modules/README.md)
+  - [Import attributes in TypeScript ambient module declarations](typescript/modules/ambient-import-attributes/guide.md)
 
 ## [Web platform](web/README.md)
 

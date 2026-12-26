@@ -308,5 +308,93 @@
         "value": "--release"
       }
     ]
+  },
+  {
+    "id": "expo.rn-58",
+    "from": "expo",
+    "to": "react-native",
+    "subject": "Expo SDK 58.0.0",
+    "predicate": "targets",
+    "object": "React Native 0.88",
+    "scope": "Expo SDK 58.0.0 · React Native column",
+    "guide_ids": [
+      "react-native.swift-package-manager",
+      "expo.react-native-target"
+    ],
+    "claims": [
+      {
+        "source_id": "expo58-matrix",
+        "locator": "React Native version · SDK 58.0.0",
+        "value": "0.88"
+      }
+    ],
+    "status": "declared",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "expo.react-58",
+    "from": "expo",
+    "to": "react",
+    "subject": "Expo SDK 58.0.0",
+    "predicate": "targets",
+    "object": "React 19.3.0",
+    "scope": "Expo SDK 58.0.0 · React column",
+    "guide_ids": [
+      "expo.react-native-target",
+      "react.client-module-tree"
+    ],
+    "claims": [
+      {
+        "source_id": "expo58-matrix",
+        "locator": "React version · SDK 58.0.0",
+        "value": "19.3.0"
+      }
+    ],
+    "status": "declared",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "expo.rn-59-beta",
+    "from": "expo",
+    "to": "react-native",
+    "subject": "Expo SDK 59 beta",
+    "predicate": "includes",
+    "object": "React Native 0.89.1",
+    "scope": "Expo SDK 59 · December 16 beta",
+    "guide_ids": [
+      "react-native.swift-package-manager",
+      "expo.react-native-target"
+    ],
+    "claims": [
+      {
+        "source_id": "expo59",
+        "locator": "SDK 59 beta announcement",
+        "value": "0.89.1"
+      }
+    ],
+    "status": "declared",
+    "checked_on": "2026-12-26"
+  },
+  {
+    "id": "nextjs.react-rendering",
+    "from": "nextjs",
+    "to": "react",
+    "subject": "Next.js App Router",
+    "predicate": "uses",
+    "object": "React APIs",
+    "scope": "Next.js App Router · Server rendering",
+    "guide_ids": [
+      "nextjs.server-client-boundary",
+      "react.client-module-tree"
+    ],
+    "claims": [
+      {
+        "source_id": "next-components",
+        "locator": "On the server",
+        "value": "React"
+      }
+    ],
+    "status": "declared",
+    "checked_on": "2026-12-26"
   }
 ]

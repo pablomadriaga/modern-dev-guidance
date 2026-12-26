@@ -1,0 +1,25 @@
+{
+  "alternatives": [],
+  "id": "opentelemetry.span-context",
+  "technology": "opentelemetry",
+  "task": "Trace identity and span context in OpenTelemetry",
+  "aliases": [
+    "OpenTelemetry",
+    "OTel",
+    "SpanContext",
+    "TraceId",
+    "SpanId",
+    "TraceState",
+    "TracerProvider"
+  ],
+  "event_ids": [
+    "opentelemetry.span-context.documented"
+  ],
+  "support_id": "opentelemetry.span-context.support",
+  "source_ids": [
+    "otel-model",
+    "otel-status",
+    "otel-changes"
+  ],
+  "status": "documented"
+}
