@@ -1,7 +1,7 @@
 {
   "technology": "jdk",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 16,
   "total": 16,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://developer.android.com/build/releases/agp-9-2-0-release-notes?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "7a4dd48a66aa8d621aa985674a2f639e1cc0ed4633f738d2916ea7ba46912015",
+        "observed_on": "2026-12-26",
+        "sha256": "a80234fb80ecc237035b88d4adaa4e0d71d329c255d466934c02b445d8ae14d1",
         "records": 1
       }
     },
@@ -18,7 +18,7 @@
       "url": "https://docs.gradle.org/current/userguide/compatibility.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "891c0da421de6813a8136a53b01c2d28a93c2388f1f564a2585eb4ab05a690c7",
         "records": 1
       }
@@ -27,7 +27,7 @@
       "url": "https://docs.gradle.org/current/userguide/toolchains.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "fa1b364755d8d82fecf5663a3896c268e8d02f3360a631f373163c1d6de284a0",
         "records": 1
       }
@@ -36,7 +36,7 @@
       "url": "https://docs.oracle.com/en/java/javase/27/docs/specs/man/javac.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "a45eeeafcbed6ce3b71a6ca1e26a8180fba57e60a630267a09e735f1564cfd6c",
         "records": 1
       }
@@ -45,8 +45,8 @@
       "url": "https://openjdk.org/jeps/247",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "b5823c1bb640e1a23cf6dd317955307e84d46fb53da82ec3224fec1f47d60509",
+        "observed_on": "2026-12-26",
+        "sha256": "781ab1a93724ab217eafe601862c717fc90481f6e51c94be3b3e23d4f30e1d02",
         "records": 1
       }
     },
@@ -54,14 +54,14 @@
       "url": "https://openjdk.org/projects/jdk/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "4b2c490de76023f93ecb9ca3bb3c555e0b284807cf636855a4262b1aa1de1c6a",
+        "observed_on": "2026-12-26",
+        "sha256": "102c74dca5518e29bbaf41ba5e7cf8c776d80074360eff1db03f1317cfb41d71",
         "records": 1,
         "releases": [
           {
             "version": "27",
             "published_on": "2026-09-15",
-            "sha256": "4b2c490de76023f93ecb9ca3bb3c555e0b284807cf636855a4262b1aa1de1c6a",
+            "sha256": "102c74dca5518e29bbaf41ba5e7cf8c776d80074360eff1db03f1317cfb41d71",
             "channel": "unspecified"
           }
         ]
@@ -71,8 +71,8 @@
       "url": "https://openjdk.org/projects/jdk9/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "9162d35fa3d3c6f83e2396d614c29aafbfc773b4ff2cbc8d086f1b6e941f98ef",
+        "observed_on": "2026-12-26",
+        "sha256": "787e5bfe5691df1ef727de059651f021d13fad683be50d8e354b71df00b75eaf",
         "records": 1
       }
     },
@@ -80,8 +80,8 @@
       "url": "https://www.oracle.com/java/technologies/java-se-support-roadmap.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "20165b51fb4c6ef6d1300c9ae25447b8ad7731c232e7e2143fdd8402f4ff05ae",
+        "observed_on": "2026-12-26",
+        "sha256": "d812387f549a1ff8a51bda807cb8ee9385b96d4b1b8950e49c700983326fa24a",
         "records": 1
       }
     },
@@ -89,44 +89,44 @@
       "url": "https://www.oracle.com/java/technologies/javase/11all-relnotes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "931d733fdb194954b71a57b6a0017e6ed77bedfe71ae9292e863e17bf898f4bf",
+        "observed_on": "2026-12-26",
+        "sha256": "28c778b29ebd24529ff81178f890c3e8164320cb7b4af465c4a8381aa23669e7",
         "records": 6,
         "releases": [
           {
             "version": "11.0.33.1",
             "published_on": "2026-11-17",
-            "sha256": "931d733fdb194954b71a57b6a0017e6ed77bedfe71ae9292e863e17bf898f4bf",
+            "sha256": "28c778b29ebd24529ff81178f890c3e8164320cb7b4af465c4a8381aa23669e7",
             "channel": "unspecified"
           },
           {
             "version": "11.0.33.0.3",
             "published_on": "2026-10-24",
-            "sha256": "931d733fdb194954b71a57b6a0017e6ed77bedfe71ae9292e863e17bf898f4bf",
+            "sha256": "28c778b29ebd24529ff81178f890c3e8164320cb7b4af465c4a8381aa23669e7",
             "channel": "unspecified"
           },
           {
             "version": "11.0.33.0.2",
             "published_on": "2026-10-21",
-            "sha256": "931d733fdb194954b71a57b6a0017e6ed77bedfe71ae9292e863e17bf898f4bf",
+            "sha256": "28c778b29ebd24529ff81178f890c3e8164320cb7b4af465c4a8381aa23669e7",
             "channel": "unspecified"
           },
           {
             "version": "11.0.33",
             "published_on": "2026-10-20",
-            "sha256": "931d733fdb194954b71a57b6a0017e6ed77bedfe71ae9292e863e17bf898f4bf",
+            "sha256": "28c778b29ebd24529ff81178f890c3e8164320cb7b4af465c4a8381aa23669e7",
             "channel": "unspecified"
           },
           {
             "version": "11.0.32.1",
             "published_on": "2026-08-18",
-            "sha256": "931d733fdb194954b71a57b6a0017e6ed77bedfe71ae9292e863e17bf898f4bf",
+            "sha256": "28c778b29ebd24529ff81178f890c3e8164320cb7b4af465c4a8381aa23669e7",
             "channel": "unspecified"
           },
           {
             "version": "11.0.32",
             "published_on": "2026-07-21",
-            "sha256": "931d733fdb194954b71a57b6a0017e6ed77bedfe71ae9292e863e17bf898f4bf",
+            "sha256": "28c778b29ebd24529ff81178f890c3e8164320cb7b4af465c4a8381aa23669e7",
             "channel": "unspecified"
           }
         ]
@@ -136,44 +136,44 @@
       "url": "https://www.oracle.com/java/technologies/javase/17all-relnotes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "44ea646311142fa4a2fdca91cc18987acab52d8072c2fb6d97ee868e30da488b",
+        "observed_on": "2026-12-26",
+        "sha256": "3eac8e38c641ccc558af951d392ca5c484e70404a6d23184841f9d73adf22a2d",
         "records": 6,
         "releases": [
           {
             "version": "17.0.21.1",
             "published_on": "2026-11-17",
-            "sha256": "44ea646311142fa4a2fdca91cc18987acab52d8072c2fb6d97ee868e30da488b",
+            "sha256": "3eac8e38c641ccc558af951d392ca5c484e70404a6d23184841f9d73adf22a2d",
             "channel": "unspecified"
           },
           {
             "version": "17.0.21.0.3",
             "published_on": "2026-10-24",
-            "sha256": "44ea646311142fa4a2fdca91cc18987acab52d8072c2fb6d97ee868e30da488b",
+            "sha256": "3eac8e38c641ccc558af951d392ca5c484e70404a6d23184841f9d73adf22a2d",
             "channel": "unspecified"
           },
           {
             "version": "17.0.21.0.2",
             "published_on": "2026-10-21",
-            "sha256": "44ea646311142fa4a2fdca91cc18987acab52d8072c2fb6d97ee868e30da488b",
+            "sha256": "3eac8e38c641ccc558af951d392ca5c484e70404a6d23184841f9d73adf22a2d",
             "channel": "unspecified"
           },
           {
             "version": "17.0.21",
             "published_on": "2026-10-20",
-            "sha256": "44ea646311142fa4a2fdca91cc18987acab52d8072c2fb6d97ee868e30da488b",
+            "sha256": "3eac8e38c641ccc558af951d392ca5c484e70404a6d23184841f9d73adf22a2d",
             "channel": "unspecified"
           },
           {
             "version": "17.0.20.1",
             "published_on": "2026-08-18",
-            "sha256": "44ea646311142fa4a2fdca91cc18987acab52d8072c2fb6d97ee868e30da488b",
+            "sha256": "3eac8e38c641ccc558af951d392ca5c484e70404a6d23184841f9d73adf22a2d",
             "channel": "unspecified"
           },
           {
             "version": "17.0.20",
             "published_on": "2026-07-21",
-            "sha256": "44ea646311142fa4a2fdca91cc18987acab52d8072c2fb6d97ee868e30da488b",
+            "sha256": "3eac8e38c641ccc558af951d392ca5c484e70404a6d23184841f9d73adf22a2d",
             "channel": "unspecified"
           }
         ]
@@ -183,44 +183,44 @@
       "url": "https://www.oracle.com/java/technologies/javase/21all-relnotes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "c15d93fa0540fe101c3e20062e9fe2ef6bebd89b95f18484f6999f3cc6edfb4f",
+        "observed_on": "2026-12-26",
+        "sha256": "91aaba3dd832736b571fcd1db1a3674bbffe6da6f405a98e20be9d24d64d19b0",
         "records": 6,
         "releases": [
           {
             "version": "21.0.13.1",
             "published_on": "2026-11-17",
-            "sha256": "c15d93fa0540fe101c3e20062e9fe2ef6bebd89b95f18484f6999f3cc6edfb4f",
+            "sha256": "91aaba3dd832736b571fcd1db1a3674bbffe6da6f405a98e20be9d24d64d19b0",
             "channel": "unspecified"
           },
           {
             "version": "21.0.13.0.3",
             "published_on": "2026-10-24",
-            "sha256": "c15d93fa0540fe101c3e20062e9fe2ef6bebd89b95f18484f6999f3cc6edfb4f",
+            "sha256": "91aaba3dd832736b571fcd1db1a3674bbffe6da6f405a98e20be9d24d64d19b0",
             "channel": "unspecified"
           },
           {
             "version": "21.0.13.0.2",
             "published_on": "2026-10-21",
-            "sha256": "c15d93fa0540fe101c3e20062e9fe2ef6bebd89b95f18484f6999f3cc6edfb4f",
+            "sha256": "91aaba3dd832736b571fcd1db1a3674bbffe6da6f405a98e20be9d24d64d19b0",
             "channel": "unspecified"
           },
           {
             "version": "21.0.13",
             "published_on": "2026-10-20",
-            "sha256": "c15d93fa0540fe101c3e20062e9fe2ef6bebd89b95f18484f6999f3cc6edfb4f",
+            "sha256": "91aaba3dd832736b571fcd1db1a3674bbffe6da6f405a98e20be9d24d64d19b0",
             "channel": "unspecified"
           },
           {
             "version": "21.0.12.1",
             "published_on": "2026-08-18",
-            "sha256": "c15d93fa0540fe101c3e20062e9fe2ef6bebd89b95f18484f6999f3cc6edfb4f",
+            "sha256": "91aaba3dd832736b571fcd1db1a3674bbffe6da6f405a98e20be9d24d64d19b0",
             "channel": "unspecified"
           },
           {
             "version": "21.0.12",
             "published_on": "2026-07-21",
-            "sha256": "c15d93fa0540fe101c3e20062e9fe2ef6bebd89b95f18484f6999f3cc6edfb4f",
+            "sha256": "91aaba3dd832736b571fcd1db1a3674bbffe6da6f405a98e20be9d24d64d19b0",
             "channel": "unspecified"
           }
         ]
@@ -230,7 +230,7 @@
       "url": "https://www.oracle.com/java/technologies/javase/25all-relnotes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "242b563bc8542e16eeb564d646eb8c26ad16718281fad235c714fb6d722bb82e",
         "records": 6,
         "releases": [
@@ -277,20 +277,20 @@
       "url": "https://www.oracle.com/java/technologies/javase/26all-relnotes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "1cefdaf5950bfaa2a2b98662cdd40611002513603362f59e59f0bfae2677a4ba",
+        "observed_on": "2026-12-26",
+        "sha256": "e498079429dec72bf550452f8e11e4a5a6bfa637bcc017ad148ec209916310c8",
         "records": 2,
         "releases": [
           {
             "version": "26.0.2.1",
             "published_on": "2026-08-18",
-            "sha256": "1cefdaf5950bfaa2a2b98662cdd40611002513603362f59e59f0bfae2677a4ba",
+            "sha256": "e498079429dec72bf550452f8e11e4a5a6bfa637bcc017ad148ec209916310c8",
             "channel": "unspecified"
           },
           {
             "version": "26.0.2",
             "published_on": "2026-07-21",
-            "sha256": "1cefdaf5950bfaa2a2b98662cdd40611002513603362f59e59f0bfae2677a4ba",
+            "sha256": "e498079429dec72bf550452f8e11e4a5a6bfa637bcc017ad148ec209916310c8",
             "channel": "unspecified"
           }
         ]
@@ -300,32 +300,32 @@
       "url": "https://www.oracle.com/java/technologies/javase/27all-relnotes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "e206ac7c342a31b84134dcdb859cce68c2f8530e30c62210d2b657e0516c7b49",
+        "observed_on": "2026-12-26",
+        "sha256": "a6a9b2db5026edf433c5e36f12bdd16ef766d8cddf16fc42a47b1cd52f930727",
         "records": 4,
         "releases": [
           {
             "version": "27.0.1.1",
             "published_on": "2026-11-17",
-            "sha256": "e206ac7c342a31b84134dcdb859cce68c2f8530e30c62210d2b657e0516c7b49",
+            "sha256": "a6a9b2db5026edf433c5e36f12bdd16ef766d8cddf16fc42a47b1cd52f930727",
             "channel": "unspecified"
           },
           {
             "version": "27.0.1.0.3",
             "published_on": "2026-10-24",
-            "sha256": "e206ac7c342a31b84134dcdb859cce68c2f8530e30c62210d2b657e0516c7b49",
+            "sha256": "a6a9b2db5026edf433c5e36f12bdd16ef766d8cddf16fc42a47b1cd52f930727",
             "channel": "unspecified"
           },
           {
             "version": "27.0.1.0.2",
             "published_on": "2026-10-21",
-            "sha256": "e206ac7c342a31b84134dcdb859cce68c2f8530e30c62210d2b657e0516c7b49",
+            "sha256": "a6a9b2db5026edf433c5e36f12bdd16ef766d8cddf16fc42a47b1cd52f930727",
             "channel": "unspecified"
           },
           {
             "version": "27.0.1",
             "published_on": "2026-10-20",
-            "sha256": "e206ac7c342a31b84134dcdb859cce68c2f8530e30c62210d2b657e0516c7b49",
+            "sha256": "a6a9b2db5026edf433c5e36f12bdd16ef766d8cddf16fc42a47b1cd52f930727",
             "channel": "unspecified"
           }
         ]
@@ -335,32 +335,32 @@
       "url": "https://www.oracle.com/java/technologies/javase/8all-relnotes.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "4d3c9872d1077e7c0c51f777541c55f862a8959b4938321a61b06826203831c3",
+        "observed_on": "2026-12-26",
+        "sha256": "a59fa39125fa5d633dbe8cf387ad9cd317f117c6822a90d7135be54d97efa01f",
         "records": 6,
         "releases": [
           {
             "version": "8u513",
             "published_on": "2026-11-17",
-            "sha256": "4d3c9872d1077e7c0c51f777541c55f862a8959b4938321a61b06826203831c3",
+            "sha256": "a59fa39125fa5d633dbe8cf387ad9cd317f117c6822a90d7135be54d97efa01f",
             "channel": "unspecified"
           },
           {
             "version": "8u511",
             "published_on": "2026-10-20",
-            "sha256": "4d3c9872d1077e7c0c51f777541c55f862a8959b4938321a61b06826203831c3",
+            "sha256": "a59fa39125fa5d633dbe8cf387ad9cd317f117c6822a90d7135be54d97efa01f",
             "channel": "unspecified"
           },
           {
             "version": "8u503",
             "published_on": "2026-08-18",
-            "sha256": "4d3c9872d1077e7c0c51f777541c55f862a8959b4938321a61b06826203831c3",
+            "sha256": "a59fa39125fa5d633dbe8cf387ad9cd317f117c6822a90d7135be54d97efa01f",
             "channel": "unspecified"
           },
           {
             "version": "8u501",
             "published_on": "2026-07-21",
-            "sha256": "4d3c9872d1077e7c0c51f777541c55f862a8959b4938321a61b06826203831c3",
+            "sha256": "a59fa39125fa5d633dbe8cf387ad9cd317f117c6822a90d7135be54d97efa01f",
             "channel": "unspecified"
           }
         ]
@@ -370,8 +370,8 @@
       "url": "https://www.oracle.com/java/technologies/javase/jdk-relnotes-index.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "917812dfb8a83ee61db80945cfebd005847ebbfdb19c262bdad1dae1aba93b06",
+        "observed_on": "2026-12-26",
+        "sha256": "f37d77a1ad7d11dae7ed4ff9f71d47be4ad0ce98ce6713d6d30622bdeeb3e434",
         "records": 1
       }
     }

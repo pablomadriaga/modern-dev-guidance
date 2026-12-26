@@ -1,7 +1,7 @@
 {
   "technology": "esp-idf",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 4,
   "total": 4,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/kconfig-reference.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "2b1e405353450f63bee40ca2795b945e84542f29fc56f69d80da300ddd265d9a",
         "records": 2896
       }
@@ -18,7 +18,7 @@
       "url": "https://github.com/espressif/esp-idf-kconfig/releases",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "0d189d7f20d90980a5e0ce9f4f287bf2a42f445449f010505272ac6c62d67d8e",
         "records": 10,
         "releases": [
@@ -89,98 +89,98 @@
       "url": "https://github.com/espressif/esp-idf/releases",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+        "observed_on": "2026-12-26",
+        "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
         "records": 15,
         "releases": [
           {
             "version": "5.5.7",
             "published_on": "2026-12-16",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "stable"
           },
           {
             "version": "6.2-beta1",
             "published_on": "2026-12-08",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "preview"
           },
           {
             "version": "5.4.5",
             "published_on": "2026-11-27",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "stable"
           },
           {
             "version": "6.1.1",
             "published_on": "2026-11-16",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "stable"
           },
           {
             "version": "5.5.6",
             "published_on": "2026-10-16",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "stable"
           },
           {
             "version": "5.3.6",
             "published_on": "2026-09-15",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "stable"
           },
           {
             "version": "5.2.8",
             "published_on": "2026-09-11",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "stable"
           },
           {
             "version": "6.0.3",
             "published_on": "2026-09-02",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "stable"
           },
           {
             "version": "6.1",
             "published_on": "2026-08-27",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "stable"
           },
           {
             "version": "6.1-rc1",
             "published_on": "2026-08-18",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "preview"
           },
           {
             "version": "5.5.5",
             "published_on": "2026-07-17",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "stable"
           },
           {
             "version": "6.0.2",
             "published_on": "2026-06-29",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "stable"
           },
           {
             "version": "6.1-beta1",
             "published_on": "2026-06-29",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "preview"
           },
           {
             "version": "5.2.7",
             "published_on": "2026-05-19",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "stable"
           },
           {
             "version": "6.0.1",
             "published_on": "2026-04-27",
-            "sha256": "576bb7c00b0d6878e81b7648474abf8cfd6c5917741a00544d5dfe9854b75f8e",
+            "sha256": "b0a2f4634ff0e4d782318c2632fc3edf4b9d2cd8e74a90e271925463463e34b1",
             "channel": "stable"
           }
         ]
@@ -190,8 +190,8 @@
       "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "4116c2e12813cd8ec77d29f54b00529226525251977d8eefec2d8b5a3e5030e0",
+        "observed_on": "2026-12-26",
+        "sha256": "f3cc742e950bc2f07b84a1a1ded2e8c3c287c5d93d675e4caa9a060009290e27",
         "records": 17
       }
     }

@@ -1,7 +1,7 @@
 {
   "technology": "freertos",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 3,
   "total": 3,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/system/freertos.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "2bb55f7be359299e6775d00f262dd33edf0a745693a068b7fda6da5b04236ac6",
         "records": 15
       }
@@ -18,8 +18,8 @@
       "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "4116c2e12813cd8ec77d29f54b00529226525251977d8eefec2d8b5a3e5030e0",
+        "observed_on": "2026-12-26",
+        "sha256": "f3cc742e950bc2f07b84a1a1ded2e8c3c287c5d93d675e4caa9a060009290e27",
         "records": 17
       }
     },
@@ -27,26 +27,26 @@
       "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/releases",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "117ea6495e901b9d549a3564fe870cd6406309f618c75490846e04abdce83ac1",
+        "observed_on": "2026-12-26",
+        "sha256": "6ba13b0d63ddb609f73a0e58d0a3e2755db053f406b7391e3db895e45f282fb7",
         "records": 3,
         "releases": [
           {
             "version": "11.3.3",
             "published_on": "2026-10-30",
-            "sha256": "117ea6495e901b9d549a3564fe870cd6406309f618c75490846e04abdce83ac1",
+            "sha256": "6ba13b0d63ddb609f73a0e58d0a3e2755db053f406b7391e3db895e45f282fb7",
             "channel": "stable"
           },
           {
             "version": "11.3.2",
             "published_on": "2026-10-16",
-            "sha256": "117ea6495e901b9d549a3564fe870cd6406309f618c75490846e04abdce83ac1",
+            "sha256": "6ba13b0d63ddb609f73a0e58d0a3e2755db053f406b7391e3db895e45f282fb7",
             "channel": "stable"
           },
           {
             "version": "11.3.1",
             "published_on": "2026-08-21",
-            "sha256": "117ea6495e901b9d549a3564fe870cd6406309f618c75490846e04abdce83ac1",
+            "sha256": "6ba13b0d63ddb609f73a0e58d0a3e2755db053f406b7391e3db895e45f282fb7",
             "channel": "stable"
           }
         ]

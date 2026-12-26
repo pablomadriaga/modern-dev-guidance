@@ -1,7 +1,7 @@
 {
   "technology": "ci",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 8,
   "total": 8,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://api.github.com/zen",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "fe193b8ede8239cd7f81546476d9b30b1d1108e1a022504f832d921f76e9b7ff",
+        "observed_on": "2026-12-26",
+        "sha256": "cca6a89529e8de5218955e8a972f5b156175b155bd3de458d00deae1203742fc",
         "records": 0
       }
     },
@@ -18,16 +18,16 @@
       "url": "https://blog.github.com/changelog/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "3c344a00726598606e3d87d7a32eef69431d02c7dbb1eb30a1797cf971e23d19",
-        "records": 47
+        "observed_on": "2026-12-26",
+        "sha256": "e1b6ed4efcdfaf34ad5027e09c5a9b0fd09118ce1e36c16b704e8b0fd0700488",
+        "records": 46
       }
     },
     {
       "url": "https://blog.github.com/changelog/2026-07-30-reference-same-repository-actions-with-self-repository-syntax/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "37fbc640a412e491391abfa1452f40b7b2da3b24ff13c70663c947d2b80f53a7",
         "records": 1
       }
@@ -36,7 +36,7 @@
       "url": "https://blog.github.com/changelog/2026-09-24-expired-github-actions-artifacts-no-longer-shown-in-ui-and-api/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "f092f305977b3e01dbbc886abcf46db8ca46039755be91c9b024f8dfe732c5b2",
         "records": 1
       }
@@ -45,7 +45,7 @@
       "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "d88d524278d4d1c858fb658ed57144732141403cf6c308f2cafdf612c4e3aee1",
         "records": 1
       }
@@ -54,8 +54,8 @@
       "url": "https://github.com/actions/runner-images/releases",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "5f22ffca85fa2cc23d993ce7c604a2ba0125c99a07447a504147c7f304338b55",
+        "observed_on": "2026-12-26",
+        "sha256": "4228b43fbfd9675555272c7c1571e3b06744280129cc8dfacd427b4f54af2412",
         "records": 401
       }
     },
@@ -63,8 +63,8 @@
       "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/blob/main/CHANGELOG.md",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "4f44d7fb2e7870c0baefa0009439e3b843627a2b7a0d5ad7b579ad20d2c26378",
+        "observed_on": "2026-12-26",
+        "sha256": "ec5175abd29a3d2ba1e681664d3fab43f720cd0a5cd9cda1694041f540ec6c77",
         "records": 1
       }
     },
@@ -72,7 +72,7 @@
       "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/releases.atom",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "59ee3204f1b06d98f5b70c9e51379e5e10d2c297a9a0d639c7b9d2c5823b10f9",
         "records": 43
       }

@@ -1,7 +1,7 @@
 {
   "technology": "acp",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 8,
   "total": 8,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://agentclientprotocol.com/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "300f6fc853ce94cf1142af44fd354c93664c6c527a0eb60f3634f3ceaf254dd7",
+        "observed_on": "2026-12-26",
+        "sha256": "dec0dd996f09f931c905f033d23c85604d051c19fd8062d471ddbd73ba40d7b5",
         "records": 4
       }
     },
@@ -18,8 +18,8 @@
       "url": "https://agentclientprotocol.com/protocol/v1/initialization",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "e609708e9268aab0713c1f26645572a305b7e0c0d98a97d2b754c437fcc290b0",
+        "observed_on": "2026-12-26",
+        "sha256": "d7dc658a653102a619d464469178880bb848c2368cb10a1dc70c72d30d684046",
         "records": 1
       }
     },
@@ -27,8 +27,8 @@
       "url": "https://agentclientprotocol.com/protocol/v1/prompt-turn",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "28c3b086b2b3be6b73398c0c2e90d620b25b0418fa6a0bea08b8b51186809516",
+        "observed_on": "2026-12-26",
+        "sha256": "8d2d589887e25e8bf30259ac609a1bf5ef69b2bd78812184be187ea225adfa01",
         "records": 1
       }
     },
@@ -36,8 +36,8 @@
       "url": "https://agentclientprotocol.com/protocol/v1/session-setup",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "8a4882df688ead42bd184994570654a7904dcf521ecbbbfcfa4d9002480f4e14",
+        "observed_on": "2026-12-26",
+        "sha256": "7049c7899e756346eb2c2c1e463d591c3e9e2bad23f903a8680b0b7cfeb28e7c",
         "records": 1
       }
     },
@@ -45,8 +45,8 @@
       "url": "https://github.com/agentclientprotocol/agent-client-protocol/blob/main/CHANGELOG.md",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "d72b4885570bd8273b6d19a84899553529379186668bd3e48bf52701060e5b56",
+        "observed_on": "2026-12-26",
+        "sha256": "6bd1f582c2e77b4f3c875180f14204c5a0dc478f686cfa3f63ef4090e43a1b3f",
         "records": 248
       }
     },
@@ -54,278 +54,278 @@
       "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+        "observed_on": "2026-12-26",
+        "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
         "records": 104,
         "releases": [
           {
             "version": "1.26.1",
             "published_on": "2026-12-22",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.26.0",
             "published_on": "2026-12-16",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.25.0",
             "published_on": "2026-12-11",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.24.0",
             "published_on": "2026-12-09",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.23.0",
             "published_on": "2026-12-07",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.23.1",
             "published_on": "2026-12-07",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.22.0",
             "published_on": "2026-11-23",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.21.0",
             "published_on": "2026-11-21",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.21.1",
             "published_on": "2026-11-21",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.21.2",
             "published_on": "2026-11-21",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.20.0",
             "published_on": "2026-11-20",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.19.0",
             "published_on": "2026-11-18",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.18.0",
             "published_on": "2026-11-14",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.17.0",
             "published_on": "2026-11-10",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.16.0",
             "published_on": "2026-11-09",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.15.1",
             "published_on": "2026-11-02",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.15.0",
             "published_on": "2026-11-01",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.14.0",
             "published_on": "2026-10-30",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.13.0",
             "published_on": "2026-10-27",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.12.0",
             "published_on": "2026-10-16",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.11.0",
             "published_on": "2026-10-09",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.10.2",
             "published_on": "2026-10-01",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.10.0",
             "published_on": "2026-09-30",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.10.1",
             "published_on": "2026-09-30",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.9.0",
             "published_on": "2026-09-18",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.9.1",
             "published_on": "2026-09-18",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.8.0",
             "published_on": "2026-09-17",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.7.0",
             "published_on": "2026-08-20",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.6.0",
             "published_on": "2026-07-21",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.5.0",
             "published_on": "2026-07-20",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.3.0",
             "published_on": "2026-07-06",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.4.0",
             "published_on": "2026-07-06",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.2.0",
             "published_on": "2026-06-29",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.0.0",
             "published_on": "2026-06-24",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "1.1.0",
             "published_on": "2026-06-24",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "0.13.8",
             "published_on": "2026-06-18",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "0.14.0",
             "published_on": "2026-06-18",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "0.13.7",
             "published_on": "2026-06-16",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "0.13.6",
             "published_on": "2026-06-05",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "0.13.5",
             "published_on": "2026-06-01",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "0.13.4",
             "published_on": "2026-05-27",
-            "sha256": "02cc34236b9e4d66ca12610dda549d770421fed22f315288cd6c0565dd633b6e",
+            "sha256": "ebcd037add9ab524e393dd81bc9d01736edd73f6b83120d84c9c7d8cabab0198",
             "channel": "stable"
           },
           {
             "version": "0.13.3",
             "published_on": "2026-05-22",
-            "sha256": "105c4c824bebccfbcd979d4a3ecdf794e340f5379e02b2a4a57f778ba936a987",
+            "sha256": "b1b6ff5c7cb274968c41f232a457f82627d0ec0d63f79fcc78dd7974b0177959",
             "channel": "stable"
           },
           {
             "version": "0.13.2",
             "published_on": "2026-05-17",
-            "sha256": "105c4c824bebccfbcd979d4a3ecdf794e340f5379e02b2a4a57f778ba936a987",
+            "sha256": "b1b6ff5c7cb274968c41f232a457f82627d0ec0d63f79fcc78dd7974b0177959",
             "channel": "stable"
           },
           {
             "version": "0.13.1",
             "published_on": "2026-05-16",
-            "sha256": "105c4c824bebccfbcd979d4a3ecdf794e340f5379e02b2a4a57f778ba936a987",
+            "sha256": "b1b6ff5c7cb274968c41f232a457f82627d0ec0d63f79fcc78dd7974b0177959",
             "channel": "stable"
           },
           {
             "version": "0.13.0",
             "published_on": "2026-05-12",
-            "sha256": "105c4c824bebccfbcd979d4a3ecdf794e340f5379e02b2a4a57f778ba936a987",
+            "sha256": "b1b6ff5c7cb274968c41f232a457f82627d0ec0d63f79fcc78dd7974b0177959",
             "channel": "stable"
           }
         ]
@@ -335,8 +335,8 @@
       "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.22.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "5f68affe2283f5b4d33312b7551f523755b5fb17f85f927a741d540dd5405846",
+        "observed_on": "2026-12-26",
+        "sha256": "9a031e9bf23342c1b9153f67af8395783e74cce0d503d47fedbe2fa55f1cdf45",
         "records": 1
       }
     },
@@ -344,8 +344,8 @@
       "url": "https://github.com/agentclientprotocol/agent-client-protocol/releases/tag/v1.25.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "16c9f16e05a63b23d19abfc72d0979ee34b33896014e503db053051866144766",
+        "observed_on": "2026-12-26",
+        "sha256": "5dbd4d591a2fe93df24c24a937830f610cd147898908fe3ddae9f8a96fe43e86",
         "records": 1
       }
     }

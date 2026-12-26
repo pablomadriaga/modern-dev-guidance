@@ -1,7 +1,7 @@
 {
   "technology": "json-schema",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 6,
   "total": 6,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://bowtie.report/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "e14ae4c04f71fc3549c555aae525c5d6a3a146ea654012148466f327b229100e",
         "records": 1
       }
@@ -18,8 +18,8 @@
       "url": "https://bowtie.report/draft2020-12.json",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "4f95b2f51a82c0dde60aacb40acd3ffd82ccb00f94f9197c22d46639235ab7f5",
+        "observed_on": "2026-12-26",
+        "sha256": "e4191105b8087c322ded2da55e837c085a0aa5c64b4edb1340c14cb24b3a72e4",
         "records": 2
       }
     },
@@ -27,8 +27,8 @@
       "url": "https://bowtie.report/draft7.json",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "3735eb9214de8c0504bb82694ebf78ffc44fcfb770842128156faf7e592e74d3",
+        "observed_on": "2026-12-26",
+        "sha256": "786d9cc2ac5393b60cba0ff427e051acf9c3b9c259a11ab1dfb44e9dbc13d87a",
         "records": 2
       }
     },
@@ -36,7 +36,7 @@
       "url": "https://datatracker.ietf.org/api/v1/doc/docevent/?doc__name=draft-ietf-jsonschema-json-schema&type=new_revision&limit=50&format=json",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "4e4e7f26d8a7221824c0170bd8b8cb5edeffd5606fbe1e26b3046cc6fa29a1c4",
         "records": 5
       }
@@ -45,8 +45,8 @@
       "url": "https://datatracker.ietf.org/doc/html/draft-ietf-jsonschema-json-schema-04",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "9572e1d680e72600183be27766d9f522c75cd0b9419f352752784ed8406f92cd",
+        "observed_on": "2026-12-26",
+        "sha256": "c571943780172ae9d90fa4bd9cdedecf5fa3428749dd84450787ffe33bcbbb65",
         "records": 1
       }
     },
@@ -54,8 +54,8 @@
       "url": "https://json-schema.org/draft/2020-12/release-notes",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "38bc12fee983952ec44a6661565e38b67fed9f4c9cfd3ab4e964dac13340b55d",
+        "observed_on": "2026-12-26",
+        "sha256": "98c34c80eeda97f7e51ad0d9f2b489f62ef9fc83b89dc5a14d662f25b1d2b696",
         "records": 1
       }
     }

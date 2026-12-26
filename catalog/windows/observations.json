@@ -1,7 +1,7 @@
 {
   "technology": "windows",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 9,
   "total": 9,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "1c601d55de01813219f8aa04e73ef7a37a8893163db23bf011416b9abc6a3499",
         "records": 1
       }
@@ -18,7 +18,7 @@
       "url": "https://learn.microsoft.com/en-us/windows/release-health/release-information",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "cc857e43ffe815cc785e4c2fb4eda3bbd14f614ad4bd2d9b0b958248ed02c399",
         "records": 1
       }
@@ -27,7 +27,7 @@
       "url": "https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getdpiforwindow",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "4d6112d7211981e3f7fc74aa8abbda29c057e0489fcbe54ccb76e6c66349c462",
         "records": 1
       }
@@ -36,7 +36,7 @@
       "url": "https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-setthreaddpiawarenesscontext",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "5327413d6f5d0de71a0258e690f49381f4a18f0c3e8009a39dbdcb93a13c73d4",
         "records": 1
       }
@@ -45,7 +45,7 @@
       "url": "https://learn.microsoft.com/en-us/windows/win32/hidpi/high-dpi-desktop-application-development-on-windows",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "5b2e4356a1823134895849d7c2ede2be7d7435a3641004152dad5576edb1f617",
         "records": 1
       }
@@ -54,7 +54,7 @@
       "url": "https://learn.microsoft.com/en-us/windows/win32/hidpi/setting-the-default-dpi-awareness-for-a-process",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "c39cc1ff47c8cda0fb69c33faef42ef69bb2effc56afe7252c0476b72393bb35",
         "records": 1
       }
@@ -63,7 +63,7 @@
       "url": "https://learn.microsoft.com/en-us/windows/win32/hidpi/wm-dpichanged",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "89d8db75871bf46a92e253f9736fc19c9e5caa8121d1a8bb6c3377c8fec9a965",
         "records": 1
       }
@@ -72,8 +72,8 @@
       "url": "https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "34b6fdd8f40e5f2c2278fe2bac8c28d52066bcaafd8e95fed3749f370ce30217",
+        "observed_on": "2026-12-26",
+        "sha256": "e7e33b759d68ee10d910dad87d148586adb1188ff74b71dfca51b055d774fbcc",
         "records": 13
       }
     },
@@ -81,8 +81,8 @@
       "url": "https://learn.microsoft.com/windows/release-health/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "b22925cdd2d114e3bd3ec0115b5f656176e58f70e254de6ae6e1a3830006b50d",
+        "observed_on": "2026-12-26",
+        "sha256": "4bdf4e308b830b629940144090e3e9f9695ef16b224dbb5ef9a2d6c9b4ae3349",
         "records": 10
       }
     }

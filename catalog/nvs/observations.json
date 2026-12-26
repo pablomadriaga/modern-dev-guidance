@@ -1,7 +1,7 @@
 {
   "technology": "nvs",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 1,
   "total": 1,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/storage/nvs_flash.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "8b3d041d4442e30e36403b1afb203b71a750a1bb04641947e72619f8867fd315",
         "records": 41
       }

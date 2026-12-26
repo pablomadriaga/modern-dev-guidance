@@ -1,7 +1,7 @@
 {
   "technology": "openai-live",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 2,
   "total": 2,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://developers.openai.com/api/docs/changelog",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "e9b9ffe88c3908d43892e0def3165eb81bb5313b89f2ac666add1eae236632a7",
+        "observed_on": "2026-12-26",
+        "sha256": "fd7e996a100654d872b3545441e513fb11cf4fd5e12991cf56ef6b714970b9dd",
         "records": 56
       }
     },
@@ -18,8 +18,8 @@
       "url": "https://developers.openai.com/api/docs/guides/live",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "7c4939fbd97076462a1117bfbdf3c346bfe75f1159fca22b2fc4d80abf5bcebe",
+        "observed_on": "2026-12-26",
+        "sha256": "8f7d445140c3eba35800ed84ebeeff883285a435ded43b41381195a5336c7d6d",
         "records": 10
       }
     }

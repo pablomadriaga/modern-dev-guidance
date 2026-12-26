@@ -1,7 +1,7 @@
 {
   "technology": "python",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 5,
   "total": 5,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://devguide.python.org/versions/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "bd7770eda6af3dc1472b2425ca245aa3f90e58e77464b730bf1c1bb66d804da8",
         "records": 5
       }
@@ -18,7 +18,7 @@
       "url": "https://docs.python.org/3.12/library/asyncio-task.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "5a2fe860f76c5a60fe673b06d4d7b101c8b1bfea2dd6f48bd99090ada0475943",
         "records": 1
       }
@@ -27,7 +27,7 @@
       "url": "https://peps.python.org/pep-0814/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "3870bbec9e43b030c72a5255ef94d9c33b8d657ed503a127d084b81b2ce23cca",
         "records": 1
       }
@@ -36,7 +36,7 @@
       "url": "https://www.python.org/downloads/release/python-3110/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "9513805064c3b56df8f6b5d3ca23bd64386b016fabd4d80aefd744430d158636",
         "records": 1
       }
@@ -45,7 +45,7 @@
       "url": "https://www.python.org/downloads/release/python-3150/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "ed4671868846f3fe9456c2fc3c7191657f6478969185be24919e7e351c72a0f5",
         "records": 1
       }

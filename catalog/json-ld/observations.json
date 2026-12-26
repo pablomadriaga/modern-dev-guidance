@@ -1,7 +1,7 @@
 {
   "technology": "json-ld",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 5,
   "total": 5,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://github.com/digitalbazaar/pyld/blob/v3.3.0/CHANGELOG.md",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "260f93fd9df23c4963cd2bc0e377feb82d821cbe27b9fa4b8b15f83a2d48fb8e",
+        "observed_on": "2026-12-26",
+        "sha256": "fe4ec9418ec689727eb621420725a9ee2a768b0222496e1214a4d4b15804c226",
         "records": 1
       }
     },
@@ -18,7 +18,7 @@
       "url": "https://github.com/digitalbazaar/pyld/releases",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "d30e9696009d4551462a8fec5919fb4f9575e105b4c1a7b02ba619189544afcb",
         "records": 4,
         "releases": [
@@ -53,8 +53,8 @@
       "url": "https://github.com/digitalbazaar/pyld/releases/tag/v3.1.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "3161a4ab07ff8c1a76ceb2c6044e89387f004814b38fe1443c362f7f8c53cf8f",
+        "observed_on": "2026-12-26",
+        "sha256": "7a7b1b9f41e7c1f3ba70599af1afb2b8801f3e6fd73ff8ca8283ef5b58f60686",
         "records": 1
       }
     },
@@ -62,8 +62,8 @@
       "url": "https://github.com/digitalbazaar/pyld/releases/tag/v3.3.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "3af67d54df9e6f1dfaf4ed36b5be5ccae6b1c1152edb5fda24eb43c859744d48",
+        "observed_on": "2026-12-26",
+        "sha256": "56a5e2eb998e6e32f2c556a6df0a3a175865be7b4d1e42642cb0568a0e682b33",
         "records": 1
       }
     },
@@ -71,7 +71,7 @@
       "url": "https://www.w3.org/TR/json-ld11-api/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "380ddb64232c701a8ff969e22646451e20fe66d264e34a5bc4c5b018e8c77f55",
         "records": 1
       }

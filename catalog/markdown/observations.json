@@ -1,7 +1,7 @@
 {
   "technology": "markdown",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 3,
   "total": 3,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://github.com/markdown-it/markdown-it/blob/15.0.0/CHANGELOG.md",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "0e800fdbe501c473983452088e1467b6ecd7db7dea60749c1c40afbe7cfcc1ff",
+        "observed_on": "2026-12-26",
+        "sha256": "71159051ceba177e4abe36211e30a53df78846dd15c71a34c96752b025b44ba3",
         "records": 1
       }
     },
@@ -18,7 +18,7 @@
       "url": "https://raw.githubusercontent.com/markdown-it/markdown-it/master/CHANGELOG.md",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "2e196c44adebad3e38f860187bf93304eec3c53d79655bf62942ad331fe57533",
         "records": 62
       }
@@ -27,7 +27,7 @@
       "url": "https://spec.commonmark.org/0.31.2/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "c85f56cc2101f761cc94215c677cd2c7c1ecca9c47be016479fdfe718af60f0d",
         "records": 1
       }

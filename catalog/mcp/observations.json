@@ -1,7 +1,7 @@
 {
   "technology": "mcp",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 7,
   "total": 7,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://modelcontextprotocol.io/specification/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "744dd37a20a600ce26691e778d44cb51c4d7b8d7621d8acac942aa3d5474b6d1",
+        "observed_on": "2026-12-26",
+        "sha256": "8f6428782b0b647e5126eaed70dcfd9998d59202d72f268d28dda3f1bafe4d73",
         "records": 16
       }
     },
@@ -18,8 +18,8 @@
       "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "3552a2cb2ea98a884f9d730cd1c557635f41fc7a610d4c95d445f6d8164db181",
+        "observed_on": "2026-12-26",
+        "sha256": "52c1c156efece1957842cdb6b15d09eb7d7f6a999d2e456e1c0edc6192a4206c",
         "records": 1
       }
     },
@@ -27,8 +27,8 @@
       "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "39a417874d2b126cde3e5d3143774b21c103ff39f36d0fb8c3d34626c7788150",
+        "observed_on": "2026-12-26",
+        "sha256": "277486a2fafaacd8e6d5d990009280879059a53e86582b07756abc011337cdbc",
         "records": 1
       }
     },
@@ -36,8 +36,8 @@
       "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "a051f9115d5fb9ceb5e45b954cdc08de7b3217873eb2571b2aa970f4776e982c",
+        "observed_on": "2026-12-26",
+        "sha256": "26308cab57ec8d7fc3c56f457945e0b8340be0a23aa7af01bf1ee1e412442ea3",
         "records": 1
       }
     },
@@ -45,8 +45,8 @@
       "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "20e5264306bf56eada2ade75e6f5e9743288ab26a53274411f6b4e32bd4e88dd",
+        "observed_on": "2026-12-26",
+        "sha256": "c0e44bde1447d0237c0e067f25812929dfde5a1c4e82781db966eab1b4872435",
         "records": 1
       }
     },
@@ -54,8 +54,8 @@
       "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "9f71924925f7d817eec56803b31799467e4463a49494796199ba27da031972cd",
+        "observed_on": "2026-12-26",
+        "sha256": "4c1752a20cb89bd0f2aaa6fbd7dbcec676091cfb7f78759bd40e5f58a1aea656",
         "records": 1
       }
     },
@@ -63,8 +63,8 @@
       "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/discover",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "3bf2a6a8390465d798693fd4cd0538e1028915aad32eb6dcbf3847f68533142f",
+        "observed_on": "2026-12-26",
+        "sha256": "215ceefc6f27c1f7908700df4e6d9d5bce60a6f294788e2dcab8e78c933c4f13",
         "records": 1
       }
     }

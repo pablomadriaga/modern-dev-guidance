@@ -1,7 +1,7 @@
 {
   "technology": "i2c",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 1,
   "total": 1,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/peripherals/i2c.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "a62e696727b2d75b349023188b1e4b7fcd4c993c71fada342be74452d4554b0c",
         "records": 44
       }

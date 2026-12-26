@@ -1,7 +1,7 @@
 {
   "technology": "fastify",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 7,
   "total": 7,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://fastify.dev/contributors/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "0e9f2968293abe7c6ce3b3c49445cce52f10238b2a2a037ecbc09bdbfb6fa2cf",
         "records": 1
       }
@@ -18,7 +18,7 @@
       "url": "https://fastify.dev/docs/latest/Guides/Migration-Guide-V5/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "3ac2e02cfe6c7f8164315ab5e4715990d7b573f7bcf8ddfdd117c41f8e90e4bd",
         "records": 1
       }
@@ -27,7 +27,7 @@
       "url": "https://fastify.dev/docs/latest/Reference/LTS/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "9e4dc6cef36ec0ecd78a459932ec5080b1b7dbe90fa943150d239e57d99b8a5a",
         "records": 1
       }
@@ -36,7 +36,7 @@
       "url": "https://fastify.dev/docs/latest/Reference/Validation-and-Serialization/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "67dd6a317d41ce9c33926303049171f308e106a4b2e37cf06ea49ffb5c119f13",
         "records": 1
       }
@@ -45,7 +45,7 @@
       "url": "https://github.com/fastify/fastify/releases",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "c730314f2806a4bf62fee9cbe50246390ef428f2dcc0939a534c9d1b6d9d69bd",
         "records": 25,
         "releases": [
@@ -206,8 +206,8 @@
       "url": "https://github.com/fastify/fastify/releases/tag/v5.11.0",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "cccc79072ca850fb081c1321376bcccfd6b6d5a14ce676716a177923f4408564",
+        "observed_on": "2026-12-26",
+        "sha256": "09d2e0386fb0b239d19d631bae1613fdaa559c2f3036af69bff7990b760ec290",
         "records": 1
       }
     },
@@ -215,8 +215,8 @@
       "url": "https://openjsf.org/blog/fastifys-growth-and-success",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "1ded52d9370fc1ca708c009e2f3226e50ce22b66da24cc483ef6684e36c3862d",
+        "observed_on": "2026-12-26",
+        "sha256": "a310286606153111e025daf0a0d0626dbb34889caf740304ade3d4003aa976ee",
         "records": 1
       }
     }

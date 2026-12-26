@@ -1,7 +1,7 @@
 {
   "technology": "express",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 6,
   "total": 6,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://expressjs.com/en/blog/2025-03-31-v5-1-latest-release/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "af17f4907f992838065c31d4b080df01f7038c398365a7772b8cfc9f77f37942",
         "records": 1
       }
@@ -18,7 +18,7 @@
       "url": "https://expressjs.com/en/guide/migrating-5/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "c7d6a36f00dac500a79303162651e63d7997dccab33e51fb1ed11d3b2db0db84",
         "records": 1
       }
@@ -27,7 +27,7 @@
       "url": "https://expressjs.com/en/resources/community/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "b5e41ccf453856f0258746f8b30d76878fad7f8df8fefaa25cc6494f42bcabcd",
         "records": 1
       }
@@ -36,7 +36,7 @@
       "url": "https://expressjs.com/en/support/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "1938d6fbe50d4320d049db2e61af3b245ba534b2dc9197ec9dad2cee8a08c7e8",
         "records": 1
       }
@@ -45,7 +45,7 @@
       "url": "https://github.com/expressjs/express/releases",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "972f5b9f1f1d996f292e3e5670308289e3e50c7dca177eb2644fe4a63f0443a1",
         "records": 3,
         "releases": [
@@ -74,8 +74,8 @@
       "url": "https://github.com/expressjs/express/releases/tag/v4.22.2",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "1aae36a8e4844d64c15f5ee1a830a9af700863c47f09a64993b4f6467919225b",
+        "observed_on": "2026-12-26",
+        "sha256": "04f020098ec3efb2598c1f1541392a4cc7e2d046fbff68bcf0787397613d7f77",
         "records": 1
       }
     }

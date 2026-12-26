@@ -1,7 +1,7 @@
 {
   "technology": "java",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 8,
   "total": 8,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://docs.oracle.com/en/java/javase/13/language/try-resources.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "bba1d0b6e169d0702761e8ab11d7d97376da5f5ada2521409780bde787deb37d",
         "records": 1
       }
@@ -18,7 +18,7 @@
       "url": "https://docs.oracle.com/en/java/javase/27/docs/specs/man/javac.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "a45eeeafcbed6ce3b71a6ca1e26a8180fba57e60a630267a09e735f1564cfd6c",
         "records": 1
       }
@@ -27,7 +27,7 @@
       "url": "https://docs.oracle.com/javase/specs/jls/se9/html/jls-14.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "153ad056df7d4b03336f99baaf7f24bc81e34be32062bcf79436302c1ef387dd",
         "records": 1
       }
@@ -36,8 +36,8 @@
       "url": "https://github.com/openjdk/jdk/tags",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "eb66920be8f01a539dd680cfc00c576500869d133eb4d5c22dc1133ad54eb19b",
+        "observed_on": "2026-12-26",
+        "sha256": "881727f42b41400ee801cd378898400b3a8a3da190b5163ae1c862f5a18b039e",
         "records": 12
       }
     },
@@ -45,7 +45,7 @@
       "url": "https://mreinhold.org/blog/jdk7-ga",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "d44e743308b0fd2daf960b55f5aacc1d6033dbf9aa386a2f160008d4fbd71a58",
         "records": 1
       }
@@ -54,8 +54,8 @@
       "url": "https://www.oracle.com/java/technologies/java-se-support-roadmap.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "20165b51fb4c6ef6d1300c9ae25447b8ad7731c232e7e2143fdd8402f4ff05ae",
+        "observed_on": "2026-12-26",
+        "sha256": "d812387f549a1ff8a51bda807cb8ee9385b96d4b1b8950e49c700983326fa24a",
         "records": 1
       }
     },
@@ -63,8 +63,8 @@
       "url": "https://www.oracle.com/java/technologies/javase/26-relnote-issues.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "b5cd52983f293ad43290c98683092e50421702a7e10c1cfa1e826135ad41ee42",
+        "observed_on": "2026-12-26",
+        "sha256": "432713b8ac5da4e7ba68bf44c8243023a34a3472c7de0fb482fbd29a6e0cd8ee",
         "records": 1
       }
     },
@@ -72,7 +72,7 @@
       "url": "https://www.oracle.com/technical-resources/articles/java/trywithresources.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "a5e39e3d1e374eddde5723f1f705dd5165d60f1961c335d269071f4d23dca1c4",
         "records": 1
       }

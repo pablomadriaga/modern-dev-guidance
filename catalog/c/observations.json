@@ -1,7 +1,7 @@
 {
   "technology": "c",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 3,
   "total": 3,
   "sources": [
@@ -9,7 +9,7 @@
       "url": "https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-guides/c.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "ef447f6825b1e64949f2ee2894eb264b34c6635bc7b5ca839d04abec02a33efd",
         "records": 5
       }
@@ -18,8 +18,8 @@
       "url": "https://github.com/espressif/esp-idf/releases/tag/v6.1.1",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "4116c2e12813cd8ec77d29f54b00529226525251977d8eefec2d8b5a3e5030e0",
+        "observed_on": "2026-12-26",
+        "sha256": "f3cc742e950bc2f07b84a1a1ded2e8c3c287c5d93d675e4caa9a060009290e27",
         "records": 17
       }
     },
@@ -27,7 +27,7 @@
       "url": "https://www.open-std.org/jtc1/sc22/wg14/",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "d3e24f5dc19b8b51f6c0670bcf6dcfd5f6a9e3871e72cd428beede40e8d58938",
         "records": 2
       }

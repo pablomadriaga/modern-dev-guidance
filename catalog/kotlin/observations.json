@@ -1,7 +1,7 @@
 {
   "technology": "kotlin",
-  "as_of": "2026-12-24",
-  "from": "2026-04-24",
+  "as_of": "2026-12-26",
+  "from": "2026-04-26",
   "available": 6,
   "total": 6,
   "sources": [
@@ -9,8 +9,8 @@
       "url": "https://developer.android.com/develop/ui/compose/setup-compose-dependencies-and-compiler?hl=en",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
-        "sha256": "4b9fb31bf471cf2a210ef01ce897ae7d7abf193be4103e85216c68122b328b8b",
+        "observed_on": "2026-12-26",
+        "sha256": "d0e142cf802e811f28fd09c9673a6b42ad6ccdfbc4b92162a1971341ffee23cc",
         "records": 1
       }
     },
@@ -18,7 +18,7 @@
       "url": "https://kotlinlang.org/api/kotlin-gradle-plugin/kotlin-gradle-plugin-api/org.jetbrains.kotlin.gradle.dsl/-kotlin-top-level-extension-config/explicit-api.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "5c038bba1a2cddcf4dc909e35f82e46ecf20d0472495103c3faa73f999913915",
         "records": 1
       }
@@ -27,7 +27,7 @@
       "url": "https://kotlinlang.org/docs/api-guidelines-backward-compatibility.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "f3cb2eb8355a751e07291a7af261b161250256e70e84ade430a2fafa3ac99cc9",
         "records": 1
       }
@@ -36,7 +36,7 @@
       "url": "https://kotlinlang.org/docs/gradle-configure-project.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "04493ae916d35ce5d5ab5181e40024067a37dd9ffbfab2fd0be4b041bb61fe0a",
         "records": 1
       }
@@ -45,7 +45,7 @@
       "url": "https://kotlinlang.org/docs/releases.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "a76abf3156e8c8f632de0c2ca299835bb9a223145a643a961c95166cd06f5580",
         "records": 9
       }
@@ -54,7 +54,7 @@
       "url": "https://kotlinlang.org/docs/whatsnew14.html",
       "available": true,
       "last": {
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-26",
         "sha256": "8879b77a9e7e30e2141e7448c24139158d609f45c4187a8a9bf987c451133797",
         "records": 1
       }
